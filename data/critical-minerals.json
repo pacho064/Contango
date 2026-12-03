@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-03T04:18:48Z",
+ "generated_utc": "2026-12-03T04:32:23Z",
  "source": "UN Comtrade (comtradeapi.un.org), HS 6-digit, all modes of transport, world as second partner",
  "mode": "authenticated",
  "commodities": [
@@ -1764,17 +1764,17 @@
   }
  ],
  "errors": [
-  "280530 world_exports: no exporter rows for 2025",
-  "284690 world_exports: no exporter rows for 2025",
-  "850511 world_exports: no exporter rows for 2025",
-  "250410 world_exports: no exporter rows for 2025",
-  "283691 world_exports: no exporter rows for 2025",
-  "810520 world_exports: no exporter rows for 2025",
-  "282200 world_exports: no exporter rows for 2025",
-  "811292 world_exports: no exporter rows for 2025",
-  "811010 world_exports: no exporter rows for 2025",
-  "261710 world_exports: no exporter rows for 2025",
-  "261100 world_exports: no exporter rows for 2025",
-  "810194 world_exports: no exporter rows for 2025"
+  "280530 world_exports: no exporter rows for 2025 or 2024",
+  "284690 world_exports: no exporter rows for 2025 or 2024",
+  "850511 world_exports: no exporter rows for 2025 or 2024",
+  "250410 world_exports: no exporter rows for 2025 or 2024",
+  "283691 world_exports: no exporter rows for 2025 or 2024",
+  "810520 world_exports: no exporter rows for 2025 or 2024",
+  "282200 world_exports: no exporter rows for 2025 or 2024",
+  "811292 world_exports: no exporter rows for 2025 or 2024",
+  "811010 world_exports: no exporter rows for 2025 or 2024",
+  "261710 world_exports: no exporter rows for 2025 or 2024",
+  "261100 world_exports: no exporter rows for 2025 or 2024",
+  "810194 world_exports: no exporter rows for 2025 or 2024"
  ]
 }
