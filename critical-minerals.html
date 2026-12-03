@@ -247,7 +247,7 @@ function card(c){
     w.top_exporters.forEach(function(o){var cn=o.reporter_code===156;
       g2.appendChild(h('span',cn?'cn':null,o.reporter));g2.appendChild(h('span',cn?'cn':null,usd(o.usd)));g2.appendChild(h('span',cn?'cn':null,pc(o.share_pct_computed)));});
     s2.appendChild(g2);
-    s2.appendChild(h('div','st-n','Top 3 hold '+pc(w.top3_share_pct_computed)+' · HHI '+(num(w.hhi_computed)?w.hhi_computed.toLocaleString('en-US'):'—')+' · '+w.reporters_count+' reporting countries (computed from reported exports)'));
+    s2.appendChild(h('div','st-n','Top 3 hold '+pc(w.top3_share_pct_computed)+' · HHI '+(num(w.hhi_computed)?w.hhi_computed.toLocaleString('en-US'):'—')+' · '+w.reporters_count+' reporting countries'+(w.coverage==='major reporters'?' (major exporters only)':'')+' (computed from reported exports)'));
   }else s2.appendChild(h('div','nodata','No data in the latest run.'));
   el.appendChild(s2);
 
