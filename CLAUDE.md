@@ -15,6 +15,8 @@ Static site on GitHub Pages. GitHub Actions write JSON into `data/`; pages rende
 
 ## Data pipelines
 - `update-prices.yml`: EIA prices and `oil_history.py` (Brent/WTI daily history, `data/history/oil-daily.json`).
+- `live_update.py` (hourly weekdays): Dubai, Murban, DME Oman, OPEC basket, Fujairah bunkers via OilPriceAPI into `data/live.json`.
+- `data/osp.json`: monthly official selling price ledger (differentials, each row with source and report date). Refresh in the first days of each month; Gulf price board on the homepage reads it.
 - `gie_update.py`: EU gas storage with `seasonal` (last year, five-year range). Uses `type=eu`.
 - `comtrade_update.py`: critical minerals (`data/critical-minerals.json`), secret `COMTRADE_API_KEY`.
 - PortWatch chokepoints: `data/chokepoints-live.json`. Headlines: `data/news-feed.json`.
