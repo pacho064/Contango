@@ -251,18 +251,26 @@ MAJOR_REPORTERS = [156, 842, 344, 446, 392, 410, 490, 276, 251, 380, 826, 124, 4
 
 
 def exporter_rows(hs, year):
-    """Exporter rows for one year. Tries all reporters; if the API returns nothing for an
-    omitted reporterCode, retries with an explicit list of major reporters."""
+    """Exporter rows for one year. Tries (1) all reporters, (2) one call with an explicit
+    list of major reporters, (3) the same list in chunks of 10. Returns (rows, label, problems)."""
     base = dict(flowCode="X", partnerCode=WORLD, cmdCode=hs)
-    attempts = [("all reporters", {}), ("major reporters", {"reporterCode": ",".join(map(str, MAJOR_REPORTERS))})]
-    for label, extra in attempts:
+    chunks = [MAJOR_REPORTERS[i:i + 10] for i in range(0, len(MAJOR_REPORTERS), 10)]
+    attempts = [("all reporters", [{}]),
+                ("major reporters", [{"reporterCode": ",".join(map(str, MAJOR_REPORTERS))}]),
+                ("major reporters in chunks", [{"reporterCode": ",".join(map(str, c))} for c in chunks])]
+    problems = []
+    for label, extras in attempts:
+        rows = []
         try:
-            rows, truncated = fetch("A", [str(year)], **base, **extra)
+            for extra in extras:
+                got, truncated = fetch("A", [str(year)], **base, **extra)
+                if truncated:
+                    raise ApiError("preview response truncated at %d rows" % PREVIEW_CAP)
+                rows.extend(got)
         except ApiError as e:
+            problems.append("%s: %s" % (label, e))
             log("    %s %s (%s): %s" % (hs, year, label, e))
             continue
-        if truncated:
-            raise ApiError("preview response truncated at %d rows" % PREVIEW_CAP)
         rs = []
         for r in rows:
             if year_of(r) != year or value(r) is None:
@@ -273,19 +281,21 @@ def exporter_rows(hs, year):
                 rs.append(r)
         log("    %s %s (%s): %d raw rows, %d usable" % (hs, year, label, len(rows), len(rs)))
         if rs:
-            return rs, label
-    return [], None
+            return rs, label, problems
+        problems.append("%s: %d raw rows, none usable" % (label, len(rows)))
+    return [], None, problems
 
 
 def section_world_exports(hs, year):
-    rs, how = [], None
+    rs, how, notes = [], None, []
     for y in (year, year - 1):
-        rs, how = exporter_rows(hs, y)
+        rs, how, problems = exporter_rows(hs, y)
+        notes.append("%s -> %s" % (y, " | ".join(problems) or "no rows"))
         if rs:
             year = y
             break
     if not rs:
-        raise ApiError("no exporter rows for %s or %s" % (year, year - 1))
+        raise ApiError("no exporter rows; " + " ; ".join(notes))
     rs.sort(key=lambda r: value(r), reverse=True)
     total = sum(value(r) for r in rs)
     shares = [value(r) / total * 100 for r in rs]
@@ -369,7 +379,7 @@ def main():
                 ok_sections += 1
                 log("  %s %s ok" % (hs, label))
             except (ApiError, KeyError, ValueError, TypeError) as e:
-                msg = "%s %s: %s" % (hs, label, str(e)[:160])
+                msg = "%s %s: %s" % (hs, label, str(e)[:600])
                 errors.append(msg)
                 log("  FAIL " + msg)
                 if old.get(label):
