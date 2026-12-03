@@ -48,4 +48,42 @@
       slot.title='EIA Europe Brent spot, '+(b.updated||'');
     }).catch(function(){});
   }
+
+  // ---------- ticker: every item carries its own date; nothing is shown if its file is missing ----------
+  if(file!=='compute-atlas.html' && window.fetch){
+    var tk=document.getElementById('tk');
+    if(!tk){ tk=document.createElement('div'); tk.className='tk'; tk.id='tk'; tk.setAttribute('aria-label','Latest figures'); nav.insertAdjacentElement('afterend',tk); }
+    var J=function(u){ return fetch(u+'?_='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():null;}).catch(function(){return null;}); };
+    var num=function(v){ return typeof v==='number'&&isFinite(v); };
+    var dshort=function(s){ var d=new Date(/^\d{4}-\d{2}-\d{2}$/.test(s||'')?s+'T00:00:00Z':s); return isNaN(d)?'':d.toLocaleDateString('en-US',{day:'numeric',month:'short',timeZone:'UTC'}); };
+    var tshort=function(s){ var d=new Date(s); return isNaN(d)?'':d.toLocaleString('en-US',{hour:'2-digit',minute:'2-digit',hour12:false,timeZone:'UTC'})+' UTC'; };
+    function item(label,val,chg,date,href){
+      var el=document.createElement(href?'a':'span'); el.className='tk-i'; if(href){ el.href=href; el.style.textDecoration='none'; }
+      var b=document.createElement('b'); b.textContent=label; el.appendChild(b);
+      var v=document.createElement('span'); v.className='v'; v.textContent=val; el.appendChild(v);
+      if(chg){ var c=document.createElement('span'); c.className=chg.cls; c.textContent=chg.text; el.appendChild(c); }
+      if(date){ var d=document.createElement('span'); d.className='d'; d.textContent=date; el.appendChild(d); }
+      return el;
+    }
+    function pct(p){ return num(p)?{cls:p<0?'dn':'up',text:(p>0?'+':p<0?'\u2212':'')+Math.abs(p).toFixed(2)+'%'}:null; }
+    Promise.all([J('data/prices.json'),J('data/live.json'),J('data/chokepoints-live.json'),J('data/gas-storage.json'),J('data/news-feed.json')]).then(function(r){
+      var P=r[0],L=r[1]||{},C=r[2],G=r[3],N=r[4],items=[];
+      [['brent','BRENT live'],['wti','WTI live']].forEach(function(x){ var e=L[x[0]]; if(e&&!e.stale&&num(e.price)) items.push(item(x[1],'$'+e.price.toFixed(2),null,tshort(e.as_of),'index.html')); });
+      var B=P&&P.benchmarks;
+      if(B){ [['brent','BRENT EIA'],['wti','WTI EIA']].forEach(function(x){ var e=B[x[0]]; if(e&&num(e.price)) items.push(item(x[1],'$'+e.price.toFixed(2),pct(e.change_pct),dshort(e.updated),'index.html')); }); }
+      if(C&&C.chokepoints){ [['hormuz','HORMUZ'],['bab_el_mandeb','BAB EL-MANDEB'],['suez','SUEZ'],['cape','CAPE']].forEach(function(x){
+        var d=C.chokepoints[x[0]]; if(!d||!d.latest||!num(d.latest.n_total)) return;
+        var pc=d.change_vs_year_earlier_pct_computed, chg=num(pc)?{cls:pc<0?'dn':'up',text:(pc>0?'+':pc<0?'\u2212':'')+Math.abs(pc).toFixed(0)+'% y/y'}:null;
+        items.push(item(x[1]+' ships/day',String(d.latest.n_total),chg,dshort(d.latest.date),'index.html#corridor')); }); }
+      var g=G&&G.eu; if(g&&num(g.full_pct)){ var dd=g.vs_year_earlier_pts_computed; items.push(item('EU GAS STORAGE',g.full_pct.toFixed(1)+'% full',num(dd)?{cls:dd<0?'dn':'up',text:(dd>0?'+':'\u2212')+Math.abs(dd).toFixed(1)+' pts y/y'}:null,dshort(g.gas_day),'natural-gas.html')); }
+      var ni=(N&&Array.isArray(N.items))?N.items.filter(function(i){return i&&i.title&&i.url&&/^https?:/.test(i.url);}).slice(0,4):[];
+      ni.forEach(function(i){ var a=item((i.source_name||'NEWS').toUpperCase(),i.title,null,null,i.url); a.target='_blank'; a.rel='noopener noreferrer'; items.push(a); });
+      if(!items.length){ tk.style.display='none'; return; }
+      var track=document.createElement('div'); track.className='tk-track';
+      items.forEach(function(e){ track.appendChild(e); });
+      items.forEach(function(e){ var c=e.cloneNode(true); c.setAttribute('aria-hidden','true'); track.appendChild(c); });
+      tk.textContent=''; tk.appendChild(track);
+      track.style.animationDuration=Math.max(40,items.length*9)+'s';
+    });
+  }
 })();

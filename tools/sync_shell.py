@@ -28,7 +28,7 @@ def footer_html():
     f.append(col('About',GROUPS[4][1]))
     f.append('</div><div class="sf-base"><span>Not financial advice. Headlines are shown as published, with links to the original.</span><span id="data-updated" style="display:none">Updated: <span id="data-updated-date"></span></span></div></footer>')
     return ''.join(f)
-FONT='<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">'
+FONT='<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">'
 
 def main():
     os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'))
