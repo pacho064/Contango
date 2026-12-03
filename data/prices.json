@@ -1,6 +1,6 @@
 {
   "_note": "Benchmarks auto-updated daily by updater.py via GitHub Actions. OSP differentials updated manually ~1st of each month via osp_update.py. Absolute OSP prices are computed: differential + oman_dubai spot.",
-  "_updated": "2026-12-02T14:57:26.276155Z",
+  "_updated": "2026-12-03T05:14:16.286331Z",
   "_osp_month": "March 2026",
   "_osp_updated": "2026-03-01",
   "benchmarks": {
@@ -283,9 +283,9 @@
     }
   },
   "spr": {
-    "value": 285570.0,
+    "value": 283388.0,
     "unit": "thousand barrels",
-    "period": "2026-08",
+    "period": "2026-09",
     "description": "U.S. crude oil in Strategic Petroleum Reserve",
     "source": "EIA (MCSSTUS1)"
   }
