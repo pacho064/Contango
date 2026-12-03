@@ -1,0 +1,43 @@
+"""Rewrite the shared nav and footer on every page from the GROUPS list below.
+Edit GROUPS, then run:  python3 tools/sync_shell.py
+(Only touches <nav class="sn"> and <footer class="sf">; page content is left alone.)"""
+import re,glob,sys,os
+GROUPS=[
+ ("Countries",[("saudi-arabia.html","Saudi Arabia","Output, exports and the Yanbu reroute"),("iraq.html","Iraq","Basra exports and the shut-in")]),
+ ("Markets",[("buyer-exposure.html","Buyer exposure","Who depends on Gulf crude"),("spare-capacity.html","Spare capacity","What can be switched on"),("opec-compliance.html","OPEC+ compliance","Quotas against output"),("osp-decoder.html","OSP decoder","Official selling prices"),("grades.html","Crude grades","Quality and pricing")]),
+ ("Commodities",[("commodities.html","Beyond crude","LNG, helium, naphtha, fertiliser"),("critical-minerals.html","Critical minerals","Rare earths, magnets, battery metals"),("natural-gas.html","Natural gas","EU storage and LNG")]),
+ ("AI compute",[("ai-compute.html","Chokepoints","Where AI capacity is constrained"),("compute-atlas.html","Compute Atlas","33 assets on a map")]),
+ ("About",[("methodology.html","Methodology","How figures are sourced"),("sources.html","Sources","Every data source"),("roadmap.html","Roadmap","What is next"),("about.html","About","Who runs this")]),
+]
+def nav_html():
+    out=['<nav class="sn" aria-label="Main"><div class="sn-in">',
+    '<a class="sn-brand" href="index.html"><i></i>Contango</a>',
+    '<div class="sn-menu" id="sn-menu"><a class="sn-link" href="index.html">Today</a>']
+    for g,items in GROUPS:
+        out.append('<details class="sn-dd"><summary>%s</summary><div class="sn-panel">'%g)
+        for h,t,d in items: out.append('<a href="%s">%s<small>%s</small></a>'%(h,t,d))
+        out.append('</div></details>')
+    out.append('</div><div class="sn-right"><span class="sn-brent" id="sn-brent"></span><button class="sn-btn" id="theme-btn" onclick="toggleTheme()">Dark</button><button class="sn-burger" aria-label="Menu" aria-expanded="false" aria-controls="sn-menu"><span></span></button></div></div></nav>')
+    return ''.join(out)
+def footer_html():
+    cols=[('Explore',[g for g in GROUPS[:2]]),]
+    def col(title,items): return '<div><h4>%s</h4>%s</div>'%(title,''.join('<a href="%s">%s</a>'%(h,t) for h,t,_ in items))
+    f=['<footer class="sf"><div class="sf-in"><div><h4>Contango Energy</h4><p>Gulf oil, shipping and critical-mineral trade, tracked from named sources with the date on every figure.</p></div>']
+    f.append(col('Countries and markets',GROUPS[0][1]+GROUPS[1][1]))
+    f.append(col('Commodities and compute',GROUPS[2][1]+GROUPS[3][1]))
+    f.append(col('About',GROUPS[4][1]))
+    f.append('</div><div class="sf-base"><span>Not financial advice. Headlines are shown as published, with links to the original.</span><span id="data-updated" style="display:none">Updated: <span id="data-updated-date"></span></span></div></footer>')
+    return ''.join(f)
+FONT='<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">'
+
+def main():
+    os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'))
+    for f in sorted(glob.glob('*.html')):
+        if f=='Compute Atlas.html': continue
+        s=open(f,encoding='utf-8').read()
+        n=nav_html()
+        if f=='compute-atlas.html': n=n.replace('<div class="sn-right">','<div class="sn-right"><span id="nav-stats" hidden></span>',1)
+        s2=re.sub(r'<nav class="sn".*?</nav>',lambda m:n,s,count=1,flags=re.S)
+        if f!='compute-atlas.html': s2=re.sub(r'<footer class="sf">.*?</footer>',lambda m:footer_html(),s2,count=1,flags=re.S)
+        if s2!=s: open(f,'w',encoding='utf-8').write(s2); print('updated',f)
+if __name__=='__main__': main()
