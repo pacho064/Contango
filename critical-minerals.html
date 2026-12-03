@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<!-- Contango Energy · Critical minerals & trade flows · Dec 2026 · data/critical-minerals.json written by comtrade_update.py -->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Critical minerals trade flows — Contango Energy</title>
+<meta name="description" content="Who supplies the United States with rare-earth metals, magnets, graphite, cobalt, lithium, gallium, antimony and tungsten, and how much of world trade China controls. Reported UN Comtrade figures, refreshed monthly.">
+<meta name="theme-color" content="#111110">
+<link rel="canonical" href="https://contango-energy.com/critical-minerals.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Contango Energy">
+<meta property="og:title" content="Critical minerals trade flows — Contango Energy">
+<meta property="og:description" content="US import sources and China's share of world exports for rare earths, magnets, graphite, cobalt, lithium, gallium, antimony and tungsten. UN Comtrade.">
+<meta property="og:url" content="https://contango-energy.com/critical-minerals.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{font-size:15px;-webkit-font-smoothing:antialiased}
+:root{
+  --cg:'Cormorant Garamond',serif;--ss:'Source Serif 4',serif;--mono:'IBM Plex Mono',monospace;
+  --bg:#f7f7f5;--card:#f7f7f5;--card-alt:#f3f0eb;--border:#e8e5e0;
+  --ink:#0f0f0e;--ink-2:#3a3830;--ink-3:#9a9590;--ink-4:#b0b0a8;
+  --navy:#1d4480;--red:#b33000;--teal:#4a7c6f;--amber:#8a5a00;
+}
+[data-theme=dark]{
+  --bg:#111110;--card:#1a1a19;--card-alt:#1a1a19;--border:#272726;
+  --ink:#ddd6c8;--ink-2:#cec8bc;--ink-3:#909090;--ink-4:#787878;
+  --navy:#4a80c0;--red:#c84000;--teal:#4a9c8a;--amber:#c89040;
+}
+body{font-family:var(--ss);background:var(--bg);color:var(--ink);line-height:1.55;transition:background .2s,color .2s}
+a{color:inherit;text-decoration:none}
+button{cursor:pointer;background:none;border:none;color:inherit}
+.nav{background:var(--bg);border-bottom:1px solid var(--border);height:50px;display:flex;align-items:center;position:sticky;top:0;z-index:200}
+.nav-inner{max-width:1300px;margin:0 auto;padding:0 28px;width:100%;display:flex;align-items:center;justify-content:space-between}
+.brand{font-family:var(--cg);font-size:20px;font-weight:600;color:var(--ink)}
+.nav-links{display:flex;height:50px;overflow-x:auto;scrollbar-width:none;flex:1;margin-left:24px}
+.nav-links::-webkit-scrollbar{display:none}
+.nav-a{display:flex;align-items:center;padding:0 12px;font-size:13px;color:var(--ink-3);border-bottom:2px solid transparent;white-space:nowrap}
+.nav-a:hover{color:var(--ink)}.nav-a.on{color:var(--navy);border-bottom-color:var(--navy)}
+.nav-btn{font-family:var(--mono);font-size:10px;color:var(--ink-3);border:1px solid var(--border);border-radius:3px;padding:4px 10px}
+.ph{background:var(--card);border-bottom:3px solid var(--navy);padding:36px 0 28px}
+.ph-inner,.page-inner,.footer-inner{max-width:1300px;margin:0 auto;padding:0 28px}
+.ph-label{font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-4);margin-bottom:8px}
+.ph-title{font-family:var(--cg);font-size:52px;font-weight:600;line-height:1;margin-bottom:10px}
+.ph-sub{font-size:17px;color:var(--ink-3);max-width:760px;line-height:1.6;margin-bottom:12px}
+.ph-src{font-family:var(--mono);font-size:10px;color:var(--ink-4);line-height:1.7}
+.page-inner{padding-bottom:60px}
+.sec-label{font-family:var(--mono);font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-4);margin:38px 0 6px}
+.sec-title{font-family:var(--cg);font-size:28px;font-weight:500;margin-bottom:6px}
+.sec-sub{font-style:italic;font-size:13px;color:var(--ink-3);margin-bottom:16px;max-width:760px}
+.status{margin:28px 0;padding:14px 18px;border:1px solid var(--border);border-radius:4px;background:var(--card-alt);font-size:13px;color:var(--ink-2)}
+.status.err{border-color:rgba(179,48,0,.35)}
+/* league table */
+.lg{border:1px solid var(--border);border-radius:4px;overflow:hidden}
+.lg-row{display:grid;grid-template-columns:minmax(150px,1.3fr) 2fr 70px 70px;gap:14px;align-items:center;padding:9px 16px;border-bottom:1px solid var(--border);font-size:13px}
+.lg-row:last-child{border-bottom:none}
+.lg-head{background:var(--card-alt);font-family:var(--mono);font-size:9px;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-4)}
+.lg-name{color:var(--ink);font-weight:600}.lg-name small{display:block;font-family:var(--mono);font-weight:400;font-size:9px;color:var(--ink-4)}
+.lg-bar{height:8px;background:var(--border);border-radius:2px;position:relative}
+.lg-bar i{position:absolute;left:0;top:0;bottom:0;background:var(--navy);border-radius:2px}
+.lg-num{font-family:var(--mono);font-size:12px;text-align:right;color:var(--ink)}
+.lg-num.dim{color:var(--ink-4)}
+/* cards */
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--border);border:1px solid var(--border);border-radius:4px;overflow:hidden}
+.cc{background:var(--card)}
+.cc-head{padding:16px 20px 12px;border-bottom:1px solid var(--border)}
+.cc-name{font-family:var(--cg);font-size:22px;font-weight:500;line-height:1.15}
+.cc-hs{font-family:var(--mono);font-size:10px;color:var(--ink-4);margin-top:3px}
+.cc-caution{font-style:italic;font-size:12px;color:var(--ink-3);margin-top:6px}
+.cc-stats{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid var(--border)}
+.cc-stat{padding:10px 14px;border-right:1px solid var(--border)}
+.cc-stat:last-child{border-right:none}
+.st-l{font-family:var(--mono);font-size:8px;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-4);margin-bottom:3px}
+.st-v{font-family:var(--mono);font-size:15px;font-weight:500}
+.st-n{font-style:italic;font-size:10px;color:var(--ink-4);margin-top:2px}
+.cc-sec{padding:12px 20px;border-bottom:1px solid var(--border)}
+.cc-sec:last-child{border-bottom:none}
+.cs-l{font-family:var(--mono);font-size:8px;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-4);margin-bottom:6px;display:flex;justify-content:space-between;gap:8px}
+.tag-ret{color:var(--amber)}
+.org{display:grid;grid-template-columns:1fr auto auto;gap:4px 12px;font-size:12px}
+.org span:nth-child(3n+2),.org span:nth-child(3n){font-family:var(--mono);font-size:11px;text-align:right}
+.org .cn{color:var(--red);font-weight:600}
+.chart{width:100%;max-width:420px;height:auto;display:block}
+.chart text{font-family:var(--mono);font-size:9px;fill:var(--ink-4)}
+.chart .bar{fill:var(--navy)}.chart .bar.cn{fill:var(--red)}
+.nodata{font-style:italic;font-size:12px;color:var(--ink-4)}
+.notes{border:1px solid var(--border);border-radius:4px;background:var(--card-alt);padding:16px 20px;font-size:13px;color:var(--ink-2)}
+.notes li{margin:0 0 6px 18px}
+.notes strong{color:var(--ink)}
+.errs{margin-top:20px;font-size:12px;color:var(--ink-3)}
+.errs summary{cursor:pointer;font-family:var(--mono);font-size:10px;letter-spacing:.06em;text-transform:uppercase}
+.errs li{margin:4px 0 0 18px;font-family:var(--mono);font-size:10px}
+.footer{border-top:1px solid var(--border);background:var(--card);padding:20px 0}
+.footer-inner{display:flex;justify-content:space-between;align-items:center;font-family:var(--mono);font-size:9px;color:var(--ink-4);gap:16px;flex-wrap:wrap}
+.footer-links{display:flex;gap:14px;flex-wrap:wrap}
+.footer-links a:hover{color:var(--navy)}
+@media(max-width:900px){
+  .grid{grid-template-columns:1fr}
+  .nav-links{display:none}
+  .ph-title{font-size:36px}
+  .nav-inner,.ph-inner,.page-inner,.footer-inner{padding-left:16px;padding-right:16px}
+  .lg-row{grid-template-columns:1fr 1fr 56px 56px;gap:8px;padding:9px 12px}
+  .cc-stats{grid-template-columns:1fr 1fr}
+  .cc-stat:nth-child(2){border-right:none}
+  .cc-stat:nth-child(3){border-top:1px solid var(--border);grid-column:1/-1}
+}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="brand">Contango Energy</a>
+    <div class="nav-links">
+      <a class="nav-a" href="index.html">Overview</a>
+      <a class="nav-a" href="saudi-arabia.html">Saudi Arabia</a>
+      <a class="nav-a" href="iraq.html">Iraq</a>
+      <a class="nav-a" href="buyer-exposure.html">Buyer exposure</a>
+      <a class="nav-a" href="spare-capacity.html">Spare capacity</a>
+      <a class="nav-a" href="opec-compliance.html">OPEC+</a>
+      <a class="nav-a" href="osp-decoder.html">OSP</a>
+      <a class="nav-a" href="grades.html">Grades</a>
+      <a class="nav-a" href="commodities.html">Commodities</a>
+      <a class="nav-a on" href="critical-minerals.html">Critical minerals</a>
+    </div>
+    <div class="nav-right"><button class="nav-btn" id="theme-btn" onclick="toggleTheme()">Dark</button></div>
+  </div>
+</nav>
+
+<div class="ph">
+  <div class="ph-inner">
+    <div class="ph-label">Trade flows · Critical minerals · UN Comtrade</div>
+    <h1 class="ph-title">Critical minerals</h1>
+    <div class="ph-sub">Where the United States buys rare-earth metals, magnets, graphite, cobalt, lithium, gallium, antimony and tungsten, and how much of reported world exports comes from China. Customs-reported figures only.</div>
+    <div class="ph-src" id="meta-line">Loading data…</div>
+  </div>
+</div>
+
+<div class="page-inner">
+  <div id="status" class="status" style="display:none"></div>
+
+  <div id="lg-sec" style="display:none">
+    <div class="sec-label">Dependence at a glance</div>
+    <h2 class="sec-title">China's share of US imports</h2>
+    <div class="sec-sub" id="lg-sub"></div>
+    <div class="lg" id="lg"></div>
+  </div>
+
+  <div id="cards"></div>
+
+  <div id="notes-sec" style="display:none">
+    <div class="sec-label">Read this first</div>
+    <h2 class="sec-title">What these numbers are, and are not</h2>
+    <div class="notes"><ul>
+      <li><strong>Reported trade, not production.</strong> Figures are what customs authorities told UN Comtrade. They show who ships to whom, not who mines or refines.</li>
+      <li><strong>Origin is where goods were declared from.</strong> Material processed in China and shipped via a third country can appear under that country, so China's true share of supply is likely understated here.</li>
+      <li><strong>HS codes are coarse.</strong> Six-digit codes cannot separate dysprosium from neodymium or gallium from germanium. Magnets, oxides and unwrought metals are the nearest proxies, and each card says what its code covers.</li>
+      <li><strong>World shares are of reported exports.</strong> They are summed over countries that have filed for the year shown (count on each card), so they move as late filers arrive. Hong Kong and Macao are separate from China and are not merged.</li>
+      <li><strong>Computed figures are plain arithmetic</strong> on reported values: shares, sums, the Herfindahl index (HHI, 0–10,000; above 2,500 is conventionally treated as highly concentrated) and 12-month changes. A figure is left blank if any needed month or value is missing.</li>
+      <li><strong>Lags.</strong> Annual data trails by months; China's monthly series trails by roughly two to three months. Values are in current US dollars.</li>
+    </ul></div>
+    <div id="errs"></div>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <span>Contango Energy · Critical minerals trade flows · Source: UN Comtrade · Not financial advice</span>
+    <div class="footer-links">
+      <a href="index.html">Overview</a>
+      <a href="commodities.html">Commodities</a>
+      <a href="methodology.html">Methodology</a>
+      <a href="sources.html">Sources</a>
+      <a href="https://comtradeplus.un.org/" target="_blank" rel="noopener">UN Comtrade ↗</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+var dark=false;try{dark=localStorage.getItem('theme')==='dark';}catch(e){}
+function applyTheme(){document.documentElement.setAttribute('data-theme',dark?'dark':'');document.getElementById('theme-btn').textContent=dark?'Light':'Dark';}
+window.toggleTheme=function(){dark=!dark;try{localStorage.setItem('theme',dark?'dark':'light');}catch(e){}applyTheme();};
+applyTheme();
+
+var NS='http://www.w3.org/2000/svg';
+function h(tag,cls,text){var e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e;}
+function num(v){return typeof v==='number'&&isFinite(v);}
+function usd(v){if(!num(v))return '—';var a=Math.abs(v);if(a>=1e9)return '$'+(v/1e9).toFixed(a>=1e10?1:2)+'bn';if(a>=1e6)return '$'+(v/1e6).toFixed(a>=1e8?0:1)+'m';if(a>=1e3)return '$'+Math.round(v/1e3)+'k';return '$'+Math.round(v);}
+function pc(v,d){return num(v)?v.toFixed(d==null?1:d)+'%':'—';}
+function sgn(v){return num(v)?(v>0?'+':'')+v.toFixed(1)+'%':'—';}
+function when(iso){var d=new Date(iso);if(isNaN(d))return null;return d.toISOString().slice(0,10);}
+function ym(p){return /^\d{6}$/.test(p||'')?p.slice(0,4)+'-'+p.slice(4):'—';}
+function svgEl(t,a){var e=document.createElementNS(NS,t);for(var k in a)e.setAttribute(k,a[k]);return e;}
+
+function barChart(vals,labels,opts){
+  var W=320,H=84,pad=14,max=Math.max.apply(null,vals.filter(num).concat([opts.minMax||0]))||1;
+  var s=svgEl('svg',{viewBox:'0 0 '+W+' '+H,class:'chart',role:'img','aria-label':opts.label});
+  var n=vals.length,bw=(W-2*pad)/n;
+  for(var i=0;i<n;i++){
+    if(!num(vals[i]))continue;
+    var bh=Math.max(1,(vals[i]/max)*(H-34)),x=pad+i*bw+bw*.15;
+    s.appendChild(svgEl('rect',{x:x,y:H-18-bh,width:bw*.7,height:bh,class:'bar'+(opts.hi===i?' cn':'')}));
+    if(opts.showVals){var vt=svgEl('text',{x:x+bw*.35,y:H-21-bh,'text-anchor':'middle'});vt.textContent=Math.round(vals[i])+'%';s.appendChild(vt);}
+  }
+  var show=opts.every||1;
+  for(var j=0;j<n;j+=show){var t=svgEl('text',{x:pad+j*bw+bw/2,y:H-5,'text-anchor':'middle'});t.textContent=labels[j];s.appendChild(t);}
+  var t2=svgEl('text',{x:pad,y:9});t2.textContent=opts.top(max);s.appendChild(t2);
+  return s;
+}
+
+function stat(l,v,n){var d=h('div','cc-stat');d.appendChild(h('div','st-l',l));d.appendChild(h('div','st-v',v));if(n)d.appendChild(h('div','st-n',n));return d;}
+function secHead(label,sec){var d=h('div','cs-l');d.appendChild(h('span',null,label));if(sec&&sec.retained){d.appendChild(h('span','tag-ret','kept from '+(when(sec.retained_from_utc)||'earlier run')));}return d;}
+
+function card(c){
+  var el=h('div','cc'),head=h('div','cc-head');
+  head.appendChild(h('div','cc-name',c.name));
+  head.appendChild(h('div','cc-hs','HS '+c.hs.slice(0,4)+'.'+c.hs.slice(4)));
+  if(c.caution)head.appendChild(h('div','cc-caution',c.caution));
+  el.appendChild(head);
+  var u=c.us_imports,w=c.world_exports,m=c.china_monthly;
+  var st=h('div','cc-stats');
+  st.appendChild(stat('US imports'+(u?' '+u.latest_year:''),u?usd(u.total_usd):'—','reported'));
+  var us=u&&u.series&&u.series.length?u.series[u.series.length-1]:null;
+  st.appendChild(stat('China share · US imports',us?pc(us.china_share_pct_computed):'—','computed'));
+  st.appendChild(stat('China share · world exports',w?pc(w.china_share_pct_computed):'—',w?'computed · '+w.year:''));
+  el.appendChild(st);
+
+  var s1=h('div','cc-sec');s1.appendChild(secHead('Where US imports come from'+(u?' · '+u.latest_year:''),u));
+  if(u&&u.top_origins&&u.top_origins.length){
+    var g=h('div','org');
+    u.top_origins.forEach(function(o){var cn=o.partner_code===156;
+      g.appendChild(h('span',cn?'cn':null,o.partner));g.appendChild(h('span',cn?'cn':null,usd(o.usd)));g.appendChild(h('span',cn?'cn':null,pc(o.share_pct_computed)));});
+    s1.appendChild(g);
+    if(u.series&&u.series.length>1){
+      var l=h('div','cs-l');l.style.marginTop='12px';l.appendChild(h('span',null,'China share of US imports by year (computed)'));s1.appendChild(l);
+      s1.appendChild(barChart(u.series.map(function(x){return x.china_share_pct_computed;}),u.series.map(function(x){return String(x.year);}),{minMax:100,hi:-1,showVals:true,label:'China share of US imports by year',top:function(){return '100% = all US imports';}}));
+    }
+  }else s1.appendChild(h('div','nodata','No data in the latest run.'));
+  el.appendChild(s1);
+
+  var s2=h('div','cc-sec');s2.appendChild(secHead('Who exports it'+(w?' · '+w.year:''),w));
+  if(w&&w.top_exporters){
+    var g2=h('div','org');
+    w.top_exporters.forEach(function(o){var cn=o.reporter_code===156;
+      g2.appendChild(h('span',cn?'cn':null,o.reporter));g2.appendChild(h('span',cn?'cn':null,usd(o.usd)));g2.appendChild(h('span',cn?'cn':null,pc(o.share_pct_computed)));});
+    s2.appendChild(g2);
+    s2.appendChild(h('div','st-n','Top 3 hold '+pc(w.top3_share_pct_computed)+' · HHI '+(num(w.hhi_computed)?w.hhi_computed.toLocaleString('en-US'):'—')+' · '+w.reporters_count+' reporting countries (computed from reported exports)'));
+  }else s2.appendChild(h('div','nodata','No data in the latest run.'));
+  el.appendChild(s2);
+
+  if(m&&m.series&&m.series.length){
+    var s3=h('div','cc-sec');s3.appendChild(secHead('China exports to the world, monthly · to '+ym(m.latest_period),m));
+    var ser=m.series,vals=ser.map(function(x){return x.usd;}),labs=ser.map(function(x){return x.period.slice(2,4)+'/'+x.period.slice(4);});
+    s3.appendChild(barChart(vals,labs,{hi:-1,every:6,label:'China monthly exports',top:function(mx){return usd(mx)+' / month';}}));
+    s3.appendChild(h('div','st-n','Last 12 months '+usd(m.last12_usd_computed)+' vs prior 12 '+usd(m.prior12_usd_computed)+' · '+sgn(m.change_pct_computed)+' (computed; blank if any month is missing)'));
+    el.appendChild(s3);
+  }
+  return el;
+}
+
+function render(d){
+  var box=document.getElementById('cards'),cs=d.commodities||[];
+  var gen=when(d.generated_utc);
+  document.getElementById('meta-line').textContent='Source: '+(d.source||'UN Comtrade')+' · refreshed '+(gen||'unknown')+' · '+(d.mode==='authenticated'?'monthly series included':'annual only (public preview access)');
+
+  var rows=[];
+  cs.forEach(function(c){var u=c.us_imports;if(!u||!u.series||!u.series.length)return;var s=u.series[u.series.length-1];if(num(s.china_share_pct_computed))rows.push({c:c,s:s,u:u});});
+  rows.sort(function(a,b){return b.s.china_share_pct_computed-a.s.china_share_pct_computed;});
+  if(rows.length){
+    var lg=document.getElementById('lg');
+    var hd=h('div','lg-row lg-head');['Commodity','China share of US imports','Share','US imports'].forEach(function(t){hd.appendChild(h('span',null,t));});lg.appendChild(hd);
+    rows.forEach(function(r){
+      var row=h('div','lg-row'),nm=h('div','lg-name',r.c.name);nm.appendChild(h('small',null,'HS '+r.c.hs+' · '+r.u.latest_year));
+      var bar=h('div','lg-bar'),i=document.createElement('i');i.style.width=Math.max(0,Math.min(100,r.s.china_share_pct_computed))+'%';bar.appendChild(i);
+      row.appendChild(nm);row.appendChild(bar);row.appendChild(h('span','lg-num',pc(r.s.china_share_pct_computed,0)));row.appendChild(h('span','lg-num dim',usd(r.u.total_usd)));
+      lg.appendChild(row);
+    });
+    document.getElementById('lg-sub').textContent='Share of the dollar value of US imports declared as coming from China, latest year with data per commodity. Computed from reported values; Hong Kong and Macao not included.';
+    document.getElementById('lg-sec').style.display='';
+  }
+
+  var groups=[];cs.forEach(function(c){if(groups.indexOf(c.group)<0)groups.push(c.group);});
+  groups.forEach(function(gname){
+    box.appendChild(h('div','sec-label','Commodity group'));
+    box.appendChild(h('h2','sec-title',gname));
+    var grid=h('div','grid');
+    cs.filter(function(c){return c.group===gname;}).forEach(function(c){grid.appendChild(card(c));});
+    box.appendChild(grid);
+  });
+
+  document.getElementById('notes-sec').style.display='';
+  var errs=d.errors||[];
+  if(errs.length){
+    var det=h('details','errs'),sm=h('summary',null,errs.length+' item'+(errs.length>1?'s':'')+' could not be refreshed in the last run');
+    det.appendChild(sm);var ul=h('ul');errs.forEach(function(e){ul.appendChild(h('li',null,String(e)));});det.appendChild(ul);
+    document.getElementById('errs').appendChild(det);
+  }
+}
+
+var st=document.getElementById('status');
+fetch('data/critical-minerals.json?_='+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json();}).then(function(d){
+  if(!d||!d.commodities||!d.commodities.length)throw new Error('empty');
+  render(d);
+}).catch(function(){
+  document.getElementById('meta-line').textContent='Source: UN Comtrade';
+  st.className='status err';st.style.display='';
+  st.textContent='The trade data has not been generated yet. It is refreshed by an automated monthly job; no figures are shown until a run completes.';
+  document.getElementById('notes-sec').style.display='';
+});
+})();
+</script>
+</body>
+</html>

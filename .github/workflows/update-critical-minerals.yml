@@ -1,0 +1,37 @@
+name: Update critical minerals trade flows
+
+on:
+  schedule:
+    # 13th of each month, 09:17 UTC (Comtrade monthly data lands mid-month)
+    - cron: '17 9 13 * *'
+  workflow_dispatch:
+
+concurrency:
+  group: contango-data-commits
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Fetch UN Comtrade data
+        env:
+          # Optional but recommended: free key from comtradedeveloper.un.org
+          # (product "comtrade - v1"). Without it the public preview is used,
+          # which has no monthly series and a 500-row cap.
+          COMTRADE_API_KEY: ${{ secrets.COMTRADE_API_KEY }}
+        run: python comtrade_update.py
+      - name: Commit and push if changed
+        run: |
+          git config user.name "Contango Bot"
+          git config user.email "bot@contango-energy.noreply"
+          git add data/critical-minerals.json
+          git diff --staged --quiet || git commit -m "data: critical-minerals trade flows $(date -u +%Y-%m-%d)"
+          git pull --rebase origin main
+          git push
