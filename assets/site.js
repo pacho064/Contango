@@ -66,8 +66,11 @@
       return el;
     }
     function pct(p){ return num(p)?{cls:p<0?'dn':'up',text:(p>0?'+':p<0?'\u2212':'')+Math.abs(p).toFixed(2)+'%'}:null; }
-    Promise.all([J('data/prices.json'),J('data/live.json'),J('data/chokepoints-live.json'),J('data/gas-storage.json'),J('data/news-feed.json')]).then(function(r){
-      var P=r[0],L=r[1]||{},C=r[2],G=r[3],N=r[4],items=[];
+    Promise.all([J('data/prices.json'),J('data/live.json'),J('data/chokepoints-live.json'),J('data/gas-storage.json'),J('data/news-feed.json'),J('data/osp.json')]).then(function(r){
+      var P=r[0],L=r[1]||{},C=r[2],G=r[3],N=r[4],O=r[5],items=[];
+      function fresh(e){ if(!e||e.stale||!num(e.price)) return false; var t=Date.parse(e.as_of); return !isNaN(t)&&(Date.now()-t)<5*86400000; }
+      (Array.isArray(L.regional)?L.regional:[]).forEach(function(e){ if(!fresh(e)) return; var bunker=/bunker/i.test(e.label||''); items.push(item(String(e.label||e.code).toUpperCase(),'$'+e.price.toFixed(2)+(bunker?'/t':''),null,tshort(e.as_of),'index.html#gulf')); });
+      if(O&&Array.isArray(O.entries)){ O.entries.forEach(function(e){ if(!num(e.diff)) return; items.push(item(e.grade.toUpperCase()+' OSP',(e.diff>0?'+':'\u2212')+Math.abs(e.diff).toFixed(2),null,'vs '+(e.basis==='dubai'?'Dubai':'Oman/Dubai'),'index.html#gulf')); }); }
       [['brent','BRENT live'],['wti','WTI live']].forEach(function(x){ var e=L[x[0]]; if(e&&!e.stale&&num(e.price)) items.push(item(x[1],'$'+e.price.toFixed(2),null,tshort(e.as_of),'index.html')); });
       var B=P&&P.benchmarks;
       if(B){ [['brent','BRENT EIA'],['wti','WTI EIA']].forEach(function(x){ var e=B[x[0]]; if(e&&num(e.price)) items.push(item(x[1],'$'+e.price.toFixed(2),pct(e.change_pct),dshort(e.updated),'index.html')); }); }

@@ -2,10 +2,11 @@
 Contango Energy — live oil price snapshot -> data/live.json
 
   Core     Brent + WTI           one API call, every run (every 30 min)
-  Regional Dubai, OPEC basket,   one separate API call, every 4 hours (these
-           WCS (+ any you add)   move at business-day cadence, not tick by tick)
+  Gulf     Dubai, Murban, OPEC   one separate API call, every run. These are the
+           basket, DME Oman,     site's main focus: Middle East grades and Fujairah
+           Fujairah bunker fuels bunker prices (+ any you add)
 
-Total is roughly 38 calls/day against the free tier's 50/day.
+Hourly weekday runs make 2 calls each: about 34 calls/day against the free tier's 50/day.
 
 Source: OilPriceAPI  https://docs.oilpriceapi.com/
 Required secret / env var: OILPRICEAPI_KEY
@@ -44,16 +45,20 @@ CORE = {"BRENT_CRUDE_USD": "brent", "WTI_USD": "wti"}
 # Codes confirmed in OilPriceAPI's public docs. Whether your plan includes each
 # one is checked on the first run and remembered (see regional_unavailable).
 REGIONAL = {
-    "DUBAI_CRUDE_USD": "Dubai (Fateh)",
+    "DUBAI_CRUDE_USD": "Dubai",
+    "MURBAN_CRUDE_USD": "Murban",
+    "DME_OMAN_USD": "DME Oman",
     "OPEC_BASKET_USD": "OPEC Reference Basket",
-    "WCS_CRUDE_USD": "Western Canadian Select",
+    "VLSFO_AEFUJ_USD": "Fujairah VLSFO bunker",
+    "MGO_05S_AEFUJ_USD": "Fujairah MGO 0.5%S bunker",
+    "HFO_380_AEFUJ_USD": "Fujairah HFO 380 bunker",
 }
 for _pair in os.environ.get("EXTRA_CODES", "").split(","):
     _code, _, _label = _pair.partition("=")
     if _code.strip():
         REGIONAL[_code.strip()] = _label.strip() or _code.strip()
 
-REGIONAL_EVERY_HOURS = 4
+REGIONAL_EVERY_HOURS = 1
 REJECTED = (400, 402, 403, 404)   # "this code isn't valid / isn't on your plan"
 LIVE_PATH = Path("data/live.json")
 
@@ -122,7 +127,7 @@ def build_entry(item):
 
 
 def regional_due(now):
-    """Scheduled runs fetch regional grades once every 4 hours (the first run of that hour)."""
+    """Scheduled runs fetch the Gulf grades every run (REGIONAL_EVERY_HOURS=1)."""
     return now.hour % REGIONAL_EVERY_HOURS == 0 and now.minute < 30
 
 
@@ -268,7 +273,7 @@ def main():
         print("Regional grades:")
         regional, unavailable = do_regional(api_key, existing, "--retry-unavailable" in args)
     else:
-        print("Regional grades: not due this run (every 4 hours; use --all to force)")
+        print("Regional grades: not due this run (use --all to force)")
 
     new_body = dict(core)
     if regional:

@@ -1,0 +1,16 @@
+{
+  "_note": "Official selling prices (OSPs) set by producers each month, as reported by the sources named on each row. Differentials only; Contango does not republish Platts assessments. Each row keeps its own source and report date. A null differential means the level was not found in a source we can read.",
+  "_updated": "2026-12-03",
+  "cycle": "2026-12",
+  "cycle_label": "December 2026 loading",
+  "next_cycle_expected": "Producers announce January 2027 OSPs in the first days of December.",
+  "entries": [
+    {"id":"arab_light","grade":"Arab Light","country":"Saudi Arabia","seller":"Saudi Aramco","region":"Asia","basis":"omd","basis_label":"Oman/Dubai average","diff":-6.50,"prior_diff":null,"source_name":"Oman Observer, citing Reuters","source_url":"https://www.omanobserver.om/ampArticle/1199361","reported":"2026-11-09","note":"Reported as a $2 cut that leaves the discount at $6.50."},
+    {"id":"basrah_medium","grade":"Basrah Medium","country":"Iraq","seller":"SOMO","region":"Asia","basis":"omd","basis_label":"Oman/Dubai average","diff":-8.80,"prior_diff":-2.80,"source_name":"Iraqi News","source_url":"https://www.iraqinews.com/?p=241195","reported":"2026-11-09","note":"Cut by $6 from November."},
+    {"id":"basrah_heavy","grade":"Basrah Heavy","country":"Iraq","seller":"SOMO","region":"Asia","basis":"omd","basis_label":"Oman/Dubai average","diff":-11.80,"prior_diff":-5.80,"source_name":"Iraqi News","source_url":"https://www.iraqinews.com/?p=241195","reported":"2026-11-09","note":""},
+    {"id":"murban","grade":"Murban","country":"UAE","seller":"ADNOC","region":"Asia","basis":"dubai","basis_label":"Dubai quotes","diff":4.00,"prior_diff":11.00,"source_name":"Oil & Gas Middle East, citing Bloomberg","source_url":"https://www.oilandgasmiddleeast.com/news/adnoc-murban-december-osp-cut","reported":"2026-11-10","note":"Since 1 November ADNOC prices its grades off prompt-month Platts Dubai plus a differential."},
+    {"id":"qatar_marine","grade":"Qatar Marine","country":"Qatar","seller":"QatarEnergy","region":"Asia","basis":"omd","basis_label":"Oman/Dubai average","diff":-10.00,"prior_diff":null,"source_name":"Newsquawk","source_url":"https://www.newsquawk.com/headlines/qatar-sets-december-marine-crude-osp-at-omandubai-usd--10bbl-land-crude-osp-at-omandubai-usd--95bbl","reported":null,"note":"Report date not shown on the page."},
+    {"id":"qatar_land","grade":"Qatar Land","country":"Qatar","seller":"QatarEnergy","region":"Asia","basis":"omd","basis_label":"Oman/Dubai average","diff":-9.50,"prior_diff":null,"source_name":"Newsquawk","source_url":"https://www.newsquawk.com/headlines/qatar-sets-december-marine-crude-osp-at-omandubai-usd--10bbl-land-crude-osp-at-omandubai-usd--95bbl","reported":null,"note":"Report date not shown on the page."},
+    {"id":"kuwait_export","grade":"Kuwait Export","country":"Kuwait","seller":"KPC","region":"Asia","basis":"omd","basis_label":"Oman/Dubai average","diff":null,"prior_diff":null,"change":-2.00,"source_name":"Kpler","source_url":"https://www.kpler.com/blog/mideast-gulf-crude-discounts-deepen-as-asian-refiners-turn-to-atlantic-barrels","reported":"2026-11-12","note":"Reported as a $2 cut; the new level was not in a source we can read."}
+  ]
+}
