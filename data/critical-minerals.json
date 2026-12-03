@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-03T04:32:23Z",
+ "generated_utc": "2026-12-03T05:15:12Z",
  "source": "UN Comtrade (comtradeapi.un.org), HS 6-digit, all modes of transport, world as second partner",
  "mode": "authenticated",
  "commodities": [
@@ -1764,17 +1764,17 @@
   }
  ],
  "errors": [
-  "280530 world_exports: no exporter rows for 2025 or 2024",
-  "284690 world_exports: no exporter rows for 2025 or 2024",
-  "850511 world_exports: no exporter rows for 2025 or 2024",
-  "250410 world_exports: no exporter rows for 2025 or 2024",
-  "283691 world_exports: no exporter rows for 2025 or 2024",
-  "810520 world_exports: no exporter rows for 2025 or 2024",
-  "282200 world_exports: no exporter rows for 2025 or 2024",
-  "811292 world_exports: no exporter rows for 2025 or 2024",
-  "811010 world_exports: no exporter rows for 2025 or 2024",
-  "261710 world_exports: no exporter rows for 2025 or 2024",
-  "261100 world_exports: no exporter rows for 2025 or 2024",
-  "810194 world_exports: no exporter rows for 2025 or 2024"
+  "280530 world_exports: no exporter rows; 2025 -> all reporters: 32 raw rows, none usable | major reporters: 27 raw rows, none usable | major reporters in chunks: 27 raw rows, none usable ; 2024 -> all reporters: 32 raw rows, none usable | major reporters: 26 raw rows, none usable | major reporters in chunks: 26 raw rows, none usable",
+  "284690 world_exports: no exporter rows; 2025 -> all reporters: 42 raw rows, none usable | major reporters: 32 raw rows, none usable | major reporters in chunks: 32 raw rows, none usable ; 2024 -> all reporters: 49 raw rows, none usable | major reporters: 34 raw rows, none usable | major reporters in chunks: 34 raw rows, none usable",
+  "850511 world_exports: no exporter rows; 2025 -> all reporters: 99 raw rows, none usable | major reporters: 49 raw rows, none usable | major reporters in chunks: 49 raw rows, none usable ; 2024 -> all reporters: 103 raw rows, none usable | major reporters: 48 raw rows, none usable | major reporters in chunks: 48 raw rows, none usable",
+  "250410 world_exports: no exporter rows; 2025 -> all reporters: 57 raw rows, none usable | major reporters: 41 raw rows, none usable | major reporters in chunks: 41 raw rows, none usable ; 2024 -> all reporters: 69 raw rows, none usable | major reporters: 44 raw rows, none usable | major reporters in chunks: 44 raw rows, none usable",
+  "283691 world_exports: no exporter rows; 2025 -> all reporters: 45 raw rows, none usable | major reporters: 37 raw rows, none usable | major reporters in chunks: 37 raw rows, none usable ; 2024 -> all reporters: 47 raw rows, none usable | major reporters: 37 raw rows, none usable | major reporters in chunks: 37 raw rows, none usable",
+  "810520 world_exports: no exporter rows; 2025 -> all reporters: 44 raw rows, none usable | major reporters: 35 raw rows, none usable | major reporters in chunks: 35 raw rows, none usable ; 2024 -> all reporters: 46 raw rows, none usable | major reporters: 34 raw rows, none usable | major reporters in chunks: 34 raw rows, none usable",
+  "282200 world_exports: no exporter rows; 2025 -> all reporters: 46 raw rows, none usable | major reporters: 36 raw rows, none usable | major reporters in chunks: 36 raw rows, none usable ; 2024 -> all reporters: 47 raw rows, none usable | major reporters: 35 raw rows, none usable | major reporters in chunks: 35 raw rows, none usable",
+  "811292 world_exports: no exporter rows; 2025 -> all reporters: 35 raw rows, none usable | major reporters: 29 raw rows, none usable | major reporters in chunks: 29 raw rows, none usable ; 2024 -> all reporters: 42 raw rows, none usable | major reporters: 31 raw rows, none usable | major reporters in chunks: 31 raw rows, none usable",
+  "811010 world_exports: no exporter rows; 2025 -> all reporters: 34 raw rows, none usable | major reporters: 30 raw rows, none usable | major reporters in chunks: 30 raw rows, none usable ; 2024 -> all reporters: 41 raw rows, none usable | major reporters: 34 raw rows, none usable | major reporters in chunks: 34 raw rows, none usable",
+  "261710 world_exports: no exporter rows; 2025 -> all reporters: 25 raw rows, none usable | major reporters: 17 raw rows, none usable | major reporters in chunks: 17 raw rows, none usable ; 2024 -> all reporters: 28 raw rows, none usable | major reporters: 21 raw rows, none usable | major reporters in chunks: 21 raw rows, none usable",
+  "261100 world_exports: no exporter rows; 2025 -> all reporters: 41 raw rows, none usable | major reporters: 31 raw rows, none usable | major reporters in chunks: 31 raw rows, none usable ; 2024 -> all reporters: 36 raw rows, none usable | major reporters: 29 raw rows, none usable | major reporters in chunks: 29 raw rows, none usable",
+  "810194 world_exports: no exporter rows; 2025 -> all reporters: 36 raw rows, none usable | major reporters: 30 raw rows, none usable | major reporters in chunks: 30 raw rows, none usable ; 2024 -> all reporters: 34 raw rows, none usable | major reporters: 28 raw rows, none usable | major reporters in chunks: 28 raw rows, none usable"
  ]
 }
