@@ -1,0 +1,507 @@
+{
+  "_note": "Written by gie_update.py from GIE AGSI. gas_day is the source's own day, not the date this file was written.",
+  "_updated": "2026-12-03T04:46:21Z",
+  "source": {
+    "name": "GIE AGSI",
+    "url": "https://agsi.gie.eu/",
+    "note": "EU aggregate of member-state storage operator data; revised by GIE after first publication."
+  },
+  "eu": {
+    "gas_day": "2026-12-01",
+    "full_pct": 63.94,
+    "gas_in_storage_twh": 723.9892,
+    "working_gas_volume_twh": 1132.3616,
+    "injection_gwh": 152.03,
+    "withdrawal_gwh": 6900.2,
+    "status": "E",
+    "year_earlier": {
+      "gas_day": "2025-12-01",
+      "full_pct": 74.79
+    },
+    "vs_year_earlier_pts_computed": -10.85,
+    "avg_prior_5y_full_pct_computed": 82.83,
+    "vs_avg_prior_5y_pts_computed": -18.89,
+    "series": [
+      {
+        "gas_day": "2026-08-04",
+        "full_pct": 57.85
+      },
+      {
+        "gas_day": "2026-08-05",
+        "full_pct": 58.08
+      },
+      {
+        "gas_day": "2026-08-06",
+        "full_pct": 58.3
+      },
+      {
+        "gas_day": "2026-08-07",
+        "full_pct": 58.53
+      },
+      {
+        "gas_day": "2026-08-08",
+        "full_pct": 58.82
+      },
+      {
+        "gas_day": "2026-08-09",
+        "full_pct": 59.11
+      },
+      {
+        "gas_day": "2026-08-10",
+        "full_pct": 59.38
+      },
+      {
+        "gas_day": "2026-08-11",
+        "full_pct": 59.64
+      },
+      {
+        "gas_day": "2026-08-12",
+        "full_pct": 59.9
+      },
+      {
+        "gas_day": "2026-08-13",
+        "full_pct": 60.17
+      },
+      {
+        "gas_day": "2026-08-14",
+        "full_pct": 60.44
+      },
+      {
+        "gas_day": "2026-08-15",
+        "full_pct": 60.8
+      },
+      {
+        "gas_day": "2026-08-16",
+        "full_pct": 61.13
+      },
+      {
+        "gas_day": "2026-08-17",
+        "full_pct": 61.37
+      },
+      {
+        "gas_day": "2026-08-18",
+        "full_pct": 61.61
+      },
+      {
+        "gas_day": "2026-08-19",
+        "full_pct": 61.82
+      },
+      {
+        "gas_day": "2026-08-20",
+        "full_pct": 62.04
+      },
+      {
+        "gas_day": "2026-08-21",
+        "full_pct": 62.32
+      },
+      {
+        "gas_day": "2026-08-22",
+        "full_pct": 62.65
+      },
+      {
+        "gas_day": "2026-08-23",
+        "full_pct": 62.99
+      },
+      {
+        "gas_day": "2026-08-24",
+        "full_pct": 63.28
+      },
+      {
+        "gas_day": "2026-08-25",
+        "full_pct": 63.55
+      },
+      {
+        "gas_day": "2026-08-26",
+        "full_pct": 63.81
+      },
+      {
+        "gas_day": "2026-08-27",
+        "full_pct": 64.09
+      },
+      {
+        "gas_day": "2026-08-28",
+        "full_pct": 64.38
+      },
+      {
+        "gas_day": "2026-08-29",
+        "full_pct": 64.74
+      },
+      {
+        "gas_day": "2026-08-30",
+        "full_pct": 65.1
+      },
+      {
+        "gas_day": "2026-08-31",
+        "full_pct": 65.4
+      },
+      {
+        "gas_day": "2026-09-01",
+        "full_pct": 65.62
+      },
+      {
+        "gas_day": "2026-09-02",
+        "full_pct": 65.84
+      },
+      {
+        "gas_day": "2026-09-03",
+        "full_pct": 66.07
+      },
+      {
+        "gas_day": "2026-09-04",
+        "full_pct": 66.35
+      },
+      {
+        "gas_day": "2026-09-05",
+        "full_pct": 66.59
+      },
+      {
+        "gas_day": "2026-09-06",
+        "full_pct": 66.92
+      },
+      {
+        "gas_day": "2026-09-07",
+        "full_pct": 67.14
+      },
+      {
+        "gas_day": "2026-09-08",
+        "full_pct": 67.35
+      },
+      {
+        "gas_day": "2026-09-09",
+        "full_pct": 67.53
+      },
+      {
+        "gas_day": "2026-09-10",
+        "full_pct": 67.66
+      },
+      {
+        "gas_day": "2026-09-11",
+        "full_pct": 67.78
+      },
+      {
+        "gas_day": "2026-09-12",
+        "full_pct": 68.04
+      },
+      {
+        "gas_day": "2026-09-13",
+        "full_pct": 68.32
+      },
+      {
+        "gas_day": "2026-09-14",
+        "full_pct": 68.5
+      },
+      {
+        "gas_day": "2026-09-15",
+        "full_pct": 68.67
+      },
+      {
+        "gas_day": "2026-09-16",
+        "full_pct": 68.86
+      },
+      {
+        "gas_day": "2026-09-17",
+        "full_pct": 69.07
+      },
+      {
+        "gas_day": "2026-09-18",
+        "full_pct": 69.31
+      },
+      {
+        "gas_day": "2026-09-19",
+        "full_pct": 69.63
+      },
+      {
+        "gas_day": "2026-09-20",
+        "full_pct": 69.95
+      },
+      {
+        "gas_day": "2026-09-21",
+        "full_pct": 70.15
+      },
+      {
+        "gas_day": "2026-09-22",
+        "full_pct": 70.25
+      },
+      {
+        "gas_day": "2026-09-23",
+        "full_pct": 70.36
+      },
+      {
+        "gas_day": "2026-09-24",
+        "full_pct": 70.46
+      },
+      {
+        "gas_day": "2026-09-25",
+        "full_pct": 70.63
+      },
+      {
+        "gas_day": "2026-09-26",
+        "full_pct": 70.89
+      },
+      {
+        "gas_day": "2026-09-27",
+        "full_pct": 71.18
+      },
+      {
+        "gas_day": "2026-09-28",
+        "full_pct": 71.34
+      },
+      {
+        "gas_day": "2026-09-29",
+        "full_pct": 71.55
+      },
+      {
+        "gas_day": "2026-09-30",
+        "full_pct": 71.64
+      },
+      {
+        "gas_day": "2026-10-01",
+        "full_pct": 71.98
+      },
+      {
+        "gas_day": "2026-10-02",
+        "full_pct": 72.15
+      },
+      {
+        "gas_day": "2026-10-03",
+        "full_pct": 72.41
+      },
+      {
+        "gas_day": "2026-10-04",
+        "full_pct": 72.68
+      },
+      {
+        "gas_day": "2026-10-05",
+        "full_pct": 72.84
+      },
+      {
+        "gas_day": "2026-10-06",
+        "full_pct": 72.96
+      },
+      {
+        "gas_day": "2026-10-07",
+        "full_pct": 73.12
+      },
+      {
+        "gas_day": "2026-10-08",
+        "full_pct": 73.3
+      },
+      {
+        "gas_day": "2026-10-09",
+        "full_pct": 73.46
+      },
+      {
+        "gas_day": "2026-10-10",
+        "full_pct": 73.68
+      },
+      {
+        "gas_day": "2026-10-11",
+        "full_pct": 73.87
+      },
+      {
+        "gas_day": "2026-10-12",
+        "full_pct": 73.97
+      },
+      {
+        "gas_day": "2026-10-13",
+        "full_pct": 74.08
+      },
+      {
+        "gas_day": "2026-10-14",
+        "full_pct": 74.17
+      },
+      {
+        "gas_day": "2026-10-15",
+        "full_pct": 74.24
+      },
+      {
+        "gas_day": "2026-10-16",
+        "full_pct": 74.33
+      },
+      {
+        "gas_day": "2026-10-17",
+        "full_pct": 74.49
+      },
+      {
+        "gas_day": "2026-10-18",
+        "full_pct": 74.59
+      },
+      {
+        "gas_day": "2026-10-19",
+        "full_pct": 74.61
+      },
+      {
+        "gas_day": "2026-10-20",
+        "full_pct": 74.58
+      },
+      {
+        "gas_day": "2026-10-21",
+        "full_pct": 74.6
+      },
+      {
+        "gas_day": "2026-10-22",
+        "full_pct": 74.67
+      },
+      {
+        "gas_day": "2026-10-23",
+        "full_pct": 74.71
+      },
+      {
+        "gas_day": "2026-10-24",
+        "full_pct": 74.71
+      },
+      {
+        "gas_day": "2026-10-25",
+        "full_pct": 74.92
+      },
+      {
+        "gas_day": "2026-10-26",
+        "full_pct": 74.93
+      },
+      {
+        "gas_day": "2026-10-27",
+        "full_pct": 74.96
+      },
+      {
+        "gas_day": "2026-10-28",
+        "full_pct": 74.9
+      },
+      {
+        "gas_day": "2026-10-29",
+        "full_pct": 74.77
+      },
+      {
+        "gas_day": "2026-10-30",
+        "full_pct": 74.69
+      },
+      {
+        "gas_day": "2026-10-31",
+        "full_pct": 74.62
+      },
+      {
+        "gas_day": "2026-11-01",
+        "full_pct": 74.56
+      },
+      {
+        "gas_day": "2026-11-02",
+        "full_pct": 74.32
+      },
+      {
+        "gas_day": "2026-11-03",
+        "full_pct": 74.06
+      },
+      {
+        "gas_day": "2026-11-04",
+        "full_pct": 73.73
+      },
+      {
+        "gas_day": "2026-11-05",
+        "full_pct": 73.39
+      },
+      {
+        "gas_day": "2026-11-06",
+        "full_pct": 72.99
+      },
+      {
+        "gas_day": "2026-11-07",
+        "full_pct": 72.66
+      },
+      {
+        "gas_day": "2026-11-08",
+        "full_pct": 72.37
+      },
+      {
+        "gas_day": "2026-11-09",
+        "full_pct": 71.97
+      },
+      {
+        "gas_day": "2026-11-10",
+        "full_pct": 71.58
+      },
+      {
+        "gas_day": "2026-11-11",
+        "full_pct": 71.24
+      },
+      {
+        "gas_day": "2026-11-12",
+        "full_pct": 71.01
+      },
+      {
+        "gas_day": "2026-11-13",
+        "full_pct": 70.77
+      },
+      {
+        "gas_day": "2026-11-14",
+        "full_pct": 70.56
+      },
+      {
+        "gas_day": "2026-11-15",
+        "full_pct": 70.4
+      },
+      {
+        "gas_day": "2026-11-16",
+        "full_pct": 70.17
+      },
+      {
+        "gas_day": "2026-11-17",
+        "full_pct": 69.97
+      },
+      {
+        "gas_day": "2026-11-18",
+        "full_pct": 69.85
+      },
+      {
+        "gas_day": "2026-11-19",
+        "full_pct": 69.61
+      },
+      {
+        "gas_day": "2026-11-20",
+        "full_pct": 69.34
+      },
+      {
+        "gas_day": "2026-11-21",
+        "full_pct": 69.15
+      },
+      {
+        "gas_day": "2026-11-22",
+        "full_pct": 68.91
+      },
+      {
+        "gas_day": "2026-11-23",
+        "full_pct": 68.4
+      },
+      {
+        "gas_day": "2026-11-24",
+        "full_pct": 67.83
+      },
+      {
+        "gas_day": "2026-11-25",
+        "full_pct": 67.21
+      },
+      {
+        "gas_day": "2026-11-26",
+        "full_pct": 66.59
+      },
+      {
+        "gas_day": "2026-11-27",
+        "full_pct": 65.97
+      },
+      {
+        "gas_day": "2026-11-28",
+        "full_pct": 65.51
+      },
+      {
+        "gas_day": "2026-11-29",
+        "full_pct": 65.06
+      },
+      {
+        "gas_day": "2026-11-30",
+        "full_pct": 64.49
+      },
+      {
+        "gas_day": "2026-12-01",
+        "full_pct": 63.94
+      }
+    ]
+  }
+}
