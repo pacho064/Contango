@@ -23,7 +23,7 @@ Editorial rules this script follows:
   - Nothing changed since the last run -> the file is not rewritten.
 """
 
-import os, sys, json, datetime, urllib.request, urllib.parse, urllib.error
+import os, sys, json, time, datetime, urllib.request, urllib.parse, urllib.error
 from pathlib import Path
 
 API_URL = os.environ.get("GIE_URL", "https://agsi.gie.eu/api")
@@ -66,7 +66,7 @@ def num(v):
 def fetch_eu(key, since):
     rows, page = {}, 1
     while page <= MAX_PAGES:
-        resp = api_get({"country": "eu", "from": since.isoformat(), "size": PAGE_SIZE, "page": page}, key)
+        resp = api_get({"type": "eu", "from": since.isoformat(), "size": PAGE_SIZE, "page": page}, key)
         data = resp.get("data") if isinstance(resp, dict) else None
         if not isinstance(data, list):
             fail("GIE answered but the response had no data list.")
@@ -85,6 +85,7 @@ def fetch_eu(key, since):
         if not isinstance(last, int) or page >= last:
             break
         page += 1
+        time.sleep(1.2)   # AGSI allows about 60 requests a minute per key
     if not rows:
         fail("No usable EU storage rows returned.")
     return rows
