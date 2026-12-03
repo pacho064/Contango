@@ -3,213 +3,273 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
-<title>Contango Energy: Gulf oil, shipping and critical minerals, today</title>
-<meta name="description" content="Latest Gulf oil prices, vessel counts through Hormuz, Bab el-Mandeb, Suez and the Cape, EU gas storage and headlines from Reuters, Al Jazeera, NYT and ISW/CTP. Every figure carries its date and source.">
-<meta name="theme-color" content="#0c151b">
+<title>Contango Energy · Gulf oil, shipping and critical minerals, live</title>
+<meta name="description" content="Gulf oil prices, vessel counts through Hormuz, Bab el-Mandeb, Suez and the Cape, EU gas storage, critical-mineral trade and headlines from Reuters, Al Jazeera, NYT and ISW/CTP. Every figure carries its date and source.">
+<meta name="theme-color" content="#111110">
 <link rel="canonical" href="https://contango-energy.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Contango Energy">
-<meta property="og:title" content="Contango Energy: Gulf oil, shipping and critical minerals, today">
-<meta property="og:description" content="Gulf oil prices, chokepoint traffic, EU gas storage and headlines. Every figure dated and sourced.">
+<meta property="og:title" content="Contango Energy · Gulf oil, shipping and critical minerals, live">
+<meta property="og:description" content="Prices, chokepoint traffic, gas storage, critical-mineral trade and headlines. Every figure dated and sourced.">
 <meta property="og:url" content="https://contango-energy.com/">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/site.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/site.css">
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-body{min-height:100vh}
+html{font-size:15px;-webkit-font-smoothing:antialiased}
+body{font-family:var(--ss);background:var(--bg);color:var(--ink);line-height:1.55}
 a{color:inherit;text-decoration:none}
 button{cursor:pointer;background:none;border:none;color:inherit;font:inherit}
 .wrap{max-width:var(--maxw);margin:0 auto;padding:0 var(--gutter)}
+.lab{font-family:var(--mono);font-size:9.5px;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-4)}
 
-/* masthead */
-.mast{padding:46px 0 30px;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(280px,1fr);gap:48px;align-items:end}
-.mast h1{font-size:clamp(38px,5.6vw,68px);line-height:1;letter-spacing:-.03em;font-weight:700}
-.mast p{margin-top:16px;font-size:17px;color:var(--ink-3);max-width:56ch;line-height:1.6}
-.fresh{border-left:3px solid var(--navy);padding:2px 0 2px 18px}
-.fresh h2{font-family:var(--font-body);font-size:13px;font-weight:600;color:var(--ink-3);margin-bottom:8px;letter-spacing:0}
-.fresh dl{display:grid;grid-template-columns:auto 1fr;gap:5px 16px;font-size:14px}
-.fresh dt{color:var(--ink-3)}
-.fresh dd{color:var(--ink);font-weight:500}
+/* hero */
+.hero{padding:30px 0 22px;display:grid;grid-template-columns:minmax(0,1.6fr) minmax(300px,1fr);gap:40px;align-items:end;border-bottom:3px solid var(--navy)}
+.hero h1{font-family:var(--cg);font-weight:600;font-size:clamp(40px,5.4vw,64px);line-height:.98;margin:8px 0 10px}
+.hero p{font-size:16px;color:var(--ink-3);max-width:60ch;line-height:1.6}
+.fresh{font-family:var(--mono);font-size:10.5px}
+.fresh .lab{margin-bottom:6px}
+.fresh dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;border-top:1px solid var(--border);padding-top:8px}
+.fresh dt{color:var(--ink-4)}
+.fresh dd{color:var(--ink-2)}
 .fresh dd.old{color:var(--amber)}
+.fresh dd i{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--teal);margin-right:6px}
+.fresh dd.old i{background:var(--amber)}
 
-/* corridor: the one memorable element */
-.corr{background:var(--card);border:1px solid var(--border);border-radius:12px;box-shadow:var(--shadow);padding:26px 28px 24px}
-.corr-head{display:flex;justify-content:space-between;align-items:baseline;gap:20px;flex-wrap:wrap;margin-bottom:22px}
-.corr-head h2{font-size:22px;font-weight:600}
-.corr-head span{font-size:13.5px;color:var(--ink-3)}
-.route{display:grid;grid-template-columns:repeat(4,1fr);gap:0;position:relative}
-.route::before{content:"";position:absolute;left:0;right:0;top:9px;height:2px;background:repeating-linear-gradient(90deg,var(--border) 0 8px,transparent 8px 14px)}
-.stop{position:relative;padding:30px 22px 0 0}
-.stop::before{content:"";position:absolute;left:0;top:2px;width:16px;height:16px;border-radius:50%;background:var(--card);border:3px solid var(--navy)}
-.stop.gap::before{border-color:var(--ink-4)}
-.stop h3{font-size:17px;font-weight:600;line-height:1.2}
-.stop .big{font-family:var(--font-display);font-size:clamp(36px,4.4vw,54px);font-weight:700;line-height:1;letter-spacing:-.03em;margin:10px 0 2px}
-.stop .when{font-size:13px;color:var(--ink-3)}
-.stop .cmp{margin-top:12px;font-size:14px;line-height:1.5;color:var(--ink-2)}
-.stop .cmp b{font-weight:600}
-.stop .dn{color:var(--red)}.stop .up{color:var(--teal)}
-.stop svg{display:block;width:100%;height:44px;margin-top:12px}
-.stop svg rect{fill:var(--navy);opacity:.85}
-.stop .none{margin-top:10px;font-size:14px;color:var(--ink-3)}
-.corr-note{margin-top:20px;padding-top:14px;border-top:1px solid var(--border);font-size:13px;color:var(--ink-3);max-width:90ch}
+/* stat strip */
+.strip{background:var(--card-alt);border-bottom:1px solid var(--border)}
+.strip-in{max-width:var(--maxw);margin:0 auto;padding:0 var(--gutter);display:grid;grid-template-columns:repeat(6,1fr)}
+.st{padding:13px 16px 12px;border-right:1px solid var(--border)}
+.st:first-child{padding-left:0}.st:last-child{border-right:none}
+.st .v{font-family:var(--cg);font-weight:500;font-size:30px;line-height:1.05;margin-top:3px}
+.st .s{font-family:var(--mono);font-size:9.5px;color:var(--ink-4);margin-top:3px}
+.st .c{font-family:var(--mono);font-size:10px;margin-top:2px}
+.st .up{color:var(--teal)}.st .dn{color:var(--red)}
 
-/* main grid */
-.grid2{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:28px;margin-top:28px;align-items:start}
-.panel{background:var(--card);border:1px solid var(--border);border-radius:12px;box-shadow:var(--shadow)}
-.panel+.panel{margin-top:28px}
-.ph2{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:18px 22px 12px}
-.ph2 h2{font-size:21px;font-weight:600}
-.ph2 span{font-size:13px;color:var(--ink-3)}
-.pb{padding:0 22px 20px}
+/* sections */
+.sec{margin-top:34px}
+.sh{display:flex;justify-content:space-between;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:12px}
+.sh h2{font-family:var(--cg);font-weight:500;font-size:27px;line-height:1.1}
+.sh .meta{font-family:var(--mono);font-size:10px;color:var(--ink-4)}
+.box{border:1px solid var(--border);background:var(--card)}
+.bh{padding:12px 16px 8px;display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.bh h3{font-family:var(--cg);font-size:20px;font-weight:600}
+.bh .meta{font-family:var(--mono);font-size:9.5px;color:var(--ink-4)}
+.bb{padding:0 16px 14px}
+.note{font-family:var(--ss);font-style:italic;font-size:11.5px;color:var(--ink-4);line-height:1.55;margin-top:8px}
+.empty{padding:14px 16px;border:1px dashed var(--border);font-size:13.5px;color:var(--ink-2);line-height:1.55;font-style:italic}
+.empty b{font-style:normal;color:var(--ink)}
 
-/* headlines */
-.daily{background:var(--card-alt);border-radius:8px;padding:12px 14px;margin-bottom:14px}
-.daily h3{font-family:var(--font-body);font-size:13px;font-weight:600;color:var(--ink-3);margin-bottom:4px;letter-spacing:0}
-.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:6px}
-.chip{font-size:13px;font-weight:500;padding:5px 11px;border-radius:999px;border:1px solid var(--border);color:var(--ink-2)}
+/* corridor: map + status table */
+.corr{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:0;border:1px solid var(--border);background:var(--card)}
+.mapbox{position:relative;border-right:1px solid var(--border);background:var(--card)}
+.mapbox svg{display:block;width:100%;height:auto}
+.mapbox .legend{position:absolute;right:12px;top:10px;font-family:var(--mono);font-size:9px;color:var(--ink-3);background:color-mix(in srgb,var(--bg) 88%,transparent);padding:6px 9px;border:1px solid var(--border);line-height:1.7}
+.mapbox .legend i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.mp-c{fill:var(--card-alt);stroke:var(--border);stroke-width:.7}
+[data-theme=dark] .mp-c{stroke:#3a3a38}
+.mp-sea{fill:rgba(29,68,128,.05)}
+.mp-t{font-family:var(--mono);font-size:8.5px;letter-spacing:.12em;text-transform:uppercase;fill:var(--ink-4);text-anchor:middle}
+.mp-s{font-family:var(--ss);font-style:italic;font-size:11px;fill:var(--ink-4);text-anchor:middle}
+.mp-route{fill:none;stroke:var(--ink-3);stroke-width:1.2;stroke-dasharray:2 5;opacity:.7}
+.mp-pipe{fill:none;stroke:var(--teal);stroke-width:1.6;stroke-dasharray:6 3}
+.mp-port{fill:var(--ink-3)}
+.mp-pl{font-family:var(--ss);font-size:10px;fill:var(--ink-3)}
+.mp-mk{cursor:pointer}
+.mp-ml{font-family:var(--mono);font-size:10px;font-weight:500;fill:var(--ink)}
+.mp-mn{font-family:var(--cg);font-size:15px;font-weight:600;fill:var(--ink)}
+.mp-halo{fill:none;stroke-width:1.5;opacity:.55}
+.ckt{padding:0}
+.ckr{display:grid;grid-template-columns:1fr auto;gap:2px 14px;padding:12px 16px;border-bottom:1px solid var(--border);align-items:center}
+.ckr:last-child{border-bottom:none}
+.ckr .n{font-family:var(--cg);font-size:19px;font-weight:600;line-height:1.1}
+.ckr .n small{display:block;font-family:var(--mono);font-size:9px;font-weight:400;color:var(--ink-4);margin-top:3px;letter-spacing:.02em}
+.ckr .big{font-family:var(--cg);font-size:38px;font-weight:500;line-height:1;text-align:right}
+.ckr .sub{grid-column:1/-1;font-family:var(--mono);font-size:10px;color:var(--ink-3)}
+.ckr .sub .dn{color:var(--red)}.ckr .sub .up{color:var(--teal)}
+.ckr svg{grid-column:1/-1;width:100%;height:28px;display:block;margin-top:2px}
+.ckr svg rect{fill:var(--navy);opacity:.8}
+.ckr.hl{background:var(--card-alt)}
+
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.rng{display:flex;gap:4px;margin-bottom:6px}
+.rng button{font-family:var(--mono);font-size:9.5px;padding:3px 8px;border:1px solid var(--border);color:var(--ink-3)}
+.rng button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.legendrow{display:flex;gap:14px;flex-wrap:wrap;font-family:var(--mono);font-size:10px;color:var(--ink-3);margin-top:6px}
+.legendrow i{display:inline-block;width:14px;height:0;border-top:2.5px solid;vertical-align:middle;margin-right:5px}
+.legendrow i.dash{border-top-style:dashed;border-top-width:2px}
+.legendrow i.band{height:9px;border:none;background:var(--ink-4);opacity:.3;width:14px}
+
+/* headlines + prices */
+.cols{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:20px;align-items:start}
+.daily{border:1px solid var(--border);background:var(--card-alt);padding:9px 12px;margin-bottom:12px}
+.daily h4{font-family:var(--mono);font-size:9.5px;font-weight:500;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-4);margin-bottom:2px}
+.chips{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:6px}
+.chip{font-family:var(--mono);font-size:10px;padding:4px 9px;border:1px solid var(--border);color:var(--ink-3)}
 .chip:hover{border-color:var(--ink-3)}
 .chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.nrow{padding:12px 0;border-bottom:1px solid var(--border)}
+.nrow{padding:10px 0;border-bottom:1px solid var(--border)}
 .nrow:last-child{border-bottom:none}
-.nrow a{font-size:16px;font-weight:500;line-height:1.35;color:var(--ink)}
+.nrow a{font-family:var(--ss);font-size:15px;font-weight:600;line-height:1.35}
 .nrow a:hover{color:var(--navy);text-decoration:underline;text-underline-offset:3px}
-.nmeta{margin-top:3px;font-size:13px;color:var(--ink-3)}
-.more{margin-top:10px;font-size:14px;font-weight:600;color:var(--navy)}
-.empty{padding:18px;border:1px dashed var(--border);border-radius:8px;font-size:14.5px;color:var(--ink-2);line-height:1.55}
-.empty b{color:var(--ink)}
-.fine{margin-top:14px;font-size:12.5px;color:var(--ink-4);line-height:1.5}
-
-/* ledger */
-.lg-h{font-family:var(--font-body);font-size:13px;font-weight:600;color:var(--ink-3);margin:14px 0 2px;letter-spacing:0}
+.nmeta{font-family:var(--mono);font-size:9.5px;color:var(--ink-4);margin-top:3px}
+.more{margin-top:8px;font-family:var(--mono);font-size:10.5px;color:var(--navy)}
+.lg-h{font-family:var(--mono);font-size:9.5px;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-4);margin:12px 0 2px}
 .lg-h:first-child{margin-top:0}
-.lr{display:grid;grid-template-columns:1fr auto;gap:2px 14px;padding:10px 0;border-bottom:1px solid var(--border);align-items:baseline}
+.lr{display:grid;grid-template-columns:1fr auto;gap:1px 12px;padding:8px 0;border-bottom:1px solid var(--border);align-items:baseline}
 .lr:last-child{border-bottom:none}
-.lr .n{font-size:15px;font-weight:500}
-.lr .p{font-family:var(--font-display);font-size:21px;font-weight:600;text-align:right}
-.lr .m{grid-column:1/-1;font-size:12.5px;color:var(--ink-3)}
+.lr .n{font-size:13.5px}
+.lr .p{font-family:var(--mono);font-size:15px;font-weight:500;text-align:right}
+.lr .m{grid-column:1/-1;font-family:var(--mono);font-size:9.5px;color:var(--ink-4)}
 .lr.stale .n,.lr.stale .p{color:var(--ink-4)}
-.lr.stale .m b{color:var(--amber);font-weight:600}
-.gas-big{font-family:var(--font-display);font-size:44px;font-weight:700;line-height:1;letter-spacing:-.03em}
-.gas-line{margin-top:6px;font-size:14px;color:var(--ink-2)}
-.gas svg{display:block;width:100%;height:56px;margin-top:12px}
-.gas svg polyline{fill:none;stroke:var(--navy);stroke-width:2;vector-effect:non-scaling-stroke}
+.lr.stale .m b{color:var(--red);font-weight:500}
+.livedot{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--teal);margin-right:5px;animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
 
 /* explore */
-.explore{margin-top:56px}
-.explore>h2{font-size:28px;font-weight:600;margin-bottom:18px}
-.ex-cols{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:2px solid var(--ink)}
-.ex-col{padding:16px 22px 8px 0}
-.ex-col+.ex-col{padding-left:22px;border-left:1px solid var(--border)}
-.ex-col h3{font-size:16px;font-weight:600;margin-bottom:8px}
-.ex-col a{display:block;padding:8px 0;border-bottom:1px solid var(--border)}
-.ex-col a:last-child{border-bottom:none}
-.ex-col a b{display:block;font-size:15px;font-weight:600;color:var(--ink)}
-.ex-col a:hover b{color:var(--navy)}
-.ex-col a span{display:block;font-size:13px;color:var(--ink-3);margin-top:1px}
+.ex{display:grid;grid-template-columns:repeat(4,1fr);border-top:2px solid var(--ink)}
+.ex>div{padding:12px 18px 6px 0}
+.ex>div+div{padding-left:18px;border-left:1px solid var(--border)}
+.ex h3{font-family:var(--cg);font-size:19px;font-weight:600;margin-bottom:6px}
+.ex a{display:block;padding:6px 0;border-bottom:1px solid var(--border)}
+.ex a:last-child{border-bottom:none}
+.ex a b{display:block;font-family:var(--ss);font-size:14px;font-weight:600}
+.ex a:hover b{color:var(--navy)}
+.ex a span{display:block;font-family:var(--mono);font-size:9.5px;color:var(--ink-4);margin-top:1px}
 
-/* archive */
-.arch{margin-top:44px;border-top:1px solid var(--border);padding-top:8px}
-.arch>summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:baseline;padding:14px 0;font-family:var(--font-display);font-size:21px;font-weight:600}
+.arch{margin-top:34px;border-top:1px solid var(--border)}
+.arch>summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:baseline;padding:14px 0;font-family:var(--cg);font-size:22px;font-weight:500}
 .arch>summary::-webkit-details-marker{display:none}
-.arch>summary span{font-family:var(--font-body);font-size:13px;font-weight:400;color:var(--ink-3)}
-.arch-grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;padding:6px 0 10px}
-.tl-i{padding:12px 0;border-bottom:1px solid var(--border)}
-.tl-i:last-child{border-bottom:none}
-.tl-d{font-size:13px;color:var(--ink-3)}
-.tl-h{font-size:15.5px;font-weight:500;line-height:1.4;margin-top:2px}
-.tl-s{font-size:12.5px;color:var(--ink-4);margin-top:2px}
-.bars .br{display:grid;grid-template-columns:110px 1fr 54px;gap:10px;align-items:center;padding:6px 0;font-size:14px}
-.bars .bt{height:8px;background:var(--card-alt);border-radius:4px;position:relative;overflow:hidden}
-.bars .bt i{position:absolute;left:0;top:0;bottom:0;background:var(--navy);border-radius:4px}
-.bars .bv{text-align:right;font-weight:600}
-.arch h3{font-size:16px;font-weight:600;margin:4px 0 6px}
-.arch .sub{font-size:13px;color:var(--ink-3);margin-bottom:8px}
+.arch>summary span{font-family:var(--mono);font-size:10px;color:var(--ink-4)}
+.arch-g{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:28px;padding:4px 0 10px}
+.tl-i{padding:10px 0;border-bottom:1px solid var(--border)}
+.tl-d{font-family:var(--mono);font-size:9.5px;color:var(--ink-4)}
+.tl-h{font-size:14px;font-weight:600;line-height:1.4;margin-top:2px}
+.tl-s{font-family:var(--mono);font-size:9.5px;color:var(--ink-4);margin-top:2px}
+.arch h4{font-family:var(--cg);font-size:18px;margin-bottom:4px}
 
-@media(max-width:980px){
-  .mast{grid-template-columns:1fr;gap:26px;padding:30px 0 22px}
-  .route{grid-template-columns:1fr 1fr;row-gap:8px}
-  .route::before{display:none}
-  .stop{padding-top:26px}
-  .stop+.stop{border-top:1px solid var(--border);margin-top:14px}
-  .grid2,.arch-grid{grid-template-columns:1fr}
-  .ex-cols{grid-template-columns:1fr 1fr}
-  .ex-col:nth-child(3){padding-left:0;border-left:none}
-  .corr{padding:20px 18px}
+@media(max-width:1000px){
+  .hero{grid-template-columns:1fr;gap:18px}
+  .strip-in{grid-template-columns:repeat(3,1fr)}
+  .st{border-bottom:1px solid var(--border)}
+  .st:nth-child(3n){border-right:none}
+  .st:nth-child(3n+1){padding-left:0}
+  .corr,.two,.cols,.arch-g{grid-template-columns:1fr}
+  .mapbox{border-right:none;border-bottom:1px solid var(--border)}
+  .mapbox .legend{position:static;border:none;border-top:1px solid var(--border)}
+  .ex{grid-template-columns:1fr 1fr}.ex>div:nth-child(3){padding-left:0;border-left:none}
 }
 @media(max-width:560px){
-  .route{grid-template-columns:1fr}
-  .stop::before{top:14px}
-  .stop{padding-top:40px}
-  .ex-cols{grid-template-columns:1fr}
-  .ex-col+.ex-col{padding-left:0;border-left:none}
-  .ph2,.pb{padding-left:16px;padding-right:16px}
+  .strip-in{grid-template-columns:1fr 1fr}
+  .st:nth-child(3n){border-right:1px solid var(--border)}.st:nth-child(2n){border-right:none}
+  .st:nth-child(3n+1){padding-left:16px}.st:nth-child(2n+1){padding-left:0}
+  .ex{grid-template-columns:1fr}.ex>div+div{padding-left:0;border-left:none}
+  .hb-row{grid-template-columns:1fr 1fr 44px}
 }
 </style>
 </head>
 <body>
 <nav class="sn" aria-label="Main"><div class="sn-in"><a class="sn-brand" href="index.html"><i></i>Contango</a><div class="sn-menu" id="sn-menu"><a class="sn-link" href="index.html">Today</a><details class="sn-dd"><summary>Countries</summary><div class="sn-panel"><a href="saudi-arabia.html">Saudi Arabia<small>Output, exports and the Yanbu reroute</small></a><a href="iraq.html">Iraq<small>Basra exports and the shut-in</small></a></div></details><details class="sn-dd"><summary>Markets</summary><div class="sn-panel"><a href="buyer-exposure.html">Buyer exposure<small>Who depends on Gulf crude</small></a><a href="spare-capacity.html">Spare capacity<small>What can be switched on</small></a><a href="opec-compliance.html">OPEC+ compliance<small>Quotas against output</small></a><a href="osp-decoder.html">OSP decoder<small>Official selling prices</small></a><a href="grades.html">Crude grades<small>Quality and pricing</small></a></div></details><details class="sn-dd"><summary>Commodities</summary><div class="sn-panel"><a href="commodities.html">Beyond crude<small>LNG, helium, naphtha, fertiliser</small></a><a href="critical-minerals.html">Critical minerals<small>Rare earths, magnets, battery metals</small></a><a href="natural-gas.html">Natural gas<small>EU storage and LNG</small></a></div></details><details class="sn-dd"><summary>AI compute</summary><div class="sn-panel"><a href="ai-compute.html">Chokepoints<small>Where AI capacity is constrained</small></a><a href="compute-atlas.html">Compute Atlas<small>33 assets on a map</small></a></div></details><details class="sn-dd"><summary>About</summary><div class="sn-panel"><a href="methodology.html">Methodology<small>How figures are sourced</small></a><a href="sources.html">Sources<small>Every data source</small></a><a href="roadmap.html">Roadmap<small>What is next</small></a><a href="about.html">About<small>Who runs this</small></a></div></details></div><div class="sn-right"><span class="sn-brent" id="sn-brent"></span><button class="sn-btn" id="theme-btn" onclick="toggleTheme()">Dark</button><button class="sn-burger" aria-label="Menu" aria-expanded="false" aria-controls="sn-menu"><span></span></button></div></div></nav>
 
-<main class="wrap">
-  <section class="mast">
+<div class="wrap">
+  <header class="hero">
     <div>
-      <h1>The Gulf corridor, today</h1>
-      <p>Oil prices, ships through the four passages that carry Gulf energy, EU gas storage and the day's headlines. Every figure shows its source and the date it describes.</p>
+      <div class="lab">Middle East energy and critical minerals · live tracker</div>
+      <h1>The Gulf corridor, in numbers</h1>
+      <p>Oil prices, ships through the four passages that carry Gulf energy, EU gas storage, critical-mineral trade and the day's headlines. Every figure shows its source and the date it describes.</p>
     </div>
     <aside class="fresh" aria-label="How current each feed is">
-      <h2>How current this page is</h2>
+      <div class="lab">Data freshness</div>
       <dl id="fresh"><dt>Prices</dt><dd>checking…</dd></dl>
     </aside>
+  </header>
+</div>
+<div class="strip"><div class="strip-in" id="strip"></div></div>
+
+<main class="wrap">
+  <section class="sec" id="corridor" aria-labelledby="corr-h">
+    <div class="sh"><h2 id="corr-h">Ships through the corridor</h2><span class="meta" id="corr-meta">IMF PortWatch · vessels per day</span></div>
+    <div class="corr">
+      <div class="mapbox" id="mapbox"></div>
+      <div class="ckt" id="ckt"></div>
+    </div>
+    <p class="note" id="corr-note"></p>
   </section>
 
-  <section class="corr" aria-labelledby="corr-h">
-    <div class="corr-head"><h2 id="corr-h">Ships through the corridor</h2><span id="corr-sub">Vessels per day, IMF PortWatch</span></div>
-    <div class="route" id="route"></div>
-    <p class="corr-note" id="corr-note"></p>
+  <section class="sec two" aria-label="Price and traffic charts">
+    <div class="box">
+      <div class="bh"><h3>Brent and WTI, daily spot</h3><span class="meta" id="oil-meta"></span></div>
+      <div class="bb">
+        <div class="rng" id="oil-rng"><button data-n="30">1M</button><button data-n="90">3M</button><button data-n="250" class="on">1Y</button><button data-n="0">All</button></div>
+        <div id="oil-chart"></div>
+        <div class="legendrow"><span><i style="border-color:var(--navy)"></i>Brent</span><span><i style="border-color:var(--teal)"></i>WTI</span></div>
+        <p class="note" id="oil-note"></p>
+      </div>
+    </div>
+    <div class="box">
+      <div class="bh"><h3>Vessels per day, last 60 days</h3><span class="meta" id="vs-meta"></span></div>
+      <div class="bb">
+        <div id="vs-chart"></div>
+        <div class="legendrow" id="vs-leg"></div>
+        <p class="note">Daily vessel counts by passage (IMF PortWatch, AIS-derived). Counts are vessels, not barrels.</p>
+      </div>
+    </div>
   </section>
 
-  <div class="grid2">
-    <section class="panel" aria-labelledby="news-h">
-      <div class="ph2"><h2 id="news-h">Headlines</h2><span id="news-when"></span></div>
-      <div class="pb">
+  <section class="sec two" aria-label="Gas storage and critical minerals">
+    <div class="box">
+      <div class="bh"><h3>EU gas storage against last year and the five-year range</h3><span class="meta" id="gas-meta"></span></div>
+      <div class="bb">
+        <div id="gas-chart"></div>
+        <div class="legendrow"><span><i style="border-color:var(--navy)"></i>This year</span><span><i class="dash" style="border-color:var(--ink-3)"></i>Same day last year</span><span><i class="band"></i>Five-year range</span></div>
+        <p class="note" id="gas-note"></p>
+      </div>
+    </div>
+    <div class="box">
+      <div class="bh"><h3>China's share of US imports, critical minerals</h3><span class="meta" id="cm-meta"></span></div>
+      <div class="bb">
+        <div id="cm-chart"></div>
+        <p class="note">Share of the dollar value of US imports declared as coming from China, latest year per commodity, from UN Comtrade (computed). <a href="critical-minerals.html" style="color:var(--navy);text-decoration:underline">Full trade data</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec cols">
+    <div class="box" aria-labelledby="news-h">
+      <div class="bh"><h3 id="news-h">Headlines</h3><span class="meta" id="news-when"></span></div>
+      <div class="bb">
         <div class="daily" id="news-daily" style="display:none"></div>
         <div class="chips" id="news-chips"></div>
         <div id="news-list"></div>
         <button class="more" id="news-more" type="button" style="display:none">Show more headlines</button>
-        <p class="fine" id="news-note"></p>
+        <p class="note" id="news-note"></p>
       </div>
-    </section>
-
-    <div>
-      <section class="panel" aria-labelledby="px-h">
-        <div class="ph2"><h2 id="px-h">Oil prices</h2><span>$ per barrel</span></div>
-        <div class="pb" id="px-body"></div>
-      </section>
-      <section class="panel gas" id="gas-sec" style="display:none" aria-labelledby="gas-h">
-        <div class="ph2"><h2 id="gas-h">EU gas storage</h2><span id="gas-when"></span></div>
-        <div class="pb" id="gas-body"></div>
-      </section>
     </div>
-  </div>
+    <div class="box" aria-labelledby="px-h">
+      <div class="bh"><h3 id="px-h">Oil prices</h3><span class="meta">$ per barrel · each row dated</span></div>
+      <div class="bb" id="px-body"></div>
+    </div>
+  </section>
 
-  <section class="explore" aria-labelledby="ex-h">
-    <h2 id="ex-h">Explore the tracker</h2>
-    <div class="ex-cols">
-      <div class="ex-col"><h3>Countries</h3>
+  <section class="sec" aria-labelledby="ex-h">
+    <div class="sh"><h2 id="ex-h">Explore the tracker</h2></div>
+    <div class="ex">
+      <div><h3>Countries</h3>
         <a href="saudi-arabia.html"><b>Saudi Arabia</b><span>Output, exports and the Yanbu reroute</span></a>
         <a href="iraq.html"><b>Iraq</b><span>Basra exports and the shut-in</span></a>
       </div>
-      <div class="ex-col"><h3>Markets</h3>
+      <div><h3>Markets</h3>
         <a href="buyer-exposure.html"><b>Buyer exposure</b><span>Who depends on Gulf crude</span></a>
         <a href="spare-capacity.html"><b>Spare capacity</b><span>What can be switched on</span></a>
         <a href="opec-compliance.html"><b>OPEC+ compliance</b><span>Quotas against output</span></a>
         <a href="osp-decoder.html"><b>OSP decoder</b><span>Official selling prices</span></a>
         <a href="grades.html"><b>Crude grades</b><span>Quality and pricing</span></a>
       </div>
-      <div class="ex-col"><h3>Commodities</h3>
+      <div><h3>Commodities</h3>
         <a href="commodities.html"><b>Beyond crude</b><span>LNG, helium, naphtha, fertiliser</span></a>
         <a href="critical-minerals.html"><b>Critical minerals</b><span>Rare earths, magnets, battery metals</span></a>
         <a href="natural-gas.html"><b>Natural gas</b><span>EU storage and LNG</span></a>
       </div>
-      <div class="ex-col"><h3>AI compute</h3>
+      <div><h3>AI compute and method</h3>
         <a href="ai-compute.html"><b>Chokepoints</b><span>Where AI capacity is constrained</span></a>
         <a href="compute-atlas.html"><b>Compute Atlas</b><span>33 assets on a map</span></a>
         <a href="methodology.html"><b>Methodology</b><span>How figures are sourced</span></a>
@@ -217,142 +277,229 @@ button{cursor:pointer;background:none;border:none;color:inherit;font:inherit}
     </div>
   </section>
 
-  <details class="arch" id="arch">
+  <details class="arch">
     <summary>Reference snapshots <span>dated records, not live</span></summary>
-    <div class="arch-grid">
-      <div><h3>Earlier developments</h3><div class="sub" id="tl-label"></div><div id="tl-wrap"></div></div>
-      <div>
-        <h3>OPEC+ actual output against quota</h3><div class="sub" id="opec-label"></div><div class="bars" id="opec-rows"></div>
-      </div>
+    <div class="arch-g">
+      <div><h4>Earlier developments</h4><div class="note" id="tl-label"></div><div id="tl-wrap"></div></div>
+      <div><h4>OPEC+ actual output against quota</h4><div class="note" id="opec-label"></div><div id="opec-rows"></div></div>
     </div>
   </details>
 </main>
 <footer class="sf"><div class="sf-in"><div><h4>Contango Energy</h4><p>Gulf oil, shipping and critical-mineral trade, tracked from named sources with the date on every figure.</p></div><div><h4>Countries and markets</h4><a href="saudi-arabia.html">Saudi Arabia</a><a href="iraq.html">Iraq</a><a href="buyer-exposure.html">Buyer exposure</a><a href="spare-capacity.html">Spare capacity</a><a href="opec-compliance.html">OPEC+ compliance</a><a href="osp-decoder.html">OSP decoder</a><a href="grades.html">Crude grades</a></div><div><h4>Commodities and compute</h4><a href="commodities.html">Beyond crude</a><a href="critical-minerals.html">Critical minerals</a><a href="natural-gas.html">Natural gas</a><a href="ai-compute.html">Chokepoints</a><a href="compute-atlas.html">Compute Atlas</a></div><div><h4>About</h4><a href="methodology.html">Methodology</a><a href="sources.html">Sources</a><a href="roadmap.html">Roadmap</a><a href="about.html">About</a></div></div><div class="sf-base"><span>Not financial advice. Headlines are shown as published, with links to the original.</span><span id="data-updated" style="display:none">Updated: <span id="data-updated-date"></span></span></div></footer>
+<script src="assets/region-map.js"></script>
+<script src="assets/charts.js"></script>
 <script src="assets/site.js" defer></script>
 <script>
 (function(){
 'use strict';
-var STATE={prices:null,live:null,ck:null,news:null,gas:null,events:null};
+var STATE={prices:null,live:null,ck:null,news:null,gas:null,events:null,oil:null,cm:null};
 var CK_ORDER=['hormuz','bab_el_mandeb','suez','cape'];
 var CK_LABELS={hormuz:'Strait of Hormuz',bab_el_mandeb:'Bab el-Mandeb',suez:'Suez Canal',cape:'Cape of Good Hope'};
-var CK_ROLE={hormuz:'Gulf exit',bab_el_mandeb:'Red Sea gate',suez:'Canal to the Mediterranean',cape:'The long way round Africa'};
+var CK_ROLE={hormuz:'Gulf exit',bab_el_mandeb:'Red Sea gate',suez:'Canal to the Mediterranean',cape:'Route round Africa'};
+var CK_COL={hormuz:'#b33000',bab_el_mandeb:'#8a5a00',suez:'#1d4480',cape:'#4a7c6f'};
 var TOPICS=[['all','All'],['hormuz','Hormuz'],['bab_el_mandeb','Bab el-Mandeb'],['red_sea','Red Sea'],['suez','Suez'],['iran','Iran'],['gulf','Gulf'],['opec','OPEC']];
-var newsTag='all', newsShown=15;
+var newsTag='all',newsShown=15,oilRange=250,NS='http://www.w3.org/2000/svg';
+var charts={};
 
 function $(id){return document.getElementById(id);}
-function el(tag,cls,text){var e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e;}
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}
 function ok(v){return typeof v==='number'&&isFinite(v);}
 function safeUrl(u){try{var x=new URL(u);return(x.protocol==='https:'||x.protocol==='http:')?x.href:null;}catch(e){return null;}}
-function parseDate(s){if(!s)return null;var d=new Date(/^\d{4}-\d{2}-\d{2}$/.test(s)?s+'T00:00:00Z':s);return isNaN(d.getTime())?null:d;}
-function ageDays(s){var d=parseDate(s);return d?Math.floor((Date.now()-d.getTime())/86400000):null;}
-function day(s){var d=parseDate(s);return d?d.toLocaleDateString('en-US',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'}):'';}
-function dayShort(s){var d=parseDate(s);return d?d.toLocaleDateString('en-US',{day:'numeric',month:'short',timeZone:'UTC'}):'';}
-function when(s){
-  if(!s)return'';
-  if(/^\d{4}-\d{2}-\d{2}$/.test(s))return day(s);
-  var d=parseDate(s);if(!d)return'';
-  return d.toLocaleString('en-US',{month:'short',day:'numeric',hour:'2-digit',minute:'2-digit',hour12:false,timeZone:'UTC'})+' UTC';
-}
-function ago(s){var d=parseDate(s);if(!d)return'';var m=Math.max(0,Math.round((Date.now()-d.getTime())/60000));if(m<60)return m+' min ago';var h=Math.round(m/60);if(h<48)return h+' h ago';return Math.round(h/24)+' days ago';}
+function pd(s){if(!s)return null;var d=new Date(/^\d{4}-\d{2}-\d{2}$/.test(s)?s+'T00:00:00Z':s);return isNaN(d.getTime())?null:d;}
+function ageDays(s){var d=pd(s);return d?Math.floor((Date.now()-d.getTime())/86400000):null;}
+function day(s){var d=pd(s);return d?d.toLocaleDateString('en-US',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'}):'';}
+function dayS(s){var d=pd(s);return d?d.toLocaleDateString('en-US',{day:'numeric',month:'short',timeZone:'UTC'}):'';}
+function when(s){if(!s)return'';if(/^\d{4}-\d{2}-\d{2}$/.test(s))return day(s);var d=pd(s);if(!d)return'';return d.toLocaleString('en-US',{month:'short',day:'numeric',hour:'2-digit',minute:'2-digit',hour12:false,timeZone:'UTC'})+' UTC';}
+function ago(s){var d=pd(s);if(!d)return'';var m=Math.max(0,Math.round((Date.now()-d.getTime())/60000));if(m<60)return m+' min ago';var h=Math.round(m/60);if(h<48)return h+' h ago';return Math.round(h/24)+' days ago';}
 function monthKey(s){var d=new Date('1 '+s+' UTC');return isNaN(d.getTime())?null:d.toISOString().slice(0,7);}
 function ageText(a){return a==null?'':(a<=0?'today':a===1?'1 day ago':a+' days ago');}
+function sgn(v,d){return(v>0?'+':v<0?'−':'')+Math.abs(v).toFixed(d==null?0:d);}
 function getJson(u){return fetch(u+'?_='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():null;}).catch(function(){return null;});}
+function svgEl(t,a,p){var e=document.createElementNS(NS,t);for(var k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e;}
+function ckD(k){return STATE.ck&&STATE.ck.chokepoints&&STATE.ck.chokepoints[k];}
 
-/* ---------- freshness ledger ---------- */
+/* ---------- freshness + stat strip ---------- */
 function renderFresh(){
   var dl=$('fresh');dl.textContent='';
-  function row(label,text,old){dl.appendChild(el('dt',null,label));dl.appendChild(el('dd',old?'old':null,text));}
+  function row(l,t,old){dl.appendChild(el('dt',null,l));var d=el('dd',old?'old':null);d.appendChild(el('i'));d.appendChild(document.createTextNode(t));dl.appendChild(d);}
   var b=((STATE.prices||{}).benchmarks||{}).brent;
-  if(b&&b.updated){var a=ageDays(b.updated);row('Oil prices','to '+day(b.updated)+' (EIA)',a>7);}
-  else row('Oil prices','not available',true);
-  var h=(STATE.ck||{}).chokepoints&&STATE.ck.chokepoints.hormuz&&STATE.ck.chokepoints.hormuz.latest;
-  if(h&&h.date){row('Ship counts','to '+day(h.date)+' (PortWatch)',ageDays(h.date)>10);}
-  else row('Ship counts','not available',true);
+  if(b&&b.updated)row('Oil prices','to '+day(b.updated)+' (EIA)',ageDays(b.updated)>7);else row('Oil prices','not available',true);
+  var h=ckD('hormuz');
+  if(h&&h.latest&&h.latest.date)row('Ship counts','to '+day(h.latest.date)+' (PortWatch)',ageDays(h.latest.date)>10);else row('Ship counts','not available',true);
   var g=(STATE.gas||{}).eu;
-  if(g&&g.gas_day)row('Gas storage','to '+day(g.gas_day)+' (GIE)',ageDays(g.gas_day)>5);
-  else row('Gas storage','not available',true);
+  if(g&&g.gas_day)row('Gas storage','to '+day(g.gas_day)+' (GIE)',ageDays(g.gas_day)>5);else row('Gas storage','not available',true);
+  var cm=STATE.cm;
+  if(cm&&cm.generated_utc)row('Mineral trade','refreshed '+day(cm.generated_utc)+' (Comtrade)',ageDays(cm.generated_utc)>45);
   var n=STATE.news;
-  if(n&&n._updated)row('Headlines','checked '+ago(n._updated),ageDays(n._updated)>1);
-  else row('Headlines','first update pending',true);
+  if(n&&n._updated)row('Headlines','checked '+ago(n._updated),ageDays(n._updated)>1);else row('Headlines','first update pending',true);
+}
+function renderStrip(){
+  var box=$('strip');box.textContent='';
+  var p=STATE.prices||{},b=p.benchmarks||{},items=[];
+  function add(l,v,s,c){items.push({l:l,v:v,s:s,c:c});}
+  var br=b.brent,wt=b.wti;
+  if(br&&ok(br.price))add('Brent · EIA spot','$'+br.price.toFixed(2),day(br.updated),ok(br.change_pct)?{t:sgn(br.change_pct,2)+'% on the day',up:br.change_pct>=0}:null);
+  if(wt&&ok(wt.price))add('WTI · EIA spot','$'+wt.price.toFixed(2),day(wt.updated),ok(wt.change_pct)?{t:sgn(wt.change_pct,2)+'% on the day',up:wt.change_pct>=0}:null);
+  var h=ckD('hormuz');
+  if(h&&h.latest&&ok(h.latest.n_total))add('Hormuz · ships a day',String(h.latest.n_total),day(h.latest.date),ok(h.change_vs_year_earlier_pct_computed)?{t:sgn(h.change_vs_year_earlier_pct_computed,0)+'% vs year ago (7-day avg)',up:h.change_vs_year_earlier_pct_computed>=0}:null);
+  var s=ckD('suez');
+  if(s&&s.latest&&ok(s.latest.n_total))add('Suez · ships a day',String(s.latest.n_total),day(s.latest.date),ok(s.change_vs_year_earlier_pct_computed)?{t:sgn(s.change_vs_year_earlier_pct_computed,0)+'% vs year ago (7-day avg)',up:s.change_vs_year_earlier_pct_computed>=0}:null);
+  var g=(STATE.gas||{}).eu;
+  if(g&&ok(g.full_pct))add('EU gas storage',g.full_pct.toFixed(1)+'%','gas day '+day(g.gas_day),ok(g.vs_year_earlier_pts_computed)?{t:sgn(g.vs_year_earlier_pts_computed,1)+' pts vs last year',up:g.vs_year_earlier_pts_computed>=0}:null);
+  var pr=p.production||{};
+  if(pr.saudi_arabia&&ok(pr.saudi_arabia.value))add('Saudi crude output',(pr.saudi_arabia.value/1000).toFixed(1)+'M','bbl/d · '+pr.saudi_arabia.period+' · EIA',null);
+  items.slice(0,6).forEach(function(i){
+    var d=el('div','st');d.appendChild(el('div','lab',i.l));d.appendChild(el('div','v',i.v));d.appendChild(el('div','s',i.s));
+    if(i.c)d.appendChild(el('div','c '+(i.c.up?'up':'dn'),i.c.t));box.appendChild(d);
+  });
+  if(!items.length){var d=el('div','st');d.appendChild(el('div','s','Figures have not loaded yet.'));box.appendChild(d);}
 }
 
-/* ---------- corridor ---------- */
-function bars(series){
-  var NS='http://www.w3.org/2000/svg',svg=document.createElementNS(NS,'svg');
-  svg.setAttribute('viewBox','0 0 300 44');svg.setAttribute('preserveAspectRatio','none');svg.setAttribute('role','img');
-  svg.setAttribute('aria-label','Daily vessel counts over the last 60 days of data');
-  var ser=(Array.isArray(series)?series:[]).filter(function(r){return r&&ok(r.n_total);});
-  var max=Math.max.apply(null,[1].concat(ser.map(function(r){return r.n_total;}))),n=ser.length||1,w=300/n;
-  ser.forEach(function(r,i){
-    var bh=Math.max(1,r.n_total/max*42),rc=document.createElementNS(NS,'rect');
-    rc.setAttribute('x',(i*w+.4).toFixed(2));rc.setAttribute('y',(44-bh).toFixed(2));rc.setAttribute('width',Math.max(.4,w-.8).toFixed(2));rc.setAttribute('height',bh.toFixed(2));
-    var t=document.createElementNS(NS,'title');t.textContent=day(r.date)+': '+r.n_total;rc.appendChild(t);svg.appendChild(rc);
+/* ---------- map ---------- */
+function renderMap(){
+  var M=window.REGION_MAP,box=$('mapbox');box.textContent='';
+  if(!M){box.appendChild(el('div','empty','Map data did not load.'));return;}
+  var svg=svgEl('svg',{viewBox:'0 170 '+M.W+' 520',role:'img','aria-label':'Map of the Gulf, Red Sea and Suez with vessel counts at Hormuz, Bab el-Mandeb and Suez'});
+  svgEl('rect',{x:0,y:0,width:M.W,height:M.H,class:'mp-sea'},svg);
+  M.countries.forEach(function(c){var p=svgEl('path',{d:c.d,class:'mp-c'},svg);var t=svgEl('title',{},p);t.textContent=c.n;});
+  M.seas.forEach(function(s){var t=svgEl('text',{x:s.xy[0],y:s.xy[1],class:'mp-s'},svg);t.textContent=s.n;});
+  M.labels.forEach(function(s){var t=svgEl('text',{x:s.xy[0],y:s.xy[1],class:'mp-t'},svg);t.textContent=s.n;});
+  svgEl('polyline',{points:M.route.map(function(p){return p.join(',');}).join(' '),class:'mp-route'},svg);
+  svgEl('polyline',{points:M.pipeline.map(function(p){return p.join(',');}).join(' '),class:'mp-pipe'},svg);
+  M.ports.forEach(function(p){
+    svgEl('rect',{x:p.xy[0]-3,y:p.xy[1]-3,width:6,height:6,class:'mp-port'},svg);
+    var t=svgEl('text',{x:p.xy[0]+7,y:p.xy[1]+3,class:'mp-pl'},svg);t.textContent=p.n;
   });
+  var first=true;
+  ['hormuz','bab_el_mandeb','suez'].forEach(function(k){
+    var d=ckD(k),xy=M.choke[k],g=svgEl('g',{class:'mp-mk',tabindex:0},svg),L=d&&d.latest&&ok(d.latest.n_total)?d.latest.n_total:null;
+    var pc=d&&ok(d.change_vs_year_earlier_pct_computed)?d.change_vs_year_earlier_pct_computed:null;
+    var col=pc==null?'#7d7871':pc<=-20?'#b33000':pc<0?'#8a5a00':'#4a7c6f';
+    var r=L==null?8:Math.min(30,9+Math.sqrt(L)*2.1);
+    var halo=svgEl('circle',{cx:xy[0],cy:xy[1],r:r+5,class:'mp-halo',stroke:col},g);
+    if(first&&L!=null&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){svgEl('animate',{attributeName:'r',values:(r+3)+';'+(r+11)+';'+(r+3),dur:'3s',repeatCount:'indefinite'},halo);svgEl('animate',{attributeName:'opacity',values:'.6;.05;.6',dur:'3s',repeatCount:'indefinite'},halo);first=false;}
+    svgEl('circle',{cx:xy[0],cy:xy[1],r:r,fill:col,'fill-opacity':.88},g);
+    var left=k==='suez'?false:true;
+    var tx=xy[0]+(left?-(r+10):(r+10)),anchor=left?'end':'start';
+    if(k==='hormuz'){tx=xy[0]+r+10;anchor='start';}
+    var n=svgEl('text',{x:tx,y:xy[1]-3,class:'mp-mn','text-anchor':anchor},g);n.textContent=CK_LABELS[k];
+    var v=svgEl('text',{x:tx,y:xy[1]+12,class:'mp-ml','text-anchor':anchor},g);v.textContent=L==null?'no count':L+' vessels'+(pc==null?'':' · '+sgn(pc,0)+'% y/y');
+    var tt=svgEl('title',{},g);tt.textContent=CK_LABELS[k]+(L==null?'':': '+L+' vessels on '+day(d.latest.date));
+  });
+  box.appendChild(svg);
+  var lg=el('div','legend');
+  [['#b33000','down 20% or more on a year earlier'],['#8a5a00','down less than 20%'],['#4a7c6f','up on a year earlier']].forEach(function(x){var r=el('div');var i=el('i');i.style.background=x[0];r.appendChild(i);r.appendChild(document.createTextNode(x[1]));lg.appendChild(r);});
+  var r2=el('div');r2.textContent='Dots sized by vessels a day. Dashed line: indicative route.';lg.appendChild(r2);
+  var r3=el('div');r3.textContent='Green dashes: East-West pipeline to Yanbu.';lg.appendChild(r3);
+  box.appendChild(lg);
+}
+
+/* ---------- chokepoint table ---------- */
+function miniBars(series){
+  var svg=svgEl('svg',{viewBox:'0 0 300 28',preserveAspectRatio:'none',role:'img','aria-label':'Daily vessel counts, last 60 days'});
+  var ser=(Array.isArray(series)?series:[]).filter(function(r){return r&&ok(r.n_total);});
+  var max=Math.max.apply(null,[1].concat(ser.map(function(r){return r.n_total;}))),w=300/(ser.length||1);
+  ser.forEach(function(r,i){var bh=Math.max(1,r.n_total/max*26);var rc=svgEl('rect',{x:(i*w+.3).toFixed(1),y:(28-bh).toFixed(1),width:Math.max(.4,w-.6).toFixed(1),height:bh.toFixed(1)},svg);var t=svgEl('title',{},rc);t.textContent=day(r.date)+': '+r.n_total;});
   return svg;
 }
-function renderCorridor(){
-  var box=$('route');box.textContent='';
+function renderTable(){
+  var box=$('ckt');box.textContent='';
   var c=STATE.ck&&STATE.ck.chokepoints;
-  if(!c||!Object.keys(c).length){
-    var e=el('div','empty');e.style.gridColumn='1/-1';
-    e.appendChild(el('b',null,'Ship counts have not loaded. '));
-    e.appendChild(document.createTextNode('They come from IMF PortWatch and refresh once a day. If this stays empty, the daily job has not run yet.'));
-    box.appendChild(e);$('corr-note').textContent='';return;
-  }
+  if(!c||!Object.keys(c).length){var e=el('div','empty');e.style.margin='16px';e.appendChild(el('b',null,'Ship counts have not loaded. '));e.appendChild(document.createTextNode('They come from IMF PortWatch and refresh once a day. If this stays empty, the daily job has not run yet.'));box.appendChild(e);return;}
   var latest='';
   CK_ORDER.forEach(function(k){
-    var d=c[k],s=el('div','stop'+(k==='cape'?' gap':''));
-    s.appendChild(el('h3',null,(d&&d.label)||CK_LABELS[k]));
-    if(!d||!d.latest||!ok(d.latest.n_total)){s.appendChild(el('div','none','No count in the latest PortWatch update.'));box.appendChild(s);return;}
+    var d=c[k],r=el('div','ckr'+(k==='hormuz'?' hl':''));
+    var n=el('div','n',(d&&d.label)||CK_LABELS[k]);n.appendChild(el('small',null,CK_ROLE[k]));r.appendChild(n);
+    if(!d||!d.latest||!ok(d.latest.n_total)){r.appendChild(el('div','big','–'));r.appendChild(el('div','sub','No count in the latest PortWatch update.'));box.appendChild(r);return;}
     var L=d.latest;if(!latest||L.date>latest)latest=L.date;
-    s.appendChild(el('div','big',String(L.n_total)));
-    s.appendChild(el('div','when','vessels on '+day(L.date)+' · '+CK_ROLE[k]));
+    r.appendChild(el('div','big',String(L.n_total)));
     var a=d.avg7_computed,y=d.avg7_year_earlier_computed,pc=d.change_vs_year_earlier_pct_computed;
-    if(a&&ok(a.value)){
-      var cmp=el('div','cmp');cmp.appendChild(document.createTextNode('7-day average '+a.value.toFixed(1)+' a day'));
-      if(ok(pc)){
-        cmp.appendChild(document.createTextNode(', '));
-        cmp.appendChild(el('b',pc<0?'dn':'up',(pc<0?'down ':'up ')+Math.abs(pc).toFixed(0)+'%'));
-        cmp.appendChild(document.createTextNode(' on a year earlier'+(y&&ok(y.value)?' ('+y.value.toFixed(1)+')':'')));
-      }
-      s.appendChild(cmp);
-    }
-    s.appendChild(bars(d.series));
-    box.appendChild(s);
+    var sub=el('div','sub');sub.appendChild(document.createTextNode(day(L.date)+' · '+(ok(L.n_tanker)?L.n_tanker+' tankers · ':'')+'7-day avg '+(a&&ok(a.value)?a.value.toFixed(1):'n/a')));
+    if(ok(pc)){sub.appendChild(document.createTextNode(' · '));sub.appendChild(el('span',pc<0?'dn':'up',sgn(pc,0)+'% vs year ago'+(y&&ok(y.value)?' ('+y.value.toFixed(1)+')':'')));}
+    r.appendChild(sub);r.appendChild(miniBars(d.series));box.appendChild(r);
   });
-  $('corr-sub').textContent=latest?'Vessels per day, latest data day '+day(latest):'Vessels per day';
-  $('corr-note').textContent='Counts are vessels, not barrels, from IMF PortWatch (AIS-derived). PortWatch runs several days behind, so each stop shows its own data day. The 7-day average and the comparison with the same days a year earlier are computed here from PortWatch’s daily totals. The bars show the last 60 days.';
+  $('corr-meta').textContent=latest?'IMF PortWatch · latest data day '+day(latest):'IMF PortWatch';
+  $('corr-note').textContent='Counts are vessels, not barrels (AIS-derived). PortWatch runs several days behind, so each row shows its own data day. The 7-day average and the year-earlier comparison are computed from PortWatch’s daily totals. Marker colour compares the 7-day average with the same days a year earlier.';
+}
+
+/* ---------- charts ---------- */
+function renderOil(){
+  var host=$('oil-chart'),o=STATE.oil;
+  if(!o||!Array.isArray(o.brent)||o.brent.length<2){host.textContent='';host.appendChild(el('div','empty','Price history builds after the next daily EIA update. Until then see the latest spot figures in the strip above.'));$('oil-meta').textContent='';$('oil-rng').style.display='none';return;}
+  $('oil-rng').style.display='';
+  function pts(a){var x=a;if(oilRange)x=a.slice(-oilRange);return x.map(function(r){return{x:Date.parse(r[0]+'T00:00:00Z'),y:r[1]};});}
+  var s=[{name:'Brent',color:'#1d4480',points:pts(o.brent),area:true,endLabel:null}];
+  if(Array.isArray(o.wti)&&o.wti.length>1)s.push({name:'WTI',color:'#4a7c6f',points:pts(o.wti)});
+  s.forEach(function(x){var l=x.points[x.points.length-1];if(l)x.endLabel='$'+l.y.toFixed(2);});
+  charts.oil=ContangoCharts.line(host,{series:s,height:250,yFormat:function(v){return'$'+(Math.round(v*100)/100);},label:'Brent and WTI daily spot prices',matchWithin:4*86400000});
+  var last=o.brent[o.brent.length-1];
+  $('oil-meta').textContent='EIA · to '+day(last[0]);
+  $('oil-note').textContent='EIA spot prices (Europe Brent, Cushing WTI) at their observation dates; the EIA publishes with a lag of several days. Live quotes, when available, appear in the ticker and the price list.';
+}
+function renderVessels(){
+  var host=$('vs-chart'),c=STATE.ck&&STATE.ck.chokepoints;host.textContent='';
+  var series=[],leg=$('vs-leg');leg.textContent='';
+  if(c)CK_ORDER.forEach(function(k){
+    var d=c[k];if(!d||!Array.isArray(d.series))return;
+    var pts=d.series.filter(function(r){return r&&ok(r.n_total)&&r.date;}).map(function(r){return{x:Date.parse(r.date+'T00:00:00Z'),y:r.n_total};});
+    if(pts.length<2)return;
+    series.push({name:CK_LABELS[k],color:CK_COL[k],points:pts,width:k==='hormuz'?2.6:1.8});
+    var s=el('span');var i=document.createElement('i');i.style.borderColor=CK_COL[k];s.appendChild(i);s.appendChild(document.createTextNode(CK_LABELS[k]));leg.appendChild(s);
+  });
+  if(!series.length){host.appendChild(el('div','empty','No transit history loaded yet.'));$('vs-meta').textContent='';return;}
+  ContangoCharts.line(host,{series:series,height:250,yMin:0,yFormat:function(v){return String(Math.round(v));},label:'Daily vessel counts at four passages',matchWithin:2*86400000});
+  var l=series[0].points[series[0].points.length-1];$('vs-meta').textContent='PortWatch · to '+day(new Date(l.x).toISOString().slice(0,10));
+}
+function renderGas(){
+  var host=$('gas-chart'),g=(STATE.gas||{}).eu;host.textContent='';
+  if(!g||!ok(g.full_pct)){host.appendChild(el('div','empty','Gas storage has not loaded. It comes from GIE AGSI and refreshes daily.'));$('gas-meta').textContent='';return;}
+  var seas=Array.isArray(g.seasonal)?g.seasonal:null;
+  if(seas&&seas.length>30){
+    var cur=[],prior=[],band=[];
+    seas.forEach(function(r){var x=Date.parse(r.gas_day+'T00:00:00Z');if(ok(r.full_pct))cur.push({x:x,y:r.full_pct});if(ok(r.prior_year_pct))prior.push({x:x,y:r.prior_year_pct});if(ok(r.range_5y_min)&&ok(r.range_5y_max))band.push({x:x,lo:r.range_5y_min,hi:r.range_5y_max});});
+    var lc=cur[cur.length-1];
+    ContangoCharts.line(host,{series:[{name:'This year',color:'#1d4480',points:cur,width:2.6,endLabel:lc?lc.y.toFixed(1)+'%':null},{name:'Same day last year',color:'#7d7871',points:prior,dash:'5 4',width:1.6}],band:band,bandName:'Five-year range',height:250,yMin:0,yMax:100,yFormat:function(v){return Math.round(v)+'%';},label:'EU gas storage fill'});
+  } else if(Array.isArray(g.series)&&g.series.length>2){
+    var pts=g.series.filter(function(r){return r&&ok(r.full_pct);}).map(function(r){return{x:Date.parse(r.gas_day+'T00:00:00Z'),y:r.full_pct};});
+    ContangoCharts.line(host,{series:[{name:'This year',color:'#1d4480',points:pts,width:2.6,area:true}],height:250,yFormat:function(v){return Math.round(v)+'%';},label:'EU gas storage fill'});
+  }
+  $('gas-meta').textContent='GIE AGSI · gas day '+day(g.gas_day);
+  var d=g.vs_year_earlier_pts_computed;
+  $('gas-note').textContent=g.full_pct.toFixed(1)+'% full'+(ok(d)?', '+Math.abs(d).toFixed(1)+' points '+(d<0?'below':'above')+' the same day last year'+(ok(g.vs_avg_prior_5y_pts_computed)?' and '+Math.abs(g.vs_avg_prior_5y_pts_computed).toFixed(1)+' points '+(g.vs_avg_prior_5y_pts_computed<0?'below':'above')+' the five-year mean':''):'')+' (differences computed from GIE’s own values).'+(seas?'':' The five-year range appears after the next daily update.');
+}
+function renderMinerals(){
+  var host=$('cm-chart'),cm=STATE.cm;host.textContent='';
+  var rows=[];
+  if(cm&&Array.isArray(cm.commodities))cm.commodities.forEach(function(c){
+    var u=c.us_imports;if(!u||!u.series||!u.series.length)return;var s=u.series[u.series.length-1];
+    if(ok(s.china_share_pct_computed))rows.push({label:c.name,sub:'HS '+c.hs+' · '+u.latest_year,value:s.china_share_pct_computed,color:s.china_share_pct_computed>=50?'#b33000':null});
+  });
+  if(!rows.length){host.appendChild(el('div','empty','Mineral trade data has not loaded yet. It refreshes monthly from UN Comtrade.'));$('cm-meta').textContent='';return;}
+  rows.sort(function(a,b){return b.value-a.value;});
+  rows=rows.slice(0,8);
+  ContangoCharts.hbars(host,{items:rows,max:100,format:function(v){return v.toFixed(0)+'%';}});
+  $('cm-meta').textContent='UN Comtrade · refreshed '+day(cm.generated_utc);
 }
 
 /* ---------- headlines ---------- */
 function validNews(i){return i&&i.title&&i.t&&safeUrl(i.url);}
-function newsRow(i){
-  var r=el('div','nrow'),a=el('a',null,i.title);a.href=safeUrl(i.url);a.target='_blank';a.rel='noopener noreferrer';r.appendChild(a);
-  var m=el('div','nmeta',(i.source_name||'')+(i.origin?' ('+i.origin+')':'')+' · '+ago(i.t));m.title=when(i.t);r.appendChild(m);return r;
-}
+function newsRow(i){var r=el('div','nrow'),a=el('a',null,i.title);a.href=safeUrl(i.url);a.target='_blank';a.rel='noopener noreferrer';r.appendChild(a);var m=el('div','nmeta',(i.source_name||'')+(i.origin?' ('+i.origin+')':'')+' · '+ago(i.t));m.title=when(i.t);r.appendChild(m);return r;}
 function renderNews(){
   var n=STATE.news,list=$('news-list');list.textContent='';
-  var items=(n&&Array.isArray(n.items))?n.items.filter(validNews):[];
-  var daily=(n&&Array.isArray(n.daily_updates))?n.daily_updates.filter(validNews):[];
-  var chips=$('news-chips');chips.textContent='';
-  var dbox=$('news-daily');
+  var items=(n&&Array.isArray(n.items))?n.items.filter(validNews):[],daily=(n&&Array.isArray(n.daily_updates))?n.daily_updates.filter(validNews):[];
+  var chips=$('news-chips');chips.textContent='';var dbox=$('news-daily');
   if(!n||(!items.length&&!daily.length)){
     dbox.style.display='none';$('news-more').style.display='none';$('news-when').textContent='';
     var e=el('div','empty');e.appendChild(el('b',null,'No headlines yet. '));
-    e.appendChild(document.createTextNode(n?'The latest check found nothing matching Hormuz, the Red Sea, Iran, the Gulf or OPEC.':'The headline feed refreshes every two hours from Reuters, Al Jazeera, NYT, Tasnim, Al Mayadeen and ISW/CTP. The first update has not run yet.'));
-    var ol=el('p','fine','Until it does, read the sources directly: ');
-    [['ISW Iran Update','https://understandingwar.org/'],['Critical Threats','https://www.criticalthreats.org/'],['Reuters','https://www.reuters.com/world/middle-east/'],['Al Jazeera','https://www.aljazeera.com/middle-east/'],['NYT Middle East','https://www.nytimes.com/section/world/middleeast'],['Tasnim','https://www.tasnimnews.com/en'],['Al Mayadeen','https://english.almayadeen.net/']].forEach(function(x,i){if(i)ol.appendChild(document.createTextNode(' · '));var a=el('a',null,x[0]);a.href=x[1];a.target='_blank';a.rel='noopener noreferrer';a.style.textDecoration='underline';ol.appendChild(a);});
-    list.appendChild(e);list.appendChild(ol);$('news-note').textContent='';return;
+    e.appendChild(document.createTextNode(n?'The latest check found nothing matching Hormuz, the Red Sea, Iran, the Gulf or OPEC.':'The feed refreshes every two hours from Reuters, Al Jazeera, NYT, Tasnim, Al Mayadeen and ISW/CTP. The first update has not run yet.'));
+    list.appendChild(e);
+    var ol=el('p','note','Until it does, read the sources directly: ');
+    [['ISW','https://understandingwar.org/'],['Critical Threats','https://www.criticalthreats.org/'],['Reuters','https://www.reuters.com/world/middle-east/'],['Al Jazeera','https://www.aljazeera.com/middle-east/'],['NYT','https://www.nytimes.com/section/world/middleeast'],['Tasnim','https://www.tasnimnews.com/en'],['Al Mayadeen','https://english.almayadeen.net/']].forEach(function(x,i){if(i)ol.appendChild(document.createTextNode(' · '));var a=el('a',null,x[0]);a.href=x[1];a.target='_blank';a.rel='noopener noreferrer';a.style.textDecoration='underline';ol.appendChild(a);});
+    list.appendChild(ol);$('news-note').textContent='';return;
   }
-  dbox.textContent='';dbox.style.display='';
-  dbox.appendChild(el('h3',null,'ISW and CTP Iran Update, daily'));
-  if(daily.length)daily.forEach(function(i){dbox.appendChild(newsRow(i));});
-  else dbox.appendChild(el('div','nmeta','No Iran Update found in the last 14 days at last check.'));
-  TOPICS.forEach(function(t){
-    var cnt=t[0]==='all'?items.length:items.filter(function(i){return(i.tags||[]).indexOf(t[0])>=0;}).length;
-    if(t[0]!=='all'&&!cnt)return;
-    var b=el('button','chip'+(newsTag===t[0]?' on':''),t[1]+' '+cnt);b.type='button';b.dataset.tag=t[0];chips.appendChild(b);
-  });
+  dbox.textContent='';dbox.style.display='';dbox.appendChild(el('h4',null,'ISW and CTP · Iran Update, daily'));
+  if(daily.length)daily.forEach(function(i){dbox.appendChild(newsRow(i));});else dbox.appendChild(el('div','nmeta','No Iran Update found in the last 14 days at last check.'));
+  TOPICS.forEach(function(t){var cnt=t[0]==='all'?items.length:items.filter(function(i){return(i.tags||[]).indexOf(t[0])>=0;}).length;if(t[0]!=='all'&&!cnt)return;var b=el('button','chip'+(newsTag===t[0]?' on':''),t[1]+' '+cnt);b.type='button';b.dataset.tag=t[0];chips.appendChild(b);});
   var shown=items.filter(function(i){return newsTag==='all'||(i.tags||[]).indexOf(newsTag)>=0;});
   shown.slice(0,newsShown).forEach(function(i){list.appendChild(newsRow(i));});
   $('news-more').style.display=shown.length>newsShown?'':'none';
@@ -366,88 +513,52 @@ function renderPrices(){
   var body=$('px-body');body.textContent='';
   var p=STATE.prices,l=STATE.live||{};
   if(!p){body.appendChild(el('div','empty','Prices have not loaded. They come from the EIA and refresh each weekday evening.'));return;}
-  var b=p.benchmarks||{},osps=p.osps||{};
-  var intl=[],reg=[],prod=[];
-  function add(arr,label,price,iso,text,stale,source){if(!ok(price))return;arr.push({label:label,price:price,age:ageDays(iso),text:text,stale:stale,source:source||''});}
-  [['brent','Brent, live quote'],['wti','WTI, live quote']].forEach(function(x){
-    var e=l[x[0]];if(e&&!e.stale&&ok(e.price))add(intl,x[1],e.price,e.as_of,when(e.as_of),4,e.source||'OilPriceAPI');
-  });
+  var b=p.benchmarks||{},osps=p.osps||{},intl=[],reg=[],prod=[];
+  function add(arr,label,price,iso,text,stale,source,live){if(!ok(price))return;arr.push({label:label,price:price,age:ageDays(iso),text:text,stale:stale,source:source||'',live:live});}
+  [['brent','Brent, live quote'],['wti','WTI, live quote']].forEach(function(x){var e=l[x[0]];if(e&&!e.stale&&ok(e.price))add(intl,x[1],e.price,e.as_of,when(e.as_of),4,e.source||'OilPriceAPI',true);});
   [['brent','Brent, EIA spot'],['wti','WTI, EIA spot']].forEach(function(x){var e=b[x[0]]||{};add(intl,x[1],e.price,e.updated,day(e.updated),14,e.source||'EIA');});
-  (Array.isArray(l.regional)?l.regional:[]).filter(function(e){return e&&!e.stale;}).forEach(function(e){add(reg,String(e.label||e.code||'Grade'),e.price,e.as_of,when(e.as_of),4,String(e.source||'OilPriceAPI'));});
+  (Array.isArray(l.regional)?l.regional:[]).filter(function(e){return e&&!e.stale;}).forEach(function(e){add(reg,String(e.label||e.code||'Grade'),e.price,e.as_of,when(e.as_of),4,String(e.source||'OilPriceAPI'),true);});
   [['oman_dubai','Oman-Dubai'],['urals','Urals']].forEach(function(x){var e=b[x[0]]||{};add(reg,x[1],e.price,e.updated,day(e.updated),14,e.source||'recorded value');});
-  [['arab_light','Arab Light OSP, Aramco'],['murban','Murban OSP, ADNOC'],['basra_medium','Basrah Medium OSP, SOMO']].forEach(function(x){
-    var e=osps[x[0]]||{},mk=e.for_month?monthKey(e.for_month):null;add(reg,x[1],e.price,mk?mk+'-01':null,e.for_month?'for '+e.for_month:'',45,e.source||'official selling price');
-  });
+  [['arab_light','Arab Light OSP, Aramco'],['murban','Murban OSP, ADNOC'],['basra_medium','Basrah Medium OSP, SOMO']].forEach(function(x){var e=osps[x[0]]||{},mk=e.for_month?monthKey(e.for_month):null;add(reg,x[1],e.price,mk?mk+'-01':null,e.for_month?'for '+e.for_month:'',45,e.source||'official selling price');});
   function group(title,rows){
-    if(!rows.length)return;body.appendChild(el('h3','lg-h',title));
+    if(!rows.length)return;body.appendChild(el('div','lg-h',title));
     rows.forEach(function(r){
       var stale=r.age!=null&&r.age>r.stale,row=el('div','lr'+(stale?' stale':''));
-      row.appendChild(el('span','n',r.label));row.appendChild(el('span','p','$'+r.price.toFixed(2)));
+      var n=el('span','n');if(r.live)n.appendChild(el('span','livedot'));n.appendChild(document.createTextNode(r.label));row.appendChild(n);row.appendChild(el('span','p','$'+r.price.toFixed(2)));
       var m=el('div','m');m.appendChild(document.createTextNode((r.text||'date not given')+(r.source?' · '+r.source:'')));
-      if(r.age!=null){m.appendChild(document.createTextNode(' · '));if(stale){m.appendChild(el('b',null,r.age+' days old, out of date'));}else m.appendChild(document.createTextNode(ageText(r.age)));}
+      if(r.age!=null){m.appendChild(document.createTextNode(' · '));if(stale)m.appendChild(el('b',null,r.age+' days old, out of date'));else m.appendChild(document.createTextNode(ageText(r.age)));}
       row.appendChild(m);body.appendChild(row);
     });
   }
-  group('International benchmarks',intl);
-  group('Regional and local grades',reg);
-  var pr=p.production||{};
-  function mm(e){return ok(e&&e.value)?(e.value/1000).toFixed(1)+'M bbl/d':null;}
+  group('International benchmarks',intl);group('Regional and local grades',reg);
+  var pr=p.production||{};function mm(e){return ok(e&&e.value)?(e.value/1000).toFixed(1)+'M bbl/d':null;}
   if(pr.saudi_arabia&&mm(pr.saudi_arabia))prod.push(['Saudi Arabia crude output',mm(pr.saudi_arabia),pr.saudi_arabia.period+' · EIA']);
   if(pr.iraq&&mm(pr.iraq))prod.push(['Iraq crude output',mm(pr.iraq),pr.iraq.period+' · EIA']);
   if(p.spr&&ok(p.spr.value))prod.push(['US Strategic Petroleum Reserve',Math.round(p.spr.value/1000)+'M bbl',p.spr.period+' · EIA']);
-  if(prod.length){
-    body.appendChild(el('h3','lg-h','Output and stocks'));
-    prod.forEach(function(r){var row=el('div','lr');row.appendChild(el('span','n',r[0]));row.appendChild(el('span','p',r[1]));row.appendChild(el('div','m',r[2]));body.appendChild(row);});
-  }
-  body.appendChild(el('p','fine','Regional grades and official selling prices are reference figures, not Platts or Argus assessments. The Arab Light OSP is compared with Brent only when both are from the same month.'));
-}
-
-/* ---------- gas ---------- */
-function renderGas(){
-  var sec=$('gas-sec'),g=(STATE.gas||{}).eu;
-  if(!g||!ok(g.full_pct)){sec.style.display='none';return;}
-  var body=$('gas-body');body.textContent='';
-  body.appendChild(el('div','gas-big',g.full_pct.toFixed(1)+'% full'));
-  var d=g.vs_year_earlier_pts_computed;
-  if(ok(d))body.appendChild(el('div','gas-line',Math.abs(d).toFixed(1)+' points '+(d<0?'below':'above')+' the same day last year'+(ok(g.avg_prior_5y_full_pct_computed)?' and '+Math.abs(g.vs_avg_prior_5y_pts_computed).toFixed(1)+' points '+(g.vs_avg_prior_5y_pts_computed<0?'below':'above')+' the five-year mean':'')+' (computed)'));
-  var ser=(g.series||[]).filter(function(r){return r&&ok(r.full_pct);});
-  if(ser.length>2){
-    var NS='http://www.w3.org/2000/svg',svg=document.createElementNS(NS,'svg');svg.setAttribute('viewBox','0 0 300 56');svg.setAttribute('preserveAspectRatio','none');svg.setAttribute('role','img');svg.setAttribute('aria-label','EU gas storage fill, last '+ser.length+' days');
-    var mn=Math.min.apply(null,ser.map(function(r){return r.full_pct;})),mx=Math.max.apply(null,ser.map(function(r){return r.full_pct;})),span=(mx-mn)||1;
-    var pl=document.createElementNS(NS,'polyline');pl.setAttribute('points',ser.map(function(r,i){return(i/(ser.length-1)*300).toFixed(1)+','+(52-(r.full_pct-mn)/span*48).toFixed(1);}).join(' '));svg.appendChild(pl);body.appendChild(svg);
-    body.appendChild(el('div','fine','Last '+ser.length+' days, from '+Math.round(mn)+'% to '+Math.round(mx)+'%. Source: GIE AGSI.'));
-  }
-  $('gas-when').textContent='gas day '+day(g.gas_day);sec.style.display='';
+  if(prod.length){body.appendChild(el('div','lg-h','Output and stocks'));prod.forEach(function(r){var row=el('div','lr');row.appendChild(el('span','n',r[0]));row.appendChild(el('span','p',r[1]));row.appendChild(el('div','m',r[2]));body.appendChild(row);});}
+  body.appendChild(el('p','note','Regional grades and official selling prices are reference figures, not Platts or Argus assessments. The Arab Light OSP is compared with Brent only when both are from the same month.'));
 }
 
 /* ---------- reference snapshots ---------- */
 function renderArchive(){
-  var ev=STATE.events,p=STATE.prices;
-  var tl=((ev&&ev.timeline)||[]).slice(0,6),w=$('tl-wrap');w.textContent='';
-  if(tl.length){$('tl-label').textContent='Newest entry '+tl[0].date+'. Collected automatically from news, and not updated since.';
-    tl.forEach(function(t){var i=el('div','tl-i');i.appendChild(el('div','tl-d',t.date||''));i.appendChild(el('div','tl-h',t.hl||''));i.appendChild(el('div','tl-s',t.src||''));w.appendChild(i);});}
-  var rows=$('opec-rows');rows.textContent='';
-  var opec=(p&&p.opec)||[];
-  if(opec.length){$('opec-label').textContent=(p.opec_updated||'')+(p.opec_src?' · '+p.opec_src:'')+'. Million barrels a day.';
-    var mx=Math.max.apply(null,opec.map(function(o){return o.q||o.a||0;}))||10;
-    opec.forEach(function(o){
-      var r=el('div','br');r.appendChild(el('span',null,o.n));
-      var t=el('div','bt'),i=document.createElement('i');i.style.width=(o.a!=null?o.a/mx*100:0).toFixed(0)+'%';t.appendChild(i);r.appendChild(t);
-      r.appendChild(el('span','bv',o.a!=null?String(o.a):'n/a'));rows.appendChild(r);
-    });}
+  var ev=STATE.events,p=STATE.prices,tl=((ev&&ev.timeline)||[]).slice(0,6),w=$('tl-wrap');w.textContent='';
+  if(tl.length){$('tl-label').textContent='Newest entry '+tl[0].date+'. Collected automatically from news; not updated since.';tl.forEach(function(t){var i=el('div','tl-i');i.appendChild(el('div','tl-d',t.date||''));i.appendChild(el('div','tl-h',t.hl||''));i.appendChild(el('div','tl-s',t.src||''));w.appendChild(i);});}
+  var opec=(p&&p.opec)||[],h=$('opec-rows');h.textContent='';
+  if(opec.length){$('opec-label').textContent=(p.opec_updated||'')+' · million barrels a day.';ContangoCharts.hbars(h,{items:opec.map(function(o){return{label:o.n,value:o.a};}),max:Math.max.apply(null,opec.map(function(o){return o.q||o.a||0;}).concat([10])),format:function(v){return v+'M';}});}
 }
 
 /* ---------- boot ---------- */
-function renderAll(){renderFresh();renderCorridor();renderNews();renderPrices();renderGas();renderArchive();}
+function renderAll(){renderFresh();renderStrip();renderMap();renderTable();renderOil();renderVessels();renderGas();renderMinerals();renderNews();renderPrices();renderArchive();}
 document.addEventListener('DOMContentLoaded',function(){
   renderAll();
   $('news-chips').addEventListener('click',function(e){var b=e.target.closest('button[data-tag]');if(!b)return;newsTag=b.dataset.tag;newsShown=15;renderNews();});
   $('news-more').addEventListener('click',function(){newsShown+=15;renderNews();});
-  Promise.all([getJson('data/prices.json'),getJson('data/live.json'),getJson('data/chokepoints-live.json'),getJson('data/news-feed.json'),getJson('data/gas-storage.json'),getJson('data/events.json')]).then(function(r){
-    STATE.prices=r[0];STATE.live=r[1];STATE.ck=r[2];STATE.news=r[3];STATE.gas=r[4];STATE.events=r[5];renderAll();
+  $('oil-rng').addEventListener('click',function(e){var b=e.target.closest('button[data-n]');if(!b)return;oilRange=parseInt(b.dataset.n,10);[].forEach.call($('oil-rng').children,function(x){x.classList.toggle('on',x===b);});renderOil();});
+  Promise.all([getJson('data/prices.json'),getJson('data/live.json'),getJson('data/chokepoints-live.json'),getJson('data/news-feed.json'),getJson('data/gas-storage.json'),getJson('data/events.json'),getJson('data/history/oil-daily.json'),getJson('data/critical-minerals.json')]).then(function(r){
+    STATE.prices=r[0];STATE.live=r[1];STATE.ck=r[2];STATE.news=r[3];STATE.gas=r[4];STATE.events=r[5];STATE.oil=r[6];STATE.cm=r[7];renderAll();
   });
   setInterval(function(){if(document.hidden)return;getJson('data/live.json').then(function(l){if(l){STATE.live=l;renderPrices();}});},60000);
-  setInterval(function(){if(document.hidden)return;Promise.all([getJson('data/news-feed.json'),getJson('data/chokepoints-live.json')]).then(function(r){if(r[0])STATE.news=r[0];if(r[1])STATE.ck=r[1];renderNews();renderCorridor();renderFresh();});},300000);
+  setInterval(function(){if(document.hidden)return;Promise.all([getJson('data/news-feed.json'),getJson('data/chokepoints-live.json')]).then(function(r){if(r[0])STATE.news=r[0];if(r[1])STATE.ck=r[1];renderNews();renderTable();renderMap();renderFresh();});},300000);
 });
 })();
 </script>

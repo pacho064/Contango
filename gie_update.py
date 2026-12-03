@@ -122,6 +122,22 @@ def main():
     if all(v is not None for _, v in past):
         avg5 = round(sum(v for _, v in past) / HISTORY_YEARS, 2)
 
+    # Seasonal view: each of the last 365 gas days with the same calendar day one year earlier and the
+    # min/max/mean of the prior five years (all GIE's own values; skipped where fewer than 3 years exist).
+    seasonal = []
+    for d in [x for x in dates if x > ld - datetime.timedelta(days=366)]:
+        cur = pct_on(rows, d)
+        if cur is None:
+            continue
+        hist = [pct_on(rows, years_back(d, n)) for n in range(1, HISTORY_YEARS + 1)]
+        hv = [v for v in hist if v is not None]
+        seasonal.append({
+            "gas_day": d.isoformat(), "full_pct": cur, "prior_year_pct": hist[0],
+            "range_5y_min": min(hv) if len(hv) >= 3 else None,
+            "range_5y_max": max(hv) if len(hv) >= 3 else None,
+            "range_5y_mean_computed": round(sum(hv) / len(hv), 2) if len(hv) >= 3 else None,
+        })
+
     body = {
         "source": {
             "name": "GIE AGSI",
@@ -140,6 +156,7 @@ def main():
             "vs_year_earlier_pts_computed": None if ya is None else round(full - ya, 2),
             "avg_prior_5y_full_pct_computed": avg5,
             "vs_avg_prior_5y_pts_computed": None if avg5 is None else round(full - avg5, 2),
+            "seasonal": seasonal,
             "series": [{"gas_day": d.isoformat(), "full_pct": num(rows[d].get("full"))} for d in dates[-SERIES_DAYS:]],
         },
     }
