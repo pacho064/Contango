@@ -1,0 +1,1780 @@
+{
+ "generated_utc": "2026-12-03T04:18:48Z",
+ "source": "UN Comtrade (comtradeapi.un.org), HS 6-digit, all modes of transport, world as second partner",
+ "mode": "authenticated",
+ "commodities": [
+  {
+   "hs": "280530",
+   "name": "Rare-earth metals, scandium, yttrium",
+   "group": "Rare earths & magnets",
+   "caution": "Metals only. Individual elements (dysprosium, terbium...) are not separable at HS6.",
+   "us_imports": {
+    "latest_year": 2025,
+    "total_usd": 8182023,
+    "top_origins": [
+     {
+      "partner": "China",
+      "partner_code": 156,
+      "usd": 6752296,
+      "share_pct_computed": 82.5
+     },
+     {
+      "partner": "Rep. of Korea",
+      "partner_code": 410,
+      "usd": 756501,
+      "share_pct_computed": 9.2
+     },
+     {
+      "partner": "United Kingdom",
+      "partner_code": 826,
+      "usd": 339684,
+      "share_pct_computed": 4.2
+     },
+     {
+      "partner": "Türkiye",
+      "partner_code": 792,
+      "usd": 258218,
+      "share_pct_computed": 3.2
+     },
+     {
+      "partner": "Japan",
+      "partner_code": 392,
+      "usd": 43584,
+      "share_pct_computed": 0.5
+     },
+     {
+      "partner": "China, Hong Kong SAR",
+      "partner_code": 344,
+      "usd": 12201,
+      "share_pct_computed": 0.1
+     }
+    ],
+    "series": [
+     {
+      "year": 2021,
+      "total_usd": 17421536,
+      "china_usd": 10967569,
+      "china_share_pct_computed": 63.0,
+      "total_from_world_row": true
+     },
+     {
+      "year": 2022,
+      "total_usd": 17922183,
+      "china_usd": 16740924,
+      "china_share_pct_computed": 93.4,
+      "total_from_world_row": true
+     },
+     {
+      "year": 2023,
+      "total_usd": 22096375,
+      "china_usd": 21816502,
+      "china_share_pct_computed": 98.7,
+      "total_from_world_row": true
+     },
+     {
+      "year": 2024,
+      "total_usd": 4695777,
+      "china_usd": 3672400,
+      "china_share_pct_computed": 78.2,
+      "total_from_world_row": true
+     },
+     {
+      "year": 2025,
+      "total_usd": 8182023,
+      "china_usd": 6752296,
+      "china_share_pct_computed": 82.5,
+      "total_from_world_row": true
+     }
+    ]
+   },
+   "china_monthly": {
+    "latest_period": "202412",
+    "last12_usd_computed": 96037226,
+    "prior12_usd_computed": null,
+    "change_pct_computed": null,
+    "series": [
+     {
+      "period": "202312",
+      "usd": 15687545,
+      "net_kg": 881302.57
+     },
+     {
+      "period": "202401",
+      "usd": 15144763,
+      "net_kg": 1012039.391
+     },
+     {
+      "period": "202402",
+      "usd": 8217277,
+      "net_kg": 573398.285
+     },
+     {
+      "period": "202403",
+      "usd": 10312995,
+      "net_kg": 1060450.408
+     },
+     {
+      "period": "202404",
+      "usd": 6774004,
+      "net_kg": 784403.88
+     },
+     {
+      "period": "202405",
+      "usd": 10557824,
+      "net_kg": 1124729.466
+     },
+     {
+      "period": "202406",
+      "usd": 5635908,
+      "net_kg": 671218.657
+     },
+     {
+      "period": "202407",
+      "usd": 11946030,
+      "net_kg": 913555.013
+     },
+     {
+      "period": "202408",
+      "usd": 6360847,
+      "net_kg": 626290.865
+     },
+     {
+      "period": "202409",
+      "usd": 3373156,
+      "net_kg": 472577.373
+     },
+     {
+      "period": "202410",
+      "usd": 9329590,
+      "net_kg": 675299.948
+     },
+     {
+      "period": "202411",
+      "usd": 4263527,
+      "net_kg": 612977.795
+     },
+     {
+      "period": "202412",
+      "usd": 4121305,
+      "net_kg": 379126.242
+     }
+    ]
+   }
+  },
+  {
+   "hs": "284690",
+   "name": "Rare-earth compounds incl. oxides",
+   "group": "Rare earths & magnets",
+   "caution": "Includes oxides; excludes cerium compounds (2846.10). Elements are not separable at HS6.",
+   "us_imports": {
+    "latest_year": 2025,
+    "total_usd": 180151099,
+    "top_origins": [
+     {
+      "partner": "China",
+      "partner_code": 156,
+      "usd": 105505469,
+      "share_pct_computed": 58.6
+     },
+     {
+      "partner": "France",
+      "partner_code": 251,
+      "usd": 27970253,
+      "share_pct_computed": 15.5
+     },
+     {
+      "partner": "Japan",
+      "partner_code": 392,
+      "usd": 11253089,
+      "share_pct_computed": 6.2
+     },
+     {
+      "partner": "Austria",
+      "partner_code": 40,
+      "usd": 7964115,
+      "share_pct_computed": 4.4
+     },
+     {
+      "partner": "Germany",
+      "partner_code": 276,
+      "usd": 7097350,
+      "share_pct_computed": 3.9
+     },
+     {
+      "partner": "South Africa",
+      "partner_code": 710,
+      "usd": 5071915,
+      "share_pct_computed": 2.8
+     }
+    ],
+    "series": [
+     {
+      "year": 2021,
+      "total_usd": 107470622,
+      "china_usd": 69427311,
+      "china_share_pct_computed": 64.6,
+      "total_from_world_row": true
+     },
+     {
+      "year": 2022,
+      "total_usd": 164708371,
+      "china_usd": 116960911,
+      "china_share_pct_computed": 71.0,
+      "total_from_world_row": true
+     },
+     {
+      "year": 2023,
+      "total_usd": 161208423,
+      "china_usd": 108374428,
+      "china_share_pct_computed": 67.2,
+      "total_from_world_row": true
+     },
+     {
+      "year": 2024,
+      "total_usd": 151078687,
+      "china_usd": 112584043,
+      "china_share_pct_computed": 74.5,
+      "total_from_world_row": true
+     },
+     {
+      "year": 2025,
+      "total_usd": 180151099,
+      "china_usd": 105505469,
+      "china_share_pct_computed": 58.6,
+      "total_from_world_row": true
+     }
+    ]
+   },
+   "china_monthly": {
+    "latest_period": "202412",
+    "last12_usd_computed": 377003232,
+    "prior12_usd_computed": null,
+    "change_pct_computed": null,
+    "series": [
+     {
+      "period": "202312",
+      "usd": 29959632,
+      "net_kg": 1813841.605
+     },
+     {
+      "period": "202401",
+      "usd": 28253607,
+      "net_kg": 3661583.958
+     },
+     {
+      "period": "202402",
+      "usd": 27513283,
+      "net_kg": 1823813.47
+     },
+     {
+      "period": "202403",
+      "usd": 49823254,
+      "net_kg": 2590427.009
+     },
+     {
+      "period": "202404",
+      "usd": 25310205,
+      "net_kg": 3094653.589
+     },
+     {
+      "period": "202405",
+      "usd": 24402506,
+      "net_kg": 4147924.68
+     },
+     {
+      "period": "202406",
+      "usd": 36771296,
+      "net_kg": 3103975.429
+     },
+     {
+      "period": "202407",
+      "usd": 31056861,
+      "net_kg": 2998772.942
+     },
+     {
+      "period": "202408",
+      "usd": 33289947,
+      "net_kg": 3077062.637
+     },
+     {
+      "period": "202409",
+      "usd": 25248481,
+      "net_kg": 2579321.166
+     },
+     {
+      "period": "202410",
+      "usd": 28699514,
+      "net_kg": 3072477.0
+     },
+     {
+      "period": "202411",
+      "usd": 30937846,
+      "net_kg": 2822957.206
+     },
+     {
+      "period": "202412",
+      "usd": 35696432,
+      "net_kg": 2331755.0
+     }
+    ]
+   }
+  },
+  {
+   "hs": "850511",
+   "name": "Permanent magnets, metal",
+   "group": "Rare earths & magnets",
+   "caution": "All metal permanent magnets, not only NdFeB; the best HS proxy for rare-earth magnets.",
+   "us_imports": {
+    "latest_year": 2025,
+    "total_usd": 407683063,
+    "top_origins": [
+     {
+      "partner": "China",
+      "partner_code": 156,
+      "usd": 296548288,
+      "share_pct_computed": 72.7
+     },
+     {
+      "partner": "Japan",
+      "partner_code": 392,
+      "usd": 24766704,
+      "share_pct_computed": 6.1
+     },
+     {
+      "partner": "Germany",
+      "partner_code": 276,
+      "usd": 16840511,
+      "share_pct_computed": 4.1
+     },
+     {
+      "partner": "Finland",
+      "partner_code": 246,
+      "usd": 8403516,
+      "share_pct_computed": 2.1
+     },
+     {
+      "partner": "Other Asia, nes",
+      "partner_code": 490,
+      "usd": 8066105,
+      "share_pct_computed": 2.0
+     },
+     {
+      "partner": "Indonesia",
+      "partner_code": 360,
+      "usd": 6084082,
+      "share_pct_computed": 1.5
+     }
+    ],
+    "series": [
+     {
+      "year": 2021,
+      "total_usd": 508377634,
+      "china_usd": 374697651,
+      "china_share_pct_computed": 73.7,
+      "total_from_world_row": true
+     },
+     {
+      "year": 2022,
+      "total_usd": 663127475,
+      "china_usd": 523843114,
+      "china_share_pct_computed": 79.0,
+      "total_from_world_row": true
+     },
+     {
+      "year": 2023,
+      "total_usd": 558207879,
+      "china_usd": 445485216,
+      "china_share_pct_computed": 79.8,
+      "total_from_world_row": true
+     },
+     {
+      "year": 2024,
+      "total_usd": 478125345,
+      "china_usd": 359791115,
+      "china_share_pct_computed": 75.3,
+      "total_from_world_row": true
+     },
+     {
+      "year": 2025,
+      "total_usd": 407683063,
+      "china_usd": 296548288,
+      "china_share_pct_computed": 72.7,
+      "total_from_world_row": true
+     }
+    ]
+   },
+   "china_monthly": {
+    "latest_period": "202412",
+    "last12_usd_computed": 3236652390,
+    "prior12_usd_computed": null,
+    "change_pct_computed": null,
+    "series": [
+     {
+      "period": "202312",
+      "usd": 262442123,
+      "net_kg": 9771834.298
+     },
+     {
+      "period": "202401",
+      "usd": 320238424,
+      "net_kg": 12534777.207
+     },
+     {
+      "period": "202402",
+      "usd": 203655837,
+      "net_kg": 7708871.749
+     },
+     {
+      "period": "202403",
+      "usd": 264344806,
+      "net_kg": 9060498.247
+     },
+     {
+      "period": "202404",
+      "usd": 283215708,
+      "net_kg": 10734335.882
+     },
+     {
+      "period": "202405",
+      "usd": 280205670,
+      "net_kg": 11669452.125
+     },
+     {
+      "period": "202406",
+      "usd": 286508881,
+      "net_kg": 11943722.834
+     },
+     {
+      "period": "202407",
+      "usd": 290493012,
+      "net_kg": 12014102.97
+     },
+     {
+      "period": "202408",
+      "usd": 281645994,
+      "net_kg": 11791471.721
+     },
+     {
+      "period": "202409",
+      "usd": 257998071,
+      "net_kg": 10544304.962
+     },
+     {
+      "period": "202410",
+      "usd": 247967329,
+      "net_kg": 10847573.05
+     },
+     {
+      "period": "202411",
+      "usd": 249257411,
+      "net_kg": 10845964.674
+     },
+     {
+      "period": "202412",
+      "usd": 271121247,
+      "net_kg": 11061228.0
+     }
+    ]
+   }
+  },
+  {
+   "hs": "250410",
+   "name": "Natural graphite, powder or flakes",
+   "group": "Battery materials",
+   "caution": "",
+   "us_imports": {
+    "latest_year": 2025,
+    "total_usd": 135980339,
+    "top_origins": [
+     {
+      "partner": "China",
+      "partner_code": 156,
+      "usd": 42349123,
+      "share_pct_computed": 31.1
+     },
+     {
+      "partner": "Indonesia",
+      "partner_code": 360,
+      "usd": 35802066,
+      "share_pct_computed": 26.3
+     },
+     {
+      "partner": "Madagascar",
+      "partner_code": 450,
+      "usd": 18352204,
+      "share_pct_computed": 13.5
+     },
+     {
+      "partner": "Canada",
+      "partner_code": 124,
+      "usd": 15067949,
+      "share_pct_computed": 11.1
+     },
+     {
+      "partner": "Mozambique",
+      "partner_code": 508,
+      "usd": 9392922,
+      "share_pct_computed": 6.9
+     },
+     {
+      "partner": "Brazil",
+      "partner_code": 76,
+      "usd": 6244733,
+      "share_pct_computed": 4.6
+     }
+    ],
+    "series": [
+     {
+      "year": 2021,
+      "total_usd": 68607902,
+      "china_usd": 31095261,
+      "china_share_pct_computed": 45.3,
+      "total_from_world_row": true
+     },
+     {
+      "year": 2022,
+      "total_usd": 187371542,
+      "china_usd": 138680100,
+      "china_share_pct_computed": 74.0,
+      "total_from_world_row": true
+     },
+     {
+      "year": 2023,
+      "total_usd": 160552665,
+      "china_usd": 111664882,
+      "china_share_pct_computed": 69.6,
+      "total_from_world_row": true
+     },
+     {
+      "year": 2024,
+      "total_usd": 141811851,
+      "china_usd": 94199288,
+      "china_share_pct_computed": 66.4,
+      "total_from_world_row": true
+     },
+     {
+      "year": 2025,
+      "total_usd": 135980339,
+      "china_usd": 42349123,
+      "china_share_pct_computed": 31.1,
+      "total_from_world_row": true
+     }
+    ]
+   },
+   "china_monthly": {
+    "latest_period": "202412",
+    "last12_usd_computed": 179320779,
+    "prior12_usd_computed": null,
+    "change_pct_computed": null,
+    "series": [
+     {
+      "period": "202312",
+      "usd": 3505891,
+      "net_kg": 3282025.0
+     },
+     {
+      "period": "202401",
+      "usd": 5850647,
+      "net_kg": 4359094.0
+     },
+     {
+      "period": "202402",
+      "usd": 7480268,
+      "net_kg": 4866752.0
+     },
+     {
+      "period": "202403",
+      "usd": 16428343,
+      "net_kg": 10737788.0
+     },
+     {
+      "period": "202404",
+      "usd": 14697695,
+      "net_kg": 10700557.0
+     },
+     {
+      "period": "202405",
+      "usd": 17209789,
+      "net_kg": 11152354.0
+     },
+     {
+      "period": "202406",
+      "usd": 19585674,
+      "net_kg": 13920673.0
+     },
+     {
+      "period": "202407",
+      "usd": 15035131,
+      "net_kg": 10706449.0
+     },
+     {
+      "period": "202408",
+      "usd": 14404607,
+      "net_kg": 11544619.0
+     },
+     {
+      "period": "202409",
+      "usd": 16903321,
+      "net_kg": 10968083.0
+     },
+     {
+      "period": "202410",
+      "usd": 12781817,
+      "net_kg": 9878026.0
+     },
+     {
+      "period": "202411",
+      "usd": 20499355,
+      "net_kg": 14257754.0
+     },
+     {
+      "period": "202412",
+      "usd": 18444132,
+      "net_kg": 13165823.0
+     }
+    ]
+   }
+  },
+  {
+   "hs": "283691",
+   "name": "Lithium carbonates",
+   "group": "Battery materials",
+   "caution": "",
+   "us_imports": {
+    "latest_year": 2025,
+    "total_usd": 162898099,
+    "top_origins": [
+     {
+      "partner": "Argentina",
+      "partner_code": 32,
+      "usd": 91385224,
+      "share_pct_computed": 56.1
+     },
+     {
+      "partner": "Chile",
+      "partner_code": 152,
+      "usd": 69379079,
+      "share_pct_computed": 42.6
+     },
+     {
+      "partner": "France",
+      "partner_code": 251,
+      "usd": 1013570,
+      "share_pct_computed": 0.6
+     },
+     {
+      "partner": "United Kingdom",
+      "partner_code": 826,
+      "usd": 675772,
+      "share_pct_computed": 0.4
+     },
+     {
+      "partner": "China",
+      "partner_code": 156,
+      "usd": 240155,
+      "share_pct_computed": 0.1
+     },
+     {
+      "partner": "India",
+      "partner_code": 699,
+      "usd": 101471,
+      "share_pct_computed": 0.1
+     }
+    ],
+    "series": [
+     {
+      "year": 2021,
+      "total_usd": 80552433,
+      "china_usd": 970982,
+      "china_share_pct_computed": 1.2,
+      "total_from_world_row": true
+     },
+     {
+      "year": 2022,
+      "total_usd": 167862522,
+      "china_usd": 282006,
+      "china_share_pct_computed": 0.2,
+      "total_from_world_row": true
+     },
+     {
+      "year": 2023,
+      "total_usd": 250584381,
+      "china_usd": 753908,
+      "china_share_pct_computed": 0.3,
+      "total_from_world_row": true
+     },
+     {
+      "year": 2024,
+      "total_usd": 202299116,
+      "china_usd": 551907,
+      "china_share_pct_computed": 0.3,
+      "total_from_world_row": true
+     },
+     {
+      "year": 2025,
+      "total_usd": 162898099,
+      "china_usd": 240155,
+      "china_share_pct_computed": 0.1,
+      "total_from_world_row": true
+     }
+    ]
+   },
+   "china_monthly": {
+    "latest_period": "202412",
+    "last12_usd_computed": 61657338,
+    "prior12_usd_computed": null,
+    "change_pct_computed": null,
+    "series": [
+     {
+      "period": "202312",
+      "usd": 7151951,
+      "net_kg": 307299.859
+     },
+     {
+      "period": "202401",
+      "usd": 4846659,
+      "net_kg": 196269.0
+     },
+     {
+      "period": "202402",
+      "usd": 8657748,
+      "net_kg": 441833.0
+     },
+     {
+      "period": "202403",
+      "usd": 6815755,
+      "net_kg": 322066.0
+     },
+     {
+      "period": "202404",
+      "usd": 6818632,
+      "net_kg": 344747.0
+     },
+     {
+      "period": "202405",
+      "usd": 3415006,
+      "net_kg": 212457.0
+     },
+     {
+      "period": "202406",
+      "usd": 7760065,
+      "net_kg": 501252.811
+     },
+     {
+      "period": "202407",
+      "usd": 4202287,
+      "net_kg": 267017.749
+     },
+     {
+      "period": "202408",
+      "usd": 3339453,
+      "net_kg": 235029.375
+     },
+     {
+      "period": "202409",
+      "usd": 2124457,
+      "net_kg": 165869.0
+     },
+     {
+      "period": "202410",
+      "usd": 3896308,
+      "net_kg": 299624.0
+     },
+     {
+      "period": "202411",
+      "usd": 2552299,
+      "net_kg": 217563.832
+     },
+     {
+      "period": "202412",
+      "usd": 7228669,
+      "net_kg": 624696.0
+     }
+    ]
+   }
+  },
+  {
+   "hs": "810520",
+   "name": "Cobalt unwrought, mattes, powders",
+   "group": "Battery materials",
+   "caution": "",
+   "us_imports": {
+    "latest_year": 2025,
+    "total_usd": 396692087,
+    "top_origins": [
+     {
+      "partner": "Norway",
+      "partner_code": 579,
+      "usd": 74798402,
+      "share_pct_computed": 18.9
+     },
+     {
+      "partner": "Canada",
+      "partner_code": 124,
+      "usd": 71735287,
+      "share_pct_computed": 18.1
+     },
+     {
+      "partner": "Indonesia",
+      "partner_code": 360,
+      "usd": 61652163,
+      "share_pct_computed": 15.5
+     },
+     {
+      "partner": "Japan",
+      "partner_code": 392,
+      "usd": 60197057,
+      "share_pct_computed": 15.2
+     },
+     {
+      "partner": "Madagascar",
+      "partner_code": 450,
+      "usd": 43700502,
+      "share_pct_computed": 11.0
+     },
+     {
+      "partner": "Australia",
+      "partner_code": 36,
+      "usd": 24123500,
+      "share_pct_computed": 6.1
+     }
+    ],
+    "series": [
+     {
+      "year": 2021,
+      "total_usd": 336729209,
+      "china_usd": 1270429,
+      "china_share_pct_computed": 0.4,
+      "total_from_world_row": true
+     },
+     {
+      "year": 2022,
+      "total_usd": 473856806,
+      "china_usd": 2951848,
+      "china_share_pct_computed": 0.6,
+      "total_from_world_row": true
+     },
+     {
+      "year": 2023,
+      "total_usd": 311093765,
+      "china_usd": 964994,
+      "china_share_pct_computed": 0.3,
+      "total_from_world_row": true
+     },
+     {
+      "year": 2024,
+      "total_usd": 308050736,
+      "china_usd": 2060847,
+      "china_share_pct_computed": 0.7,
+      "total_from_world_row": true
+     },
+     {
+      "year": 2025,
+      "total_usd": 396692087,
+      "china_usd": 1791553,
+      "china_share_pct_computed": 0.5,
+      "total_from_world_row": true
+     }
+    ]
+   },
+   "china_monthly": {
+    "latest_period": "202412",
+    "last12_usd_computed": 252167780,
+    "prior12_usd_computed": null,
+    "change_pct_computed": null,
+    "series": [
+     {
+      "period": "202312",
+      "usd": 21005073,
+      "net_kg": 621817.0
+     },
+     {
+      "period": "202401",
+      "usd": 24921767,
+      "net_kg": 758873.0
+     },
+     {
+      "period": "202402",
+      "usd": 10671305,
+      "net_kg": 361130.0
+     },
+     {
+      "period": "202403",
+      "usd": 31602529,
+      "net_kg": 1105874.0
+     },
+     {
+      "period": "202404",
+      "usd": 19923691,
+      "net_kg": 706513.0
+     },
+     {
+      "period": "202405",
+      "usd": 18277745,
+      "net_kg": 640979.0
+     },
+     {
+      "period": "202406",
+      "usd": 31267579,
+      "net_kg": 1127629.37
+     },
+     {
+      "period": "202407",
+      "usd": 20664463,
+      "net_kg": 768763.0
+     },
+     {
+      "period": "202408",
+      "usd": 21615327,
+      "net_kg": 817858.0
+     },
+     {
+      "period": "202409",
+      "usd": 15781181,
+      "net_kg": 596745.0
+     },
+     {
+      "period": "202410",
+      "usd": 17897166,
+      "net_kg": 726059.0
+     },
+     {
+      "period": "202411",
+      "usd": 20667340,
+      "net_kg": 859360.0
+     },
+     {
+      "period": "202412",
+      "usd": 18877687,
+      "net_kg": 801207.0
+     }
+    ]
+   }
+  },
+  {
+   "hs": "282200",
+   "name": "Cobalt oxides and hydroxides",
+   "group": "Battery materials",
+   "caution": "",
+   "us_imports": {
+    "latest_year": 2025,
+    "total_usd": 41082775,
+    "top_origins": [
+     {
+      "partner": "Finland",
+      "partner_code": 246,
+      "usd": 23577158,
+      "share_pct_computed": 57.4
+     },
+     {
+      "partner": "Belgium",
+      "partner_code": 56,
+      "usd": 8939645,
+      "share_pct_computed": 21.8
+     },
+     {
+      "partner": "United Kingdom",
+      "partner_code": 826,
+      "usd": 6826159,
+      "share_pct_computed": 16.6
+     },
+     {
+      "partner": "China",
+      "partner_code": 156,
+      "usd": 777622,
+      "share_pct_computed": 1.9
+     },
+     {
+      "partner": "Netherlands",
+      "partner_code": 528,
+      "usd": 558563,
+      "share_pct_computed": 1.4
+     },
+     {
+      "partner": "Czechia",
+      "partner_code": 203,
+      "usd": 261965,
+      "share_pct_computed": 0.6
+     }
+    ],
+    "series": [
+     {
+      "year": 2021,
+      "total_usd": 75734018,
+      "china_usd": 1599377,
+      "china_share_pct_computed": 2.1,
+      "total_from_world_row": true
+     },
+     {
+      "year": 2022,
+      "total_usd": 90372223,
+      "china_usd": 1507300,
+      "china_share_pct_computed": 1.7,
+      "total_from_world_row": true
+     },
+     {
+      "year": 2023,
+      "total_usd": 36770738,
+      "china_usd": 1114152,
+      "china_share_pct_computed": 3.0,
+      "total_from_world_row": true
+     },
+     {
+      "year": 2024,
+      "total_usd": 36511866,
+      "china_usd": 927700,
+      "china_share_pct_computed": 2.5,
+      "total_from_world_row": true
+     },
+     {
+      "year": 2025,
+      "total_usd": 41082775,
+      "china_usd": 777622,
+      "china_share_pct_computed": 1.9,
+      "total_from_world_row": true
+     }
+    ]
+   },
+   "china_monthly": {
+    "latest_period": "202412",
+    "last12_usd_computed": 87299306,
+    "prior12_usd_computed": null,
+    "change_pct_computed": null,
+    "series": [
+     {
+      "period": "202312",
+      "usd": 5398040,
+      "net_kg": 282307.0
+     },
+     {
+      "period": "202401",
+      "usd": 9569230,
+      "net_kg": 476941.71
+     },
+     {
+      "period": "202402",
+      "usd": 6797613,
+      "net_kg": 357025.0
+     },
+     {
+      "period": "202403",
+      "usd": 11380774,
+      "net_kg": 623561.0
+     },
+     {
+      "period": "202404",
+      "usd": 6580069,
+      "net_kg": 390320.0
+     },
+     {
+      "period": "202405",
+      "usd": 10363769,
+      "net_kg": 601808.0
+     },
+     {
+      "period": "202406",
+      "usd": 7103941,
+      "net_kg": 414656.635
+     },
+     {
+      "period": "202407",
+      "usd": 9678468,
+      "net_kg": 543685.0
+     },
+     {
+      "period": "202408",
+      "usd": 3037124,
+      "net_kg": 201840.0
+     },
+     {
+      "period": "202409",
+      "usd": 5636433,
+      "net_kg": 315893.0
+     },
+     {
+      "period": "202410",
+      "usd": 5156692,
+      "net_kg": 317412.0
+     },
+     {
+      "period": "202411",
+      "usd": 5676525,
+      "net_kg": 317645.843
+     },
+     {
+      "period": "202412",
+      "usd": 6318668,
+      "net_kg": 389441.362
+     }
+    ]
+   }
+  },
+  {
+   "hs": "811292",
+   "name": "Gallium, germanium and others, unwrought",
+   "group": "Semiconductor & defence metals",
+   "caution": "A basket (gallium, germanium, hafnium, indium, niobium, rhenium, vanadium...); not gallium alone.",
+   "us_imports": {
+    "latest_year": 2025,
+    "total_usd": 208883040,
+    "top_origins": [
+     {
+      "partner": "Brazil",
+      "partner_code": 76,
+      "usd": 64630750,
+      "share_pct_computed": 30.9
+     },
+     {
+      "partner": "Other Asia, nes",
+      "partner_code": 490,
+      "usd": 20865703,
+      "share_pct_computed": 10.0
+     },
+     {
+      "partner": "Canada",
+      "partner_code": 124,
+      "usd": 19836079,
+      "share_pct_computed": 9.5
+     },
+     {
+      "partner": "Rep. of Korea",
+      "partner_code": 410,
+      "usd": 18513415,
+      "share_pct_computed": 8.9
+     },
+     {
+      "partner": "Germany",
+      "partner_code": 276,
+      "usd": 17194727,
+      "share_pct_computed": 8.2
+     },
+     {
+      "partner": "China",
+      "partner_code": 156,
+      "usd": 15776202,
+      "share_pct_computed": 7.6
+     }
+    ],
+    "series": [
+     {
+      "year": 2021,
+      "total_usd": 145299700,
+      "china_usd": 10425894,
+      "china_share_pct_computed": 7.2,
+      "total_from_world_row": true
+     },
+     {
+      "year": 2022,
+      "total_usd": 161145189,
+      "china_usd": 22430417,
+      "china_share_pct_computed": 13.9,
+      "total_from_world_row": true
+     },
+     {
+      "year": 2023,
+      "total_usd": 228504762,
+      "china_usd": 32791847,
+      "china_share_pct_computed": 14.4,
+      "total_from_world_row": true
+     },
+     {
+      "year": 2024,
+      "total_usd": 274927348,
+      "china_usd": 53325054,
+      "china_share_pct_computed": 19.4,
+      "total_from_world_row": true
+     },
+     {
+      "year": 2025,
+      "total_usd": 208883040,
+      "china_usd": 15776202,
+      "china_share_pct_computed": 7.6,
+      "total_from_world_row": true
+     }
+    ]
+   },
+   "china_monthly": {
+    "latest_period": "202412",
+    "last12_usd_computed": 392720858,
+    "prior12_usd_computed": null,
+    "change_pct_computed": null,
+    "series": [
+     {
+      "period": "202312",
+      "usd": 50903501,
+      "net_kg": 224518.0
+     },
+     {
+      "period": "202401",
+      "usd": 11641709,
+      "net_kg": 84637.872
+     },
+     {
+      "period": "202402",
+      "usd": 9118370,
+      "net_kg": 53002.261
+     },
+     {
+      "period": "202403",
+      "usd": 18111347,
+      "net_kg": 114795.139
+     },
+     {
+      "period": "202404",
+      "usd": 30464589,
+      "net_kg": 123204.065
+     },
+     {
+      "period": "202405",
+      "usd": 20104639,
+      "net_kg": 103759.0
+     },
+     {
+      "period": "202406",
+      "usd": 11159252,
+      "net_kg": 78626.0
+     },
+     {
+      "period": "202407",
+      "usd": 11506528,
+      "net_kg": 61617.781
+     },
+     {
+      "period": "202408",
+      "usd": 10908382,
+      "net_kg": 72237.371
+     },
+     {
+      "period": "202409",
+      "usd": 23411977,
+      "net_kg": 115896.985
+     },
+     {
+      "period": "202410",
+      "usd": 27793741,
+      "net_kg": 141703.828
+     },
+     {
+      "period": "202411",
+      "usd": 115297647,
+      "net_kg": 411185.0
+     },
+     {
+      "period": "202412",
+      "usd": 103202677,
+      "net_kg": 402397.0
+     }
+    ]
+   }
+  },
+  {
+   "hs": "811010",
+   "name": "Antimony, unwrought and powders",
+   "group": "Semiconductor & defence metals",
+   "caution": "",
+   "us_imports": {
+    "latest_year": 2025,
+    "total_usd": 156488962,
+    "top_origins": [
+     {
+      "partner": "Thailand",
+      "partner_code": 764,
+      "usd": 74319060,
+      "share_pct_computed": 47.5
+     },
+     {
+      "partner": "India",
+      "partner_code": 699,
+      "usd": 40177670,
+      "share_pct_computed": 25.7
+     },
+     {
+      "partner": "Viet Nam",
+      "partner_code": 704,
+      "usd": 10988141,
+      "share_pct_computed": 7.0
+     },
+     {
+      "partner": "Myanmar",
+      "partner_code": 104,
+      "usd": 5524207,
+      "share_pct_computed": 3.5
+     },
+     {
+      "partner": "Türkiye",
+      "partner_code": 792,
+      "usd": 4754852,
+      "share_pct_computed": 3.0
+     },
+     {
+      "partner": "Dominican Rep.",
+      "partner_code": 214,
+      "usd": 3295921,
+      "share_pct_computed": 2.1
+     }
+    ],
+    "series": [
+     {
+      "year": 2021,
+      "total_usd": 63926223,
+      "china_usd": 16200754,
+      "china_share_pct_computed": 25.3,
+      "total_from_world_row": true
+     },
+     {
+      "year": 2022,
+      "total_usd": 86689305,
+      "china_usd": 31527954,
+      "china_share_pct_computed": 36.4,
+      "total_from_world_row": true
+     },
+     {
+      "year": 2023,
+      "total_usd": 70987368,
+      "china_usd": 9115172,
+      "china_share_pct_computed": 12.8,
+      "total_from_world_row": true
+     },
+     {
+      "year": 2024,
+      "total_usd": 89186781,
+      "china_usd": 10393429,
+      "china_share_pct_computed": 11.7,
+      "total_from_world_row": true
+     },
+     {
+      "year": 2025,
+      "total_usd": 156488962,
+      "china_usd": 3203030,
+      "china_share_pct_computed": 2.0,
+      "total_from_world_row": true
+     }
+    ]
+   },
+   "china_monthly": {
+    "latest_period": "202409",
+    "last12_usd_computed": null,
+    "prior12_usd_computed": null,
+    "change_pct_computed": null,
+    "series": [
+     {
+      "period": "202312",
+      "usd": 4469931,
+      "net_kg": 379394.0
+     },
+     {
+      "period": "202401",
+      "usd": 4537573,
+      "net_kg": 367824.0
+     },
+     {
+      "period": "202402",
+      "usd": 1843459,
+      "net_kg": 143762.0
+     },
+     {
+      "period": "202403",
+      "usd": 3742464,
+      "net_kg": 285055.0
+     },
+     {
+      "period": "202404",
+      "usd": 3309449,
+      "net_kg": 248752.0
+     },
+     {
+      "period": "202405",
+      "usd": 5280927,
+      "net_kg": 519667.0
+     },
+     {
+      "period": "202406",
+      "usd": 3067072,
+      "net_kg": 155024.0
+     },
+     {
+      "period": "202407",
+      "usd": 5705347,
+      "net_kg": 266609.0
+     },
+     {
+      "period": "202408",
+      "usd": 9778653,
+      "net_kg": 422557.0
+     },
+     {
+      "period": "202409",
+      "usd": 35071797,
+      "net_kg": null
+     }
+    ]
+   }
+  },
+  {
+   "hs": "261710",
+   "name": "Antimony ores and concentrates",
+   "group": "Semiconductor & defence metals",
+   "caution": "",
+   "us_imports": {
+    "latest_year": 2025,
+    "total_usd": 3987895,
+    "top_origins": [
+     {
+      "partner": "Mexico",
+      "partner_code": 484,
+      "usd": 2410247,
+      "share_pct_computed": 60.4
+     },
+     {
+      "partner": "India",
+      "partner_code": 699,
+      "usd": 1442100,
+      "share_pct_computed": 36.2
+     },
+     {
+      "partner": "Austria",
+      "partner_code": 40,
+      "usd": 111120,
+      "share_pct_computed": 2.8
+     },
+     {
+      "partner": "Türkiye",
+      "partner_code": 792,
+      "usd": 24428,
+      "share_pct_computed": 0.6
+     }
+    ],
+    "series": [
+     {
+      "year": 2021,
+      "total_usd": 296266,
+      "china_usd": 0,
+      "china_share_pct_computed": 0.0,
+      "total_from_world_row": true
+     },
+     {
+      "year": 2022,
+      "total_usd": 444399,
+      "china_usd": 5838,
+      "china_share_pct_computed": 1.3,
+      "total_from_world_row": true
+     },
+     {
+      "year": 2023,
+      "total_usd": 71247,
+      "china_usd": 13225,
+      "china_share_pct_computed": 18.6,
+      "total_from_world_row": true
+     },
+     {
+      "year": 2024,
+      "total_usd": 2544062,
+      "china_usd": 0,
+      "china_share_pct_computed": 0.0,
+      "total_from_world_row": true
+     },
+     {
+      "year": 2025,
+      "total_usd": 3987895,
+      "china_usd": 0,
+      "china_share_pct_computed": 0.0,
+      "total_from_world_row": true
+     }
+    ]
+   },
+   "china_monthly": {
+    "latest_period": "202407",
+    "last12_usd_computed": null,
+    "prior12_usd_computed": null,
+    "change_pct_computed": null,
+    "series": [
+     {
+      "period": "202312",
+      "usd": 1925642,
+      "net_kg": 318288.0
+     },
+     {
+      "period": "202402",
+      "usd": 35651,
+      "net_kg": 50930.0
+     },
+     {
+      "period": "202407",
+      "usd": 628369,
+      "net_kg": 134040.0
+     }
+    ]
+   }
+  },
+  {
+   "hs": "261100",
+   "name": "Tungsten ores and concentrates",
+   "group": "Semiconductor & defence metals",
+   "caution": "",
+   "us_imports": {
+    "latest_year": 2025,
+    "total_usd": 74173861,
+    "top_origins": [
+     {
+      "partner": "Bolivia (Plurinational State of)",
+      "partner_code": 68,
+      "usd": 39522506,
+      "share_pct_computed": 53.3
+     },
+     {
+      "partner": "Portugal",
+      "partner_code": 620,
+      "usd": 10561694,
+      "share_pct_computed": 14.2
+     },
+     {
+      "partner": "Spain",
+      "partner_code": 724,
+      "usd": 10452568,
+      "share_pct_computed": 14.1
+     },
+     {
+      "partner": "Mongolia",
+      "partner_code": 496,
+      "usd": 6357806,
+      "share_pct_computed": 8.6
+     },
+     {
+      "partner": "Rwanda",
+      "partner_code": 646,
+      "usd": 4177225,
+      "share_pct_computed": 5.6
+     },
+     {
+      "partner": "Australia",
+      "partner_code": 36,
+      "usd": 962991,
+      "share_pct_computed": 1.3
+     }
+    ],
+    "series": [
+     {
+      "year": 2021,
+      "total_usd": 38258302,
+      "china_usd": 210804,
+      "china_share_pct_computed": 0.6,
+      "total_from_world_row": true
+     },
+     {
+      "year": 2022,
+      "total_usd": 64650992,
+      "china_usd": 312249,
+      "china_share_pct_computed": 0.5,
+      "total_from_world_row": true
+     },
+     {
+      "year": 2023,
+      "total_usd": 52179712,
+      "china_usd": 3165282,
+      "china_share_pct_computed": 6.1,
+      "total_from_world_row": true
+     },
+     {
+      "year": 2024,
+      "total_usd": 48414670,
+      "china_usd": 1620419,
+      "china_share_pct_computed": 3.3,
+      "total_from_world_row": true
+     },
+     {
+      "year": 2025,
+      "total_usd": 74173861,
+      "china_usd": 406596,
+      "china_share_pct_computed": 0.5,
+      "total_from_world_row": true
+     }
+    ]
+   },
+   "china_monthly": {
+    "latest_period": "202404",
+    "last12_usd_computed": null,
+    "prior12_usd_computed": null,
+    "change_pct_computed": null,
+    "series": [
+     {
+      "period": "202404",
+      "usd": 556957,
+      "net_kg": 48783.0
+     }
+    ]
+   }
+  },
+  {
+   "hs": "810194",
+   "name": "Tungsten, unwrought",
+   "group": "Semiconductor & defence metals",
+   "caution": "",
+   "us_imports": {
+    "latest_year": 2025,
+    "total_usd": 22154717,
+    "top_origins": [
+     {
+      "partner": "China",
+      "partner_code": 156,
+      "usd": 13789424,
+      "share_pct_computed": 62.2
+     },
+     {
+      "partner": "Viet Nam",
+      "partner_code": 704,
+      "usd": 6611048,
+      "share_pct_computed": 29.8
+     },
+     {
+      "partner": "Canada",
+      "partner_code": 124,
+      "usd": 1170963,
+      "share_pct_computed": 5.3
+     },
+     {
+      "partner": "Uzbekistan",
+      "partner_code": 860,
+      "usd": 186961,
+      "share_pct_computed": 0.8
+     },
+     {
+      "partner": "Singapore",
+      "partner_code": 702,
+      "usd": 159996,
+      "share_pct_computed": 0.7
+     },
+     {
+      "partner": "Netherlands",
+      "partner_code": 528,
+      "usd": 81195,
+      "share_pct_computed": 0.4
+     }
+    ],
+    "series": [
+     {
+      "year": 2021,
+      "total_usd": 6536095,
+      "china_usd": 5782675,
+      "china_share_pct_computed": 88.5,
+      "total_from_world_row": true
+     },
+     {
+      "year": 2022,
+      "total_usd": 12373414,
+      "china_usd": 11342680,
+      "china_share_pct_computed": 91.7,
+      "total_from_world_row": true
+     },
+     {
+      "year": 2023,
+      "total_usd": 16871712,
+      "china_usd": 15979502,
+      "china_share_pct_computed": 94.7,
+      "total_from_world_row": true
+     },
+     {
+      "year": 2024,
+      "total_usd": 15794145,
+      "china_usd": 14450305,
+      "china_share_pct_computed": 91.5,
+      "total_from_world_row": true
+     },
+     {
+      "year": 2025,
+      "total_usd": 22154717,
+      "china_usd": 13789424,
+      "china_share_pct_computed": 62.2,
+      "total_from_world_row": true
+     }
+    ]
+   },
+   "china_monthly": {
+    "latest_period": "202412",
+    "last12_usd_computed": 50711518,
+    "prior12_usd_computed": null,
+    "change_pct_computed": null,
+    "series": [
+     {
+      "period": "202312",
+      "usd": 2715330,
+      "net_kg": 69500.0
+     },
+     {
+      "period": "202401",
+      "usd": 1404650,
+      "net_kg": 35300.0
+     },
+     {
+      "period": "202402",
+      "usd": 1271221,
+      "net_kg": 32250.0
+     },
+     {
+      "period": "202403",
+      "usd": 2802084,
+      "net_kg": 69700.0
+     },
+     {
+      "period": "202404",
+      "usd": 2416350,
+      "net_kg": 58999.0
+     },
+     {
+      "period": "202405",
+      "usd": 4234540,
+      "net_kg": 99000.0
+     },
+     {
+      "period": "202406",
+      "usd": 1882390,
+      "net_kg": 42000.0
+     },
+     {
+      "period": "202407",
+      "usd": 2422857,
+      "net_kg": 51920.0
+     },
+     {
+      "period": "202408",
+      "usd": 3776505,
+      "net_kg": 86200.0
+     },
+     {
+      "period": "202409",
+      "usd": 3070242,
+      "net_kg": 69001.0
+     },
+     {
+      "period": "202410",
+      "usd": 6113532,
+      "net_kg": 136598.0
+     },
+     {
+      "period": "202411",
+      "usd": 9429717,
+      "net_kg": 203521.0
+     },
+     {
+      "period": "202412",
+      "usd": 11887430,
+      "net_kg": 261370.0
+     }
+    ]
+   }
+  }
+ ],
+ "errors": [
+  "280530 world_exports: no exporter rows for 2025",
+  "284690 world_exports: no exporter rows for 2025",
+  "850511 world_exports: no exporter rows for 2025",
+  "250410 world_exports: no exporter rows for 2025",
+  "283691 world_exports: no exporter rows for 2025",
+  "810520 world_exports: no exporter rows for 2025",
+  "282200 world_exports: no exporter rows for 2025",
+  "811292 world_exports: no exporter rows for 2025",
+  "811010 world_exports: no exporter rows for 2025",
+  "261710 world_exports: no exporter rows for 2025",
+  "261100 world_exports: no exporter rows for 2025",
+  "810194 world_exports: no exporter rows for 2025"
+ ]
+}
