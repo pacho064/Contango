@@ -244,26 +244,55 @@ def section_us_imports(hs):
     return {"latest_year": latest, "total_usd": total, "top_origins": top, "series": series[-5:]}
 
 
+MAJOR_REPORTERS = [156, 842, 344, 446, 392, 410, 490, 276, 251, 380, 826, 124, 484, 76, 36, 356, 704, 458,
+                   764, 360, 608, 643, 710, 180, 894, 508, 450, 104, 418, 496, 398, 860, 792, 757, 528, 56,
+                   724, 620, 616, 203, 752, 246, 578, 152, 604, 32, 566, 818, 682, 784, 702, 554, 40, 208,
+                   372, 300, 100, 642, 348, 233, 703]
+
+
+def exporter_rows(hs, year):
+    """Exporter rows for one year. Tries all reporters; if the API returns nothing for an
+    omitted reporterCode, retries with an explicit list of major reporters."""
+    base = dict(flowCode="X", partnerCode=WORLD, cmdCode=hs)
+    attempts = [("all reporters", {}), ("major reporters", {"reporterCode": ",".join(map(str, MAJOR_REPORTERS))})]
+    for label, extra in attempts:
+        try:
+            rows, truncated = fetch("A", [str(year)], **base, **extra)
+        except ApiError as e:
+            log("    %s %s (%s): %s" % (hs, year, label, e))
+            continue
+        if truncated:
+            raise ApiError("preview response truncated at %d rows" % PREVIEW_CAP)
+        rs = []
+        for r in rows:
+            if year_of(r) != year or value(r) is None:
+                continue
+            if r.get("isAggregate") is True or int(r["reporterCode"]) in EXCLUDE_CODES:
+                continue
+            if value(r) > 0:
+                rs.append(r)
+        log("    %s %s (%s): %d raw rows, %d usable" % (hs, year, label, len(rows), len(rs)))
+        if rs:
+            return rs, label
+    return [], None
+
+
 def section_world_exports(hs, year):
-    rows, truncated = fetch("A", [str(year)], flowCode="X", partnerCode=WORLD, cmdCode=hs)
-    if truncated:
-        raise ApiError("preview response truncated at %d rows" % PREVIEW_CAP)
-    rs = []
-    for r in rows:
-        if year_of(r) != year or value(r) is None:
-            continue
-        if r.get("isAggregate") is True or int(r["reporterCode"]) in EXCLUDE_CODES:
-            continue
-        if value(r) > 0:
-            rs.append(r)
+    rs, how = [], None
+    for y in (year, year - 1):
+        rs, how = exporter_rows(hs, y)
+        if rs:
+            year = y
+            break
     if not rs:
-        raise ApiError("no exporter rows for %s" % year)
+        raise ApiError("no exporter rows for %s or %s" % (year, year - 1))
     rs.sort(key=lambda r: value(r), reverse=True)
     total = sum(value(r) for r in rs)
     shares = [value(r) / total * 100 for r in rs]
     cn = next((value(r) for r in rs if int(r["reporterCode"]) == CHINA), 0.0)
     return {
         "year": year, "reporters_count": len(rs),
+        "coverage": how,
         "total_reported_usd_computed": int(total),
         "top_exporters": [{"reporter": name_of(r, "reporter"), "reporter_code": int(r["reporterCode"]),
                            "usd": int(value(r)), "share_pct_computed": round(s, 1)}
