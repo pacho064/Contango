@@ -1,31 +1,2957 @@
 {
   "_note": "Written by gie_update.py from GIE AGSI. gas_day is the source's own day, not the date this file was written.",
-  "_updated": "2026-12-03T04:46:21Z",
+  "_updated": "2026-12-04T06:48:21Z",
   "source": {
     "name": "GIE AGSI",
     "url": "https://agsi.gie.eu/",
     "note": "EU aggregate of member-state storage operator data; revised by GIE after first publication."
   },
   "eu": {
-    "gas_day": "2026-12-01",
-    "full_pct": 63.94,
-    "gas_in_storage_twh": 723.9892,
+    "gas_day": "2026-12-02",
+    "full_pct": 63.31,
+    "gas_in_storage_twh": 716.8737,
     "working_gas_volume_twh": 1132.3616,
-    "injection_gwh": 152.03,
-    "withdrawal_gwh": 6900.2,
+    "injection_gwh": 131.03,
+    "withdrawal_gwh": 7203.8,
     "status": "E",
     "year_earlier": {
-      "gas_day": "2025-12-01",
-      "full_pct": 74.79
+      "gas_day": "2025-12-02",
+      "full_pct": 74.26
     },
-    "vs_year_earlier_pts_computed": -10.85,
-    "avg_prior_5y_full_pct_computed": 82.83,
-    "vs_avg_prior_5y_pts_computed": -18.89,
-    "series": [
+    "vs_year_earlier_pts_computed": -10.95,
+    "avg_prior_5y_full_pct_computed": 82.33,
+    "vs_avg_prior_5y_pts_computed": -19.02,
+    "seasonal": [
+      {
+        "gas_day": "2025-12-02",
+        "full_pct": 74.26,
+        "prior_year_pct": 84.65,
+        "range_5y_min": 66.64,
+        "range_5y_max": 94.2,
+        "range_5y_mean_computed": 84.9
+      },
+      {
+        "gas_day": "2025-12-03",
+        "full_pct": 73.66,
+        "prior_year_pct": 84.15,
+        "range_5y_min": 66.06,
+        "range_5y_max": 93.77,
+        "range_5y_mean_computed": 84.41
+      },
+      {
+        "gas_day": "2025-12-04",
+        "full_pct": 73.12,
+        "prior_year_pct": 83.6,
+        "range_5y_min": 65.6,
+        "range_5y_max": 93.17,
+        "range_5y_mean_computed": 83.91
+      },
+      {
+        "gas_day": "2025-12-05",
+        "full_pct": 72.57,
+        "prior_year_pct": 83.11,
+        "range_5y_min": 65.14,
+        "range_5y_max": 92.6,
+        "range_5y_mean_computed": 83.44
+      },
+      {
+        "gas_day": "2025-12-06",
+        "full_pct": 72.26,
+        "prior_year_pct": 82.69,
+        "range_5y_min": 64.51,
+        "range_5y_max": 92.01,
+        "range_5y_mean_computed": 82.93
+      },
+      {
+        "gas_day": "2025-12-07",
+        "full_pct": 72.04,
+        "prior_year_pct": 82.36,
+        "range_5y_min": 63.9,
+        "range_5y_max": 91.48,
+        "range_5y_mean_computed": 82.42
+      },
+      {
+        "gas_day": "2025-12-08",
+        "full_pct": 71.79,
+        "prior_year_pct": 82.04,
+        "range_5y_min": 63.29,
+        "range_5y_max": 91.06,
+        "range_5y_mean_computed": 81.94
+      },
+      {
+        "gas_day": "2025-12-09",
+        "full_pct": 71.52,
+        "prior_year_pct": 81.54,
+        "range_5y_min": 62.64,
+        "range_5y_max": 90.8,
+        "range_5y_mean_computed": 81.41
+      },
+      {
+        "gas_day": "2025-12-10",
+        "full_pct": 71.23,
+        "prior_year_pct": 80.89,
+        "range_5y_min": 62.04,
+        "range_5y_max": 90.61,
+        "range_5y_mean_computed": 80.91
+      },
+      {
+        "gas_day": "2025-12-11",
+        "full_pct": 70.84,
+        "prior_year_pct": 80.16,
+        "range_5y_min": 61.55,
+        "range_5y_max": 90.29,
+        "range_5y_mean_computed": 80.39
+      },
+      {
+        "gas_day": "2025-12-12",
+        "full_pct": 70.39,
+        "prior_year_pct": 79.44,
+        "range_5y_min": 61.16,
+        "range_5y_max": 89.95,
+        "range_5y_mean_computed": 79.87
+      },
+      {
+        "gas_day": "2025-12-13",
+        "full_pct": 70.04,
+        "prior_year_pct": 78.76,
+        "range_5y_min": 60.62,
+        "range_5y_max": 89.6,
+        "range_5y_mean_computed": 79.33
+      },
+      {
+        "gas_day": "2025-12-14",
+        "full_pct": 69.73,
+        "prior_year_pct": 78.28,
+        "range_5y_min": 60.12,
+        "range_5y_max": 89.22,
+        "range_5y_mean_computed": 78.82
+      },
+      {
+        "gas_day": "2025-12-15",
+        "full_pct": 69.25,
+        "prior_year_pct": 77.91,
+        "range_5y_min": 59.65,
+        "range_5y_max": 88.89,
+        "range_5y_mean_computed": 78.37
+      },
+      {
+        "gas_day": "2025-12-16",
+        "full_pct": 68.64,
+        "prior_year_pct": 77.5,
+        "range_5y_min": 59.17,
+        "range_5y_max": 88.74,
+        "range_5y_mean_computed": 77.96
+      },
+      {
+        "gas_day": "2025-12-17",
+        "full_pct": 68.15,
+        "prior_year_pct": 77.1,
+        "range_5y_min": 58.69,
+        "range_5y_max": 88.56,
+        "range_5y_mean_computed": 77.58
+      },
+      {
+        "gas_day": "2025-12-18",
+        "full_pct": 67.86,
+        "prior_year_pct": 76.73,
+        "range_5y_min": 58.28,
+        "range_5y_max": 88.2,
+        "range_5y_mean_computed": 77.21
+      },
+      {
+        "gas_day": "2025-12-19",
+        "full_pct": 67.51,
+        "prior_year_pct": 76.46,
+        "range_5y_min": 57.85,
+        "range_5y_max": 87.82,
+        "range_5y_mean_computed": 76.87
+      },
+      {
+        "gas_day": "2025-12-20",
+        "full_pct": 67.16,
+        "prior_year_pct": 76.11,
+        "range_5y_min": 57.17,
+        "range_5y_max": 87.5,
+        "range_5y_mean_computed": 76.49
+      },
+      {
+        "gas_day": "2025-12-21",
+        "full_pct": 66.89,
+        "prior_year_pct": 75.88,
+        "range_5y_min": 56.4,
+        "range_5y_max": 87.25,
+        "range_5y_mean_computed": 76.13
+      },
+      {
+        "gas_day": "2025-12-22",
+        "full_pct": 66.48,
+        "prior_year_pct": 75.64,
+        "range_5y_min": 55.62,
+        "range_5y_max": 87.08,
+        "range_5y_mean_computed": 75.81
+      },
+      {
+        "gas_day": "2025-12-23",
+        "full_pct": 66.08,
+        "prior_year_pct": 75.3,
+        "range_5y_min": 55.01,
+        "range_5y_max": 86.96,
+        "range_5y_mean_computed": 75.54
+      },
+      {
+        "gas_day": "2025-12-24",
+        "full_pct": 65.67,
+        "prior_year_pct": 74.99,
+        "range_5y_min": 54.66,
+        "range_5y_max": 86.91,
+        "range_5y_mean_computed": 75.37
+      },
+      {
+        "gas_day": "2025-12-25",
+        "full_pct": 65.15,
+        "prior_year_pct": 74.77,
+        "range_5y_min": 54.4,
+        "range_5y_max": 86.9,
+        "range_5y_mean_computed": 75.24
+      },
+      {
+        "gas_day": "2025-12-26",
+        "full_pct": 64.6,
+        "prior_year_pct": 74.46,
+        "range_5y_min": 54.06,
+        "range_5y_max": 86.83,
+        "range_5y_mean_computed": 75.06
+      },
+      {
+        "gas_day": "2025-12-27",
+        "full_pct": 64.15,
+        "prior_year_pct": 74.0,
+        "range_5y_min": 53.76,
+        "range_5y_max": 86.69,
+        "range_5y_mean_computed": 74.8
+      },
+      {
+        "gas_day": "2025-12-28",
+        "full_pct": 63.7,
+        "prior_year_pct": 73.53,
+        "range_5y_min": 53.52,
+        "range_5y_max": 86.58,
+        "range_5y_mean_computed": 74.53
+      },
+      {
+        "gas_day": "2025-12-29",
+        "full_pct": 63.12,
+        "prior_year_pct": 73.09,
+        "range_5y_min": 53.43,
+        "range_5y_max": 86.47,
+        "range_5y_mean_computed": 74.31
+      },
+      {
+        "gas_day": "2025-12-30",
+        "full_pct": 62.53,
+        "prior_year_pct": 72.49,
+        "range_5y_min": 53.4,
+        "range_5y_max": 86.38,
+        "range_5y_mean_computed": 74.07
+      },
+      {
+        "gas_day": "2025-12-31",
+        "full_pct": 61.96,
+        "prior_year_pct": 72.16,
+        "range_5y_min": 53.55,
+        "range_5y_max": 86.27,
+        "range_5y_mean_computed": 73.9
+      },
+      {
+        "gas_day": "2026-01-01",
+        "full_pct": 61.5,
+        "prior_year_pct": 71.81,
+        "range_5y_min": 53.77,
+        "range_5y_max": 86.12,
+        "range_5y_mean_computed": 73.8
+      },
+      {
+        "gas_day": "2026-01-02",
+        "full_pct": 60.96,
+        "prior_year_pct": 71.33,
+        "range_5y_min": 53.77,
+        "range_5y_max": 85.9,
+        "range_5y_mean_computed": 73.55
+      },
+      {
+        "gas_day": "2026-01-03",
+        "full_pct": 60.4,
+        "prior_year_pct": 70.75,
+        "range_5y_min": 53.64,
+        "range_5y_max": 85.68,
+        "range_5y_mean_computed": 73.23
+      },
+      {
+        "gas_day": "2026-01-04",
+        "full_pct": 59.73,
+        "prior_year_pct": 70.18,
+        "range_5y_min": 53.39,
+        "range_5y_max": 85.34,
+        "range_5y_mean_computed": 72.83
+      },
+      {
+        "gas_day": "2026-01-05",
+        "full_pct": 58.88,
+        "prior_year_pct": 69.72,
+        "range_5y_min": 53.01,
+        "range_5y_max": 84.96,
+        "range_5y_mean_computed": 72.4
+      },
+      {
+        "gas_day": "2026-01-06",
+        "full_pct": 58.03,
+        "prior_year_pct": 69.32,
+        "range_5y_min": 52.62,
+        "range_5y_max": 84.59,
+        "range_5y_mean_computed": 72.0
+      },
+      {
+        "gas_day": "2026-01-07",
+        "full_pct": 57.13,
+        "prior_year_pct": 68.84,
+        "range_5y_min": 52.1,
+        "range_5y_max": 84.14,
+        "range_5y_mean_computed": 71.53
+      },
+      {
+        "gas_day": "2026-01-08",
+        "full_pct": 56.24,
+        "prior_year_pct": 68.24,
+        "range_5y_min": 51.67,
+        "range_5y_max": 83.35,
+        "range_5y_mean_computed": 70.97
+      },
+      {
+        "gas_day": "2026-01-09",
+        "full_pct": 55.48,
+        "prior_year_pct": 67.64,
+        "range_5y_min": 51.24,
+        "range_5y_max": 82.86,
+        "range_5y_mean_computed": 70.39
+      },
+      {
+        "gas_day": "2026-01-10",
+        "full_pct": 54.72,
+        "prior_year_pct": 66.9,
+        "range_5y_min": 50.51,
+        "range_5y_max": 82.62,
+        "range_5y_mean_computed": 69.72
+      },
+      {
+        "gas_day": "2026-01-11",
+        "full_pct": 53.96,
+        "prior_year_pct": 66.4,
+        "range_5y_min": 49.78,
+        "range_5y_max": 82.36,
+        "range_5y_mean_computed": 69.08
+      },
+      {
+        "gas_day": "2026-01-12",
+        "full_pct": 53.18,
+        "prior_year_pct": 65.78,
+        "range_5y_min": 49.04,
+        "range_5y_max": 82.15,
+        "range_5y_mean_computed": 68.44
+      },
+      {
+        "gas_day": "2026-01-13",
+        "full_pct": 52.48,
+        "prior_year_pct": 64.99,
+        "range_5y_min": 48.33,
+        "range_5y_max": 81.91,
+        "range_5y_mean_computed": 67.8
+      },
+      {
+        "gas_day": "2026-01-14",
+        "full_pct": 51.87,
+        "prior_year_pct": 64.15,
+        "range_5y_min": 47.62,
+        "range_5y_max": 81.73,
+        "range_5y_mean_computed": 67.17
+      },
+      {
+        "gas_day": "2026-01-15",
+        "full_pct": 51.32,
+        "prior_year_pct": 63.35,
+        "range_5y_min": 47.06,
+        "range_5y_max": 81.52,
+        "range_5y_mean_computed": 66.52
+      },
+      {
+        "gas_day": "2026-01-16",
+        "full_pct": 50.82,
+        "prior_year_pct": 62.56,
+        "range_5y_min": 46.57,
+        "range_5y_max": 81.1,
+        "range_5y_mean_computed": 65.86
+      },
+      {
+        "gas_day": "2026-01-17",
+        "full_pct": 50.32,
+        "prior_year_pct": 61.72,
+        "range_5y_min": 45.93,
+        "range_5y_max": 80.62,
+        "range_5y_mean_computed": 65.16
+      },
+      {
+        "gas_day": "2026-01-18",
+        "full_pct": 49.81,
+        "prior_year_pct": 60.97,
+        "range_5y_min": 45.23,
+        "range_5y_max": 80.06,
+        "range_5y_mean_computed": 64.44
+      },
+      {
+        "gas_day": "2026-01-19",
+        "full_pct": 49.08,
+        "prior_year_pct": 60.21,
+        "range_5y_min": 44.61,
+        "range_5y_max": 79.47,
+        "range_5y_mean_computed": 63.75
+      },
+      {
+        "gas_day": "2026-01-20",
+        "full_pct": 48.3,
+        "prior_year_pct": 59.33,
+        "range_5y_min": 43.96,
+        "range_5y_max": 78.85,
+        "range_5y_mean_computed": 63.07
+      },
+      {
+        "gas_day": "2026-01-21",
+        "full_pct": 47.57,
+        "prior_year_pct": 58.4,
+        "range_5y_min": 43.27,
+        "range_5y_max": 78.32,
+        "range_5y_mean_computed": 62.42
+      },
+      {
+        "gas_day": "2026-01-22",
+        "full_pct": 46.82,
+        "prior_year_pct": 57.6,
+        "range_5y_min": 42.69,
+        "range_5y_max": 77.77,
+        "range_5y_mean_computed": 61.82
+      },
+      {
+        "gas_day": "2026-01-23",
+        "full_pct": 46.1,
+        "prior_year_pct": 57.02,
+        "range_5y_min": 42.13,
+        "range_5y_max": 77.01,
+        "range_5y_mean_computed": 61.23
+      },
+      {
+        "gas_day": "2026-01-24",
+        "full_pct": 45.51,
+        "prior_year_pct": 56.53,
+        "range_5y_min": 41.44,
+        "range_5y_max": 76.29,
+        "range_5y_mean_computed": 60.66
+      },
+      {
+        "gas_day": "2026-01-25",
+        "full_pct": 44.91,
+        "prior_year_pct": 56.18,
+        "range_5y_min": 40.71,
+        "range_5y_max": 75.61,
+        "range_5y_mean_computed": 60.07
+      },
+      {
+        "gas_day": "2026-01-26",
+        "full_pct": 44.19,
+        "prior_year_pct": 55.72,
+        "range_5y_min": 40.03,
+        "range_5y_max": 74.96,
+        "range_5y_mean_computed": 59.48
+      },
+      {
+        "gas_day": "2026-01-27",
+        "full_pct": 43.53,
+        "prior_year_pct": 55.44,
+        "range_5y_min": 39.44,
+        "range_5y_max": 74.26,
+        "range_5y_mean_computed": 58.94
+      },
+      {
+        "gas_day": "2026-01-28",
+        "full_pct": 42.85,
+        "prior_year_pct": 55.05,
+        "range_5y_min": 38.88,
+        "range_5y_max": 73.68,
+        "range_5y_mean_computed": 58.43
+      },
+      {
+        "gas_day": "2026-01-29",
+        "full_pct": 42.15,
+        "prior_year_pct": 54.65,
+        "range_5y_min": 38.53,
+        "range_5y_max": 73.16,
+        "range_5y_mean_computed": 57.97
+      },
+      {
+        "gas_day": "2026-01-30",
+        "full_pct": 41.54,
+        "prior_year_pct": 54.14,
+        "range_5y_min": 38.18,
+        "range_5y_max": 72.58,
+        "range_5y_mean_computed": 57.49
+      },
+      {
+        "gas_day": "2026-01-31",
+        "full_pct": 41.02,
+        "prior_year_pct": 53.59,
+        "range_5y_min": 37.63,
+        "range_5y_max": 72.1,
+        "range_5y_mean_computed": 56.97
+      },
+      {
+        "gas_day": "2026-02-01",
+        "full_pct": 40.53,
+        "prior_year_pct": 53.13,
+        "range_5y_min": 37.19,
+        "range_5y_max": 71.62,
+        "range_5y_mean_computed": 56.47
+      },
+      {
+        "gas_day": "2026-02-02",
+        "full_pct": 39.87,
+        "prior_year_pct": 52.55,
+        "range_5y_min": 36.75,
+        "range_5y_max": 71.17,
+        "range_5y_mean_computed": 55.99
+      },
+      {
+        "gas_day": "2026-02-03",
+        "full_pct": 39.18,
+        "prior_year_pct": 51.97,
+        "range_5y_min": 36.34,
+        "range_5y_max": 70.79,
+        "range_5y_mean_computed": 55.57
+      },
+      {
+        "gas_day": "2026-02-04",
+        "full_pct": 38.5,
+        "prior_year_pct": 51.21,
+        "range_5y_min": 36.0,
+        "range_5y_max": 70.48,
+        "range_5y_mean_computed": 55.15
+      },
+      {
+        "gas_day": "2026-02-05",
+        "full_pct": 37.89,
+        "prior_year_pct": 50.62,
+        "range_5y_min": 35.76,
+        "range_5y_max": 70.17,
+        "range_5y_mean_computed": 54.76
+      },
+      {
+        "gas_day": "2026-02-06",
+        "full_pct": 37.37,
+        "prior_year_pct": 49.97,
+        "range_5y_min": 35.54,
+        "range_5y_max": 69.51,
+        "range_5y_mean_computed": 54.31
+      },
+      {
+        "gas_day": "2026-02-07",
+        "full_pct": 37.04,
+        "prior_year_pct": 49.41,
+        "range_5y_min": 35.14,
+        "range_5y_max": 68.86,
+        "range_5y_mean_computed": 53.8
+      },
+      {
+        "gas_day": "2026-02-08",
+        "full_pct": 36.67,
+        "prior_year_pct": 48.92,
+        "range_5y_min": 34.77,
+        "range_5y_max": 68.21,
+        "range_5y_mean_computed": 53.25
+      },
+      {
+        "gas_day": "2026-02-09",
+        "full_pct": 36.12,
+        "prior_year_pct": 48.39,
+        "range_5y_min": 34.43,
+        "range_5y_max": 67.53,
+        "range_5y_mean_computed": 52.71
+      },
+      {
+        "gas_day": "2026-02-10",
+        "full_pct": 35.62,
+        "prior_year_pct": 47.88,
+        "range_5y_min": 34.01,
+        "range_5y_max": 66.95,
+        "range_5y_mean_computed": 52.19
+      },
+      {
+        "gas_day": "2026-02-11",
+        "full_pct": 35.2,
+        "prior_year_pct": 47.24,
+        "range_5y_min": 33.59,
+        "range_5y_max": 66.96,
+        "range_5y_mean_computed": 51.72
+      },
+      {
+        "gas_day": "2026-02-12",
+        "full_pct": 34.8,
+        "prior_year_pct": 46.49,
+        "range_5y_min": 33.25,
+        "range_5y_max": 66.41,
+        "range_5y_mean_computed": 51.14
+      },
+      {
+        "gas_day": "2026-02-13",
+        "full_pct": 34.37,
+        "prior_year_pct": 45.9,
+        "range_5y_min": 32.99,
+        "range_5y_max": 66.06,
+        "range_5y_mean_computed": 50.63
+      },
+      {
+        "gas_day": "2026-02-14",
+        "full_pct": 33.95,
+        "prior_year_pct": 45.2,
+        "range_5y_min": 32.63,
+        "range_5y_max": 65.79,
+        "range_5y_mean_computed": 50.13
+      },
+      {
+        "gas_day": "2026-02-15",
+        "full_pct": 33.53,
+        "prior_year_pct": 44.62,
+        "range_5y_min": 32.27,
+        "range_5y_max": 65.57,
+        "range_5y_mean_computed": 49.65
+      },
+      {
+        "gas_day": "2026-02-16",
+        "full_pct": 33.02,
+        "prior_year_pct": 44.07,
+        "range_5y_min": 31.97,
+        "range_5y_max": 65.39,
+        "range_5y_mean_computed": 49.26
+      },
+      {
+        "gas_day": "2026-02-17",
+        "full_pct": 32.5,
+        "prior_year_pct": 43.34,
+        "range_5y_min": 31.74,
+        "range_5y_max": 65.28,
+        "range_5y_mean_computed": 48.9
+      },
+      {
+        "gas_day": "2026-02-18",
+        "full_pct": 31.97,
+        "prior_year_pct": 42.59,
+        "range_5y_min": 31.5,
+        "range_5y_max": 65.17,
+        "range_5y_mean_computed": 48.57
+      },
+      {
+        "gas_day": "2026-02-19",
+        "full_pct": 31.46,
+        "prior_year_pct": 41.86,
+        "range_5y_min": 31.28,
+        "range_5y_max": 64.97,
+        "range_5y_mean_computed": 48.23
+      },
+      {
+        "gas_day": "2026-02-20",
+        "full_pct": 31.07,
+        "prior_year_pct": 41.32,
+        "range_5y_min": 31.11,
+        "range_5y_max": 64.76,
+        "range_5y_mean_computed": 47.94
+      },
+      {
+        "gas_day": "2026-02-21",
+        "full_pct": 30.86,
+        "prior_year_pct": 40.96,
+        "range_5y_min": 30.78,
+        "range_5y_max": 64.54,
+        "range_5y_mean_computed": 47.66
+      },
+      {
+        "gas_day": "2026-02-22",
+        "full_pct": 30.79,
+        "prior_year_pct": 40.7,
+        "range_5y_min": 30.45,
+        "range_5y_max": 64.33,
+        "range_5y_mean_computed": 47.37
+      },
+      {
+        "gas_day": "2026-02-23",
+        "full_pct": 30.6,
+        "prior_year_pct": 40.52,
+        "range_5y_min": 30.18,
+        "range_5y_max": 64.06,
+        "range_5y_mean_computed": 47.12
+      },
+      {
+        "gas_day": "2026-02-24",
+        "full_pct": 30.35,
+        "prior_year_pct": 40.22,
+        "range_5y_min": 29.93,
+        "range_5y_max": 63.86,
+        "range_5y_mean_computed": 46.87
+      },
+      {
+        "gas_day": "2026-02-25",
+        "full_pct": 30.19,
+        "prior_year_pct": 39.86,
+        "range_5y_min": 29.68,
+        "range_5y_max": 63.7,
+        "range_5y_mean_computed": 46.62
+      },
+      {
+        "gas_day": "2026-02-26",
+        "full_pct": 30.09,
+        "prior_year_pct": 39.47,
+        "range_5y_min": 29.51,
+        "range_5y_max": 63.38,
+        "range_5y_mean_computed": 46.35
+      },
+      {
+        "gas_day": "2026-02-27",
+        "full_pct": 30.05,
+        "prior_year_pct": 39.06,
+        "range_5y_min": 29.35,
+        "range_5y_max": 63.03,
+        "range_5y_mean_computed": 46.0
+      },
+      {
+        "gas_day": "2026-02-28",
+        "full_pct": 29.98,
+        "prior_year_pct": 38.18,
+        "range_5y_min": 29.01,
+        "range_5y_max": 62.68,
+        "range_5y_mean_computed": 45.54
+      },
+      {
+        "gas_day": "2026-03-01",
+        "full_pct": 29.97,
+        "prior_year_pct": 38.17,
+        "range_5y_min": 28.66,
+        "range_5y_max": 62.23,
+        "range_5y_mean_computed": 45.22
+      },
+      {
+        "gas_day": "2026-03-02",
+        "full_pct": 29.89,
+        "prior_year_pct": 37.91,
+        "range_5y_min": 28.33,
+        "range_5y_max": 62.14,
+        "range_5y_mean_computed": 44.92
+      },
+      {
+        "gas_day": "2026-03-03",
+        "full_pct": 29.75,
+        "prior_year_pct": 37.56,
+        "range_5y_min": 28.03,
+        "range_5y_max": 62.08,
+        "range_5y_mean_computed": 44.62
+      },
+      {
+        "gas_day": "2026-03-04",
+        "full_pct": 29.59,
+        "prior_year_pct": 37.25,
+        "range_5y_min": 27.76,
+        "range_5y_max": 61.85,
+        "range_5y_mean_computed": 44.35
+      },
+      {
+        "gas_day": "2026-03-05",
+        "full_pct": 29.52,
+        "prior_year_pct": 37.0,
+        "range_5y_min": 27.57,
+        "range_5y_max": 61.58,
+        "range_5y_mean_computed": 44.01
+      },
+      {
+        "gas_day": "2026-03-06",
+        "full_pct": 29.42,
+        "prior_year_pct": 36.81,
+        "range_5y_min": 27.37,
+        "range_5y_max": 61.27,
+        "range_5y_mean_computed": 43.73
+      },
+      {
+        "gas_day": "2026-03-07",
+        "full_pct": 29.4,
+        "prior_year_pct": 36.66,
+        "range_5y_min": 26.99,
+        "range_5y_max": 60.98,
+        "range_5y_mean_computed": 43.4
+      },
+      {
+        "gas_day": "2026-03-08",
+        "full_pct": 29.4,
+        "prior_year_pct": 36.63,
+        "range_5y_min": 26.67,
+        "range_5y_max": 60.75,
+        "range_5y_mean_computed": 43.09
+      },
+      {
+        "gas_day": "2026-03-09",
+        "full_pct": 29.3,
+        "prior_year_pct": 36.6,
+        "range_5y_min": 26.43,
+        "range_5y_max": 60.64,
+        "range_5y_mean_computed": 42.85
+      },
+      {
+        "gas_day": "2026-03-10",
+        "full_pct": 29.27,
+        "prior_year_pct": 36.43,
+        "range_5y_min": 26.34,
+        "range_5y_max": 60.56,
+        "range_5y_mean_computed": 42.66
+      },
+      {
+        "gas_day": "2026-03-11",
+        "full_pct": 29.24,
+        "prior_year_pct": 36.16,
+        "range_5y_min": 26.24,
+        "range_5y_max": 60.32,
+        "range_5y_mean_computed": 42.45
+      },
+      {
+        "gas_day": "2026-03-12",
+        "full_pct": 29.17,
+        "prior_year_pct": 35.83,
+        "range_5y_min": 26.24,
+        "range_5y_max": 60.07,
+        "range_5y_mean_computed": 42.31
+      },
+      {
+        "gas_day": "2026-03-13",
+        "full_pct": 29.1,
+        "prior_year_pct": 35.48,
+        "range_5y_min": 26.24,
+        "range_5y_max": 59.86,
+        "range_5y_mean_computed": 42.12
+      },
+      {
+        "gas_day": "2026-03-14",
+        "full_pct": 29.06,
+        "prior_year_pct": 35.17,
+        "range_5y_min": 26.06,
+        "range_5y_max": 59.84,
+        "range_5y_mean_computed": 41.96
+      },
+      {
+        "gas_day": "2026-03-15",
+        "full_pct": 29.04,
+        "prior_year_pct": 34.96,
+        "range_5y_min": 25.9,
+        "range_5y_max": 59.72,
+        "range_5y_mean_computed": 41.76
+      },
+      {
+        "gas_day": "2026-03-16",
+        "full_pct": 28.97,
+        "prior_year_pct": 34.78,
+        "range_5y_min": 25.8,
+        "range_5y_max": 59.69,
+        "range_5y_mean_computed": 41.6
+      },
+      {
+        "gas_day": "2026-03-17",
+        "full_pct": 28.82,
+        "prior_year_pct": 34.48,
+        "range_5y_min": 25.71,
+        "range_5y_max": 59.65,
+        "range_5y_mean_computed": 41.44
+      },
+      {
+        "gas_day": "2026-03-18",
+        "full_pct": 28.69,
+        "prior_year_pct": 34.19,
+        "range_5y_min": 25.65,
+        "range_5y_max": 59.51,
+        "range_5y_mean_computed": 41.27
+      },
+      {
+        "gas_day": "2026-03-19",
+        "full_pct": 28.58,
+        "prior_year_pct": 33.96,
+        "range_5y_min": 25.56,
+        "range_5y_max": 59.37,
+        "range_5y_mean_computed": 41.12
+      },
+      {
+        "gas_day": "2026-03-20",
+        "full_pct": 28.51,
+        "prior_year_pct": 33.81,
+        "range_5y_min": 25.76,
+        "range_5y_max": 59.26,
+        "range_5y_mean_computed": 41.04
+      },
+      {
+        "gas_day": "2026-03-21",
+        "full_pct": 28.49,
+        "prior_year_pct": 33.78,
+        "range_5y_min": 25.7,
+        "range_5y_max": 59.19,
+        "range_5y_mean_computed": 40.97
+      },
+      {
+        "gas_day": "2026-03-22",
+        "full_pct": 28.48,
+        "prior_year_pct": 33.84,
+        "range_5y_min": 25.7,
+        "range_5y_max": 59.17,
+        "range_5y_mean_computed": 40.92
+      },
+      {
+        "gas_day": "2026-03-23",
+        "full_pct": 28.42,
+        "prior_year_pct": 33.87,
+        "range_5y_min": 25.74,
+        "range_5y_max": 59.18,
+        "range_5y_mean_computed": 40.9
+      },
+      {
+        "gas_day": "2026-03-24",
+        "full_pct": 28.45,
+        "prior_year_pct": 33.77,
+        "range_5y_min": 25.87,
+        "range_5y_max": 59.16,
+        "range_5y_mean_computed": 40.89
+      },
+      {
+        "gas_day": "2026-03-25",
+        "full_pct": 28.44,
+        "prior_year_pct": 33.66,
+        "range_5y_min": 25.99,
+        "range_5y_max": 58.99,
+        "range_5y_mean_computed": 40.88
+      },
+      {
+        "gas_day": "2026-03-26",
+        "full_pct": 28.29,
+        "prior_year_pct": 33.56,
+        "range_5y_min": 26.23,
+        "range_5y_max": 58.89,
+        "range_5y_mean_computed": 40.89
+      },
+      {
+        "gas_day": "2026-03-27",
+        "full_pct": 28.15,
+        "prior_year_pct": 33.51,
+        "range_5y_min": 26.44,
+        "range_5y_max": 58.79,
+        "range_5y_mean_computed": 40.89
+      },
+      {
+        "gas_day": "2026-03-28",
+        "full_pct": 28.13,
+        "prior_year_pct": 33.52,
+        "range_5y_min": 26.55,
+        "range_5y_max": 58.69,
+        "range_5y_mean_computed": 40.86
+      },
+      {
+        "gas_day": "2026-03-29",
+        "full_pct": 28.1,
+        "prior_year_pct": 33.59,
+        "range_5y_min": 26.65,
+        "range_5y_max": 58.69,
+        "range_5y_mean_computed": 40.88
+      },
+      {
+        "gas_day": "2026-03-30",
+        "full_pct": 27.98,
+        "prior_year_pct": 33.67,
+        "range_5y_min": 26.67,
+        "range_5y_max": 58.72,
+        "range_5y_mean_computed": 40.95
+      },
+      {
+        "gas_day": "2026-03-31",
+        "full_pct": 27.62,
+        "prior_year_pct": 33.81,
+        "range_5y_min": 26.37,
+        "range_5y_max": 58.48,
+        "range_5y_mean_computed": 40.89
+      },
+      {
+        "gas_day": "2026-04-01",
+        "full_pct": 27.89,
+        "prior_year_pct": 34.3,
+        "range_5y_min": 26.54,
+        "range_5y_max": 59.22,
+        "range_5y_mean_computed": 41.29
+      },
+      {
+        "gas_day": "2026-04-02",
+        "full_pct": 27.88,
+        "prior_year_pct": 34.41,
+        "range_5y_min": 26.5,
+        "range_5y_max": 59.35,
+        "range_5y_mean_computed": 41.37
+      },
+      {
+        "gas_day": "2026-04-03",
+        "full_pct": 27.93,
+        "prior_year_pct": 34.47,
+        "range_5y_min": 26.45,
+        "range_5y_max": 59.4,
+        "range_5y_mean_computed": 41.41
+      },
+      {
+        "gas_day": "2026-04-04",
+        "full_pct": 28.15,
+        "prior_year_pct": 34.62,
+        "range_5y_min": 26.36,
+        "range_5y_max": 59.44,
+        "range_5y_mean_computed": 41.45
+      },
+      {
+        "gas_day": "2026-04-05",
+        "full_pct": 28.38,
+        "prior_year_pct": 34.82,
+        "range_5y_min": 26.31,
+        "range_5y_max": 59.6,
+        "range_5y_mean_computed": 41.5
+      },
+      {
+        "gas_day": "2026-04-06",
+        "full_pct": 28.58,
+        "prior_year_pct": 35.03,
+        "range_5y_min": 26.44,
+        "range_5y_max": 60.16,
+        "range_5y_mean_computed": 41.63
+      },
+      {
+        "gas_day": "2026-04-07",
+        "full_pct": 28.74,
+        "prior_year_pct": 35.01,
+        "range_5y_min": 26.58,
+        "range_5y_max": 60.42,
+        "range_5y_mean_computed": 41.63
+      },
+      {
+        "gas_day": "2026-04-08",
+        "full_pct": 28.89,
+        "prior_year_pct": 34.99,
+        "range_5y_min": 26.76,
+        "range_5y_max": 60.72,
+        "range_5y_mean_computed": 41.7
+      },
+      {
+        "gas_day": "2026-04-09",
+        "full_pct": 29.01,
+        "prior_year_pct": 34.99,
+        "range_5y_min": 26.95,
+        "range_5y_max": 60.64,
+        "range_5y_mean_computed": 41.73
+      },
+      {
+        "gas_day": "2026-04-10",
+        "full_pct": 29.14,
+        "prior_year_pct": 35.03,
+        "range_5y_min": 27.16,
+        "range_5y_max": 60.77,
+        "range_5y_mean_computed": 41.84
+      },
+      {
+        "gas_day": "2026-04-11",
+        "full_pct": 29.36,
+        "prior_year_pct": 35.13,
+        "range_5y_min": 27.28,
+        "range_5y_max": 61.2,
+        "range_5y_mean_computed": 42.0
+      },
+      {
+        "gas_day": "2026-04-12",
+        "full_pct": 29.5,
+        "prior_year_pct": 35.36,
+        "range_5y_min": 27.5,
+        "range_5y_max": 61.45,
+        "range_5y_mean_computed": 42.1
+      },
+      {
+        "gas_day": "2026-04-13",
+        "full_pct": 29.52,
+        "prior_year_pct": 35.63,
+        "range_5y_min": 27.77,
+        "range_5y_max": 61.8,
+        "range_5y_mean_computed": 42.23
+      },
+      {
+        "gas_day": "2026-04-14",
+        "full_pct": 29.51,
+        "prior_year_pct": 35.81,
+        "range_5y_min": 28.08,
+        "range_5y_max": 62.13,
+        "range_5y_mean_computed": 42.34
+      },
+      {
+        "gas_day": "2026-04-15",
+        "full_pct": 29.55,
+        "prior_year_pct": 35.98,
+        "range_5y_min": 28.49,
+        "range_5y_max": 62.32,
+        "range_5y_mean_computed": 42.47
+      },
+      {
+        "gas_day": "2026-04-16",
+        "full_pct": 29.7,
+        "prior_year_pct": 36.11,
+        "range_5y_min": 28.92,
+        "range_5y_max": 62.18,
+        "range_5y_mean_computed": 42.57
+      },
+      {
+        "gas_day": "2026-04-17",
+        "full_pct": 29.92,
+        "prior_year_pct": 36.26,
+        "range_5y_min": 29.11,
+        "range_5y_max": 62.17,
+        "range_5y_mean_computed": 42.71
+      },
+      {
+        "gas_day": "2026-04-18",
+        "full_pct": 30.2,
+        "prior_year_pct": 36.46,
+        "range_5y_min": 29.14,
+        "range_5y_max": 62.15,
+        "range_5y_mean_computed": 42.86
+      },
+      {
+        "gas_day": "2026-04-19",
+        "full_pct": 30.46,
+        "prior_year_pct": 36.75,
+        "range_5y_min": 29.09,
+        "range_5y_max": 62.13,
+        "range_5y_mean_computed": 42.99
+      },
+      {
+        "gas_day": "2026-04-20",
+        "full_pct": 30.61,
+        "prior_year_pct": 37.05,
+        "range_5y_min": 29.09,
+        "range_5y_max": 62.18,
+        "range_5y_mean_computed": 43.14
+      },
+      {
+        "gas_day": "2026-04-21",
+        "full_pct": 30.71,
+        "prior_year_pct": 37.33,
+        "range_5y_min": 29.15,
+        "range_5y_max": 62.24,
+        "range_5y_mean_computed": 43.3
+      },
+      {
+        "gas_day": "2026-04-22",
+        "full_pct": 30.82,
+        "prior_year_pct": 37.55,
+        "range_5y_min": 29.21,
+        "range_5y_max": 62.12,
+        "range_5y_mean_computed": 43.47
+      },
+      {
+        "gas_day": "2026-04-23",
+        "full_pct": 30.95,
+        "prior_year_pct": 37.75,
+        "range_5y_min": 29.3,
+        "range_5y_max": 61.98,
+        "range_5y_mean_computed": 43.65
+      },
+      {
+        "gas_day": "2026-04-24",
+        "full_pct": 31.19,
+        "prior_year_pct": 37.93,
+        "range_5y_min": 29.56,
+        "range_5y_max": 61.85,
+        "range_5y_mean_computed": 43.85
+      },
+      {
+        "gas_day": "2026-04-25",
+        "full_pct": 31.47,
+        "prior_year_pct": 38.15,
+        "range_5y_min": 29.77,
+        "range_5y_max": 61.74,
+        "range_5y_mean_computed": 44.02
+      },
+      {
+        "gas_day": "2026-04-26",
+        "full_pct": 31.75,
+        "prior_year_pct": 38.43,
+        "range_5y_min": 29.87,
+        "range_5y_max": 61.7,
+        "range_5y_mean_computed": 44.14
+      },
+      {
+        "gas_day": "2026-04-27",
+        "full_pct": 31.97,
+        "prior_year_pct": 38.7,
+        "range_5y_min": 29.94,
+        "range_5y_max": 61.84,
+        "range_5y_mean_computed": 44.34
+      },
+      {
+        "gas_day": "2026-04-28",
+        "full_pct": 32.23,
+        "prior_year_pct": 38.97,
+        "range_5y_min": 30.04,
+        "range_5y_max": 62.04,
+        "range_5y_mean_computed": 44.55
+      },
+      {
+        "gas_day": "2026-04-29",
+        "full_pct": 32.49,
+        "prior_year_pct": 39.24,
+        "range_5y_min": 30.13,
+        "range_5y_max": 62.21,
+        "range_5y_mean_computed": 44.79
+      },
+      {
+        "gas_day": "2026-04-30",
+        "full_pct": 32.73,
+        "prior_year_pct": 39.53,
+        "range_5y_min": 29.94,
+        "range_5y_max": 62.44,
+        "range_5y_mean_computed": 45.02
+      },
+      {
+        "gas_day": "2026-05-01",
+        "full_pct": 33.06,
+        "prior_year_pct": 39.91,
+        "range_5y_min": 30.17,
+        "range_5y_max": 62.69,
+        "range_5y_mean_computed": 45.34
+      },
+      {
+        "gas_day": "2026-05-02",
+        "full_pct": 33.43,
+        "prior_year_pct": 40.3,
+        "range_5y_min": 30.38,
+        "range_5y_max": 62.88,
+        "range_5y_mean_computed": 45.62
+      },
+      {
+        "gas_day": "2026-05-03",
+        "full_pct": 33.78,
+        "prior_year_pct": 40.75,
+        "range_5y_min": 30.48,
+        "range_5y_max": 63.08,
+        "range_5y_mean_computed": 45.89
+      },
+      {
+        "gas_day": "2026-05-04",
+        "full_pct": 34.06,
+        "prior_year_pct": 41.15,
+        "range_5y_min": 30.6,
+        "range_5y_max": 63.32,
+        "range_5y_mean_computed": 46.16
+      },
+      {
+        "gas_day": "2026-05-05",
+        "full_pct": 34.24,
+        "prior_year_pct": 41.41,
+        "range_5y_min": 30.63,
+        "range_5y_max": 63.51,
+        "range_5y_mean_computed": 46.4
+      },
+      {
+        "gas_day": "2026-05-06",
+        "full_pct": 34.38,
+        "prior_year_pct": 41.6,
+        "range_5y_min": 30.63,
+        "range_5y_max": 63.7,
+        "range_5y_mean_computed": 46.63
+      },
+      {
+        "gas_day": "2026-05-07",
+        "full_pct": 34.5,
+        "prior_year_pct": 41.8,
+        "range_5y_min": 30.67,
+        "range_5y_max": 63.83,
+        "range_5y_mean_computed": 46.88
+      },
+      {
+        "gas_day": "2026-05-08",
+        "full_pct": 34.73,
+        "prior_year_pct": 41.92,
+        "range_5y_min": 30.95,
+        "range_5y_max": 63.93,
+        "range_5y_mean_computed": 47.14
+      },
+      {
+        "gas_day": "2026-05-09",
+        "full_pct": 35.04,
+        "prior_year_pct": 42.16,
+        "range_5y_min": 31.36,
+        "range_5y_max": 64.19,
+        "range_5y_mean_computed": 47.45
+      },
+      {
+        "gas_day": "2026-05-10",
+        "full_pct": 35.35,
+        "prior_year_pct": 42.47,
+        "range_5y_min": 31.73,
+        "range_5y_max": 64.46,
+        "range_5y_mean_computed": 47.77
+      },
+      {
+        "gas_day": "2026-05-11",
+        "full_pct": 35.57,
+        "prior_year_pct": 42.83,
+        "range_5y_min": 32.04,
+        "range_5y_max": 64.82,
+        "range_5y_mean_computed": 48.11
+      },
+      {
+        "gas_day": "2026-05-12",
+        "full_pct": 35.71,
+        "prior_year_pct": 43.1,
+        "range_5y_min": 32.32,
+        "range_5y_max": 65.19,
+        "range_5y_mean_computed": 48.43
+      },
+      {
+        "gas_day": "2026-05-13",
+        "full_pct": 35.83,
+        "prior_year_pct": 43.36,
+        "range_5y_min": 32.64,
+        "range_5y_max": 65.49,
+        "range_5y_mean_computed": 48.8
+      },
+      {
+        "gas_day": "2026-05-14",
+        "full_pct": 35.99,
+        "prior_year_pct": 43.64,
+        "range_5y_min": 32.96,
+        "range_5y_max": 65.79,
+        "range_5y_mean_computed": 49.17
+      },
+      {
+        "gas_day": "2026-05-15",
+        "full_pct": 36.14,
+        "prior_year_pct": 43.88,
+        "range_5y_min": 33.29,
+        "range_5y_max": 66.06,
+        "range_5y_mean_computed": 49.49
+      },
+      {
+        "gas_day": "2026-05-16",
+        "full_pct": 36.34,
+        "prior_year_pct": 44.13,
+        "range_5y_min": 33.57,
+        "range_5y_max": 66.29,
+        "range_5y_mean_computed": 49.8
+      },
+      {
+        "gas_day": "2026-05-17",
+        "full_pct": 36.56,
+        "prior_year_pct": 44.43,
+        "range_5y_min": 33.78,
+        "range_5y_max": 66.54,
+        "range_5y_mean_computed": 50.09
+      },
+      {
+        "gas_day": "2026-05-18",
+        "full_pct": 36.73,
+        "prior_year_pct": 44.71,
+        "range_5y_min": 33.92,
+        "range_5y_max": 66.83,
+        "range_5y_mean_computed": 50.37
+      },
+      {
+        "gas_day": "2026-05-19",
+        "full_pct": 36.88,
+        "prior_year_pct": 44.93,
+        "range_5y_min": 34.08,
+        "range_5y_max": 67.14,
+        "range_5y_mean_computed": 50.64
+      },
+      {
+        "gas_day": "2026-05-20",
+        "full_pct": 36.99,
+        "prior_year_pct": 45.16,
+        "range_5y_min": 34.33,
+        "range_5y_max": 67.39,
+        "range_5y_mean_computed": 50.96
+      },
+      {
+        "gas_day": "2026-05-21",
+        "full_pct": 37.18,
+        "prior_year_pct": 45.29,
+        "range_5y_min": 34.64,
+        "range_5y_max": 67.53,
+        "range_5y_mean_computed": 51.27
+      },
+      {
+        "gas_day": "2026-05-22",
+        "full_pct": 37.45,
+        "prior_year_pct": 45.47,
+        "range_5y_min": 35.0,
+        "range_5y_max": 67.73,
+        "range_5y_mean_computed": 51.58
+      },
+      {
+        "gas_day": "2026-05-23",
+        "full_pct": 37.83,
+        "prior_year_pct": 45.69,
+        "range_5y_min": 35.37,
+        "range_5y_max": 67.96,
+        "range_5y_mean_computed": 51.88
+      },
+      {
+        "gas_day": "2026-05-24",
+        "full_pct": 38.22,
+        "prior_year_pct": 45.95,
+        "range_5y_min": 35.69,
+        "range_5y_max": 68.19,
+        "range_5y_mean_computed": 52.18
+      },
+      {
+        "gas_day": "2026-05-25",
+        "full_pct": 38.52,
+        "prior_year_pct": 46.31,
+        "range_5y_min": 35.92,
+        "range_5y_max": 68.48,
+        "range_5y_mean_computed": 52.49
+      },
+      {
+        "gas_day": "2026-05-26",
+        "full_pct": 38.83,
+        "prior_year_pct": 46.6,
+        "range_5y_min": 36.11,
+        "range_5y_max": 68.82,
+        "range_5y_mean_computed": 52.82
+      },
+      {
+        "gas_day": "2026-05-27",
+        "full_pct": 39.13,
+        "prior_year_pct": 46.88,
+        "range_5y_min": 36.27,
+        "range_5y_max": 69.06,
+        "range_5y_mean_computed": 53.13
+      },
+      {
+        "gas_day": "2026-05-28",
+        "full_pct": 39.42,
+        "prior_year_pct": 47.17,
+        "range_5y_min": 36.52,
+        "range_5y_max": 69.27,
+        "range_5y_mean_computed": 53.45
+      },
+      {
+        "gas_day": "2026-05-29",
+        "full_pct": 39.74,
+        "prior_year_pct": 47.53,
+        "range_5y_min": 36.93,
+        "range_5y_max": 69.48,
+        "range_5y_mean_computed": 53.81
+      },
+      {
+        "gas_day": "2026-05-30",
+        "full_pct": 40.09,
+        "prior_year_pct": 47.89,
+        "range_5y_min": 37.36,
+        "range_5y_max": 69.7,
+        "range_5y_mean_computed": 54.12
+      },
+      {
+        "gas_day": "2026-05-31",
+        "full_pct": 40.48,
+        "prior_year_pct": 48.34,
+        "range_5y_min": 37.59,
+        "range_5y_max": 69.98,
+        "range_5y_mean_computed": 54.43
+      },
+      {
+        "gas_day": "2026-06-01",
+        "full_pct": 40.76,
+        "prior_year_pct": 48.88,
+        "range_5y_min": 37.95,
+        "range_5y_max": 70.12,
+        "range_5y_mean_computed": 54.75
+      },
+      {
+        "gas_day": "2026-06-02",
+        "full_pct": 41.03,
+        "prior_year_pct": 49.22,
+        "range_5y_min": 38.37,
+        "range_5y_max": 70.39,
+        "range_5y_mean_computed": 55.11
+      },
+      {
+        "gas_day": "2026-06-03",
+        "full_pct": 41.25,
+        "prior_year_pct": 49.55,
+        "range_5y_min": 38.77,
+        "range_5y_max": 70.56,
+        "range_5y_mean_computed": 55.45
+      },
+      {
+        "gas_day": "2026-06-04",
+        "full_pct": 41.53,
+        "prior_year_pct": 49.89,
+        "range_5y_min": 39.16,
+        "range_5y_max": 70.71,
+        "range_5y_mean_computed": 55.8
+      },
+      {
+        "gas_day": "2026-06-05",
+        "full_pct": 41.79,
+        "prior_year_pct": 50.17,
+        "range_5y_min": 39.59,
+        "range_5y_max": 70.89,
+        "range_5y_mean_computed": 56.12
+      },
+      {
+        "gas_day": "2026-06-06",
+        "full_pct": 42.13,
+        "prior_year_pct": 50.53,
+        "range_5y_min": 40.03,
+        "range_5y_max": 71.11,
+        "range_5y_mean_computed": 56.46
+      },
+      {
+        "gas_day": "2026-06-07",
+        "full_pct": 42.48,
+        "prior_year_pct": 50.97,
+        "range_5y_min": 40.35,
+        "range_5y_max": 71.33,
+        "range_5y_mean_computed": 56.76
+      },
+      {
+        "gas_day": "2026-06-08",
+        "full_pct": 42.79,
+        "prior_year_pct": 51.4,
+        "range_5y_min": 40.66,
+        "range_5y_max": 71.61,
+        "range_5y_mean_computed": 57.07
+      },
+      {
+        "gas_day": "2026-06-09",
+        "full_pct": 43.1,
+        "prior_year_pct": 51.79,
+        "range_5y_min": 40.88,
+        "range_5y_max": 71.9,
+        "range_5y_mean_computed": 57.36
+      },
+      {
+        "gas_day": "2026-06-10",
+        "full_pct": 43.36,
+        "prior_year_pct": 52.12,
+        "range_5y_min": 41.17,
+        "range_5y_max": 72.14,
+        "range_5y_mean_computed": 57.65
+      },
+      {
+        "gas_day": "2026-06-11",
+        "full_pct": 43.59,
+        "prior_year_pct": 52.44,
+        "range_5y_min": 41.49,
+        "range_5y_max": 72.32,
+        "range_5y_mean_computed": 58.0
+      },
+      {
+        "gas_day": "2026-06-12",
+        "full_pct": 43.91,
+        "prior_year_pct": 52.75,
+        "range_5y_min": 41.93,
+        "range_5y_max": 72.5,
+        "range_5y_mean_computed": 58.34
+      },
+      {
+        "gas_day": "2026-06-13",
+        "full_pct": 44.34,
+        "prior_year_pct": 53.02,
+        "range_5y_min": 42.38,
+        "range_5y_max": 72.7,
+        "range_5y_mean_computed": 58.67
+      },
+      {
+        "gas_day": "2026-06-14",
+        "full_pct": 44.72,
+        "prior_year_pct": 53.4,
+        "range_5y_min": 42.74,
+        "range_5y_max": 72.98,
+        "range_5y_mean_computed": 59.0
+      },
+      {
+        "gas_day": "2026-06-15",
+        "full_pct": 45.03,
+        "prior_year_pct": 53.78,
+        "range_5y_min": 43.03,
+        "range_5y_max": 73.26,
+        "range_5y_mean_computed": 59.3
+      },
+      {
+        "gas_day": "2026-06-16",
+        "full_pct": 45.29,
+        "prior_year_pct": 54.07,
+        "range_5y_min": 43.31,
+        "range_5y_max": 73.47,
+        "range_5y_mean_computed": 59.57
+      },
+      {
+        "gas_day": "2026-06-17",
+        "full_pct": 45.56,
+        "prior_year_pct": 54.38,
+        "range_5y_min": 43.59,
+        "range_5y_max": 73.85,
+        "range_5y_mean_computed": 59.91
+      },
+      {
+        "gas_day": "2026-06-18",
+        "full_pct": 45.82,
+        "prior_year_pct": 54.72,
+        "range_5y_min": 43.93,
+        "range_5y_max": 74.19,
+        "range_5y_mean_computed": 60.26
+      },
+      {
+        "gas_day": "2026-06-19",
+        "full_pct": 46.1,
+        "prior_year_pct": 55.06,
+        "range_5y_min": 44.32,
+        "range_5y_max": 74.45,
+        "range_5y_mean_computed": 60.59
+      },
+      {
+        "gas_day": "2026-06-20",
+        "full_pct": 46.41,
+        "prior_year_pct": 55.4,
+        "range_5y_min": 44.72,
+        "range_5y_max": 74.73,
+        "range_5y_mean_computed": 60.91
+      },
+      {
+        "gas_day": "2026-06-21",
+        "full_pct": 46.73,
+        "prior_year_pct": 55.81,
+        "range_5y_min": 45.02,
+        "range_5y_max": 74.83,
+        "range_5y_mean_computed": 61.14
+      },
+      {
+        "gas_day": "2026-06-22",
+        "full_pct": 46.98,
+        "prior_year_pct": 56.23,
+        "range_5y_min": 45.22,
+        "range_5y_max": 75.13,
+        "range_5y_mean_computed": 61.42
+      },
+      {
+        "gas_day": "2026-06-23",
+        "full_pct": 47.21,
+        "prior_year_pct": 56.59,
+        "range_5y_min": 45.42,
+        "range_5y_max": 75.47,
+        "range_5y_mean_computed": 61.7
+      },
+      {
+        "gas_day": "2026-06-24",
+        "full_pct": 47.44,
+        "prior_year_pct": 56.91,
+        "range_5y_min": 45.63,
+        "range_5y_max": 75.72,
+        "range_5y_mean_computed": 62.0
+      },
+      {
+        "gas_day": "2026-06-25",
+        "full_pct": 47.7,
+        "prior_year_pct": 57.17,
+        "range_5y_min": 45.89,
+        "range_5y_max": 75.97,
+        "range_5y_mean_computed": 62.31
+      },
+      {
+        "gas_day": "2026-06-26",
+        "full_pct": 47.98,
+        "prior_year_pct": 57.42,
+        "range_5y_min": 46.26,
+        "range_5y_max": 76.23,
+        "range_5y_mean_computed": 62.63
+      },
+      {
+        "gas_day": "2026-06-27",
+        "full_pct": 48.31,
+        "prior_year_pct": 57.77,
+        "range_5y_min": 46.65,
+        "range_5y_max": 76.45,
+        "range_5y_mean_computed": 62.92
+      },
+      {
+        "gas_day": "2026-06-28",
+        "full_pct": 48.63,
+        "prior_year_pct": 58.18,
+        "range_5y_min": 46.95,
+        "range_5y_max": 76.75,
+        "range_5y_mean_computed": 63.22
+      },
+      {
+        "gas_day": "2026-06-29",
+        "full_pct": 48.87,
+        "prior_year_pct": 58.59,
+        "range_5y_min": 47.24,
+        "range_5y_max": 77.08,
+        "range_5y_mean_computed": 63.53
+      },
+      {
+        "gas_day": "2026-06-30",
+        "full_pct": 49.09,
+        "prior_year_pct": 58.9,
+        "range_5y_min": 47.51,
+        "range_5y_max": 77.42,
+        "range_5y_mean_computed": 63.82
+      },
+      {
+        "gas_day": "2026-07-01",
+        "full_pct": 49.24,
+        "prior_year_pct": 59.15,
+        "range_5y_min": 47.8,
+        "range_5y_max": 77.66,
+        "range_5y_mean_computed": 64.09
+      },
+      {
+        "gas_day": "2026-07-02",
+        "full_pct": 49.47,
+        "prior_year_pct": 59.44,
+        "range_5y_min": 48.06,
+        "range_5y_max": 77.91,
+        "range_5y_mean_computed": 64.41
+      },
+      {
+        "gas_day": "2026-07-03",
+        "full_pct": 49.72,
+        "prior_year_pct": 59.69,
+        "range_5y_min": 48.47,
+        "range_5y_max": 78.16,
+        "range_5y_mean_computed": 64.73
+      },
+      {
+        "gas_day": "2026-07-04",
+        "full_pct": 50.05,
+        "prior_year_pct": 59.98,
+        "range_5y_min": 48.91,
+        "range_5y_max": 78.43,
+        "range_5y_mean_computed": 65.05
+      },
+      {
+        "gas_day": "2026-07-05",
+        "full_pct": 50.37,
+        "prior_year_pct": 60.3,
+        "range_5y_min": 49.28,
+        "range_5y_max": 78.71,
+        "range_5y_mean_computed": 65.37
+      },
+      {
+        "gas_day": "2026-07-06",
+        "full_pct": 50.64,
+        "prior_year_pct": 60.65,
+        "range_5y_min": 49.55,
+        "range_5y_max": 78.99,
+        "range_5y_mean_computed": 65.67
+      },
+      {
+        "gas_day": "2026-07-07",
+        "full_pct": 50.89,
+        "prior_year_pct": 60.94,
+        "range_5y_min": 49.78,
+        "range_5y_max": 79.3,
+        "range_5y_mean_computed": 65.96
+      },
+      {
+        "gas_day": "2026-07-08",
+        "full_pct": 51.11,
+        "prior_year_pct": 61.59,
+        "range_5y_min": 50.0,
+        "range_5y_max": 79.58,
+        "range_5y_mean_computed": 66.34
+      },
+      {
+        "gas_day": "2026-07-09",
+        "full_pct": 51.32,
+        "prior_year_pct": 61.56,
+        "range_5y_min": 50.29,
+        "range_5y_max": 79.85,
+        "range_5y_mean_computed": 66.61
+      },
+      {
+        "gas_day": "2026-07-10",
+        "full_pct": 51.53,
+        "prior_year_pct": 61.92,
+        "range_5y_min": 50.7,
+        "range_5y_max": 80.09,
+        "range_5y_mean_computed": 66.96
+      },
+      {
+        "gas_day": "2026-07-11",
+        "full_pct": 51.87,
+        "prior_year_pct": 62.23,
+        "range_5y_min": 51.12,
+        "range_5y_max": 80.32,
+        "range_5y_mean_computed": 67.24
+      },
+      {
+        "gas_day": "2026-07-12",
+        "full_pct": 52.24,
+        "prior_year_pct": 62.63,
+        "range_5y_min": 51.41,
+        "range_5y_max": 80.55,
+        "range_5y_mean_computed": 67.51
+      },
+      {
+        "gas_day": "2026-07-13",
+        "full_pct": 52.53,
+        "prior_year_pct": 63.02,
+        "range_5y_min": 51.57,
+        "range_5y_max": 80.83,
+        "range_5y_mean_computed": 67.78
+      },
+      {
+        "gas_day": "2026-07-14",
+        "full_pct": 52.77,
+        "prior_year_pct": 63.32,
+        "range_5y_min": 51.74,
+        "range_5y_max": 81.12,
+        "range_5y_mean_computed": 68.05
+      },
+      {
+        "gas_day": "2026-07-15",
+        "full_pct": 53.0,
+        "prior_year_pct": 63.61,
+        "range_5y_min": 51.94,
+        "range_5y_max": 81.36,
+        "range_5y_mean_computed": 68.34
+      },
+      {
+        "gas_day": "2026-07-16",
+        "full_pct": 53.16,
+        "prior_year_pct": 63.82,
+        "range_5y_min": 52.23,
+        "range_5y_max": 81.59,
+        "range_5y_mean_computed": 68.65
+      },
+      {
+        "gas_day": "2026-07-17",
+        "full_pct": 53.37,
+        "prior_year_pct": 64.05,
+        "range_5y_min": 52.53,
+        "range_5y_max": 81.88,
+        "range_5y_mean_computed": 68.94
+      },
+      {
+        "gas_day": "2026-07-18",
+        "full_pct": 53.68,
+        "prior_year_pct": 64.34,
+        "range_5y_min": 52.83,
+        "range_5y_max": 82.11,
+        "range_5y_mean_computed": 69.2
+      },
+      {
+        "gas_day": "2026-07-19",
+        "full_pct": 54.0,
+        "prior_year_pct": 64.7,
+        "range_5y_min": 53.05,
+        "range_5y_max": 82.33,
+        "range_5y_mean_computed": 69.46
+      },
+      {
+        "gas_day": "2026-07-20",
+        "full_pct": 54.21,
+        "prior_year_pct": 65.08,
+        "range_5y_min": 53.24,
+        "range_5y_max": 82.57,
+        "range_5y_mean_computed": 69.73
+      },
+      {
+        "gas_day": "2026-07-21",
+        "full_pct": 54.38,
+        "prior_year_pct": 65.36,
+        "range_5y_min": 53.41,
+        "range_5y_max": 82.89,
+        "range_5y_mean_computed": 69.99
+      },
+      {
+        "gas_day": "2026-07-22",
+        "full_pct": 54.61,
+        "prior_year_pct": 65.65,
+        "range_5y_min": 53.58,
+        "range_5y_max": 83.15,
+        "range_5y_mean_computed": 70.27
+      },
+      {
+        "gas_day": "2026-07-23",
+        "full_pct": 54.82,
+        "prior_year_pct": 65.94,
+        "range_5y_min": 53.92,
+        "range_5y_max": 83.51,
+        "range_5y_mean_computed": 70.6
+      },
+      {
+        "gas_day": "2026-07-24",
+        "full_pct": 55.07,
+        "prior_year_pct": 66.19,
+        "range_5y_min": 54.34,
+        "range_5y_max": 83.77,
+        "range_5y_mean_computed": 70.9
+      },
+      {
+        "gas_day": "2026-07-25",
+        "full_pct": 55.35,
+        "prior_year_pct": 66.47,
+        "range_5y_min": 54.75,
+        "range_5y_max": 84.02,
+        "range_5y_mean_computed": 71.2
+      },
+      {
+        "gas_day": "2026-07-26",
+        "full_pct": 55.67,
+        "prior_year_pct": 66.83,
+        "range_5y_min": 55.08,
+        "range_5y_max": 84.29,
+        "range_5y_mean_computed": 71.51
+      },
+      {
+        "gas_day": "2026-07-27",
+        "full_pct": 55.91,
+        "prior_year_pct": 67.28,
+        "range_5y_min": 55.4,
+        "range_5y_max": 84.55,
+        "range_5y_mean_computed": 71.85
+      },
+      {
+        "gas_day": "2026-07-28",
+        "full_pct": 56.15,
+        "prior_year_pct": 67.59,
+        "range_5y_min": 55.75,
+        "range_5y_max": 84.8,
+        "range_5y_mean_computed": 72.16
+      },
+      {
+        "gas_day": "2026-07-29",
+        "full_pct": 56.4,
+        "prior_year_pct": 67.94,
+        "range_5y_min": 56.1,
+        "range_5y_max": 85.18,
+        "range_5y_mean_computed": 72.48
+      },
+      {
+        "gas_day": "2026-07-30",
+        "full_pct": 56.63,
+        "prior_year_pct": 68.28,
+        "range_5y_min": 56.45,
+        "range_5y_max": 85.56,
+        "range_5y_mean_computed": 72.82
+      },
+      {
+        "gas_day": "2026-07-31",
+        "full_pct": 56.86,
+        "prior_year_pct": 68.58,
+        "range_5y_min": 56.83,
+        "range_5y_max": 85.86,
+        "range_5y_mean_computed": 73.14
+      },
+      {
+        "gas_day": "2026-08-01",
+        "full_pct": 57.09,
+        "prior_year_pct": 68.85,
+        "range_5y_min": 57.28,
+        "range_5y_max": 85.75,
+        "range_5y_mean_computed": 73.45
+      },
+      {
+        "gas_day": "2026-08-02",
+        "full_pct": 57.41,
+        "prior_year_pct": 69.24,
+        "range_5y_min": 57.63,
+        "range_5y_max": 86.03,
+        "range_5y_mean_computed": 73.77
+      },
+      {
+        "gas_day": "2026-08-03",
+        "full_pct": 57.64,
+        "prior_year_pct": 69.62,
+        "range_5y_min": 57.93,
+        "range_5y_max": 86.29,
+        "range_5y_mean_computed": 74.09
+      },
       {
         "gas_day": "2026-08-04",
-        "full_pct": 57.85
+        "full_pct": 57.85,
+        "prior_year_pct": 69.96,
+        "range_5y_min": 58.23,
+        "range_5y_max": 86.51,
+        "range_5y_mean_computed": 74.38
       },
+      {
+        "gas_day": "2026-08-05",
+        "full_pct": 58.08,
+        "prior_year_pct": 70.3,
+        "range_5y_min": 58.53,
+        "range_5y_max": 86.82,
+        "range_5y_mean_computed": 74.6
+      },
+      {
+        "gas_day": "2026-08-06",
+        "full_pct": 58.3,
+        "prior_year_pct": 70.62,
+        "range_5y_min": 58.91,
+        "range_5y_max": 87.14,
+        "range_5y_mean_computed": 74.93
+      },
+      {
+        "gas_day": "2026-08-07",
+        "full_pct": 58.53,
+        "prior_year_pct": 70.93,
+        "range_5y_min": 59.3,
+        "range_5y_max": 87.44,
+        "range_5y_mean_computed": 75.26
+      },
+      {
+        "gas_day": "2026-08-08",
+        "full_pct": 58.82,
+        "prior_year_pct": 71.25,
+        "range_5y_min": 59.69,
+        "range_5y_max": 87.73,
+        "range_5y_mean_computed": 75.58
+      },
+      {
+        "gas_day": "2026-08-09",
+        "full_pct": 59.11,
+        "prior_year_pct": 71.57,
+        "range_5y_min": 59.99,
+        "range_5y_max": 88.01,
+        "range_5y_mean_computed": 75.89
+      },
+      {
+        "gas_day": "2026-08-10",
+        "full_pct": 59.38,
+        "prior_year_pct": 72.01,
+        "range_5y_min": 60.32,
+        "range_5y_max": 88.28,
+        "range_5y_mean_computed": 76.23
+      },
+      {
+        "gas_day": "2026-08-11",
+        "full_pct": 59.64,
+        "prior_year_pct": 72.31,
+        "range_5y_min": 60.6,
+        "range_5y_max": 88.57,
+        "range_5y_mean_computed": 76.55
+      },
+      {
+        "gas_day": "2026-08-12",
+        "full_pct": 59.9,
+        "prior_year_pct": 72.54,
+        "range_5y_min": 60.91,
+        "range_5y_max": 88.94,
+        "range_5y_mean_computed": 76.85
+      },
+      {
+        "gas_day": "2026-08-13",
+        "full_pct": 60.17,
+        "prior_year_pct": 72.74,
+        "range_5y_min": 61.24,
+        "range_5y_max": 89.3,
+        "range_5y_mean_computed": 77.17
+      },
+      {
+        "gas_day": "2026-08-14",
+        "full_pct": 60.44,
+        "prior_year_pct": 72.99,
+        "range_5y_min": 61.65,
+        "range_5y_max": 89.59,
+        "range_5y_mean_computed": 77.49
+      },
+      {
+        "gas_day": "2026-08-15",
+        "full_pct": 60.8,
+        "prior_year_pct": 73.31,
+        "range_5y_min": 62.04,
+        "range_5y_max": 89.73,
+        "range_5y_mean_computed": 77.8
+      },
+      {
+        "gas_day": "2026-08-16",
+        "full_pct": 61.13,
+        "prior_year_pct": 73.63,
+        "range_5y_min": 62.38,
+        "range_5y_max": 90.0,
+        "range_5y_mean_computed": 78.12
+      },
+      {
+        "gas_day": "2026-08-17",
+        "full_pct": 61.37,
+        "prior_year_pct": 73.95,
+        "range_5y_min": 62.67,
+        "range_5y_max": 90.29,
+        "range_5y_mean_computed": 78.43
+      },
+      {
+        "gas_day": "2026-08-18",
+        "full_pct": 61.61,
+        "prior_year_pct": 74.24,
+        "range_5y_min": 62.98,
+        "range_5y_max": 90.59,
+        "range_5y_mean_computed": 78.74
+      },
+      {
+        "gas_day": "2026-08-19",
+        "full_pct": 61.82,
+        "prior_year_pct": 74.53,
+        "range_5y_min": 63.29,
+        "range_5y_max": 90.9,
+        "range_5y_mean_computed": 79.05
+      },
+      {
+        "gas_day": "2026-08-20",
+        "full_pct": 62.04,
+        "prior_year_pct": 74.8,
+        "range_5y_min": 63.63,
+        "range_5y_max": 91.2,
+        "range_5y_mean_computed": 79.37
+      },
+      {
+        "gas_day": "2026-08-21",
+        "full_pct": 62.32,
+        "prior_year_pct": 75.08,
+        "range_5y_min": 64.0,
+        "range_5y_max": 91.41,
+        "range_5y_mean_computed": 79.68
+      },
+      {
+        "gas_day": "2026-08-22",
+        "full_pct": 62.65,
+        "prior_year_pct": 75.35,
+        "range_5y_min": 64.37,
+        "range_5y_max": 91.48,
+        "range_5y_mean_computed": 79.94
+      },
+      {
+        "gas_day": "2026-08-23",
+        "full_pct": 62.99,
+        "prior_year_pct": 75.67,
+        "range_5y_min": 64.7,
+        "range_5y_max": 91.71,
+        "range_5y_mean_computed": 80.23
+      },
+      {
+        "gas_day": "2026-08-24",
+        "full_pct": 63.28,
+        "prior_year_pct": 75.99,
+        "range_5y_min": 65.04,
+        "range_5y_max": 91.82,
+        "range_5y_mean_computed": 80.5
+      },
+      {
+        "gas_day": "2026-08-25",
+        "full_pct": 63.55,
+        "prior_year_pct": 76.24,
+        "range_5y_min": 65.35,
+        "range_5y_max": 91.97,
+        "range_5y_mean_computed": 80.77
+      },
+      {
+        "gas_day": "2026-08-26",
+        "full_pct": 63.81,
+        "prior_year_pct": 76.46,
+        "range_5y_min": 65.67,
+        "range_5y_max": 92.16,
+        "range_5y_mean_computed": 81.02
+      },
+      {
+        "gas_day": "2026-08-27",
+        "full_pct": 64.09,
+        "prior_year_pct": 76.64,
+        "range_5y_min": 66.02,
+        "range_5y_max": 92.38,
+        "range_5y_mean_computed": 81.28
+      },
+      {
+        "gas_day": "2026-08-28",
+        "full_pct": 64.38,
+        "prior_year_pct": 76.85,
+        "range_5y_min": 66.4,
+        "range_5y_max": 92.5,
+        "range_5y_mean_computed": 81.49
+      },
+      {
+        "gas_day": "2026-08-29",
+        "full_pct": 64.74,
+        "prior_year_pct": 77.09,
+        "range_5y_min": 66.79,
+        "range_5y_max": 92.55,
+        "range_5y_mean_computed": 81.71
+      },
+      {
+        "gas_day": "2026-08-30",
+        "full_pct": 65.1,
+        "prior_year_pct": 77.38,
+        "range_5y_min": 67.11,
+        "range_5y_max": 92.65,
+        "range_5y_mean_computed": 81.93
+      },
+      {
+        "gas_day": "2026-08-31",
+        "full_pct": 65.4,
+        "prior_year_pct": 77.65,
+        "range_5y_min": 67.29,
+        "range_5y_max": 92.8,
+        "range_5y_mean_computed": 82.12
+      },
+      {
+        "gas_day": "2026-09-01",
+        "full_pct": 65.62,
+        "prior_year_pct": 78.1,
+        "range_5y_min": 67.72,
+        "range_5y_max": 92.73,
+        "range_5y_mean_computed": 82.33
+      },
+      {
+        "gas_day": "2026-09-02",
+        "full_pct": 65.84,
+        "prior_year_pct": 78.29,
+        "range_5y_min": 67.93,
+        "range_5y_max": 92.76,
+        "range_5y_mean_computed": 82.5
+      },
+      {
+        "gas_day": "2026-09-03",
+        "full_pct": 66.07,
+        "prior_year_pct": 78.51,
+        "range_5y_min": 68.16,
+        "range_5y_max": 92.95,
+        "range_5y_mean_computed": 82.72
+      },
+      {
+        "gas_day": "2026-09-04",
+        "full_pct": 66.35,
+        "prior_year_pct": 78.74,
+        "range_5y_min": 68.46,
+        "range_5y_max": 93.06,
+        "range_5y_mean_computed": 82.94
+      },
+      {
+        "gas_day": "2026-09-05",
+        "full_pct": 66.59,
+        "prior_year_pct": 78.95,
+        "range_5y_min": 68.79,
+        "range_5y_max": 93.15,
+        "range_5y_mean_computed": 83.14
+      },
+      {
+        "gas_day": "2026-09-06",
+        "full_pct": 66.92,
+        "prior_year_pct": 79.2,
+        "range_5y_min": 69.12,
+        "range_5y_max": 93.2,
+        "range_5y_mean_computed": 83.34
+      },
+      {
+        "gas_day": "2026-09-07",
+        "full_pct": 67.14,
+        "prior_year_pct": 79.48,
+        "range_5y_min": 69.3,
+        "range_5y_max": 93.25,
+        "range_5y_mean_computed": 83.51
+      },
+      {
+        "gas_day": "2026-09-08",
+        "full_pct": 67.35,
+        "prior_year_pct": 79.63,
+        "range_5y_min": 69.51,
+        "range_5y_max": 93.31,
+        "range_5y_mean_computed": 83.68
+      },
+      {
+        "gas_day": "2026-09-09",
+        "full_pct": 67.53,
+        "prior_year_pct": 79.73,
+        "range_5y_min": 69.72,
+        "range_5y_max": 93.43,
+        "range_5y_mean_computed": 83.84
+      },
+      {
+        "gas_day": "2026-09-10",
+        "full_pct": 67.66,
+        "prior_year_pct": 79.86,
+        "range_5y_min": 69.93,
+        "range_5y_max": 93.54,
+        "range_5y_mean_computed": 84.02
+      },
+      {
+        "gas_day": "2026-09-11",
+        "full_pct": 67.78,
+        "prior_year_pct": 79.98,
+        "range_5y_min": 70.22,
+        "range_5y_max": 93.57,
+        "range_5y_mean_computed": 84.19
+      },
+      {
+        "gas_day": "2026-09-12",
+        "full_pct": 68.04,
+        "prior_year_pct": 80.12,
+        "range_5y_min": 70.51,
+        "range_5y_max": 93.57,
+        "range_5y_mean_computed": 84.33
+      },
+      {
+        "gas_day": "2026-09-13",
+        "full_pct": 68.32,
+        "prior_year_pct": 80.35,
+        "range_5y_min": 70.68,
+        "range_5y_max": 93.58,
+        "range_5y_mean_computed": 84.46
+      },
+      {
+        "gas_day": "2026-09-14",
+        "full_pct": 68.5,
+        "prior_year_pct": 80.6,
+        "range_5y_min": 70.82,
+        "range_5y_max": 93.59,
+        "range_5y_mean_computed": 84.6
+      },
+      {
+        "gas_day": "2026-09-15",
+        "full_pct": 68.67,
+        "prior_year_pct": 80.83,
+        "range_5y_min": 70.93,
+        "range_5y_max": 93.65,
+        "range_5y_mean_computed": 84.75
+      },
+      {
+        "gas_day": "2026-09-16",
+        "full_pct": 68.86,
+        "prior_year_pct": 80.97,
+        "range_5y_min": 71.05,
+        "range_5y_max": 93.74,
+        "range_5y_mean_computed": 84.89
+      },
+      {
+        "gas_day": "2026-09-17",
+        "full_pct": 69.07,
+        "prior_year_pct": 81.09,
+        "range_5y_min": 71.26,
+        "range_5y_max": 93.87,
+        "range_5y_mean_computed": 85.05
+      },
+      {
+        "gas_day": "2026-09-18",
+        "full_pct": 69.31,
+        "prior_year_pct": 81.23,
+        "range_5y_min": 71.55,
+        "range_5y_max": 93.96,
+        "range_5y_mean_computed": 85.24
+      },
+      {
+        "gas_day": "2026-09-19",
+        "full_pct": 69.63,
+        "prior_year_pct": 81.38,
+        "range_5y_min": 71.86,
+        "range_5y_max": 94.06,
+        "range_5y_mean_computed": 85.41
+      },
+      {
+        "gas_day": "2026-09-20",
+        "full_pct": 69.95,
+        "prior_year_pct": 81.61,
+        "range_5y_min": 72.04,
+        "range_5y_max": 94.11,
+        "range_5y_mean_computed": 85.56
+      },
+      {
+        "gas_day": "2026-09-21",
+        "full_pct": 70.15,
+        "prior_year_pct": 81.85,
+        "range_5y_min": 72.2,
+        "range_5y_max": 94.2,
+        "range_5y_mean_computed": 85.72
+      },
+      {
+        "gas_day": "2026-09-22",
+        "full_pct": 70.25,
+        "prior_year_pct": 81.96,
+        "range_5y_min": 72.36,
+        "range_5y_max": 94.32,
+        "range_5y_mean_computed": 85.87
+      },
+      {
+        "gas_day": "2026-09-23",
+        "full_pct": 70.36,
+        "prior_year_pct": 82.0,
+        "range_5y_min": 72.57,
+        "range_5y_max": 94.49,
+        "range_5y_mean_computed": 86.01
+      },
+      {
+        "gas_day": "2026-09-24",
+        "full_pct": 70.46,
+        "prior_year_pct": 82.03,
+        "range_5y_min": 72.81,
+        "range_5y_max": 94.68,
+        "range_5y_mean_computed": 86.17
+      },
+      {
+        "gas_day": "2026-09-25",
+        "full_pct": 70.63,
+        "prior_year_pct": 82.09,
+        "range_5y_min": 73.42,
+        "range_5y_max": 94.8,
+        "range_5y_mean_computed": 86.41
+      },
+      {
+        "gas_day": "2026-09-26",
+        "full_pct": 70.89,
+        "prior_year_pct": 82.17,
+        "range_5y_min": 73.81,
+        "range_5y_max": 94.9,
+        "range_5y_mean_computed": 86.57
+      },
+      {
+        "gas_day": "2026-09-27",
+        "full_pct": 71.18,
+        "prior_year_pct": 82.34,
+        "range_5y_min": 74.08,
+        "range_5y_max": 95.03,
+        "range_5y_mean_computed": 86.74
+      },
+      {
+        "gas_day": "2026-09-28",
+        "full_pct": 71.34,
+        "prior_year_pct": 82.5,
+        "range_5y_min": 74.29,
+        "range_5y_max": 95.15,
+        "range_5y_mean_computed": 86.88
+      },
+      {
+        "gas_day": "2026-09-29",
+        "full_pct": 71.55,
+        "prior_year_pct": 82.59,
+        "range_5y_min": 74.54,
+        "range_5y_max": 95.28,
+        "range_5y_mean_computed": 87.05
+      },
+      {
+        "gas_day": "2026-09-30",
+        "full_pct": 71.64,
+        "prior_year_pct": 82.5,
+        "range_5y_min": 74.71,
+        "range_5y_max": 95.5,
+        "range_5y_mean_computed": 87.16
+      },
+      {
+        "gas_day": "2026-10-01",
+        "full_pct": 71.98,
+        "prior_year_pct": 82.59,
+        "range_5y_min": 74.93,
+        "range_5y_max": 95.87,
+        "range_5y_mean_computed": 87.35
+      },
+      {
+        "gas_day": "2026-10-02",
+        "full_pct": 72.15,
+        "prior_year_pct": 82.55,
+        "range_5y_min": 75.17,
+        "range_5y_max": 96.02,
+        "range_5y_mean_computed": 87.48
+      },
+      {
+        "gas_day": "2026-10-03",
+        "full_pct": 72.41,
+        "prior_year_pct": 82.61,
+        "range_5y_min": 75.48,
+        "range_5y_max": 96.2,
+        "range_5y_mean_computed": 87.65
+      },
+      {
+        "gas_day": "2026-10-04",
+        "full_pct": 72.68,
+        "prior_year_pct": 82.75,
+        "range_5y_min": 75.65,
+        "range_5y_max": 96.34,
+        "range_5y_mean_computed": 87.79
+      },
+      {
+        "gas_day": "2026-10-05",
+        "full_pct": 72.84,
+        "prior_year_pct": 82.88,
+        "range_5y_min": 75.87,
+        "range_5y_max": 96.41,
+        "range_5y_mean_computed": 87.94
+      },
+      {
+        "gas_day": "2026-10-06",
+        "full_pct": 72.96,
+        "prior_year_pct": 82.89,
+        "range_5y_min": 75.99,
+        "range_5y_max": 96.56,
+        "range_5y_mean_computed": 88.07
+      },
+      {
+        "gas_day": "2026-10-07",
+        "full_pct": 73.12,
+        "prior_year_pct": 82.86,
+        "range_5y_min": 76.04,
+        "range_5y_max": 96.73,
+        "range_5y_mean_computed": 88.15
+      },
+      {
+        "gas_day": "2026-10-08",
+        "full_pct": 73.3,
+        "prior_year_pct": 82.83,
+        "range_5y_min": 76.15,
+        "range_5y_max": 96.88,
+        "range_5y_mean_computed": 88.28
+      },
+      {
+        "gas_day": "2026-10-09",
+        "full_pct": 73.46,
+        "prior_year_pct": 82.82,
+        "range_5y_min": 76.37,
+        "range_5y_max": 96.96,
+        "range_5y_mean_computed": 88.41
+      },
+      {
+        "gas_day": "2026-10-10",
+        "full_pct": 73.68,
+        "prior_year_pct": 82.88,
+        "range_5y_min": 76.98,
+        "range_5y_max": 97.04,
+        "range_5y_mean_computed": 88.62
+      },
+      {
+        "gas_day": "2026-10-11",
+        "full_pct": 73.87,
+        "prior_year_pct": 83.03,
+        "range_5y_min": 76.98,
+        "range_5y_max": 97.19,
+        "range_5y_mean_computed": 88.72
+      },
+      {
+        "gas_day": "2026-10-12",
+        "full_pct": 73.97,
+        "prior_year_pct": 83.15,
+        "range_5y_min": 77.03,
+        "range_5y_max": 97.33,
+        "range_5y_mean_computed": 88.83
+      },
+      {
+        "gas_day": "2026-10-13",
+        "full_pct": 74.08,
+        "prior_year_pct": 83.09,
+        "range_5y_min": 76.97,
+        "range_5y_max": 97.54,
+        "range_5y_mean_computed": 88.88
+      },
+      {
+        "gas_day": "2026-10-14",
+        "full_pct": 74.17,
+        "prior_year_pct": 83.04,
+        "range_5y_min": 76.96,
+        "range_5y_max": 97.76,
+        "range_5y_mean_computed": 88.93
+      },
+      {
+        "gas_day": "2026-10-15",
+        "full_pct": 74.24,
+        "prior_year_pct": 82.93,
+        "range_5y_min": 76.95,
+        "range_5y_max": 97.92,
+        "range_5y_mean_computed": 88.99
+      },
+      {
+        "gas_day": "2026-10-16",
+        "full_pct": 74.33,
+        "prior_year_pct": 82.81,
+        "range_5y_min": 77.03,
+        "range_5y_max": 97.94,
+        "range_5y_mean_computed": 89.05
+      },
+      {
+        "gas_day": "2026-10-17",
+        "full_pct": 74.49,
+        "prior_year_pct": 82.75,
+        "range_5y_min": 77.12,
+        "range_5y_max": 97.95,
+        "range_5y_mean_computed": 89.11
+      },
+      {
+        "gas_day": "2026-10-18",
+        "full_pct": 74.59,
+        "prior_year_pct": 82.78,
+        "range_5y_min": 77.12,
+        "range_5y_max": 97.97,
+        "range_5y_mean_computed": 89.16
+      },
+      {
+        "gas_day": "2026-10-19",
+        "full_pct": 74.61,
+        "prior_year_pct": 82.84,
+        "range_5y_min": 77.18,
+        "range_5y_max": 98.02,
+        "range_5y_mean_computed": 89.24
+      },
+      {
+        "gas_day": "2026-10-20",
+        "full_pct": 74.58,
+        "prior_year_pct": 82.82,
+        "range_5y_min": 77.31,
+        "range_5y_max": 98.11,
+        "range_5y_mean_computed": 89.33
+      },
+      {
+        "gas_day": "2026-10-21",
+        "full_pct": 74.6,
+        "prior_year_pct": 82.82,
+        "range_5y_min": 77.32,
+        "range_5y_max": 98.27,
+        "range_5y_mean_computed": 89.39
+      },
+      {
+        "gas_day": "2026-10-22",
+        "full_pct": 74.67,
+        "prior_year_pct": 82.82,
+        "range_5y_min": 77.26,
+        "range_5y_max": 98.43,
+        "range_5y_mean_computed": 89.45
+      },
+      {
+        "gas_day": "2026-10-23",
+        "full_pct": 74.71,
+        "prior_year_pct": 82.86,
+        "range_5y_min": 77.24,
+        "range_5y_max": 98.47,
+        "range_5y_mean_computed": 89.49
+      },
+      {
+        "gas_day": "2026-10-24",
+        "full_pct": 74.71,
+        "prior_year_pct": 82.86,
+        "range_5y_min": 77.25,
+        "range_5y_max": 98.53,
+        "range_5y_mean_computed": 89.54
+      },
+      {
+        "gas_day": "2026-10-25",
+        "full_pct": 74.92,
+        "prior_year_pct": 82.79,
+        "range_5y_min": 77.13,
+        "range_5y_max": 98.83,
+        "range_5y_mean_computed": 89.57
+      },
+      {
+        "gas_day": "2026-10-26",
+        "full_pct": 74.93,
+        "prior_year_pct": 82.91,
+        "range_5y_min": 77.04,
+        "range_5y_max": 98.61,
+        "range_5y_mean_computed": 89.56
+      },
+      {
+        "gas_day": "2026-10-27",
+        "full_pct": 74.96,
+        "prior_year_pct": 82.86,
+        "range_5y_min": 77.07,
+        "range_5y_max": 98.66,
+        "range_5y_mean_computed": 89.6
+      },
+      {
+        "gas_day": "2026-10-28",
+        "full_pct": 74.9,
+        "prior_year_pct": 82.83,
+        "range_5y_min": 77.03,
+        "range_5y_max": 98.84,
+        "range_5y_mean_computed": 89.66
+      },
+      {
+        "gas_day": "2026-10-29",
+        "full_pct": 74.77,
+        "prior_year_pct": 82.79,
+        "range_5y_min": 77.01,
+        "range_5y_max": 99.01,
+        "range_5y_mean_computed": 89.68
+      },
+      {
+        "gas_day": "2026-10-30",
+        "full_pct": 74.69,
+        "prior_year_pct": 82.8,
+        "range_5y_min": 77.0,
+        "range_5y_max": 99.1,
+        "range_5y_mean_computed": 89.77
+      },
+      {
+        "gas_day": "2026-10-31",
+        "full_pct": 74.62,
+        "prior_year_pct": 82.82,
+        "range_5y_min": 77.12,
+        "range_5y_max": 99.19,
+        "range_5y_mean_computed": 89.82
+      },
+      {
+        "gas_day": "2026-11-01",
+        "full_pct": 74.56,
+        "prior_year_pct": 82.81,
+        "range_5y_min": 77.12,
+        "range_5y_max": 99.29,
+        "range_5y_mean_computed": 89.88
+      },
+      {
+        "gas_day": "2026-11-02",
+        "full_pct": 74.32,
+        "prior_year_pct": 82.9,
+        "range_5y_min": 76.86,
+        "range_5y_max": 99.37,
+        "range_5y_mean_computed": 89.88
+      },
+      {
+        "gas_day": "2026-11-03",
+        "full_pct": 74.06,
+        "prior_year_pct": 83.02,
+        "range_5y_min": 76.55,
+        "range_5y_max": 99.38,
+        "range_5y_mean_computed": 89.84
+      },
+      {
+        "gas_day": "2026-11-04",
+        "full_pct": 73.73,
+        "prior_year_pct": 83.02,
+        "range_5y_min": 76.29,
+        "range_5y_max": 99.43,
+        "range_5y_mean_computed": 89.77
+      },
+      {
+        "gas_day": "2026-11-05",
+        "full_pct": 73.39,
+        "prior_year_pct": 82.97,
+        "range_5y_min": 76.05,
+        "range_5y_max": 99.5,
+        "range_5y_mean_computed": 89.68
+      },
+      {
+        "gas_day": "2026-11-06",
+        "full_pct": 72.99,
+        "prior_year_pct": 82.83,
+        "range_5y_min": 75.96,
+        "range_5y_max": 99.5,
+        "range_5y_mean_computed": 89.59
+      },
+      {
+        "gas_day": "2026-11-07",
+        "full_pct": 72.66,
+        "prior_year_pct": 82.68,
+        "range_5y_min": 75.9,
+        "range_5y_max": 99.48,
+        "range_5y_mean_computed": 89.48
+      },
+      {
+        "gas_day": "2026-11-08",
+        "full_pct": 72.37,
+        "prior_year_pct": 82.61,
+        "range_5y_min": 75.63,
+        "range_5y_max": 99.44,
+        "range_5y_mean_computed": 89.36
+      },
+      {
+        "gas_day": "2026-11-09",
+        "full_pct": 71.97,
+        "prior_year_pct": 82.55,
+        "range_5y_min": 75.33,
+        "range_5y_max": 99.4,
+        "range_5y_mean_computed": 89.24
+      },
+      {
+        "gas_day": "2026-11-10",
+        "full_pct": 71.58,
+        "prior_year_pct": 82.39,
+        "range_5y_min": 75.03,
+        "range_5y_max": 99.35,
+        "range_5y_mean_computed": 89.11
+      },
+      {
+        "gas_day": "2026-11-11",
+        "full_pct": 71.24,
+        "prior_year_pct": 82.3,
+        "range_5y_min": 74.73,
+        "range_5y_max": 99.37,
+        "range_5y_mean_computed": 88.99
+      },
+      {
+        "gas_day": "2026-11-12",
+        "full_pct": 71.01,
+        "prior_year_pct": 82.22,
+        "range_5y_min": 74.41,
+        "range_5y_max": 99.37,
+        "range_5y_mean_computed": 88.83
+      },
+      {
+        "gas_day": "2026-11-13",
+        "full_pct": 70.77,
+        "prior_year_pct": 82.11,
+        "range_5y_min": 74.23,
+        "range_5y_max": 99.29,
+        "range_5y_mean_computed": 88.68
+      },
+      {
+        "gas_day": "2026-11-14",
+        "full_pct": 70.56,
+        "prior_year_pct": 82.03,
+        "range_5y_min": 74.12,
+        "range_5y_max": 99.27,
+        "range_5y_mean_computed": 88.54
+      },
+      {
+        "gas_day": "2026-11-15",
+        "full_pct": 70.4,
+        "prior_year_pct": 81.98,
+        "range_5y_min": 73.8,
+        "range_5y_max": 99.23,
+        "range_5y_mean_computed": 88.36
+      },
+      {
+        "gas_day": "2026-11-16",
+        "full_pct": 70.17,
+        "prior_year_pct": 81.89,
+        "range_5y_min": 73.42,
+        "range_5y_max": 99.07,
+        "range_5y_mean_computed": 88.16
+      },
+      {
+        "gas_day": "2026-11-17",
+        "full_pct": 69.97,
+        "prior_year_pct": 81.62,
+        "range_5y_min": 73.09,
+        "range_5y_max": 98.91,
+        "range_5y_mean_computed": 87.95
+      },
+      {
+        "gas_day": "2026-11-18",
+        "full_pct": 69.85,
+        "prior_year_pct": 81.16,
+        "range_5y_min": 72.81,
+        "range_5y_max": 98.84,
+        "range_5y_mean_computed": 87.68
+      },
+      {
+        "gas_day": "2026-11-19",
+        "full_pct": 69.61,
+        "prior_year_pct": 80.7,
+        "range_5y_min": 72.61,
+        "range_5y_max": 98.87,
+        "range_5y_mean_computed": 87.44
+      },
+      {
+        "gas_day": "2026-11-20",
+        "full_pct": 69.34,
+        "prior_year_pct": 80.14,
+        "range_5y_min": 72.46,
+        "range_5y_max": 98.75,
+        "range_5y_mean_computed": 87.17
+      },
+      {
+        "gas_day": "2026-11-21",
+        "full_pct": 69.15,
+        "prior_year_pct": 79.54,
+        "range_5y_min": 72.27,
+        "range_5y_max": 98.56,
+        "range_5y_mean_computed": 86.81
+      },
+      {
+        "gas_day": "2026-11-22",
+        "full_pct": 68.91,
+        "prior_year_pct": 79.07,
+        "range_5y_min": 71.86,
+        "range_5y_max": 98.27,
+        "range_5y_mean_computed": 86.42
+      },
+      {
+        "gas_day": "2026-11-23",
+        "full_pct": 68.4,
+        "prior_year_pct": 78.63,
+        "range_5y_min": 71.38,
+        "range_5y_max": 98.04,
+        "range_5y_mean_computed": 86.07
+      },
+      {
+        "gas_day": "2026-11-24",
+        "full_pct": 67.83,
+        "prior_year_pct": 78.08,
+        "range_5y_min": 70.82,
+        "range_5y_max": 97.79,
+        "range_5y_mean_computed": 85.73
+      },
+      {
+        "gas_day": "2026-11-25",
+        "full_pct": 67.2,
+        "prior_year_pct": 77.52,
+        "range_5y_min": 70.29,
+        "range_5y_max": 97.56,
+        "range_5y_mean_computed": 85.37
+      },
+      {
+        "gas_day": "2026-11-26",
+        "full_pct": 66.59,
+        "prior_year_pct": 76.93,
+        "range_5y_min": 69.78,
+        "range_5y_max": 97.29,
+        "range_5y_mean_computed": 85.01
+      },
+      {
+        "gas_day": "2026-11-27",
+        "full_pct": 65.97,
+        "prior_year_pct": 76.4,
+        "range_5y_min": 69.36,
+        "range_5y_max": 96.86,
+        "range_5y_mean_computed": 84.64
+      },
+      {
+        "gas_day": "2026-11-28",
+        "full_pct": 65.51,
+        "prior_year_pct": 75.94,
+        "range_5y_min": 68.93,
+        "range_5y_max": 96.37,
+        "range_5y_mean_computed": 84.22
+      },
+      {
+        "gas_day": "2026-11-29",
+        "full_pct": 65.06,
+        "prior_year_pct": 75.62,
+        "range_5y_min": 68.34,
+        "range_5y_max": 95.78,
+        "range_5y_mean_computed": 83.74
+      },
+      {
+        "gas_day": "2026-11-30",
+        "full_pct": 64.52,
+        "prior_year_pct": 75.21,
+        "range_5y_min": 67.79,
+        "range_5y_max": 95.21,
+        "range_5y_mean_computed": 83.29
+      },
+      {
+        "gas_day": "2026-12-01",
+        "full_pct": 63.93,
+        "prior_year_pct": 74.79,
+        "range_5y_min": 67.22,
+        "range_5y_max": 94.68,
+        "range_5y_mean_computed": 82.83
+      },
+      {
+        "gas_day": "2026-12-02",
+        "full_pct": 63.31,
+        "prior_year_pct": 74.26,
+        "range_5y_min": 66.64,
+        "range_5y_max": 94.2,
+        "range_5y_mean_computed": 82.33
+      }
+    ],
+    "series": [
       {
         "gas_day": "2026-08-05",
         "full_pct": 58.08
@@ -476,7 +3402,7 @@
       },
       {
         "gas_day": "2026-11-25",
-        "full_pct": 67.21
+        "full_pct": 67.2
       },
       {
         "gas_day": "2026-11-26",
@@ -496,11 +3422,15 @@
       },
       {
         "gas_day": "2026-11-30",
-        "full_pct": 64.49
+        "full_pct": 64.52
       },
       {
         "gas_day": "2026-12-01",
-        "full_pct": 63.94
+        "full_pct": 63.93
+      },
+      {
+        "gas_day": "2026-12-02",
+        "full_pct": 63.31
       }
     ]
   }
