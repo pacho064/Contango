@@ -1,6 +1,6 @@
 {
   "_note": "Written by news_feed.py. Headlines, links and times belong to the named outlets; Contango adds no analysis. Inclusion is not endorsement or verification.",
-  "_updated": "2026-12-05T20:21:01Z",
+  "_updated": "2026-12-06T03:10:19Z",
   "sources": [
     {
       "id": "aljazeera",
@@ -9,7 +9,7 @@
       "status": "ok",
       "feed_used": "https://www.aljazeera.com/xml/rss/all.xml",
       "items_seen": 25,
-      "items_kept": 4,
+      "items_kept": 5,
       "error": null
     },
     {
@@ -18,7 +18,7 @@
       "origin": "US",
       "status": "ok",
       "feed_used": "https://rss.nytimes.com/services/xml/rss/nyt/MiddleEast.xml",
-      "items_seen": 24,
+      "items_seen": 23,
       "items_kept": 8,
       "error": null
     },
@@ -29,7 +29,7 @@
       "status": "ok",
       "feed_used": "https://news.google.com/rss/search?q=site%3Areuters.com+%28Hormuz+OR+Iran+OR+%22Red+Sea%22+OR+Houthi+OR+%22Persian+Gulf%22+OR+%22Bab+el-Mandeb%22+OR+OPEC+OR+Saudi+OR+Iraq%29+when%3A2d&hl=en-US&gl=US&ceid=US:en",
       "items_seen": 100,
-      "items_kept": 15,
+      "items_kept": 14,
       "error": null
     },
     {
@@ -38,7 +38,7 @@
       "origin": "Iran",
       "status": "ok",
       "feed_used": "https://news.google.com/rss/search?q=site%3Atasnimnews.ir+%28Hormuz+OR+Gulf+OR+oil+OR+sanctions+OR+navy%29+when%3A2d&hl=en-US&gl=US&ceid=US:en",
-      "items_seen": 28,
+      "items_seen": 26,
       "items_kept": 19,
       "error": null
     },
@@ -49,7 +49,7 @@
       "status": "ok",
       "feed_used": "https://news.google.com/rss/search?q=site%3Aalmayadeen.net+%28Hormuz+OR+Iran+OR+%22Red+Sea%22+OR+Houthi+OR+%22Persian+Gulf%22+OR+%22Bab+el-Mandeb%22+OR+OPEC+OR+Saudi+OR+Iraq%29+when%3A2d&hl=en-US&gl=US&ceid=US:en",
       "items_seen": 100,
-      "items_kept": 23,
+      "items_kept": 21,
       "error": null
     },
     {
@@ -58,14 +58,14 @@
       "origin": "US",
       "status": "ok",
       "feed_used": "https://news.google.com/rss/search?q=site%3Acriticalthreats.org+%22Iran+Update%22+when%3A7d&hl=en-US&gl=US&ceid=US:en",
-      "items_seen": 17,
-      "items_kept": 15,
+      "items_seen": 16,
+      "items_kept": 14,
       "error": null
     }
   ],
   "daily_updates": [
     {
-      "t": "2026-12-05T01:59:33Z",
+      "t": "2026-12-05T01:58:43Z",
       "source": "ctp",
       "source_name": "ISW / CTP",
       "origin": "US",
@@ -100,6 +100,64 @@
   ],
   "items": [
     {
+      "t": "2026-12-06T00:00:00Z",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "origin": "Qatar",
+      "title": "Iran war live: IRGC says five tankers on fire; Hezbollah protests in Beirut",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2026-12-05T23:34:18Z",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "origin": "Qatar",
+      "title": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
+      "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
+      "tags": [
+        "hormuz",
+        "iran"
+      ]
+    },
+    {
+      "t": "2026-12-05T22:16:18Z",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "origin": "Qatar",
+      "title": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
+      "url": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war?traffic_source=rss",
+      "tags": [
+        "hormuz",
+        "iran"
+      ]
+    },
+    {
+      "t": "2026-12-05T21:11:39Z",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "origin": "Qatar",
+      "title": "Iran’s national identity in the face of the US-Israeli War",
+      "url": "https://www.aljazeera.com/video/upfront/2026/12/5/irans-national-identity-in-the-face-of-the-us-israeli-war?traffic_source=rss",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2026-12-05T20:35:27Z",
+      "source": "nyt",
+      "source_name": "The New York Times",
+      "origin": "US",
+      "title": "Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets",
+      "url": "https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html",
+      "tags": [
+        "red_sea",
+        "gulf"
+      ]
+    },
+    {
       "t": "2026-12-05T20:06:41Z",
       "source": "aljazeera",
       "source_name": "Al Jazeera",
@@ -112,48 +170,14 @@
       ]
     },
     {
-      "t": "2026-12-05T16:15:22Z",
-      "source": "reuters",
-      "source_name": "Reuters",
-      "origin": "UK",
-      "title": "Saudi-led coalition launches response as Houthis threaten Riyadh sites",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX3F2LThWR2FYcXNKTjZlUVBXMUUxVjhURktGV0JDMEJKMUhwejF1ckVhZXFzU0FnaU9WQ19sY2RnWTdwYW1EMUpfNXE0TWROWXpQZURfT21wTU8xVzh3VEQ2eXNSb3M4ZkpyZ1daNkxYandWWHVDWFNfTUdHSTg0aXdrV29zNnZnQmJHWHI1MDZKZWhBVnRISmxzejd4OWljNDhUOVRyYlQ4cFZCM2xQYzV6WkY4T0RNb3dBcUJGbmxzdkIzV0VHaQ?oc=5",
+      "t": "2026-12-05T15:39:39Z",
+      "source": "almayadeen",
+      "source_name": "Al Mayadeen",
+      "origin": "Lebanon",
+      "title": "Riyadh's Al-Faisaliah Tower, Aramco HQ next, YAF warn, urge evacuation",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOThldGNTNW9TTHV5T052ZWFLNW12NDdmV0drdVNoa0JrZkllRkdWOWtnMktDRnR5TEhVcWhYaHcyTEJTQjJ3YkQ1ekxWQTRlNk1NVEJDRW1YdVBqb2MzNjlGQVN5WTNUMy1Uam9zY1NocURRR0pEMHFBZEJ3Tnp2R3A4ekk0T1VIdy1KaHY3U0ZxUV9kSmxmTDF0VnFPb25YQVhyaXAwcUc?oc=5",
       "tags": [
-        "red_sea",
         "gulf"
-      ]
-    },
-    {
-      "t": "2026-12-05T15:33:49Z",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "origin": "Qatar",
-      "title": "Iran can’t hit US soil, but it can bomb US bases: Araghchi at Doha Forum",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum?traffic_source=rss",
-      "tags": [
-        "iran"
-      ]
-    },
-    {
-      "t": "2026-12-05T15:23:42Z",
-      "source": "reuters",
-      "source_name": "Reuters",
-      "origin": "UK",
-      "title": "US F-16 pilot in good condition after fighter downed near Iran, US military says",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaEpFRVBXWlZuTWFoTjF0NDVJamMxcmR5NUZIMENuelJaMU83dURHQjlkbGdZbUxpRFVtVnpKZzdTU2FLLUdJWE1rTjdneEprWXpLdzVNa0cwN1dXS0RuZFFUUjQzNGw5VHN2alJhclZjRmo1VWU3N3VUQXNJamJqemlFUS16LVd1cnY3M3VjSkVQSDYzYWp2S0VoclVVcnRZSXpTNU9LYUZKR0ZvZE15NGYzUzVFQ3BFd0E?oc=5",
-      "tags": [
-        "iran"
-      ]
-    },
-    {
-      "t": "2026-12-05T15:20:01Z",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "origin": "Qatar",
-      "title": "Iran’s Araghchi says US war goals have failed, urges negotiated solution",
-      "url": "https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution?traffic_source=rss",
-      "tags": [
-        "iran"
       ]
     },
     {
@@ -166,18 +190,6 @@
       "tags": [
         "hormuz",
         "iran"
-      ]
-    },
-    {
-      "t": "2026-12-05T14:15:48Z",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "origin": "Qatar",
-      "title": "How are ships getting through Bab al-Mandeb despite Houthi threat?",
-      "url": "https://www.aljazeera.com/news/2026/12/5/how-are-ships-getting-through-bab-al-mandeb-despite-houthi-threat?traffic_source=rss",
-      "tags": [
-        "bab_el_mandeb",
-        "red_sea"
       ]
     },
     {
@@ -270,12 +282,12 @@
       ]
     },
     {
-      "t": "2026-12-05T09:42:30Z",
+      "t": "2026-12-05T09:42:25Z",
       "source": "tasnim",
       "source_name": "Tasnim News Agency",
       "origin": "Iran",
       "title": "Pezeshkian: Iran-Azerbaijan Ties Counter Foreign Pressure",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOFFCclBGYThkeEhZaGtITDhhcXpqMHBMaVAtRWVscTEwdHBTb2ZzVlcwVEFzWHVFQVZuY3BoMmhvcXBOOC1Dd0hGa24wd1VoU09qb0JqVU5TWkhFNWRFbDRUSzVIN1BZV0Vmb1QtWkxfYkQ5bUZJd1ZyVmN0NUpNVFRLd1BLWmRWQmN2OWZWUklpbmtQN2hqNHZlX3pEUVNVekxXS21lZ1p5a0dEM056cVlDa9IBswFBVV95cUxNOFFCclBGYThkeEhZaGtITDhhcXpqMHBMaVAtRWVscTEwdHBTb2ZzVlcwVEFzWHVFQVZuY3BoMmhvcXBOOC1Dd0hGa24wd1VoU09qb0JqVU5TWkhFNWRFbDRUSzVIN1BZV0Vmb1QtWkxfYkQ5bUZJd1ZyVmN0NUpNVFRLd1BLWmRWQmN2OWZWUklpbmtQN2hqNHZlX3pEUVNVekxXS21lZ1p5a0dEM056cVlDaw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRXdWZTFORGNFbnJ4ZENkdG9BaEl5bHhTY1VGMm5WUEotczJoWEZfT0NrUEp1dVpDUnJlWlFISHZ3S3l5WFViVGkyT2UwMWhCY09NMGxwaDF6ZUE1TEIyc0stVnJhckVzb283TTFWaU1QaVBLSllPcWFISEhWaEZ5cTFHdHVIV1l3ZE5BRk5QUGtBS0F3bTltRF9MZm9PVnRnenp2OU9FTXY2UVZDdGfSAbMBQVVfeXFMTThRQnJQRmE4ZHhIWWhrSEw4YXF6ajBwTGlQLUVlbHExMHRwU29mc1ZXMFRBc1h1RUFWbmNwaDJob3FwTjgtQ3dIRmtuMHdVaFNPam9CalVOU1pIRTVkRWw0VEs1SDdQWVdFZm9ULVpMX2JEOW1GSXdWclZjdDVKTVRUS3dQS1pkVkJjdjlmVlJJaW5rUDdoajR2ZV96RFFTVXpMV0ttZWdaeWtHRDNOenFZQ2s?oc=5",
       "tags": [
         "iran"
       ]
@@ -405,23 +417,46 @@
       ]
     },
     {
-      "t": "2026-12-05T00:43:09Z",
+      "t": "2026-12-05T01:32:43Z",
       "source": "almayadeen",
       "source_name": "Al Mayadeen",
       "origin": "Lebanon",
-      "title": "Tags #Bab al-Mandab",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5wU0xUSU00THdEY3hNeFZyV25hN1JYTTFEZm9DSy1FUmpxcXpSYXdSY3pycVZaeG5BQ0syOS1EZU8waTNKWjdLRmROc0dEbzBsQmhjaUczdS1jMjFHQU1JbA?oc=5",
+      "title": "F-16 downed near Hormuz, Trump says 'could have been hit'",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdlRwajA5LXBkVlJEOWRnQWlLYlZsVFRFZWcwZWRJZlNYOHRYV1RQVTBVeHVsSzhnR3VqY1VJalg0dEtLeFZabFd2TXJ1R2tvVm5BWkFVamllSlpvb3dUTHJlMHVVMFZpRTRCRGpUQ1Y3RjJFT2V2d2VHbzE0OXNJUUdBZUU2YmlnRS1CWENxOExrNC1Ic0NWc0h1WFNiR00wWlNHQQ?oc=5",
       "tags": [
-        "bab_el_mandeb"
+        "hormuz"
       ]
     },
     {
-      "t": "2026-12-05T00:09:20Z",
+      "t": "2026-12-04T23:11:00Z",
       "source": "reuters",
       "source_name": "Reuters",
       "origin": "UK",
-      "title": "Iranian president says Iran is ready for dialogue with US",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMlVHUWZBQXhDTEttTXJJRUY5N050QnJaN3NEZXhKYVFjMUItSll1alo0MGRxQ25meG11R0ZycWlTRmJIVEhHX2paanZ0R2ljTnZONXk5OGFaVldmNXRoRWROSDBpa0VZbU5FR2lIUUZ4eHRDdUFnZFd0N3p1VXRDWmZZOEdZd3BYU0ZJNzdGUnptSXlDYXQ2Q2lpNmxOSHRsLXdlUUVuQlduQzBj?oc=5",
+      "title": "US F-16 pilot in good condition after fighter downed near Iran, US military says",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaEpFRVBXWlZuTWFoTjF0NDVJamMxcmR5NUZIMENuelJaMU83dURHQjlkbGdZbUxpRFVtVnpKZzdTU2FLLUdJWE1rTjdneEprWXpLdzVNa0cwN1dXS0RuZFFUUjQzNGw5VHN2alJhclZjRmo1VWU3N3VUQXNJamJqemlFUS16LVd1cnY3M3VjSkVQSDYzYWp2S0VoclVVcnRZSXpTNU9LYUZKR0ZvZE15NGYzUzVFQ3BFd0E?oc=5",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2026-12-04T22:58:00Z",
+      "source": "reuters",
+      "source_name": "Reuters",
+      "origin": "UK",
+      "title": "Saudi-led coalition launches response as Houthis threaten Riyadh sites",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX3F2LThWR2FYcXNKTjZlUVBXMUUxVjhURktGV0JDMEJKMUhwejF1ckVhZXFzU0FnaU9WQ19sY2RnWTdwYW1EMUpfNXE0TWROWXpQZURfT21wTU8xVzh3VEQ2eXNSb3M4ZkpyZ1daNkxYandWWHVDWFNfTUdHSTg0aXdrV29zNnZnQmJHWHI1MDZKZWhBVnRISmxzejd4OWljNDhUOVRyYlQ4cFZCM2xQYzV6WkY4T0RNb3dBcUJGbmxzdkIzV0VHaQ?oc=5",
+      "tags": [
+        "red_sea",
+        "gulf"
+      ]
+    },
+    {
+      "t": "2026-12-04T22:13:21Z",
+      "source": "almayadeen",
+      "source_name": "Al Mayadeen",
+      "origin": "Lebanon",
+      "title": "Turkish AKP MP: Next talks with Syria in 2023, Iran seat reserved",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPem8xS01UYzVDX3ZuVmNVTk9JZERnLVhGSnhta2VDaDFkdnJBVFZWTGk2Tm5kaFJUS21WQ3pJQ0tfVjBqS09VQnR3N01OcUl5OWJpSVV1b2lsREhaSURaWDQ2QUZfTDVvd250ZzJNazNnV1pqVVFSMk5XdGpRTlZSRTBQMGFpeUdEUG56RTIyX0dGUVdOU1o0cmtDWTk2cnVieEVYYXVlV1hjNm8?oc=5",
       "tags": [
         "iran"
       ]
@@ -538,23 +573,23 @@
       ]
     },
     {
+      "t": "2026-12-04T15:43:00Z",
+      "source": "reuters",
+      "source_name": "Reuters",
+      "origin": "UK",
+      "title": "Iranian president says Iran is ready for dialogue with US",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMlVHUWZBQXhDTEttTXJJRUY5N050QnJaN3NEZXhKYVFjMUItSll1alo0MGRxQ25meG11R0ZycWlTRmJIVEhHX2paanZ0R2ljTnZONXk5OGFaVldmNXRoRWROSDBpa0VZbU5FR2lIUUZ4eHRDdUFnZFd0N3p1VXRDWmZZOEdZd3BYU0ZJNzdGUnptSXlDYXQ2Q2lpNmxOSHRsLXdlUUVuQlduQzBj?oc=5",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
       "t": "2026-12-04T15:32:51Z",
       "source": "reuters",
       "source_name": "Reuters",
       "origin": "UK",
       "title": "Pakistan PM offers to host Iran, US talks in Islamabad",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONk9RakYwcUNZdXdYMlVKUmhiVV9WWnBxelVYX09qYllrRkFwcGZLZVh4LXJEZG04TnBPcmg2SGNLX2xnSUxuQ2IxYmpKLXNSMWQza3plOEN0dUZ5TGM5RGpwanBGWTF1X2VfY0QzOTRSQXZkRWpJTXBpSG50YzlFNmdZenE2WmRZQWlIbzZEZk4ycDA5c3NUTzI2ejZSMzRLc0pfSw?oc=5",
-      "tags": [
-        "iran"
-      ]
-    },
-    {
-      "t": "2026-12-04T14:41:53Z",
-      "source": "almayadeen",
-      "source_name": "Al Mayadeen",
-      "origin": "Lebanon",
-      "title": "US economic pressure failed to isolate Iran | Excl.",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaGswR2NvNFBuVUhhSGZ3V19IaXl1U2xpUTV0NXVrRnV0bDNJZ0tKU1VNWDZvMlA3Z084SWJFemljNFpnZ2VpM1RMQzliU1RZdHpGZVl0QXFkR1JReGM3R25mQ21qOFU3Tm45QzYxVGx0MFNTd1kyMkNiMFBGRDl5QTRpdXQ4UXJBVXo4ZG5yX0l0U0swSGN6MQ?oc=5",
       "tags": [
         "iran"
       ]
@@ -589,17 +624,6 @@
       "origin": "Iran",
       "title": "Iran Proposes 3-Year Action Plans to Advance ECO 2035 Goals",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNS1NhdkI3VmQ4Y0htMFRQbm50LTExRG9kMVRRVEhtMndxcl85enJOdUczN0VrQV9DTHZreG55MGV4T3FIcm03TmpfNnF4bU52cjhNZDdPQWM2eHczTEQxc3BsWGIwUmpONkpZalhlTDRYcEpIYnM2SDRaSW13S1A2LURfVmtIV29jVDdIUXNVS29pT2VyeVRtdHE2SkNOelZhU1JiOE5SUUhGTjhELU0xeGJ30gG3AUFVX3lxTFBrRERlVzJ1V2UzbDBXQnJoOGV2Y0pwSU9XS1pKejZ4Z3k5V2lTSWM2VmZrOHZYczZwT1Z5cVBxeXZLbEVCeG50MDRvTDJmTVVMWTlMN1kwbzJfYTJMVjlxcVJBMXlEcFpwdW1tR3ZlQzJFdGNiT2ZMVGZFeXoyZzUtUzNEZFJNRFM3b0V6cEZwYVhJX3o5clU2OVFEcXdrak5XbEZxVmhPWmxzaVFldUhWVTBqeHBuRQ?oc=5",
-      "tags": [
-        "iran"
-      ]
-    },
-    {
-      "t": "2026-12-04T12:22:02Z",
-      "source": "reuters",
-      "source_name": "Reuters",
-      "origin": "UK",
-      "title": "How an Omani smugglers' cove became front line in Iran's war on shipping",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcUw1cHVNQVRLTlRtUGtuelFvYXd1ZnNsT0FkeExXWTFCVllDUmdSa0VwY3RhRkZOejNvZUtQeUZqLXd0dkVrYi1ISVlHSF8zQ1E4RXNkM3NyLVgwZXBmWXJ0MTFJcV9zSWR0WS1IQ3c3bkJIQlQwTnVkQUV2VDU1WVhZQmp1UFhacFZ5REFmRFR6ekdiaHFkOUVZeEhfNXZHU1k3TGxRNXZtTkxCMGZpOVNjSlRFc185d3c?oc=5",
       "tags": [
         "iran"
       ]
@@ -740,6 +764,17 @@
       ]
     },
     {
+      "t": "2026-12-04T07:03:00Z",
+      "source": "reuters",
+      "source_name": "Reuters",
+      "origin": "UK",
+      "title": "How an Omani smugglers' cove became front line in Iran's war on shipping",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcUw1cHVNQVRLTlRtUGtuelFvYXd1ZnNsT0FkeExXWTFCVllDUmdSa0VwY3RhRkZOejNvZUtQeUZqLXd0dkVrYi1ISVlHSF8zQ1E4RXNkM3NyLVgwZXBmWXJ0MTFJcV9zSWR0WS1IQ3c3bkJIQlQwTnVkQUV2VDU1WVhZQmp1UFhacFZ5REFmRFR6ekdiaHFkOUVZeEhfNXZHU1k3TGxRNXZtTkxCMGZpOVNjSlRFc185d3c?oc=5",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
       "t": "2026-12-04T06:28:42Z",
       "source": "nyt",
       "source_name": "The New York Times",
@@ -770,62 +805,6 @@
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWlk2aTh6YVhhelFabTZFVGNicGpDUXZlX0pvSnB3OHVqWWlrV1FGR2pfV3N6SHZYaElVTlVEblllRFlTMmdTeFZLaUQ5Y3hKU3paVzBpbV96ZGh2dkx3Q3ROQVdKLXRIOVNHTHNrWEMwanItOVpvWFloMzVCS0I3UURfNlhHMkpFb0JaUEdGcjZDeG5iYmZ1WW5ZeFNaQWljYU1CXzk0S1pMcXByMFpvc1I1LWlqSlFkTmF4SWhIOUNib2vSAcgBQVVfeXFMUDUycTVuS0xpZDg2RDhCX3pmTHN0Ul9wblVnb0w4OXh6TnJRdkdDSVRtQXFlUUxvYTA5RHR4eU45bWRWb2xwbElsV05tcWNVVlYtb1FRbnJVQ05CeWxVLXpYblpnZ09vQWxyb3BHWjdybXpKbzFlLUloRy1KSDQ1N3lidEd4REhLOHkxWDBXdE95d2FYTFBuSm5pZVMtTm93VjVDeXNYNmJkaVRLMlUyeUw3TmJqZ255Z2ZBcFBXdHhIRTRMNUpldUE?oc=5",
       "tags": [
         "iran"
-      ]
-    },
-    {
-      "t": "2026-12-03T21:14:04Z",
-      "source": "almayadeen",
-      "source_name": "Al Mayadeen",
-      "origin": "Lebanon",
-      "title": "Iran's security is inseparable from its neighbors': Ghalibaf",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNXdzUWpieW10QjRrQ29MODBfYi0xdlpYTFpnR1JwQTdPbUowWGlTV0V0SHZIVFRNanlxZ0FZOGJJeFdmVkRrbGI3ckdjb21qTE1tVVd1cTdQNnNFVy0zbXlWZDRuOHhuMjFqZUJRZm9CYk80akZ2QnZNS3RuYjJfa0hNNWdrNHFmU2UxdmV4LW14UzRXdy1CYWJwMWZSN3YtTkw1OVBB?oc=5",
-      "tags": [
-        "iran"
-      ]
-    },
-    {
-      "t": "2026-12-03T21:12:17Z",
-      "source": "almayadeen",
-      "source_name": "Al Mayadeen",
-      "origin": "Lebanon",
-      "title": "War on Iran set to reshape 'Middle East missile race', Stratfor says",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMzBWOG5wNjFNZEhybl9Zd2JmTHVZd0Z1SVg2TnBkNTBSNldhaW9xMVJHYXNncEFXMlRzUVR6ODJFZlZ2LVJpb19wT01UcGhhSHI0N2VpX1VZVmV3WTJucHhOT09uV21RX1dXUWVxMVp5STc5aW5OV01oYThsMHViNUdPTVJNT0trTFpkZXdENkhwT2MzaVpCUXdqdzN4Uy1udUJfWmVjMlY?oc=5",
-      "tags": [
-        "iran"
-      ]
-    },
-    {
-      "t": "2026-12-03T21:01:56Z",
-      "source": "almayadeen",
-      "source_name": "Al Mayadeen",
-      "origin": "Lebanon",
-      "title": "Iran, Afghanistan seek closer ties through trade and connectivity",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ19ibkM3YVlDclZobDVhTmh5cGhYSjhNTDlsMmZRT3QzRHl5LW0yZ2FoenpvWDBWdzlRQVRPMlJFNDRGOVBRZDhydVYwVkZRS0dhOW1HenNCQnFGUzdEUUlXOEQzZ21sYVRicjhhYUJfblRhTHFPc1pQR0tXU0w5TjFtRVVsTThsOGlkMGp4UnhyNjh0QllfYVJtOW9mbVEyTXc2eW9xLUU?oc=5",
-      "tags": [
-        "iran"
-      ]
-    },
-    {
-      "t": "2026-12-03T20:48:56Z",
-      "source": "reuters",
-      "source_name": "Reuters",
-      "origin": "UK",
-      "title": "Oil settles $2 per barrel lower as market weighs mounting supply and Gulf tanker attacks",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUTNfYW40dGhPUWJtbjlEck5kUWRoQUFZMDFpVEFKM0oyYV9fS25DczdwUnNiNGFWeXNYX1NKelMxUWxLOVVLQ2RueHZyYWtIWVcybjNxeVA1amJxUjFudk1iQ1dlTEtUaEl0Q1VEOEYxVUtSaFgxcUc2NEpyS0F3eTMxR3gxYnRRanVYVER1VHpyeWxENHF1ZTF1UlhkckRFdkp1UXlOQnVVVHFYTGRoVmM3bFFvSzQx?oc=5",
-      "tags": [
-        "gulf"
-      ]
-    },
-    {
-      "t": "2026-12-03T19:53:31Z",
-      "source": "nyt",
-      "source_name": "The New York Times",
-      "origin": "US",
-      "title": "Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets",
-      "url": "https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html",
-      "tags": [
-        "red_sea",
-        "gulf"
       ]
     },
     {
