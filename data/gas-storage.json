@@ -1,43 +1,27 @@
 {
   "_note": "Written by gie_update.py from GIE AGSI. gas_day is the source's own day, not the date this file was written.",
-  "_updated": "2026-12-05T16:34:14Z",
+  "_updated": "2026-12-07T03:32:55Z",
   "source": {
     "name": "GIE AGSI",
     "url": "https://agsi.gie.eu/",
     "note": "EU aggregate of member-state storage operator data; revised by GIE after first publication."
   },
   "eu": {
-    "gas_day": "2026-12-03",
-    "full_pct": 62.54,
-    "gas_in_storage_twh": 708.1279,
+    "gas_day": "2026-12-05",
+    "full_pct": 61.33,
+    "gas_in_storage_twh": 694.5028,
     "working_gas_volume_twh": 1132.3616,
-    "injection_gwh": 89.96,
-    "withdrawal_gwh": 7977.4,
+    "injection_gwh": 213.33,
+    "withdrawal_gwh": 6469.2,
     "status": "E",
     "year_earlier": {
-      "gas_day": "2025-12-03",
-      "full_pct": 73.66
+      "gas_day": "2025-12-05",
+      "full_pct": 72.57
     },
-    "vs_year_earlier_pts_computed": -11.12,
-    "avg_prior_5y_full_pct_computed": 81.85,
-    "vs_avg_prior_5y_pts_computed": -19.31,
+    "vs_year_earlier_pts_computed": -11.24,
+    "avg_prior_5y_full_pct_computed": 80.86,
+    "vs_avg_prior_5y_pts_computed": -19.53,
     "seasonal": [
-      {
-        "gas_day": "2025-12-03",
-        "full_pct": 73.66,
-        "prior_year_pct": 84.15,
-        "range_5y_min": 66.06,
-        "range_5y_max": 93.77,
-        "range_5y_mean_computed": 84.41
-      },
-      {
-        "gas_day": "2025-12-04",
-        "full_pct": 73.12,
-        "prior_year_pct": 83.6,
-        "range_5y_min": 65.6,
-        "range_5y_max": 93.17,
-        "range_5y_mean_computed": 83.91
-      },
       {
         "gas_day": "2025-12-05",
         "full_pct": 72.57,
@@ -2912,7 +2896,7 @@
       },
       {
         "gas_day": "2026-11-29",
-        "full_pct": 64.9,
+        "full_pct": 65.06,
         "prior_year_pct": 75.62,
         "range_5y_min": 68.34,
         "range_5y_max": 95.78,
@@ -2920,7 +2904,7 @@
       },
       {
         "gas_day": "2026-11-30",
-        "full_pct": 64.36,
+        "full_pct": 64.52,
         "prior_year_pct": 75.21,
         "range_5y_min": 67.79,
         "range_5y_max": 95.21,
@@ -2936,7 +2920,7 @@
       },
       {
         "gas_day": "2026-12-02",
-        "full_pct": 63.31,
+        "full_pct": 63.3,
         "prior_year_pct": 74.26,
         "range_5y_min": 66.64,
         "range_5y_max": 94.2,
@@ -2944,22 +2928,30 @@
       },
       {
         "gas_day": "2026-12-03",
-        "full_pct": 62.54,
+        "full_pct": 62.53,
         "prior_year_pct": 73.66,
         "range_5y_min": 66.06,
         "range_5y_max": 93.77,
         "range_5y_mean_computed": 81.85
+      },
+      {
+        "gas_day": "2026-12-04",
+        "full_pct": 61.89,
+        "prior_year_pct": 73.12,
+        "range_5y_min": 65.6,
+        "range_5y_max": 93.17,
+        "range_5y_mean_computed": 81.36
+      },
+      {
+        "gas_day": "2026-12-05",
+        "full_pct": 61.33,
+        "prior_year_pct": 72.57,
+        "range_5y_min": 65.14,
+        "range_5y_max": 92.6,
+        "range_5y_mean_computed": 80.86
       }
     ],
     "series": [
-      {
-        "gas_day": "2026-08-06",
-        "full_pct": 58.3
-      },
-      {
-        "gas_day": "2026-08-07",
-        "full_pct": 58.53
-      },
       {
         "gas_day": "2026-08-08",
         "full_pct": 58.82
@@ -3414,11 +3406,11 @@
       },
       {
         "gas_day": "2026-11-29",
-        "full_pct": 64.9
+        "full_pct": 65.06
       },
       {
         "gas_day": "2026-11-30",
-        "full_pct": 64.36
+        "full_pct": 64.52
       },
       {
         "gas_day": "2026-12-01",
@@ -3426,11 +3418,19 @@
       },
       {
         "gas_day": "2026-12-02",
-        "full_pct": 63.31
+        "full_pct": 63.3
       },
       {
         "gas_day": "2026-12-03",
-        "full_pct": 62.54
+        "full_pct": 62.53
+      },
+      {
+        "gas_day": "2026-12-04",
+        "full_pct": 61.89
+      },
+      {
+        "gas_day": "2026-12-05",
+        "full_pct": 61.33
       }
     ]
   }
