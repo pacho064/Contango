@@ -2,10 +2,10 @@ name: Update live prices
 
 on:
   schedule:
-    # Hourly on weekdays, 05:00-21:00 UTC (17 runs/day). The keyless sources run
+    # Every 15 minutes on weekdays, 05:00-21:00 UTC. The keyless sources run
     # every time; OilPriceAPI (if its key is set) makes two calls per run.
     # GitHub may delay scheduled runs by several minutes; that is normal.
-    - cron: '7 5-21 * * 1-5'
+    - cron: '*/15 5-21 * * 1-5'
   workflow_dispatch:  # Allow manual trigger from the GitHub Actions UI
 
 # Never run two at once, and don't cancel a run that is mid-push
