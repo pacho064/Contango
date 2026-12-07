@@ -38,15 +38,22 @@
     };
   }
 
-  // Brent in the nav: the EIA spot value with its own date (never presented as live)
+  // Brent in the nav: delayed futures when fresh, otherwise EIA spot; always with its own date
   var slot=document.getElementById('sn-brent');
   if(slot && window.fetch){
-    fetch('data/prices.json?_='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():null;}).then(function(p){
-      var b=p&&p.benchmarks&&p.benchmarks.brent; if(!b||typeof b.price!=='number') return;
+    var JJ=function(u){return fetch(u+'?_='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():null;}).catch(function(){return null;});};
+    Promise.all([JJ('data/free-prices.json'),JJ('data/prices.json')]).then(function(r){
+      var f=null; ((r[0]&&r[0].quotes)||[]).forEach(function(q){ if(q.code==='BRENT_FUT') f=q; });
+      var t=f&&Date.parse(f.as_of);
+      if(f&&typeof f.price==='number'&&t&&Date.now()-t<4*86400000){
+        var d1=new Date(t); slot.textContent='Brent $'+f.price.toFixed(2)+' · '+d1.toLocaleDateString('en-US',{day:'numeric',month:'short',timeZone:'UTC'});
+        slot.title='ICE Brent front-month futures via Yahoo Finance, delayed, '+f.as_of; return;
+      }
+      var b=r[1]&&r[1].benchmarks&&r[1].benchmarks.brent; if(!b||typeof b.price!=='number') return;
       var d=new Date(String(b.updated)+'T00:00:00Z'), when=isNaN(d)?'':d.toLocaleDateString('en-US',{day:'numeric',month:'short',timeZone:'UTC'});
       slot.textContent='Brent $'+b.price.toFixed(2)+(when?' · '+when:'');
       slot.title='EIA Europe Brent spot, '+(b.updated||'');
-    }).catch(function(){});
+    });
   }
 
   // ---------- ticker: every item carries its own date; nothing is shown if its file is missing ----------
@@ -66,11 +73,12 @@
       return el;
     }
     function pct(p){ return num(p)?{cls:p<0?'dn':'up',text:(p>0?'+':p<0?'\u2212':'')+Math.abs(p).toFixed(2)+'%'}:null; }
-    Promise.all([J('data/prices.json'),J('data/live.json'),J('data/chokepoints-live.json'),J('data/gas-storage.json'),J('data/news-feed.json'),J('data/osp.json')]).then(function(r){
-      var P=r[0],L=r[1]||{},C=r[2],G=r[3],N=r[4],O=r[5],items=[];
+    Promise.all([J('data/prices.json'),J('data/live.json'),J('data/chokepoints-live.json'),J('data/gas-storage.json'),J('data/news-feed.json'),J('data/osp.json'),J('data/free-prices.json')]).then(function(r){
+      var P=r[0],L=r[1]||{},C=r[2],G=r[3],N=r[4],O=r[5],F=r[6]||{},items=[];
       function fresh(e){ if(!e||e.stale||!num(e.price)) return false; var t=Date.parse(e.as_of); return !isNaN(t)&&(Date.now()-t)<5*86400000; }
-      (Array.isArray(L.regional)?L.regional:[]).forEach(function(e){ if(!fresh(e)) return; var bunker=/bunker/i.test(e.label||''); items.push(item(String(e.label||e.code).toUpperCase(),'$'+e.price.toFixed(2)+(bunker?'/t':''),null,tshort(e.as_of),'index.html#gulf')); });
+      var seen={}; (Array.isArray(L.regional)?L.regional:[]).concat((Array.isArray(F.quotes)?F.quotes:[]).filter(function(q){return q.group==='gulf'&&!q.monthly;})).sort(function(a,b){return String(b.as_of).localeCompare(String(a.as_of));}).forEach(function(e){ if(!fresh(e)||seen[e.code]) return; seen[e.code]=1; if(/T00:00:00Z$/.test(e.as_of)){ var bd=/bunker/i.test(e.label||''); items.push(item(String(e.label||e.code).toUpperCase(),'$'+e.price.toFixed(2)+(bd?'/t':''),null,dshort(e.as_of),'index.html#gulf')); return; } var bunker=/bunker/i.test(e.label||''); items.push(item(String(e.label||e.code).toUpperCase(),'$'+e.price.toFixed(2)+(bunker?'/t':''),null,tshort(e.as_of),'index.html#gulf')); });
       if(O&&Array.isArray(O.entries)){ O.entries.forEach(function(e){ if(!num(e.diff)) return; items.push(item(e.grade.toUpperCase()+' OSP',(e.diff>0?'+':'\u2212')+Math.abs(e.diff).toFixed(2),null,'vs '+(e.basis==='dubai'?'Dubai':'Oman/Dubai'),'index.html#gulf')); }); }
+      (Array.isArray(F.quotes)?F.quotes:[]).forEach(function(q){ if(q.group!=='futures'||!fresh(q)) return; var cp=q.change_pct_computed; items.push(item(q.label.replace(', front month','').toUpperCase(),(q.code==='TTF_FUT'?'\u20ac':'$')+q.price.toFixed(2),pct(cp),tshort(q.as_of),'index.html')); });
       [['brent','BRENT live'],['wti','WTI live']].forEach(function(x){ var e=L[x[0]]; if(e&&!e.stale&&num(e.price)) items.push(item(x[1],'$'+e.price.toFixed(2),null,tshort(e.as_of),'index.html')); });
       var B=P&&P.benchmarks;
       if(B){ [['brent','BRENT EIA'],['wti','WTI EIA']].forEach(function(x){ var e=B[x[0]]; if(e&&num(e.price)) items.push(item(x[1],'$'+e.price.toFixed(2),pct(e.change_pct),dshort(e.updated),'index.html')); }); }

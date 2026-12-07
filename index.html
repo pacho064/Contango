@@ -338,7 +338,7 @@ button{cursor:pointer;background:none;border:none;color:inherit;font:inherit}
 <script>
 (function(){
 'use strict';
-var STATE={osp:null,prices:null,live:null,ck:null,news:null,gas:null,events:null,oil:null,cm:null};
+var STATE={free:null,osp:null,prices:null,live:null,ck:null,news:null,gas:null,events:null,oil:null,cm:null};
 var CK_ORDER=['hormuz','bab_el_mandeb','suez','cape'];
 var CK_LABELS={hormuz:'Strait of Hormuz',bab_el_mandeb:'Bab el-Mandeb',suez:'Suez Canal',cape:'Cape of Good Hope'};
 var CK_ROLE={hormuz:'Gulf exit',bab_el_mandeb:'Red Sea gate',suez:'Canal to the Mediterranean',cape:'Route round Africa'};
@@ -370,8 +370,8 @@ function renderFresh(){
   function row(l,t,old){dl.appendChild(el('dt',null,l));var d=el('dd',old?'old':null);d.appendChild(el('i'));d.appendChild(document.createTextNode(t));dl.appendChild(d);}
   var b=((STATE.prices||{}).benchmarks||{}).brent;
   if(b&&b.updated)row('Oil prices','to '+day(b.updated)+' (EIA)',ageDays(b.updated)>7);else row('Oil prices','not available',true);
-  var dq=liveReg('DUBAI_CRUDE_USD');
-  if(liveOk(dq,5))row('Gulf quotes',when(dq.as_of)+' (OilPriceAPI)',ageDays(dq.as_of)>2);else row('Gulf quotes','not loading',true);
+  var gq=null;['DUBAI_CRUDE_USD','MURBAN_CRUDE_USD','OPEC_BASKET_USD','VLSFO_AEFUJ_USD'].forEach(function(c){var e=liveReg(c);if(liveOk(e,5)&&(!gq||String(e.as_of)>String(gq.as_of)))gq=e;});
+  if(gq)row('Gulf quotes',(/T00:00:00Z$/.test(gq.as_of)?day(gq.as_of):when(gq.as_of))+' ('+gq.source+')',ageDays(gq.as_of)>3);else row('Gulf quotes','not loading',true);
   var os=STATE.osp;
   if(os&&os._updated)row('Official prices',(os.cycle_label||'latest cycle'),ageDays(os._updated)>35);
   var h=ckD('hormuz');
@@ -383,7 +383,12 @@ function renderFresh(){
   var n=STATE.news;
   if(n&&n._updated)row('Headlines','checked '+ago(n._updated),ageDays(n._updated)>1);else row('Headlines','first update pending',true);
 }
-function liveReg(code){var a=(STATE.live&&STATE.live.regional)||[];for(var i=0;i<a.length;i++)if(a[i]&&a[i].code===code)return a[i];return null;}
+function liveReg(code){
+  var best=null,src=[(STATE.live&&STATE.live.regional)||[],(STATE.free&&STATE.free.quotes)||[]];
+  src.forEach(function(a){a.forEach(function(e){if(e&&e.code===code&&ok(e.price)&&(!best||String(e.as_of)>String(best.as_of)))best=e;});});
+  return best;
+}
+function futQ(code){var a=(STATE.free&&STATE.free.quotes)||[];for(var i=0;i<a.length;i++)if(a[i]&&a[i].code===code)return a[i];return null;}
 function liveOk(e,days){if(!e||e.stale||!ok(e.price))return false;var a=ageDays(e.as_of);return a!=null&&a<=days;}
 function ospE(id){var a=(STATE.osp&&STATE.osp.entries)||[];for(var i=0;i<a.length;i++)if(a[i].id===id)return a[i];return null;}
 function fmtDiff(v){return(v>0?'+':v<0?'\u2212':'')+'$'+Math.abs(v).toFixed(2);}
@@ -391,7 +396,13 @@ function renderStrip(){
   var box=$('strip');box.textContent='';var items=[];
   function live(code,label){var e=liveReg(code);if(liveOk(e,5))items.push({l:label+' · live',v:'$'+e.price.toFixed(2),s:when(e.as_of)+' · '+(e.source||'OilPriceAPI')});else items.push({l:label+' · live',v:'\u2013',s:'no live quote yet',dim:true});}
   function osp(id,label){var e=ospE(id);if(e&&ok(e.diff))items.push({l:label+' OSP · '+(STATE.osp.cycle_label||''),v:fmtDiff(e.diff),s:'vs '+e.basis_label+(ok(e.prior_diff)?' · was '+fmtDiff(e.prior_diff):''),c:ok(e.prior_diff)?{t:(e.diff<e.prior_diff?'\u2212':'+')+'$'+Math.abs(e.diff-e.prior_diff).toFixed(2)+' on the month',up:e.diff>=e.prior_diff}:null});else items.push({l:label+' OSP',v:'\u2013',s:'not loaded',dim:true});}
-  live('DUBAI_CRUDE_USD','Dubai');live('MURBAN_CRUDE_USD','Murban');osp('arab_light','Arab Light');osp('basrah_medium','Basrah Medium');
+  var dq0=liveReg('DUBAI_CRUDE_USD'),dm=liveReg('DUBAI_IMF_M');
+  if(liveOk(dq0,5))live('DUBAI_CRUDE_USD','Dubai');
+  else if(dm&&ok(dm.price)&&ageDays(dm.as_of)<=75)items.push({l:'Dubai · monthly average',v:'$'+dm.price.toFixed(2),s:new Date(dm.as_of).toLocaleDateString('en-US',{month:'long',year:'numeric',timeZone:'UTC'})+' · IMF via FRED'});
+  else live('DUBAI_CRUDE_USD','Dubai');
+  if(liveOk(liveReg('MURBAN_CRUDE_USD'),5))live('MURBAN_CRUDE_USD','Murban');
+  else if(liveOk(liveReg('OPEC_BASKET_USD'),6)){var ob=liveReg('OPEC_BASKET_USD');items.push({l:'OPEC basket · daily',v:'$'+ob.price.toFixed(2),s:day(ob.as_of)+' · OPEC'});}
+  else live('MURBAN_CRUDE_USD','Murban');osp('arab_light','Arab Light');osp('basrah_medium','Basrah Medium');
   var fj=liveReg('VLSFO_AEFUJ_USD');
   if(liveOk(fj,5))items.push({l:'Fujairah VLSFO bunker',v:'$'+Math.round(fj.price),s:'per tonne · '+when(fj.as_of)});else items.push({l:'Fujairah VLSFO bunker',v:'\u2013',s:'no live quote yet',dim:true});
   var br=((STATE.prices||{}).benchmarks||{}).brent;
@@ -418,13 +429,15 @@ function renderGulf(){
   }
   var liveRows=[['DUBAI_CRUDE_USD','Dubai','Middle East sour benchmark'],['MURBAN_CRUDE_USD','Murban','UAE light sweet'],['DME_OMAN_USD','DME Oman','Oman futures'],['OPEC_BASKET_USD','OPEC Reference Basket','Average of 12 member grades']];
   var newest='',shown=0;
-  group('Market quotes','refreshed hourly on weekdays');
+  group('Market quotes','each row shows its own source and time');
   liveRows.forEach(function(x){var e=liveReg(x[0]);if(!liveOk(e,5)){if(x[0]==='DME_OMAN_USD'&&!e)return;row({na:true,name:x[1],sub:x[2],price:'\u2013',psub:'no current quote',asof:e&&e.as_of?'last '+when(e.as_of):'',old:true,src:e?'OilPriceAPI':'not loaded'});return;}
     shown++;if(!newest||e.as_of>newest)newest=e.as_of;
-    row({name:x[1],sub:x[2]+' · live quote',price:'$'+e.price.toFixed(2),psub:'$ per barrel',asof:when(e.as_of)+' · '+ago(e.as_of),src:e.source||'OilPriceAPI'});});
+    row({name:x[1],sub:x[2]+' · live quote',price:'$'+e.price.toFixed(2),psub:'$ per barrel',asof:(/T00:00:00Z$/.test(e.as_of)?day(e.as_of):when(e.as_of)+' · '+ago(e.as_of)),src:e.source||'OilPriceAPI',url:e.url});});
+  var dmq=liveReg('DUBAI_IMF_M');
+  if(dmq&&ok(dmq.price)&&ageDays(dmq.as_of)<=75){shown++;row({name:'Dubai, monthly average',sub:'IMF series, one month behind · the base OSPs settle on',price:'$'+dmq.price.toFixed(2),psub:'$ per barrel, monthly mean',asof:new Date(dmq.as_of).toLocaleDateString('en-US',{month:'long',year:'numeric',timeZone:'UTC'}),src:'IMF via FRED',url:dmq.url});}
   group('Fujairah bunker fuel','the Gulf of Oman fuel port, $ per tonne');
   var fjRows=[['VLSFO_AEFUJ_USD','VLSFO','Very low sulphur fuel oil'],['MGO_05S_AEFUJ_USD','MGO 0.5%S','Marine gasoil'],['HFO_380_AEFUJ_USD','HFO 380','High sulphur fuel oil']],fjShown=0;
-  fjRows.forEach(function(x){var e=liveReg(x[0]);if(!liveOk(e,5))return;fjShown++;shown++;if(!newest||e.as_of>newest)newest=e.as_of;row({name:'Fujairah '+x[1],sub:x[2],price:'$'+Math.round(e.price),psub:'per tonne',asof:when(e.as_of)+' · '+ago(e.as_of),src:e.source||'OilPriceAPI'});});
+  fjRows.forEach(function(x){var e=liveReg(x[0]);if(!liveOk(e,5))return;fjShown++;shown++;if(!newest||e.as_of>newest)newest=e.as_of;row({name:'Fujairah '+x[1],sub:x[2],price:'$'+Math.round(e.price),psub:'per tonne',asof:(/T00:00:00Z$/.test(e.as_of)?day(e.as_of):when(e.as_of)+' · '+ago(e.as_of)),src:e.source||'OilPriceAPI',url:e.url});});
   if(!fjShown)row({na:true,name:'Fujairah bunker fuels',sub:'VLSFO, MGO, HFO 380',price:'\u2013',psub:'no current quote',asof:'',src:'OilPriceAPI'});
   var o=STATE.osp,es=(o&&Array.isArray(o.entries))?o.entries:[];
   group('Official selling prices','Asia-bound term prices, '+((o&&o.cycle_label)||'latest cycle'));
@@ -438,7 +451,7 @@ function renderGulf(){
   $('gulf-meta').textContent=shown?('quotes to '+when(newest)):'no live quotes loading';
   // notes
   var nb=$('gb-notes');nb.textContent='';
-  [['Market quotes','come from OilPriceAPI with its own timestamp. Contango shows only values the source reports, and drops any that are marked stale or older than five days.'],
+  [['Market quotes','carry their own source and timestamp: the OPEC basket from OPEC, Fujairah VLSFO from Ship & Bunker, Dubai monthly averages from the IMF, and Dubai, Murban and Oman from OilPriceAPI. Anything older than five days is dropped.'],
    ['Official selling prices','are set each month by the producer, almost always as a premium or discount to the Oman/Dubai average, and announced in the first days of the month. The ledger keeps the source and report date for every row.'],
    ['Indicative levels','add the official differential to the live Dubai quote. The real price settles on the Platts monthly average, so treat these as a guide to where a cargo would price today, not as a Platts figure.']].forEach(function(x){var p=el('p',null);p.style.cssText='font-size:13.5px;line-height:1.6;margin-bottom:8px;color:var(--ink-2)';p.appendChild(el('b',null,x[0]+' '));p.appendChild(document.createTextNode(x[1]));nb.appendChild(p);});
   nb.appendChild(el('h4',null,'Not yet covered'));
@@ -610,9 +623,10 @@ function renderNews(){
 function renderPrices(){
   var body=$('px-body');body.textContent='';
   var p=STATE.prices,l=STATE.live||{};
-  if(!p){body.appendChild(el('div','empty','Benchmarks have not loaded. They come from the EIA and refresh each weekday evening.'));return;}
-  var b=p.benchmarks||{},rows=[];
+  if(!p&&!STATE.free){body.appendChild(el('div','empty','Benchmarks have not loaded. They come from the EIA and refresh each weekday evening.'));return;}
+  p=p||{};var b=p.benchmarks||{},rows=[];
   [['brent','Brent, live quote'],['wti','WTI, live quote']].forEach(function(x){var e=l[x[0]];if(e&&!e.stale&&ok(e.price)&&ageDays(e.as_of)<=4)rows.push({n:x[1],p:'$'+e.price.toFixed(2),m:when(e.as_of)+' · '+(e.source||'OilPriceAPI'),live:true});});
+  [['BRENT_FUT','Brent futures','$'],['WTI_FUT','WTI futures','$'],['TTF_FUT','Dutch TTF gas futures','\u20ac']].forEach(function(x){var e=futQ(x[0]);if(e&&ok(e.price)&&ageDays(e.as_of)<=4)rows.push({n:x[1],p:x[2]+e.price.toFixed(2),m:when(e.as_of)+' · '+e.source+(ok(e.change_pct_computed)?' · '+sgn(e.change_pct_computed,2)+'% on the day (computed)':'')+' · delayed',live:true});});
   [['brent','Brent, EIA spot'],['wti','WTI, EIA spot']].forEach(function(x){var e=b[x[0]]||{};if(ok(e.price)){var a=ageDays(e.updated);rows.push({n:x[1],p:'$'+e.price.toFixed(2),m:day(e.updated)+' · '+(e.source||'EIA')+(a!=null?' · '+ageText(a):''),stale:a!=null&&a>14});}});
   var pr=p.production||{};function mm(e){return ok(e&&e.value)?(e.value/1000).toFixed(1)+'M bbl/d':null;}
   if(pr.saudi_arabia&&mm(pr.saudi_arabia))rows.push({n:'Saudi Arabia crude output',p:mm(pr.saudi_arabia),m:pr.saudi_arabia.period+' · EIA'});
@@ -637,10 +651,10 @@ document.addEventListener('DOMContentLoaded',function(){
   $('news-chips').addEventListener('click',function(e){var b=e.target.closest('button[data-tag]');if(!b)return;newsTag=b.dataset.tag;newsShown=15;renderNews();});
   $('news-more').addEventListener('click',function(){newsShown+=15;renderNews();});
   $('oil-rng').addEventListener('click',function(e){var b=e.target.closest('button[data-n]');if(!b)return;oilRange=parseInt(b.dataset.n,10);[].forEach.call($('oil-rng').children,function(x){x.classList.toggle('on',x===b);});renderOil();});
-  Promise.all([getJson('data/prices.json'),getJson('data/live.json'),getJson('data/chokepoints-live.json'),getJson('data/news-feed.json'),getJson('data/gas-storage.json'),getJson('data/events.json'),getJson('data/history/oil-daily.json'),getJson('data/critical-minerals.json'),getJson('data/osp.json')]).then(function(r){
-    STATE.osp=r[8];STATE.prices=r[0];STATE.live=r[1];STATE.ck=r[2];STATE.news=r[3];STATE.gas=r[4];STATE.events=r[5];STATE.oil=r[6];STATE.cm=r[7];renderAll();
+  Promise.all([getJson('data/prices.json'),getJson('data/live.json'),getJson('data/chokepoints-live.json'),getJson('data/news-feed.json'),getJson('data/gas-storage.json'),getJson('data/events.json'),getJson('data/history/oil-daily.json'),getJson('data/critical-minerals.json'),getJson('data/osp.json'),getJson('data/free-prices.json')]).then(function(r){
+    STATE.free=r[9];STATE.osp=r[8];STATE.prices=r[0];STATE.live=r[1];STATE.ck=r[2];STATE.news=r[3];STATE.gas=r[4];STATE.events=r[5];STATE.oil=r[6];STATE.cm=r[7];renderAll();
   });
-  setInterval(function(){if(document.hidden)return;getJson('data/live.json').then(function(l){if(l){STATE.live=l;renderPrices();renderStrip();renderGulf();renderFresh();}});},60000);
+  setInterval(function(){if(document.hidden)return;Promise.all([getJson('data/live.json'),getJson('data/free-prices.json')]).then(function(r){if(r[0])STATE.live=r[0];if(r[1])STATE.free=r[1];renderPrices();renderStrip();renderGulf();renderFresh();});},60000);
   setInterval(function(){if(document.hidden)return;Promise.all([getJson('data/news-feed.json'),getJson('data/chokepoints-live.json')]).then(function(r){if(r[0])STATE.news=r[0];if(r[1])STATE.ck=r[1];renderNews();renderTable();renderMap();renderFresh();});},300000);
 });
 })();

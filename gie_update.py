@@ -46,14 +46,23 @@ def api_get(params, key):
         "User-Agent": "ContangoEnergy/1.0 (+https://contango-energy.com)",
         "Accept": "application/json",
     })
-    try:
-        with urllib.request.urlopen(req, timeout=30) as r:
-            return json.loads(r.read())
-    except urllib.error.HTTPError as e:
-        hint = {401: "key missing/invalid", 403: "key rejected", 429: "rate limit hit"}.get(e.code, "")
-        fail(f"GIE request failed: HTTP {e.code} {hint}".strip())
-    except Exception as e:
-        fail(f"GIE request failed: {e}")
+    last = "unknown error"
+    for attempt in range(1, 4):                      # retry timeouts and 5xx: GIE is sometimes slow
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return json.loads(r.read())
+        except urllib.error.HTTPError as e:
+            if e.code >= 500 and attempt < 3:
+                last = f"HTTP {e.code}"
+            else:
+                hint = {401: "key missing/invalid", 403: "key rejected", 429: "rate limit hit"}.get(e.code, "")
+                fail(f"GIE request failed: HTTP {e.code} {hint}".strip())
+        except Exception as e:
+            last = str(e)
+        if attempt < 3:
+            print(f"  GIE attempt {attempt} failed ({last}); retrying", file=sys.stderr)
+            time.sleep(5 * attempt)
+    fail(f"GIE request failed after 3 attempts: {last}")
 
 
 def num(v):

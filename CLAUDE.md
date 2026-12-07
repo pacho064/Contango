@@ -20,3 +20,4 @@ Static site on GitHub Pages. GitHub Actions write JSON into `data/`; pages rende
 - `gie_update.py`: EU gas storage with `seasonal` (last year, five-year range). Uses `type=eu`.
 - `comtrade_update.py`: critical minerals (`data/critical-minerals.json`), secret `COMTRADE_API_KEY`.
 - PortWatch chokepoints: `data/chokepoints-live.json`. Headlines: `data/news-feed.json`.
+- `free_prices_update.py` (in the hourly live workflow, no key): Brent/WTI/TTF futures (Yahoo, delayed), OPEC basket (opec.org archive), Fujairah VLSFO (Ship & Bunker public page, twice a day), Dubai monthly average (IMF via FRED) into `data/free-prices.json`. Failures are recorded in its `status` block; read workflow logs with `gh run view <id> --log`; dispatch with `gh api -X POST repos/pacho064/Contango/actions/workflows/<file>/dispatches -f ref=main`.
