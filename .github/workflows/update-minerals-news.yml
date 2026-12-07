@@ -24,6 +24,8 @@ jobs:
           python-version: '3.11'
       - name: Fetch headlines
         run: python minerals_news.py
+      - name: TEMP print
+        run: cat data/minerals-news.json
       - name: Commit and push if changed
         run: |
           git config user.name "Contango Bot"
