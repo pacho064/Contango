@@ -1,0 +1,97 @@
+{
+  "_note": "Written by free_prices_update.py. Each quote carries the source's own timestamp (as_of) and our fetch time (fetched_utc).",
+  "_updated": "2026-12-07T16:48:44Z",
+  "quotes": [
+    {
+      "code": "BRENT_FUT",
+      "label": "Brent futures, front month",
+      "price": 90.72,
+      "unit": "$ per barrel",
+      "as_of": "2026-12-07T16:38:38Z",
+      "source": "ICE via Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BZ=F",
+      "group": "futures",
+      "change_pct_computed": -4.84,
+      "fetched_utc": "2026-12-07T16:48:44Z"
+    },
+    {
+      "code": "WTI_FUT",
+      "label": "WTI futures, front month",
+      "price": 82.14,
+      "unit": "$ per barrel",
+      "as_of": "2026-12-07T16:38:43Z",
+      "source": "NYMEX via Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CL=F",
+      "group": "futures",
+      "change_pct_computed": -5.58,
+      "fetched_utc": "2026-12-07T16:48:44Z"
+    },
+    {
+      "code": "TTF_FUT",
+      "label": "Dutch TTF gas futures",
+      "price": 74.75,
+      "unit": "EUR per MWh",
+      "as_of": "2026-12-07T15:29:09Z",
+      "source": "ICE Endex via Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/TTF=F",
+      "group": "futures",
+      "change_pct_computed": -14.6,
+      "fetched_utc": "2026-12-07T16:48:44Z"
+    },
+    {
+      "code": "VLSFO_AEFUJ_USD",
+      "label": "Fujairah VLSFO bunker",
+      "price": 799.5,
+      "unit": "$ per tonne",
+      "as_of": "2026-12-04T00:00:00Z",
+      "source": "Ship & Bunker",
+      "url": "https://shipandbunker.com/prices/emea/me/ae-fjr-fujairah",
+      "group": "gulf",
+      "change_abs": -25.0,
+      "fetched_utc": "2026-12-07T16:48:44Z"
+    },
+    {
+      "code": "HSFO_AEFUJ_USD",
+      "label": "Fujairah HSFO bunker",
+      "price": 559.0,
+      "unit": "$ per tonne",
+      "as_of": "2026-12-04T00:00:00Z",
+      "source": "Ship & Bunker",
+      "url": "https://shipandbunker.com/prices/emea/me/ae-fjr-fujairah",
+      "group": "gulf",
+      "change_abs": -15.5,
+      "fetched_utc": "2026-12-07T16:48:44Z"
+    },
+    {
+      "code": "MGO_AEFUJ_USD",
+      "label": "Fujairah MGO bunker",
+      "price": 1392.5,
+      "unit": "$ per tonne",
+      "as_of": "2026-12-04T00:00:00Z",
+      "source": "Ship & Bunker",
+      "url": "https://shipandbunker.com/prices/emea/me/ae-fjr-fujairah",
+      "group": "gulf",
+      "change_abs": -34.5,
+      "fetched_utc": "2026-12-07T16:48:44Z"
+    },
+    {
+      "code": "DUBAI_IMF_M",
+      "label": "Dubai, monthly average",
+      "price": 111.18,
+      "unit": "$ per barrel",
+      "as_of": "2026-10-01T00:00:00Z",
+      "source": "IMF via FRED",
+      "url": "https://fred.stlouisfed.org/series/POILDUBUSDM",
+      "group": "gulf",
+      "monthly": true,
+      "fetched_utc": "2026-12-07T16:48:44Z"
+    }
+  ],
+  "status": {
+    "BRENT_FUT": "ok",
+    "WTI_FUT": "ok",
+    "TTF_FUT": "ok",
+    "FUJAIRAH": "ok",
+    "DUBAI_IMF_M": "ok"
+  }
+}
