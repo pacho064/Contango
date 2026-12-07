@@ -278,6 +278,36 @@ body{overflow-x:clip}
 .band .note{color:var(--ink-4)}
 @media(max-width:900px){.notes2{columns:1}.band .corr{grid-template-columns:1fr}.box.lead .dv-row{grid-template-columns:100px 1fr 60px}}
 @media(prefers-reduced-motion:reduce){.rvx{opacity:1;transform:none;transition:none}.band .ckr svg rect{transform:none;transition:none}}
+
+/* ---- price tape ---- */
+.h4{min-height:0}
+.h4-in{padding:34px var(--gutter) 22px;align-items:end;gap:36px}
+.h4 h1{font-size:clamp(30px,3.9vw,56px);line-height:1;margin:10px 0 12px}
+.h4 p.lede{font-size:15px;margin:0}
+.h4 .fresh dl{grid-template-columns:auto 1fr}
+.tape{background:var(--bg);color:var(--ink);padding:0 0 26px}
+.tape-in{max-width:var(--maxw);margin:0 auto;padding:0 var(--gutter)}
+.tape-h{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;border-top:1px solid var(--border);padding:16px 0 10px}
+.tape-h h2{font-family:var(--cg);font-weight:500;font-size:26px}
+.tape-s{font:400 10.5px var(--mono);color:var(--ink-3)}
+.tg-h{font:400 9.5px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--ink-4);margin:16px 0 8px}
+.tg{display:grid;grid-template-columns:repeat(auto-fit,minmax(188px,1fr));gap:8px}
+.tl{display:flex;flex-direction:column;gap:2px;padding:12px 13px 10px;border:1px solid var(--border);border-radius:6px;background:var(--card);min-height:136px;transition:border-color .25s,background-color .25s}
+.tl:hover{border-color:var(--ink-4);background:var(--card-alt)}
+.tl .n{font:500 11.5px var(--ss);color:var(--ink-2);line-height:1.25}
+.tl .p{font-family:var(--cg);font-weight:500;font-size:30px;line-height:1.05;margin-top:2px}
+.tl .p small{font:400 10px var(--mono);color:var(--ink-4);margin-left:6px}
+.tl .c{font:500 11.5px var(--mono)}
+.tl .c.up{color:var(--teal)}.tl .c.dn{color:var(--red)}.tl .c.fl{color:var(--ink-4)}
+.tl svg{display:block;width:100%;height:26px;margin:4px 0 2px}
+.tl svg polyline{fill:none;stroke-width:1.6;vector-effect:non-scaling-stroke}
+.tl .t{font:400 9.5px/1.35 var(--mono);color:var(--ink-4);margin-top:auto;display:flex;gap:6px;align-items:baseline}
+.tl .t i{flex:none;width:7px;height:7px;border-radius:50%;background:var(--ink-4);transform:translateY(0)}
+.tl .t.live i{background:var(--teal)}.tl .t.late i{background:var(--amber)}
+.tl.na .p{color:var(--ink-4)}
+.tape-n{font:400 10px/1.5 var(--mono);color:var(--ink-4);margin-top:14px;max-width:80em}
+.tape-n a{text-decoration:underline;text-underline-offset:2px}
+@media(max-width:560px){.tg{grid-template-columns:1fr 1fr}.tl{min-height:124px}.tl .p{font-size:26px}}
 </style>
 </head>
 <body>
@@ -289,8 +319,7 @@ body{overflow-x:clip}
     <div>
       <div class="lab">Open tracker · oil, gas, shipping, minerals, compute</div>
       <h1>Energy and strategic commodities, tracked in the open.</h1>
-      <p class="lede">Gulf crude and official selling prices, ships through the world's chokepoints, European gas storage, critical minerals and the supply chains behind AI. A free, transparent counterpart to paid assessments such as Platts. Every figure shows its source and date.</p>
-      <div class="h4-cta"><a class="p" href="critical-minerals.html">Open the critical minerals atlas</a><a href="#gulf">Gulf price board</a><a href="#corridor">Chokepoints</a><a href="ai-compute.html">AI compute</a></div>
+      <p class="lede">Prices, ships, storage, minerals and compute supply chains. Every figure shows its source and date.</p>
     </div>
     <aside class="fresh" aria-label="How current each feed is">
       <div class="lab">Data freshness</div>
@@ -298,12 +327,19 @@ body{overflow-x:clip}
     </aside>
   </div>
 </header>
+<section class="tape dk" id="tape" aria-label="Market prices">
+  <div class="tape-in">
+    <div class="tape-h"><h2>Markets</h2><div class="tape-s" id="tape-s">Loading prices…</div></div>
+    <div id="tape-groups"></div>
+    <p class="tape-n" id="tape-n"></p>
+  </div>
+</section>
 <div class="desks dk">
   <div class="desk-t"><div class="lab">Four desks</div><h2>One number from each. Open any of them for the full picture.</h2></div>
   <div class="desks-in" id="desks"></div>
 </div>
 <div class="edge4" aria-hidden="true"></div>
-<div class="strip"><div class="strip-in" id="strip"></div></div>
+
 
 <main class="wrap">
   <section class="sec" id="gulf" aria-labelledby="gulf-h">
@@ -497,7 +533,7 @@ function liveOk(e,days){if(!e||e.stale||!ok(e.price))return false;var a=ageDays(
 function ospE(id){var a=(STATE.osp&&STATE.osp.entries)||[];for(var i=0;i<a.length;i++)if(a[i].id===id)return a[i];return null;}
 function fmtDiff(v){return(v>0?'+':v<0?'\u2212':'')+'$'+Math.abs(v).toFixed(2);}
 function renderStrip(){
-  var box=$('strip');box.textContent='';var items=[];
+  var box=$('strip');if(!box)return;box.textContent='';var items=[];
   function live(code,label){var e=liveReg(code);if(liveOk(e,5))items.push({l:label+' · live',v:'$'+e.price.toFixed(2),s:when(e.as_of)+' · '+(e.source||'OilPriceAPI')});else items.push({l:label+' · live',v:'\u2013',s:'no live quote yet',dim:true});}
   function osp(id,label){var e=ospE(id);if(e&&ok(e.diff))items.push({l:label+' OSP · '+(STATE.osp.cycle_label||''),v:fmtDiff(e.diff),s:'vs '+e.basis_label+(ok(e.prior_diff)?' · was '+fmtDiff(e.prior_diff):''),c:ok(e.prior_diff)?{t:(e.diff<e.prior_diff?'\u2212':'+')+'$'+Math.abs(e.diff-e.prior_diff).toFixed(2)+' on the month',up:e.diff>=e.prior_diff}:null});else items.push({l:label+' OSP',v:'\u2013',s:'not loaded',dim:true});}
   var dq0=liveReg('DUBAI_CRUDE_USD'),dm=liveReg('DUBAI_IMF_M');
@@ -765,10 +801,10 @@ function renderMx(){
 
 function renderDesks(){
   var box=$('desks');if(!box)return;box.textContent='';
-  var br=((STATE.prices||{}).benchmarks||{}).brent,h=ckD('hormuz'),cm=STATE.cm,an=STATE.mxa;
+  var br=((STATE.prices||{}).benchmarks||{}).brent,bfq=futQ('BRENT_FUT'),h=ckD('hormuz'),cm=STATE.cm,an=STATE.mxa;
   var nAssets=STATE.compute&&STATE.compute.assets?STATE.compute.assets.length:null;
   var D=[
-   {k:'Oil and gas',t:'Gulf crude and OSPs',v:br&&ok(br.price)?'$'+br.price.toFixed(2):'–',c:br&&ok(br.price)?'Brent, dollars per barrel'+(ok(br.change_pct)?', '+sgn(br.change_pct,2)+'% on the day':''):'Brent not available',s:br?(br.source||'EIA')+' · '+day(br.updated):'',h:'#gulf',g:'Gulf price board'},
+   {k:'Oil and gas',t:'Gulf crude and OSPs',v:bfq&&ok(bfq.price)?'$'+bfq.price.toFixed(2):(br&&ok(br.price)?'$'+br.price.toFixed(2):'–'),c:bfq&&ok(bfq.price)?'Brent futures, dollars per barrel'+(ok(bfq.change_pct_computed)?', '+sgn(bfq.change_pct_computed,2)+'% on the day':''):(br&&ok(br.price)?'Brent EIA spot, dollars per barrel':'Brent not available'),s:bfq&&ok(bfq.price)?(bfq.source+' · '+when(bfq.as_of)):(br?(br.source||'EIA')+' · '+day(br.updated):''),h:'#gulf',g:'Gulf price board'},
    {k:'Shipping',t:'Chokepoints',v:h&&h.latest?String(h.latest.n_total):'–',c:'vessels through the Strait of Hormuz on the latest day',s:h&&h.latest?'IMF PortWatch · '+day(h.latest.date):'',h:'#corridor',g:'Ships through the corridor'},
    {k:'Critical minerals',t:'Atlas',v:'60',c:'minerals on the US critical list; 43 of the 55 elements are at least half imported',s:'USGS 2025 list and MCS 2026',h:'critical-minerals.html',g:'Open the atlas'},
    {k:'AI compute',t:'Compute Atlas',v:nAssets?String(nAssets):'–',c:'data-centre and supply-chain assets on the map',s:'Contango dataset',h:'compute-atlas.html',g:'Open the map'}
@@ -795,7 +831,55 @@ function renderLedes(){
 (function(){if(!('IntersectionObserver' in window))return;var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.1});
  function go(){[].forEach.call(document.querySelectorAll('.rvx:not(.in),.corr:not(.in)'),function(x){io.observe(x);});}
  document.addEventListener('DOMContentLoaded',function(){go();setTimeout(go,1500);});})();
-function renderAll(){renderLedes();renderDesks();renderFresh();renderStrip();renderGulf();renderMap();renderTable();renderOil();renderVessels();renderGas();renderMinerals();renderMx();renderNews();renderPrices();renderArchive();}
+function nyTime(d){return d.toLocaleString('en-US',{weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false,timeZone:'America/New_York'})+' ET';}
+function spark(arr,up){
+  var sv=document.createElementNS(NS,'svg');sv.setAttribute('viewBox','0 0 100 26');sv.setAttribute('preserveAspectRatio','none');sv.setAttribute('aria-hidden','true');
+  var mn=Math.min.apply(null,arr),mx=Math.max.apply(null,arr),r=(mx-mn)||1,pts=arr.map(function(v,i){return (i/(arr.length-1)*100).toFixed(1)+','+(23-(v-mn)/r*20).toFixed(1);}).join(' ');
+  var pl=document.createElementNS(NS,'polyline');pl.setAttribute('points',pts);pl.setAttribute('stroke',up===null?'var(--ink-4)':(up?'var(--teal)':'var(--red)'));sv.appendChild(pl);return sv;
+}
+function tileState(q){
+  var d=pd(q.as_of);if(!d)return {k:'',t:'date not given'};
+  var age=(Date.now()-d.getTime())/60000;
+  if(q.carried)return {k:'',t:'Last known · '+day(q.as_of)};
+  if(q.monthly)return {k:'',t:'Monthly average · '+new Date(q.as_of).toLocaleDateString('en-US',{month:'short',year:'numeric',timeZone:'UTC'})};
+  if(/T00:00:00Z$/.test(q.as_of))return {k:age<60*24*4?'late':'',t:'Daily · '+day(q.as_of)};
+  if(age<=45)return {k:'live',t:'Delayed ~15 min · '+nyTime(d)};
+  if(age<=60*24*4)return {k:'late',t:'Last trade · '+nyTime(d)};
+  return {k:'',t:'Last known · '+day(q.as_of)};
+}
+function renderTape(){
+  var box=$('tape-groups');if(!box)return;box.textContent='';
+  var Q={};((STATE.free&&STATE.free.quotes)||[]).forEach(function(q){Q[q.code]=q;});
+  var br=((STATE.prices||{}).benchmarks||{}).brent,wt=((STATE.prices||{}).benchmarks||{}).wti,oh=STATE.oil||{};
+  function eia(b,hist,label,code){if(!b||!ok(b.price))return null;var s=(hist||[]).slice(-30).map(function(r){return r[1];});return {code:code,label:label,price:b.price,unit:'$ per barrel',as_of:b.updated+'T00:00:00Z',source:'EIA',change_pct_computed:b.change_pct,spark_daily:s.length>4?s:null,url:'https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm'};}
+  var bf=Q.BRENT_FUT,wf=Q.WTI_FUT,sp=null;
+  if(bf&&wf&&!bf.carried&&!wf.carried)sp={code:'SPREAD',label:'Brent minus WTI, futures',price:bf.price-wf.price,unit:'$ per barrel',as_of:(bf.as_of<wf.as_of?bf.as_of:wf.as_of),source:'computed',noSign:false};
+  var G=[
+   ['Oil and gas',[Q.BRENT_FUT,Q.WTI_FUT,sp,Q.TTF_FUT,Q.HH_FUT,Q.ULSD_FUT,Q.RBOB_FUT]],
+   ['Gulf benchmarks and bunker',[eia(br,oh.brent,'Brent, EIA spot','EIA_BRENT'),eia(wt,oh.wti,'WTI, EIA spot','EIA_WTI'),Q.DUBAI_IMF_M,Q.VLSFO_AEFUJ_USD,Q.HSFO_AEFUJ_USD,Q.MGO_AEFUJ_USD]],
+   ['Metals',[Q.COPPER_FUT,Q.ALUM_FUT,Q.PLAT_FUT,Q.PALL_FUT,Q.GOLD_FUT]]
+  ],newest=null,live=0,total=0;
+  G.forEach(function(g){
+    var items=g[1].filter(Boolean);if(!items.length)return;
+    box.appendChild(el('div','tg-h',g[0]));var grid=el('div','tg');
+    items.forEach(function(q){
+      total++;var st=q.code==='SPREAD'?{k:'',t:'Computed from the two futures above'}:tileState(q);if(st.k==='live')live++;
+      var d=pd(q.as_of);if(d&&q.source!=='computed'&&(!newest||d>newest))newest=d;
+      var t=el('div','tl');t.appendChild(el('div','n',q.label));
+      var pr=el('div','p',(q.unit.indexOf('EUR')===0?'€':'$')+(q.price>=1000?Math.round(q.price).toLocaleString('en-US'):q.price.toFixed(2)));pr.appendChild(el('small',null,q.unit.replace(/^\$ |^EUR /,'')));t.appendChild(pr);
+      var ch=q.change_pct_computed;
+      if(ok(ch)){t.appendChild(el('div','c '+(ch>0?'up':ch<0?'dn':'fl'),(ch>0?'▲ +':ch<0?'▼ −':'')+Math.abs(ch).toFixed(2)+'% on the day'));}
+      else t.appendChild(el('div','c fl',' '));
+      var arr=q.spark_daily;if(arr&&arr.length>4)t.appendChild(spark(arr,arr[arr.length-1]>=arr[0]));else{var e=el('div');e.style.height='30px';t.appendChild(e);}
+      var s=el('div','t '+st.k);s.appendChild(el('i'));var a=el('span',null,st.t+' · ');var l=el('a',null,q.source);if(q.url){l.href=safeUrl(q.url);l.target='_blank';l.rel='noopener noreferrer';a.appendChild(l);}else a.appendChild(document.createTextNode(q.source));s.appendChild(a);t.appendChild(s);
+      grid.appendChild(t);
+    });
+    box.appendChild(grid);
+  });
+  $('tape-s').textContent=total?(live?live+' of '+total+' prices delayed about 15 minutes · newest '+nyTime(newest):'No price is inside the 15-minute window; each tile shows its own last trade or date'):'Price feed not loaded yet';
+  $('tape-n').textContent='Futures are front-month contracts from ICE, NYMEX and COMEX via Yahoo Finance, an unofficial public feed that runs about 15 minutes behind and is refreshed here every 15 minutes on weekdays. When a market is closed the tile shows its last trade. EIA spot prices are published with a lag of a few days. Dubai, Murban and Platts assessments are licensed data and are not shown; Gulf official selling prices are in the Gulf board below. Critical-mineral prices (lithium, cobalt, rare earths) have no free live source, so the minerals pages show trade data instead.';
+}
+function renderAll(){renderTape();renderLedes();renderDesks();renderFresh();renderStrip();renderGulf();renderMap();renderTable();renderOil();renderVessels();renderGas();renderMinerals();renderMx();renderNews();renderPrices();renderArchive();}
 document.addEventListener('DOMContentLoaded',function(){
   renderAll();
   $('news-chips').addEventListener('click',function(e){var b=e.target.closest('button[data-tag]');if(!b)return;newsTag=b.dataset.tag;newsShown=15;renderNews();});
@@ -804,7 +888,7 @@ document.addEventListener('DOMContentLoaded',function(){
   Promise.all([getJson('data/prices.json'),getJson('data/live.json'),getJson('data/chokepoints-live.json'),getJson('data/news-feed.json'),getJson('data/gas-storage.json'),getJson('data/events.json'),getJson('data/history/oil-daily.json'),getJson('data/critical-minerals.json'),getJson('data/osp.json'),getJson('data/free-prices.json'),getJson('data/minerals-news.json'),getJson('data/minerals-analysis.json'),getJson('data/compute-assets.json')]).then(function(r){STATE.compute=r[12];
     STATE.mxn=r[10];STATE.mxa=r[11];STATE.free=r[9];STATE.osp=r[8];STATE.prices=r[0];STATE.live=r[1];STATE.ck=r[2];STATE.news=r[3];STATE.gas=r[4];STATE.events=r[5];STATE.oil=r[6];STATE.cm=r[7];renderAll();
   });
-  setInterval(function(){if(document.hidden)return;Promise.all([getJson('data/live.json'),getJson('data/free-prices.json')]).then(function(r){if(r[0])STATE.live=r[0];if(r[1])STATE.free=r[1];renderPrices();renderStrip();renderGulf();renderFresh();});},60000);
+  setInterval(function(){if(document.hidden)return;Promise.all([getJson('data/live.json'),getJson('data/free-prices.json')]).then(function(r){if(r[0])STATE.live=r[0];if(r[1])STATE.free=r[1];renderPrices();renderStrip();renderTape();renderGulf();renderFresh();});},60000);
   setInterval(function(){if(document.hidden)return;getJson('data/minerals-news.json').then(function(x){if(x){STATE.mxn=x;renderMx();}});},900000);
   setInterval(function(){if(document.hidden)return;Promise.all([getJson('data/news-feed.json'),getJson('data/chokepoints-live.json')]).then(function(r){if(r[0])STATE.news=r[0];if(r[1])STATE.ck=r[1];renderNews();renderTable();renderMap();renderFresh();});},300000);
 });

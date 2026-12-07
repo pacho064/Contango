@@ -38,6 +38,14 @@ YAHOO = [
     ("BZ=F", "BRENT_FUT", "Brent futures, front month", "$ per barrel", "ICE via Yahoo Finance", "futures"),
     ("CL=F", "WTI_FUT", "WTI futures, front month", "$ per barrel", "NYMEX via Yahoo Finance", "futures"),
     ("TTF=F", "TTF_FUT", "Dutch TTF gas futures", "EUR per MWh", "ICE Endex via Yahoo Finance", "futures"),
+    ("NG=F", "HH_FUT", "Henry Hub gas futures", "$ per MMBtu", "NYMEX via Yahoo Finance", "futures"),
+    ("HO=F", "ULSD_FUT", "NY Harbor ULSD futures", "$ per gallon", "NYMEX via Yahoo Finance", "futures"),
+    ("RB=F", "RBOB_FUT", "RBOB gasoline futures", "$ per gallon", "NYMEX via Yahoo Finance", "futures"),
+    ("HG=F", "COPPER_FUT", "Copper futures", "$ per pound", "COMEX via Yahoo Finance", "metals"),
+    ("ALI=F", "ALUM_FUT", "Aluminium futures", "$ per tonne", "COMEX via Yahoo Finance", "metals"),
+    ("PL=F", "PLAT_FUT", "Platinum futures", "$ per troy ounce", "NYMEX via Yahoo Finance", "metals"),
+    ("PA=F", "PALL_FUT", "Palladium futures", "$ per troy ounce", "NYMEX via Yahoo Finance", "metals"),
+    ("GC=F", "GOLD_FUT", "Gold futures", "$ per troy ounce", "COMEX via Yahoo Finance", "metals"),
 ]
 
 
@@ -73,7 +81,7 @@ def num(v):
 
 # ---------- Yahoo ----------
 def yahoo(symbol, code, label, unit, source, group):
-    url = f"https://query1.finance.yahoo.com/v8/finance/chart/{symbol}?range=5d&interval=1d"
+    url = f"https://query1.finance.yahoo.com/v8/finance/chart/{symbol}?range=1mo&interval=1d"
     data = json.loads(get(url, f"yahoo_{symbol}.json"))
     res = (data.get("chart") or {}).get("result") or []
     if not res:
@@ -88,6 +96,11 @@ def yahoo(symbol, code, label, unit, source, group):
          "source": source, "url": f"https://finance.yahoo.com/quote/{symbol}", "group": group}
     if prev:
         q["change_pct_computed"] = round((price - prev) / prev * 100, 2)
+        q["prev_close"] = round(prev, 4)
+    closes = ((res[0].get("indicators") or {}).get("quote") or [{}])[0].get("close") or []
+    spark = [round(c, 4) for c in closes if num(c) is not None][-30:]
+    if len(spark) >= 5:
+        q["spark_daily"] = spark
     return q
 
 
@@ -161,6 +174,16 @@ def dubai_monthly():
             "url": "https://fred.stlouisfed.org/series/POILDUBUSDM", "group": "gulf", "monthly": True}
 
 
+# A quote that cannot be refreshed keeps its last value and is flagged, so the site can
+# show "last known" with its own date instead of a blank.
+def mark_carried(quotes, fresh):
+    for q in quotes:
+        if q["code"] not in fresh:
+            q["carried"] = True
+        else:
+            q.pop("carried", None)
+
+
 def hours_since(existing, code):
     for q in existing.get("quotes", []):
         if q.get("code") == code and q.get("fetched_utc"):
@@ -208,6 +231,7 @@ def main():
         if q["code"] not in seen:
             seen.add(q["code"])
             quotes.append(q)
+    mark_carried(quotes, fresh)
     order = [a[1] for a in YAHOO] + ["VLSFO_AEFUJ_USD", "HSFO_AEFUJ_USD", "MGO_AEFUJ_USD", "DUBAI_IMF_M"]
     quotes.sort(key=lambda q: order.index(q["code"]) if q["code"] in order else 99)
 
