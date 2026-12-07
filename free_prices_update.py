@@ -44,13 +44,20 @@ def iso(dt):
     return dt.astimezone(datetime.timezone.utc).replace(microsecond=0).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
-def get(url, fixture):
+BROWSER = {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "Accept-Language": "en-US,en;q=0.9",
+}
+
+
+def get(url, fixture, browser=False):
     if FIX:
         p = Path(FIX) / fixture
         if not p.exists():
             raise RuntimeError(f"no fixture {fixture}")
         return p.read_text(encoding="utf-8")
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
+    req = urllib.request.Request(url, headers=BROWSER if browser else {"User-Agent": UA, "Accept": "*/*"})
     with urllib.request.urlopen(req, timeout=30) as r:
         return r.read().decode("utf-8", "replace")
 
@@ -85,7 +92,7 @@ def yahoo(symbol, code, label, unit, source, group):
 
 # ---------- OPEC basket ----------
 def opec():
-    xml = get("https://www.opec.org/basket/basketDayArchives.xml", "opec.xml")
+    xml = get("https://www.opec.org/basket/basketDayArchives.xml", "opec.xml", browser=True)
     rows = re.findall(r'data="(\d{4}-\d{2}-\d{2})"[^>]*?val="([\d.]+)"', xml)
     if not rows:                                    # attribute order the other way round
         rows = [(d, v) for v, d in re.findall(r'val="([\d.]+)"[^>]*?data="(\d{4}-\d{2}-\d{2})"', xml)]
@@ -103,7 +110,7 @@ MON = {m: i for i, m in enumerate("Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov D
 
 
 def fujairah():
-    html = get("https://shipandbunker.com/prices/emea/me/ae-fjr-fujairah", "shipandbunker.html")
+    html = get("https://shipandbunker.com/prices/emea/me/ae-fjr-fujairah", "shipandbunker.html", browser=True)
     text = re.sub(r"<[^>]+>", " ", html)
     text = re.sub(r"&nbsp;|&#160;", " ", text)
     text = re.sub(r"\s+", " ", text)
@@ -111,6 +118,8 @@ def fujairah():
     seg = text[i:i + 600] if i >= 0 else text
     m = re.search(r"\b(?:M|T|W|F|Th|Tu|Mo|We|Fr)\s+([A-Z][a-z]{2})\s+(\d{1,2})\s*\|?\s*(\d{3,4}(?:\.\d{1,2})?)", seg)
     if not m or m.group(1) not in MON:
+        j = text.find("VLSFO")
+        print(f"DEBUG shipandbunker: page length {len(html)}, text length {len(text)}; text near VLSFO: {text[max(0,j-100):j+500]!r}", file=sys.stderr)
         raise RuntimeError("could not find the latest VLSFO row on the page")
     mon, day, price = MON[m.group(1)], int(m.group(2)), float(m.group(3))
     year = NOW.year
