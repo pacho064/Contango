@@ -187,24 +187,167 @@ section.hs{scroll-margin-top:100px}
 .empty{padding:16px;font-style:italic;font-size:13px;color:var(--ink-4)}
 @media(max-width:980px){.two-col,.an-grid,.mn-grid,.og,.rd{grid-template-columns:1fr}.stats6{grid-template-columns:1fr 1fr}.co{grid-template-columns:1fr}.co .as{text-align:left}.hub-sub-in{padding:0 16px}}
 @media(max-width:560px){.stats6{grid-template-columns:1fr}.tl-i{grid-template-columns:1fr;gap:2px}}
+
+/* ---- atlas: scroll-driven sections ---- */
+html{scroll-behavior:smooth}
+:root{--stick:91px}
+.dk{--bg:#0d0d0c;--card:#161615;--card-alt:#1b1b1a;--border:#2a2a28;--ink:#ece6d8;--ink-2:#cfc9bc;--ink-3:#9c978d;--ink-4:#7d7a72;--navy:#6c9ad6;--red:#e0561f;--teal:#5fb3a0;--amber:#d9a04a;background:#0d0d0c;color:var(--ink)}
+.hero2{position:relative;min-height:calc(100vh - 50px);display:flex;align-items:center;overflow:hidden}
+.hero2-bg{position:absolute;inset:0;display:grid;grid-template-columns:repeat(18,1fr);grid-auto-rows:calc(100vw/18);gap:3px;padding:0 14px;opacity:.9;will-change:transform;pointer-events:none;align-content:center}
+.hero2-bg i{display:block;border-radius:3px;background:#141413;transition:background-color 1.2s,opacity 1.2s}
+.hero2-bg i.on{background:#1d2c45}
+.hero2-bg i.lit{background:#2a4673}
+.hero2-bg::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,rgba(13,13,12,.96) 0%,rgba(13,13,12,.82) 38%,rgba(13,13,12,.25) 100%)}
+.hero2-in{position:relative;z-index:2;max-width:1300px;margin:0 auto;padding:60px 28px 80px;width:100%;will-change:transform,opacity}
+.h2-kick{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3);margin-bottom:18px}
+.h2-title{font-family:var(--cg);font-weight:500;font-size:clamp(46px,8.2vw,120px);line-height:.95;letter-spacing:-.02em;margin-bottom:26px}
+.h2-sub{font-size:clamp(17px,1.7vw,22px);line-height:1.5;color:var(--ink-2);max-width:42em;margin-bottom:38px}
+.h2-nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px;max-width:980px}
+.h2-n b{display:block;font-family:var(--cg);font-weight:500;font-size:clamp(44px,6vw,84px);line-height:1;color:var(--ink)}
+.h2-n span{display:block;font-size:14px;line-height:1.4;color:var(--ink-3);margin-top:8px;max-width:22em}
+.h2-n small{display:block;font-family:var(--mono);font-size:9.5px;color:var(--ink-4);margin-top:6px}
+.h2-cue{position:absolute;z-index:2;left:50%;bottom:22px;transform:translateX(-50%);font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-4)}
+.h2-cue::after{content:"";display:block;width:1px;height:34px;margin:8px auto 0;background:linear-gradient(var(--ink-3),transparent);animation:cue 2.2s ease-in-out infinite}
+@keyframes cue{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform:scaleY(1);transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+.pin{position:relative;height:calc(var(--n,5)*85vh + 100vh)}
+.pin-s{position:sticky;top:var(--stick);height:calc(100vh - var(--stick));display:flex;flex-direction:column;overflow:hidden}
+.at-head{max-width:1300px;margin:0 auto;width:100%;padding:18px 28px 6px;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:30px;align-items:end;min-height:150px}
+.at-step h2{font-family:var(--cg);font-weight:500;font-size:clamp(28px,3.6vw,50px);line-height:1;margin-bottom:8px}
+.at-step p{font-size:clamp(13.5px,1.15vw,16px);line-height:1.5;color:var(--ink-2);max-width:46em}
+.at-step.swap{animation:swapin .55s cubic-bezier(.2,.7,.2,1)}
+@keyframes swapin{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.at-layers{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end}
+.lay{font-family:var(--mono);font-size:10.5px;padding:6px 12px;border:1px solid var(--border);border-radius:99px;color:var(--ink-3);background:transparent;transition:all .3s}
+.lay:hover{color:var(--ink);border-color:var(--ink-4)}
+.lay.on{background:var(--ink);border-color:var(--ink);color:#0d0d0c}
+.pt-wrap{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;padding:0 14px}
+.ptable{--t:min(calc((100vw - 56px)/18),calc((100vh - var(--stick) - 350px)/9.4));display:grid;grid-template-columns:repeat(18,var(--t));grid-template-rows:repeat(7,var(--t)) calc(var(--t)*.3) repeat(2,var(--t));gap:3px;font-size:calc(var(--t)*.3)}
+.tile{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;border-radius:4px;background:var(--bg,#171716);opacity:var(--op,.3);transition:background-color .8s cubic-bezier(.3,.7,.2,1),opacity .8s,transform .25s;color:#fff;border:0;padding:0;font-family:var(--cg);cursor:pointer;outline-offset:2px}
+.tile b{position:absolute;left:3px;top:2px;font:400 calc(var(--t)*.18)/1 var(--mono);opacity:.75}
+.tile strong{font-weight:600;font-size:calc(var(--t)*.44);line-height:1}
+.tile em{font:400 calc(var(--t)*.15)/1.1 var(--mono);font-style:normal;margin-top:2px;opacity:.8;max-width:96%;overflow:hidden;white-space:nowrap;text-overflow:clip}
+.tile i{position:absolute;right:3px;top:2px;font:500 calc(var(--t)*.17)/1 var(--mono);font-style:normal}
+.tile:hover,.tile:focus-visible,.tile.sel{transform:scale(1.22);z-index:4;opacity:1;box-shadow:0 8px 26px rgba(0,0,0,.55)}
+.tile.ph{background:transparent;border:1px dashed #333330;color:var(--ink-4);cursor:default;opacity:.7}
+.tile.ph strong{font-size:calc(var(--t)*.2);font-family:var(--mono);font-weight:400}
+.tile.ph em{display:none}.tile.ph b{display:none}
+.at-detail{max-width:1300px;margin:0 auto;width:100%;padding:8px 28px 14px;min-height:104px}
+.dt{display:grid;grid-template-columns:auto minmax(0,1.1fr) minmax(0,1fr) minmax(0,1fr);gap:22px;align-items:start;border-top:1px solid var(--border);padding-top:12px}
+.dt .sym{font-family:var(--cg);font-size:54px;font-weight:600;line-height:.9}
+.dt .sym small{display:block;font:400 10px var(--mono);color:var(--ink-4);margin-top:4px}
+.dt h3{font-family:var(--cg);font-size:24px;font-weight:500;line-height:1.1}
+.dt .fam{font:400 10px var(--mono);color:var(--ink-3);margin-top:3px}
+.dt p{font-size:13px;line-height:1.45;color:var(--ink-2)}
+.dt dl{font-size:12.5px;line-height:1.5;color:var(--ink-2)}
+.dt dt{font:400 9px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--ink-4);margin-top:6px}
+.dt dt:first-child{margin-top:0}
+.dt .cn{color:var(--red);font-weight:600}
+.at-src{max-width:1300px;margin:0 auto;width:100%;padding:0 28px 10px;font:400 9.5px/1.5 var(--mono);color:var(--ink-4)}
+.at-src a{text-decoration:underline;text-underline-offset:2px}
+.edge{height:140px;background:linear-gradient(#0d0d0c,var(--bg))}
+.wx{max-width:1300px;margin:0 auto;padding:0 28px}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.rel-h{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
+.legend{display:flex;gap:18px;flex-wrap:wrap;font:400 10.5px var(--mono);color:var(--ink-3);margin:6px 0 14px}
+.legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px;background:var(--c)}
+.axis{display:grid;grid-template-columns:260px 1fr 70px;gap:16px;font:400 9.5px var(--mono);color:var(--ink-4);position:sticky;top:var(--stick);background:var(--bg);z-index:5;padding:8px 0;border-bottom:1px solid var(--border)}
+.axis div{display:flex;justify-content:space-between}
+.relchart{margin-bottom:8px}
+.rr{display:grid;grid-template-columns:260px 1fr 70px;gap:16px;align-items:center;padding:7px 0;border-bottom:1px solid var(--border)}
+.rn b{display:block;font-size:14.5px;font-weight:600;line-height:1.25}
+.rn span{display:block;font:400 9.5px/1.45 var(--mono);color:var(--ink-4)}
+.rn span u{text-decoration:none;color:var(--red);font-weight:500}
+.rt{height:16px;background:linear-gradient(90deg,transparent calc(25% - .5px),var(--border) calc(25% - .5px) 25%,transparent 25% calc(50% - .5px),var(--border) calc(50% - .5px) 50%,transparent 50% calc(75% - .5px),var(--border) calc(75% - .5px) 75%,transparent 75%),var(--card-alt);border-radius:2px;overflow:hidden}
+.rt i{display:block;height:100%;width:calc(var(--w)*1%);background:var(--navy);border-radius:2px;transform:scaleX(0);transform-origin:left;transition:transform 1.1s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--i)*14ms)}
+.rt i.cr{background:var(--red)}.rt i.ca{background:var(--amber)}
+.rr.in .rt i{transform:scaleX(1)}
+.rv2{font:500 13px var(--mono);text-align:right;color:var(--ink)}
+.rnote{font-size:12.5px;color:var(--ink-3);max-width:70em;margin:10px 0 0}
+.oth{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:6px}
+.oc{border:1px solid var(--border);border-radius:6px;background:var(--card);padding:16px 18px;transition:transform .35s cubic-bezier(.2,.7,.2,1),border-color .3s}
+.oc:hover{transform:translateY(-4px);border-color:var(--ink-4)}
+.oc h3{font-family:var(--cg);font-size:22px;font-weight:500;line-height:1.15;margin-bottom:4px}
+.oc .ro{font-size:13px;color:var(--ink-2);line-height:1.45;margin-bottom:8px}
+.oc .tg{display:flex;gap:5px;flex-wrap:wrap;margin-bottom:8px}
+.oc .tg span{font:400 9.5px var(--mono);padding:2px 8px;border-radius:99px;border:1px solid var(--border);color:var(--ink-3)}
+.oc .tg .u{color:var(--navy);border-color:var(--navy)}.oc .tg .d{color:var(--amber);border-color:var(--amber)}
+.oc .mb{height:6px;background:var(--card-alt);border-radius:3px;overflow:hidden;margin:6px 0 4px}
+.oc .mb i{display:block;height:100%;width:calc(var(--w)*1%);background:var(--navy);transform:scaleX(0);transform-origin:left;transition:transform 1s cubic-bezier(.2,.7,.2,1) .2s}
+.oc.in .mb i{transform:scaleX(1)}
+.oc .nv{font:500 12px var(--mono)}
+.oc .ss{font:400 9.5px/1.45 var(--mono);color:var(--ink-4)}
+.oc .nt{font-size:12.5px;color:var(--ink-3);line-height:1.45;margin-top:8px}
+.glance{margin-top:60px}
+@media(max-width:900px){
+  .pin{height:auto}.pin-s{position:relative;top:0;height:auto;overflow:visible}
+  .at-head{grid-template-columns:1fr;gap:12px;padding:18px 16px 6px}.at-layers{justify-content:flex-start}
+  .pt-wrap{display:block;overflow-x:auto;padding:12px 14px}
+  .ptable{--t:44px}
+  .dt{grid-template-columns:1fr;gap:10px}.at-detail,.at-src,.wx{padding-left:16px;padding-right:16px}
+  .h2-nums{grid-template-columns:1fr;gap:20px}.hero2-in{padding:40px 16px 90px}
+  .axis,.rr{grid-template-columns:130px 1fr 52px;gap:10px}.oth{grid-template-columns:1fr}
+  .hero2-bg{grid-auto-rows:calc(100vw/18)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}.rt i,.oc .mb i{transform:none;transition:none}.h2-cue::after{animation:none}.at-step.swap{animation:none}.tile{transition:none}}
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/site.css"></head>
 <body>
 
-<nav class="sn" aria-label="Main"><div class="sn-in"><a class="sn-brand" href="index.html"><i></i>Contango</a><div class="sn-menu" id="sn-menu"><a class="sn-link" href="index.html">Today</a><details class="sn-dd"><summary>Countries</summary><div class="sn-panel"><a href="saudi-arabia.html">Saudi Arabia<small>Output, exports and the Yanbu reroute</small></a><a href="iraq.html">Iraq<small>Basra exports and the shut-in</small></a></div></details><details class="sn-dd"><summary>Markets</summary><div class="sn-panel"><a href="buyer-exposure.html">Buyer exposure<small>Who depends on Gulf crude</small></a><a href="spare-capacity.html">Spare capacity<small>What can be switched on</small></a><a href="opec-compliance.html">OPEC+ compliance<small>Quotas against output</small></a><a href="osp-decoder.html">OSP decoder<small>Official selling prices</small></a><a href="grades.html">Crude grades<small>Quality and pricing</small></a></div></details><details class="sn-dd"><summary>Critical minerals</summary><div class="sn-panel"><a href="critical-minerals.html">Overview<small>The hub: all minerals, news, analysis</small></a><a href="critical-minerals.html#news">Latest news<small>Updated through the day</small></a><a href="critical-minerals.html#controls">Export controls and policy<small>China, Congo, Indonesia, Washington</small></a><a href="critical-minerals.html#minerals">Mineral by mineral<small>Supply, demand, price, risk</small></a><a href="critical-minerals.html#outlook">Supply and demand outlook<small>IEA, World Bank, USGS</small></a><a href="critical-minerals.html#companies">Companies<small>Producers, processors, magnet makers</small></a><a href="critical-minerals.html#trade">US import dependence<small>UN Comtrade, China share</small></a><a href="critical-minerals.html#reading">Think-tank reading list<small>CSIS, CFR, Atlantic Council, RFF</small></a></div></details><details class="sn-dd"><summary>Commodities</summary><div class="sn-panel"><a href="commodities.html">Beyond crude<small>LNG, helium, naphtha, fertiliser</small></a><a href="natural-gas.html">Natural gas<small>EU storage and LNG</small></a></div></details><details class="sn-dd"><summary>AI compute</summary><div class="sn-panel"><a href="ai-compute.html">Chokepoints<small>Where AI capacity is constrained</small></a><a href="compute-atlas.html">Compute Atlas<small>33 assets on a map</small></a></div></details><details class="sn-dd"><summary>About</summary><div class="sn-panel"><a href="methodology.html">Methodology<small>How figures are sourced</small></a><a href="sources.html">Sources<small>Every data source</small></a><a href="roadmap.html">Roadmap<small>What is next</small></a><a href="about.html">About<small>Who runs this</small></a></div></details></div><div class="sn-right"><span class="sn-brent" id="sn-brent"></span><button class="sn-btn" id="theme-btn" onclick="toggleTheme()">Dark</button><button class="sn-burger" aria-label="Menu" aria-expanded="false" aria-controls="sn-menu"><span></span></button></div></div></nav>
+<nav class="sn" aria-label="Main"><div class="sn-in"><a class="sn-brand" href="index.html"><i></i>Contango</a><div class="sn-menu" id="sn-menu"><a class="sn-link" href="index.html">Today</a><details class="sn-dd"><summary>Countries</summary><div class="sn-panel"><a href="saudi-arabia.html">Saudi Arabia<small>Output, exports and the Yanbu reroute</small></a><a href="iraq.html">Iraq<small>Basra exports and the shut-in</small></a></div></details><details class="sn-dd"><summary>Markets</summary><div class="sn-panel"><a href="buyer-exposure.html">Buyer exposure<small>Who depends on Gulf crude</small></a><a href="spare-capacity.html">Spare capacity<small>What can be switched on</small></a><a href="opec-compliance.html">OPEC+ compliance<small>Quotas against output</small></a><a href="osp-decoder.html">OSP decoder<small>Official selling prices</small></a><a href="grades.html">Crude grades<small>Quality and pricing</small></a></div></details><details class="sn-dd"><summary>Critical minerals</summary><div class="sn-panel"><a href="critical-minerals.html">Overview<small>The hub: all minerals, news, analysis</small></a><a href="critical-minerals.html#atlas">Periodic table<small>Every critical element, five lenses</small></a><a href="critical-minerals.html#reliance">Import reliance chart<small>USGS Figure 2, sources by row</small></a><a href="critical-minerals.html#beyond">Beyond the elements<small>Ores, alloys, compounds</small></a><a href="critical-minerals.html#news">Latest news<small>Updated through the day</small></a><a href="critical-minerals.html#controls">Export controls and policy<small>China, Congo, Indonesia, Washington</small></a><a href="critical-minerals.html#minerals">Mineral by mineral<small>Supply, demand, price, risk</small></a><a href="critical-minerals.html#outlook">Supply and demand outlook<small>IEA, World Bank, USGS</small></a><a href="critical-minerals.html#companies">Companies<small>Producers, processors, magnet makers</small></a><a href="critical-minerals.html#trade">US import dependence<small>UN Comtrade, China share</small></a><a href="critical-minerals.html#reading">Think-tank reading list<small>CSIS, CFR, Atlantic Council, RFF</small></a></div></details><details class="sn-dd"><summary>Commodities</summary><div class="sn-panel"><a href="commodities.html">Beyond crude<small>LNG, helium, naphtha, fertiliser</small></a><a href="natural-gas.html">Natural gas<small>EU storage and LNG</small></a></div></details><details class="sn-dd"><summary>AI compute</summary><div class="sn-panel"><a href="ai-compute.html">Chokepoints<small>Where AI capacity is constrained</small></a><a href="compute-atlas.html">Compute Atlas<small>33 assets on a map</small></a></div></details><details class="sn-dd"><summary>About</summary><div class="sn-panel"><a href="methodology.html">Methodology<small>How figures are sourced</small></a><a href="sources.html">Sources<small>Every data source</small></a><a href="roadmap.html">Roadmap<small>What is next</small></a><a href="about.html">About<small>Who runs this</small></a></div></details></div><div class="sn-right"><span class="sn-brent" id="sn-brent"></span><button class="sn-btn" id="theme-btn" onclick="toggleTheme()">Dark</button><button class="sn-burger" aria-label="Menu" aria-expanded="false" aria-controls="sn-menu"><span></span></button></div></div></nav>
 
-<div class="ph">
-  <div class="ph-inner">
-    <div class="ph-label">Critical minerals · hub</div>
-    <h1 class="ph-title">Critical minerals</h1>
-    <div class="ph-sub">Who controls supply, who is restricting it, what it costs and who is building the alternative. Live headlines, dated policy changes, mineral-by-mineral supply and price, the main agency outlooks, and the companies. Every figure carries its source and date.</div>
-    <div class="ph-src" id="hub-asof">Loading…</div>
-    <div class="stats6" id="stats6"></div>
+<header class="hero2 dk" id="top">
+  <div class="hero2-bg" id="h2-bg" aria-hidden="true"></div>
+  <div class="hero2-in" id="h2-in">
+    <p class="h2-kick">Critical minerals · atlas</p>
+    <h1 class="h2-title">Sixty minerals.<br>A handful of suppliers.</h1>
+    <p class="h2-sub">The elements the US calls critical, how much of each it imports, and where Beijing holds the licence. Then the ores, alloys and compounds in between, the news, and the companies. Every figure carries its source and date.</p>
+    <div class="h2-nums" id="h2-nums"></div>
   </div>
-</div>
+  <div class="h2-cue" aria-hidden="true">Scroll</div>
+</header>
 <div class="hub-sub"><div class="hub-sub-in" id="hub-sub">
-  <a href="#news">News</a><a href="#watch">Watch list</a><a href="#controls">Controls and policy</a><a href="#analysis">Analysis</a><a href="#minerals">Minerals</a><a href="#outlook">Outlooks</a><a href="#companies">Companies</a><a href="#trade">US imports</a><a href="#reading">Reading list</a>
+  <a href="#atlas">Periodic table</a><a href="#reliance">Import reliance</a><a href="#beyond">Beyond the elements</a><a href="#news">News</a><a href="#controls">Controls</a><a href="#analysis">Analysis</a><a href="#minerals">Minerals</a><a href="#outlook">Outlooks</a><a href="#companies">Companies</a><a href="#trade">US imports</a><a href="#reading">Reading</a>
 </div></div>
+
+
+<section class="pin dk" id="atlas" style="--n:5" aria-label="Periodic table of critical materials">
+  <div class="pin-s">
+    <div class="at-head">
+      <div class="at-step" id="at-step"><h2 id="at-h"></h2><p id="at-p"></p></div>
+      <div class="at-layers" id="at-layers" role="tablist"></div>
+    </div>
+    <div class="pt-wrap"><div class="ptable" id="ptable"></div></div>
+    <div class="at-detail" id="at-detail" aria-live="polite"></div>
+    <div class="at-src" id="at-src"></div>
+  </div>
+</section>
+<div class="edge" aria-hidden="true"></div>
+
+<div class="wx">
+<section class="hs" id="reliance">
+  <div class="rel-h rv"><div><div class="sec-label">The big picture</div><h2 class="sec-title">How much of each one the United States imports</h2></div></div>
+  <div class="sec-sub rv">Net import reliance in 2025, as a share of US apparent consumption, with the leading import sources for 2021-24. Source: USGS Mineral Commodity Summaries 2026, Figure 2. Bars fill as you scroll.</div>
+  <div class="chips rv" id="rel-chips"></div>
+  <div class="legend rv" id="rel-legend"></div>
+  <div class="axis"><div>Commodity and leading sources</div><div><span>0%</span><span>25</span><span>50</span><span>75</span><span>100%</span></div><div style="justify-content:flex-end">Reliance</div></div>
+  <div class="relchart" id="relchart"></div>
+  <p class="rnote" id="rel-note"></p>
+</section>
+
+<section class="hs" id="beyond">
+  <div class="rv"><div class="sec-label">Beyond the elements</div><h2 class="sec-title">Ores, alloys, compounds and the minerals that are not elements</h2></div>
+  <div class="sec-sub rv">Supply chains move through ores, intermediates and products, not pure elements. These are the forms where the US depends on imports, with the USGS and DOE lists marked. Figures are from USGS Figure 2 unless stated.</div>
+  <div class="chips rv" id="oth-chips"></div>
+  <div class="oth" id="oth-list"></div>
+</section>
+
+<section class="hs glance" id="glance">
+  <div class="rv"><div class="sec-label">At a glance</div><h2 class="sec-title">Six numbers from the agencies</h2></div>
+  <div class="ph-src" id="hub-asof" style="margin-bottom:6px">Loading…</div>
+  <div class="stats6" id="stats6" style="margin-top:12px"></div>
+</section>
+</div>
 
 <div class="page-inner">
   <div id="hub-err" class="status err" style="display:none"></div>
@@ -498,6 +641,165 @@ get('data/minerals-news.json').then(function(N){
   chips(document.getElementById('news-chips'),uniq(items.map(function(i){return i.topic;})),function(n){topic=n;shown=12;draw();});
   more.addEventListener('click',function(){shown+=12;draw();});draw();
 }).catch(function(){var l=document.getElementById('news-list');l.appendChild(h('div','empty','Headlines have not loaded yet. The feed file is written by the Update critical minerals headlines workflow.'));document.getElementById('news-meta').textContent='no data';});
+})();
+</script>
+<script>
+(function(){
+var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;
+function wide(){return matchMedia('(min-width:901px)').matches&&!reduce;}
+function $(i){return document.getElementById(i);}
+function h(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}
+function clamp(v,a,b){return Math.max(a,Math.min(b,v));}
+function A(t,u){var a=h('a',null,t);if(/^https?:\/\//.test(u)){a.href=u;a.target='_blank';a.rel='noopener noreferrer';}return a;}
+
+// reveal on scroll
+var io=('IntersectionObserver' in window)?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12,rootMargin:'0px 0px -6% 0px'}):null;
+function watch(el){if(!io||reduce){el.classList.add('in');return;}io.observe(el);}
+[].forEach.call(document.querySelectorAll('.rv'),watch);
+
+fetch('data/cm-atlas.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json();}).then(init).catch(function(e){var a=$('at-p');if(a)a.textContent='The atlas data did not load ('+e.message+').';});
+
+function init(D){
+  var E=D.elements,byS={};E.forEach(function(e){byS[e.sym]=e;});
+  var usg=E.filter(function(e){return e.usgs;}),nUsgs=usg.length+D.usgs_other.length;
+  var imp50=usg.filter(function(e){return e.nir!=null&&e.nir>=50;}).length;
+  var chFirst=usg.filter(function(e){return e.sources&&/^China/.test(e.sources[0]);}).length;
+  var full100=D.chart.filter(function(r){return r.nir===100&&r.usgs;}).length;
+  var lic=E.filter(function(e){return e.china==='licensed';}).length,add=E.filter(function(e){return e.china==='added';}).length;
+  var dCrit=E.filter(function(e){return e.doe_short==='critical';}),dNear=E.filter(function(e){return e.doe_short==='near';});
+
+  // ---------- hero ----------
+  var nums=$('h2-nums');
+  [[nUsgs,'minerals on the US critical minerals list, 2025','USGS final list, 7 Nov 2025'],[imp50,'of the '+usg.length+' listed elements are at least half imported','computed from USGS MCS 2026 Figure 2'],[chFirst,'listed elements where China is the largest listed source','computed; rare earths counted one by one from the group figure']].forEach(function(n){var d=h('div','h2-n');var b=h('b',null,reduce?String(n[0]):'0');b.dataset.to=n[0];d.appendChild(b);d.appendChild(h('span',null,n[1]));d.appendChild(h('small',null,n[2]));nums.appendChild(d);});
+  function count(){[].forEach.call(nums.querySelectorAll('b'),function(b){var to=+b.dataset.to,t0=null;function f(t){if(t0==null)t0=t;var k=clamp((t-t0)/1500,0,1),e=1-Math.pow(1-k,3);b.textContent=String(Math.round(to*e));if(k<1)requestAnimationFrame(f);}requestAnimationFrame(f);});}
+  if(!reduce)setTimeout(count,350);
+  var bg=$('h2-bg');
+  for(var r=1;r<=10;r++)for(var c=1;c<=18;c++){var el=E.filter(function(e){return e.row===r&&e.col===c;})[0];var t=document.createElement('i');t.style.gridRow=String(r);t.style.gridColumn=String(c);if(el){t.className=el.usgs?(el.nir>=90?'lit':'on'):'';}else t.style.visibility='hidden';bg.appendChild(t);}
+
+  // ---------- periodic table ----------
+  var FAMC={re:'#4aa690',pgm:'#c9922f',bat:'#4f86c9',min:'#d6522a',str:'#8e5b95',non:'#6d7480'};
+  function lerp(a,b,t){return Math.round(a+(b-a)*t);}
+  function hex(c){return [parseInt(c.slice(1,3),16),parseInt(c.slice(3,5),16),parseInt(c.slice(5,7),16)];}
+  function mix(c1,c2,t){var x=hex(c1),y=hex(c2);return 'rgb('+lerp(x[0],y[0],t)+','+lerp(x[1],y[1],t)+','+lerp(x[2],y[2],t)+')';}
+  function nirColor(v){var t;if(v<=60){t=clamp((v-25)/35,0,1);return mix('#3f8f7e','#d9a04a',t);}t=clamp((v-60)/40,0,1);return mix('#d9a04a','#e0561f',t);}
+  var DIM='#1a1a19';
+  var LAYERS=[
+   {id:'family',label:'Families',paint:function(e){if(e.family)return {bg:FAMC[e.family],op:e.usgs?1:.6};return {bg:DIM,op:.32};}},
+   {id:'usgs',label:'US list 2025',paint:function(e){if(!e.usgs)return {bg:DIM,op:.3};return e.usgs_new?{bg:'#d9a04a',op:1}:{bg:'#4f86c9',op:1};}},
+   {id:'doe',label:'DOE 2023',paint:function(e){var c=e.doe_short;if(c==='critical')return {bg:'#e0561f',op:1};if(c==='near')return {bg:'#d9a04a',op:1};if(c||e.doe_assessed)return {bg:'#5c5c58',op:.7};return {bg:DIM,op:.3};}},
+   {id:'nir',label:'US import reliance',paint:function(e){if(e.nir==null)return {bg:DIM,op:e.usgs?.5:.28,val:''};return {bg:nirColor(e.nir),op:1,val:(e.nir_q||'')+e.nir};}},
+   {id:'china',label:'China licences',paint:function(e){if(e.china==='licensed')return {bg:'#e0561f',op:1};if(e.china==='added')return {bg:'#d9a04a',op:1};return {bg:DIM,op:e.usgs?.45:.26};}}
+  ];
+  var STEPS=[
+   {layer:0,pick:'Nd',h:'Fifty-five elements, six families.',p:nUsgs+' minerals are on the US list. '+usg.length+' of them are chemical elements, shown here. The other '+D.usgs_other.length+' are fluorspar, barite, metallurgical coal, phosphate and potash, covered under Beyond the elements. Scroll to change the lens.'},
+   {layer:1,pick:'Cu',h:'The US list, 2025.',p:'Interior added ten in November 2025: boron, copper, lead, metallurgical coal, phosphate, potash, rhenium, silicon, silver and uranium. The seven that are elements are in amber.'},
+   {layer:2,pick:'Dy',h:'A second list, for energy.',p:'The Energy Department ranks materials for clean energy. In 2023 it named '+dCrit.map(function(e){return e.sym;}).join(', ')+' critical in the short term, and '+dNear.map(function(e){return e.sym;}).join(', ')+' near-critical. Grey elements were assessed without a class we could read.'},
+   {layer:3,pick:'Ga',h:'How much the US imports.',p:imp50+' of the '+usg.length+' listed elements are at least half imported. USGS reports '+full100+' critical-list minerals at 100% net import reliance. Rare earths are reported as one group, so every rare earth shows 67%.'},
+   {layer:4,pick:'Dy',h:'Where Beijing holds the licence.',p:lic+' elements need a Chinese export licence (gallium, germanium, antimony, graphite, tungsten and seven rare earths). '+add+' more were added in October 2025 and are suspended to 10 January 2027.'}
+  ];
+  var N=STEPS.length,tiles={},pt=$('ptable'),cur=-1,sel=null,picked=null,hov=null;
+  E.forEach(function(e){
+    if(e.z===57||e.z===89){}
+    var t=h('button','tile');t.type='button';t.style.gridRow=String(e.row);t.style.gridColumn=String(e.col);
+    t.appendChild(h('b',null,String(e.z)));t.appendChild(h('strong',null,e.sym));t.appendChild(h('em',null,e.name));t.appendChild(h('i',null,''));
+    t.setAttribute('aria-label',e.name+(e.usgs?', on the 2025 US list':''));
+    t.addEventListener('mouseenter',function(){hov=e;detail(e);});
+    t.addEventListener('mouseleave',function(){hov=null;detail(picked||byS[STEPS[Math.max(cur,0)].pick]);});
+    t.addEventListener('focus',function(){detail(e);});
+    t.addEventListener('click',function(){picked=e;[].forEach.call(pt.querySelectorAll('.tile.sel'),function(x){x.classList.remove('sel');});t.classList.add('sel');detail(e);});
+    tiles[e.sym]=t;pt.appendChild(t);
+  });
+  [['57–71',6,3],['89–103',7,3]].forEach(function(x){var t=h('div','tile ph');t.style.gridRow=String(x[1]);t.style.gridColumn=String(x[2]);t.appendChild(h('strong',null,x[0]));pt.appendChild(t);});
+
+  function famName(e){return e.family?D.families[e.family]:'';}
+  function detail(e){
+    var d=$('at-detail');d.textContent='';if(!e)return;
+    var w=h('div','dt');
+    var a=h('div','sym',e.sym);a.appendChild(h('small',null,'No. '+e.z));w.appendChild(a);
+    var b=h('div');b.appendChild(h('h3',null,e.name));if(famName(e))b.appendChild(h('div','fam',famName(e)));
+    b.appendChild(h('p',null,e.uses||(e.usgs?'':'Not on the US list or in the DOE 2023 classes we could read.')));w.appendChild(b);
+    var c=h('dl');
+    c.appendChild(h('dt',null,'Lists'));
+    var L=[];if(e.usgs)L.push('USGS 2025'+(e.usgs_new?' (new)':''));if(e.doe_short)L.push('DOE 2023: '+({critical:'critical',near:'near-critical',not:'not critical',screened:'screened out'}[e.doe_short])+' short term'+(e.doe_med?', '+({critical:'critical',near:'near-critical',not:'not critical',screened:'screened out'}[e.doe_med])+' medium term':''));else if(e.doe_assessed)L.push('DOE 2023: assessed, class not readable');
+    c.appendChild(h('dd',null,L.length?L.join(' · '):'None'));
+    c.appendChild(h('dt',null,'China export licence'));
+    var dd=h('dd',e.china?'cn':null,e.china==='licensed'?'Licence required':e.china==='added'?'Added Oct 2025, suspended to 10 Jan 2027':'None listed');c.appendChild(dd);
+    w.appendChild(c);
+    var f=h('dl');
+    f.appendChild(h('dt',null,'US net import reliance, 2025'));
+    f.appendChild(h('dd',null,e.nir!=null?(e.nir_q||'')+e.nir+'%'+(e.nir_note?' ('+e.nir_note+')':''):(e.nir_note||'Not reported in USGS Figure 2')));
+    if(e.sources){f.appendChild(h('dt',null,'Leading sources 2021-24'));var s=h('dd');e.sources.forEach(function(n,i){var sp=h('span',/^China/.test(n)?'cn':null,n);s.appendChild(sp);if(i<e.sources.length-1)s.appendChild(document.createTextNode(', '));});f.appendChild(s);}
+    w.appendChild(f);
+    d.appendChild(w);
+  }
+  var lb=$('at-layers');
+  LAYERS.forEach(function(L,i){var b=h('button','lay',L.label);b.type='button';b.setAttribute('role','tab');b.addEventListener('click',function(){
+    if(wide()){var pin=$('atlas'),total=pin.offsetHeight-innerHeight,top=pin.getBoundingClientRect().top+scrollY;window.scrollTo({top:top+((i+.5)/N)*total,behavior:'smooth'});}
+    else setStep(i,true);});L.btn=b;lb.appendChild(b);});
+  function paint(L){
+    E.forEach(function(e){var t=tiles[e.sym],r=L.paint(e);t.style.setProperty('--bg',r.bg);t.style.setProperty('--op',String(r.op));t.lastChild.textContent=r.val||'';});
+  }
+  function setStep(i,force){
+    i=clamp(i,0,N-1);if(i===cur&&!force)return;cur=i;var S=STEPS[i];
+    $('at-h').textContent=S.h;$('at-p').textContent=S.p;
+    var st=$('at-step');st.classList.remove('swap');void st.offsetWidth;if(!reduce)st.classList.add('swap');
+    LAYERS.forEach(function(L,k){L.btn.classList.toggle('on',k===S.layer);L.btn.setAttribute('aria-selected',k===S.layer?'true':'false');});
+    paint(LAYERS[S.layer]);
+    if(!picked&&!hov)detail(byS[S.pick]);
+  }
+  setStep(0,true);
+  var src=$('at-src');src.appendChild(document.createTextNode('Sources: '));D.sources.forEach(function(s,i){src.appendChild(A(s.t,s.u));if(i<D.sources.length-1)src.appendChild(document.createTextNode(' · '));});
+  src.appendChild(h('div',null,D.doe_note));
+
+  // ---------- scroll choreography ----------
+  var hin=$('h2-in'),hero=$('top'),pinEl=$('atlas'),ticking=false;
+  function onScroll(){
+    ticking=false;
+    if(!reduce){var hh=hero.offsetHeight,p=clamp(scrollY/(hh*.8),0,1);hin.style.opacity=String(1-p*1.15);hin.style.transform='translateY('+(p*-40)+'px) scale('+(1-p*.05)+')';bg.style.transform='translateY('+(scrollY*.18)+'px)';}
+    if(wide()){var r=pinEl.getBoundingClientRect(),total=pinEl.offsetHeight-innerHeight,p2=clamp(-r.top/total,0,.9999);if(r.top<=innerHeight&&r.bottom>=0)setStep(Math.floor(p2*N));}
+  }
+  window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(onScroll);}},{passive:true});
+  window.addEventListener('resize',onScroll);onScroll();
+
+  // ---------- big chart ----------
+  var rc=$('relchart'),mode='critical';
+  var NAMEHEX={red:'#b33000'};
+  function chinaRank(r){var i=(r.sources||[]).findIndex(function(n){return /^China/.test(n);});return i;}
+  function drawChart(){
+    rc.textContent='';
+    var rows=D.chart.filter(function(r){return mode==='all'||(mode==='critical'&&r.usgs)||(mode==='china'&&chinaRank(r)===0);});
+    rows.sort(function(a,b){return b.nir-a.nir||a.name.localeCompare(b.name);});
+    rows.forEach(function(r,i){
+      var row=h('div','rr');row.style.setProperty('--i',String(i%24));
+      var n=h('div','rn');n.appendChild(h('b',null,r.name));var s=h('span');
+      (r.sources||[]).forEach(function(x,k){if(/^China/.test(x)){s.appendChild(h('u',null,x));}else s.appendChild(document.createTextNode(x));if(k<r.sources.length-1)s.appendChild(document.createTextNode(' · '));});n.appendChild(s);row.appendChild(n);
+      var t=h('div','rt');var bar=h('i',chinaRank(r)===0?'cr':(chinaRank(r)>0?'ca':''));bar.style.setProperty('--w',String(r.nir));t.appendChild(bar);row.appendChild(t);
+      row.appendChild(h('div','rv2',(r.q||'')+r.nir+'%'));rc.appendChild(row);watch(row);
+    });
+    $('rel-note').textContent=rows.length+' commodities shown'+(mode==='critical'?' of '+D.chart.length+' in USGS Figure 2 (critical-list members only)':'')+'. Red bars: China is the first-listed import source. Amber: China is a listed source but not the first. Sources are listed in the order USGS gives them. Qualifiers such as ">" are as printed in the figure. Net import reliance is imports minus exports plus stock change, as a share of apparent consumption.';
+  }
+  var ch=$('rel-chips');[['critical','Critical-list minerals'],['all','All commodities in the figure'],['china','China is first-listed source']].forEach(function(x,i){var b=h('button','chip'+(i===0?' on':''),x[1]);b.type='button';b.addEventListener('click',function(){mode=x[0];[].forEach.call(ch.children,function(c){c.classList.toggle('on',c===b);});drawChart();});ch.appendChild(b);});
+  var lg=$('rel-legend');[['var(--red)','China is first-listed source'],['var(--amber)','China is a listed source'],['var(--navy)','China is not listed']].forEach(function(x){var s=h('span',null,x[1]);s.style.setProperty('--c',x[0]);lg.appendChild(s);});
+  drawChart();
+
+  // ---------- beyond the elements ----------
+  var groups=[];D.others.forEach(function(o){if(groups.indexOf(o.group)<0)groups.push(o.group);});
+  var ol=$('oth-list'),gm='All',cmagnet=null;
+  fetch('data/critical-minerals.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null;}).then(function(j){if(!j)return;(j.commodities||[]).forEach(function(c){if(c.hs==='850511'&&c.us_imports&&c.us_imports.top_origins){var cn=c.us_imports.top_origins.filter(function(o){return o.partner==='China';})[0];if(cn)cmagnet={p:cn.share_pct_computed,y:c.us_imports.latest_year};}});drawOth();}).catch(function(){});
+  function drawOth(){
+    ol.textContent='';
+    D.others.filter(function(o){return gm==='All'||o.group===gm;}).forEach(function(o){
+      var c=h('article','oc');c.appendChild(h('h3',null,o.name));c.appendChild(h('div','ro',o.role));
+      var tg=h('div','tg');tg.appendChild(h('span',null,o.group));if(o.usgs)tg.appendChild(h('span','u','USGS 2025 list'));if(o.doe)tg.appendChild(h('span','d',({critical:'DOE: critical',near:'DOE: near-critical',list:'DOE list'})[o.doe]||'DOE'));c.appendChild(tg);
+      if(o.nir!=null){var mb=h('div','mb');var bi=h('i');bi.style.setProperty('--w',String(o.nir));mb.appendChild(bi);c.appendChild(mb);c.appendChild(h('div','nv','Net import reliance '+(o.q||'')+o.nir+'%'));var ss=h('div','ss','Leading sources: '+o.sources.join(', '));c.appendChild(ss);}
+      var note=o.note;if(/^Permanent magnets/.test(o.name)&&cmagnet)note=(note?note+' ':'')+'China supplied '+cmagnet.p+'% of US magnet imports in '+cmagnet.y+' (UN Comtrade, computed).';
+      if(note)c.appendChild(h('p','nt',note));
+      ol.appendChild(c);watch(c);
+    });
+  }
+  var oc=$('oth-chips');['All'].concat(groups).forEach(function(g,i){var b=h('button','chip'+(i===0?' on':''),g);b.type='button';b.addEventListener('click',function(){gm=g;[].forEach.call(oc.children,function(c){c.classList.toggle('on',c===b);});drawOth();});oc.appendChild(b);});
+  drawOth();
+}
 })();
 </script>
 <script src="assets/site.js" defer></script></body>
