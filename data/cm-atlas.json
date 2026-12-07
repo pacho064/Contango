@@ -1,0 +1,2479 @@
+{
+ "built": "2026-12-07",
+ "families": {
+  "re": "Rare earths",
+  "pgm": "Platinum group",
+  "bat": "Battery and energy metals",
+  "min": "Minor and strategic metals",
+  "str": "Structural and base metals",
+  "non": "Semiconductors and nonmetals"
+ },
+ "usgs_other": [
+  "barite",
+  "fluorspar",
+  "metallurgical coal",
+  "phosphate",
+  "potash"
+ ],
+ "usgs_added_2025": [
+  "boron",
+  "copper",
+  "lead",
+  "metallurgical coal",
+  "phosphate",
+  "potash",
+  "rhenium",
+  "silicon",
+  "silver",
+  "uranium"
+ ],
+ "doe_note": "DOE 2023 classes are shown where named in the report text. The 2023 medium-term list has 13 critical materials and only some are named in the text we could read; per-material scores were not readable. Rhodium and palladium were screened out.",
+ "elements": [
+  {
+   "z": 1,
+   "sym": "H",
+   "name": "Hydrogen",
+   "row": 1,
+   "col": 1,
+   "usgs": false
+  },
+  {
+   "z": 2,
+   "sym": "He",
+   "name": "Helium",
+   "row": 1,
+   "col": 18,
+   "usgs": false
+  },
+  {
+   "z": 3,
+   "sym": "Li",
+   "name": "Lithium",
+   "row": 2,
+   "col": 1,
+   "usgs": true,
+   "doe_short": "near",
+   "doe_med": "critical",
+   "family": "bat",
+   "uses": "Rechargeable batteries, grid storage, ceramics.",
+   "nir": 50,
+   "nir_q": ">",
+   "sources": [
+    "Chile",
+    "Argentina"
+   ]
+  },
+  {
+   "z": 4,
+   "sym": "Be",
+   "name": "Beryllium",
+   "row": 2,
+   "col": 2,
+   "usgs": true,
+   "family": "min",
+   "uses": "Aerospace and defense alloys, X-ray windows.",
+   "nir_note": "net exporter (USGS)"
+  },
+  {
+   "z": 5,
+   "sym": "B",
+   "name": "Boron",
+   "row": 2,
+   "col": 13,
+   "usgs": true,
+   "usgs_new": true,
+   "doe_assessed": true,
+   "family": "non",
+   "uses": "Hardening steel and glass, nuclear control rods.",
+   "nir_note": "net exporter (USGS)"
+  },
+  {
+   "z": 6,
+   "sym": "C",
+   "name": "Carbon",
+   "row": 2,
+   "col": 14,
+   "usgs": true,
+   "doe_short": "critical",
+   "china": "licensed",
+   "family": "bat",
+   "uses": "Graphite: battery anodes, steelmaking, refractories, nuclear moderators.",
+   "nir": 100,
+   "nir_q": "",
+   "sources": [
+    "China",
+    "Canada",
+    "Mozambique",
+    "Mexico"
+   ],
+   "nir_note": "natural graphite"
+  },
+  {
+   "z": 7,
+   "sym": "N",
+   "name": "Nitrogen",
+   "row": 2,
+   "col": 15,
+   "usgs": false
+  },
+  {
+   "z": 8,
+   "sym": "O",
+   "name": "Oxygen",
+   "row": 2,
+   "col": 16,
+   "usgs": false
+  },
+  {
+   "z": 9,
+   "sym": "F",
+   "name": "Fluorine",
+   "row": 2,
+   "col": 17,
+   "usgs": false,
+   "doe_short": "near",
+   "uses": "Battery electrolytes and fluoropolymers (fluorspar is the ore)."
+  },
+  {
+   "z": 10,
+   "sym": "Ne",
+   "name": "Neon",
+   "row": 2,
+   "col": 18,
+   "usgs": false
+  },
+  {
+   "z": 11,
+   "sym": "Na",
+   "name": "Sodium",
+   "row": 3,
+   "col": 1,
+   "usgs": false,
+   "doe_assessed": true
+  },
+  {
+   "z": 12,
+   "sym": "Mg",
+   "name": "Magnesium",
+   "row": 3,
+   "col": 2,
+   "usgs": true,
+   "doe_short": "near",
+   "doe_med": "critical",
+   "family": "str",
+   "uses": "Lightweight alloys, aluminum alloying, steelmaking.",
+   "nir": 75,
+   "nir_q": ">",
+   "sources": [
+    "Israel",
+    "Canada",
+    "Turkey",
+    "Czechia"
+   ],
+   "nir_note": "magnesium metal"
+  },
+  {
+   "z": 13,
+   "sym": "Al",
+   "name": "Aluminum",
+   "row": 3,
+   "col": 13,
+   "usgs": true,
+   "doe_short": "not",
+   "doe_med": "near",
+   "family": "str",
+   "uses": "Nearly every sector: packaging, aerospace, transport, power lines.",
+   "nir": 60,
+   "nir_q": "",
+   "sources": [
+    "Canada",
+    "United Arab Emirates",
+    "Bahrain",
+    "China"
+   ]
+  },
+  {
+   "z": 14,
+   "sym": "Si",
+   "name": "Silicon",
+   "row": 3,
+   "col": 14,
+   "usgs": true,
+   "usgs_new": true,
+   "doe_short": "not",
+   "doe_med": "near",
+   "family": "non",
+   "uses": "Semiconductors, solar cells, alloys.",
+   "nir": 50,
+   "nir_q": ">",
+   "sources": [
+    "Brazil",
+    "Canada",
+    "Russia",
+    "Malaysia"
+   ],
+   "nir_note": "silicon metal and ferrosilicon"
+  },
+  {
+   "z": 15,
+   "sym": "P",
+   "name": "Phosphorus",
+   "row": 3,
+   "col": 15,
+   "usgs": false,
+   "doe_assessed": true
+  },
+  {
+   "z": 16,
+   "sym": "S",
+   "name": "Sulfur",
+   "row": 3,
+   "col": 16,
+   "usgs": false,
+   "doe_assessed": true
+  },
+  {
+   "z": 17,
+   "sym": "Cl",
+   "name": "Chlorine",
+   "row": 3,
+   "col": 17,
+   "usgs": false
+  },
+  {
+   "z": 18,
+   "sym": "Ar",
+   "name": "Argon",
+   "row": 3,
+   "col": 18,
+   "usgs": false
+  },
+  {
+   "z": 19,
+   "sym": "K",
+   "name": "Potassium",
+   "row": 4,
+   "col": 1,
+   "usgs": false
+  },
+  {
+   "z": 20,
+   "sym": "Ca",
+   "name": "Calcium",
+   "row": 4,
+   "col": 2,
+   "usgs": false
+  },
+  {
+   "z": 21,
+   "sym": "Sc",
+   "name": "Scandium",
+   "row": 4,
+   "col": 3,
+   "usgs": true,
+   "china": "licensed",
+   "family": "re",
+   "uses": "Aluminum-scandium alloys, solid-oxide fuel cells.",
+   "nir": 100,
+   "nir_q": "",
+   "sources": [
+    "Japan",
+    "China"
+   ]
+  },
+  {
+   "z": 22,
+   "sym": "Ti",
+   "name": "Titanium",
+   "row": 4,
+   "col": 4,
+   "usgs": true,
+   "doe_assessed": true,
+   "family": "str",
+   "uses": "Aerospace and medical alloys, pigment.",
+   "nir": 100,
+   "nir_q": "",
+   "sources": [
+    "Japan",
+    "Saudi Arabia",
+    "Kazakhstan"
+   ],
+   "nir_note": "titanium sponge (mineral concentrates: 88%)"
+  },
+  {
+   "z": 23,
+   "sym": "V",
+   "name": "Vanadium",
+   "row": 4,
+   "col": 5,
+   "usgs": true,
+   "doe_assessed": true,
+   "family": "bat",
+   "uses": "Steel strengthening, flow batteries.",
+   "nir": 41,
+   "nir_q": "",
+   "sources": [
+    "Canada",
+    "Brazil",
+    "South Africa",
+    "Austria"
+   ]
+  },
+  {
+   "z": 24,
+   "sym": "Cr",
+   "name": "Chromium",
+   "row": 4,
+   "col": 6,
+   "usgs": true,
+   "family": "str",
+   "uses": "Stainless steel, superalloys.",
+   "nir": 79,
+   "nir_q": "",
+   "sources": [
+    "South Africa",
+    "Kazakhstan",
+    "Finland",
+    "Canada"
+   ]
+  },
+  {
+   "z": 25,
+   "sym": "Mn",
+   "name": "Manganese",
+   "row": 4,
+   "col": 7,
+   "usgs": true,
+   "doe_assessed": true,
+   "family": "bat",
+   "uses": "Steelmaking, battery cathodes.",
+   "nir": 100,
+   "nir_q": "",
+   "sources": [
+    "Gabon",
+    "South Africa",
+    "Malaysia",
+    "Australia"
+   ]
+  },
+  {
+   "z": 26,
+   "sym": "Fe",
+   "name": "Iron",
+   "row": 4,
+   "col": 8,
+   "usgs": false,
+   "doe_assessed": true
+  },
+  {
+   "z": 27,
+   "sym": "Co",
+   "name": "Cobalt",
+   "row": 4,
+   "col": 9,
+   "usgs": true,
+   "doe_short": "critical",
+   "family": "bat",
+   "uses": "Battery cathodes, superalloys, magnets.",
+   "nir": 79,
+   "nir_q": "",
+   "sources": [
+    "Norway",
+    "Finland",
+    "Canada",
+    "Japan"
+   ]
+  },
+  {
+   "z": 28,
+   "sym": "Ni",
+   "name": "Nickel",
+   "row": 4,
+   "col": 10,
+   "usgs": true,
+   "doe_short": "near",
+   "doe_med": "critical",
+   "family": "bat",
+   "uses": "Stainless steel, battery cathodes, alloys.",
+   "nir": 41,
+   "nir_q": "",
+   "sources": [
+    "Canada",
+    "Norway",
+    "Australia",
+    "Brazil"
+   ]
+  },
+  {
+   "z": 29,
+   "sym": "Cu",
+   "name": "Copper",
+   "row": 4,
+   "col": 11,
+   "usgs": true,
+   "usgs_new": true,
+   "doe_short": "not",
+   "doe_med": "near",
+   "family": "str",
+   "uses": "Wiring, grids, motors, electronics.",
+   "nir": 57,
+   "nir_q": "",
+   "sources": [
+    "Chile",
+    "Canada",
+    "Peru",
+    "Mexico"
+   ],
+   "nir_note": "refined"
+  },
+  {
+   "z": 30,
+   "sym": "Zn",
+   "name": "Zinc",
+   "row": 4,
+   "col": 12,
+   "usgs": true,
+   "doe_assessed": true,
+   "family": "str",
+   "uses": "Galvanizing steel, alloys.",
+   "nir": 73,
+   "nir_q": "",
+   "sources": [
+    "Canada",
+    "Mexico",
+    "Peru",
+    "Republic of Korea"
+   ],
+   "nir_note": "refined"
+  },
+  {
+   "z": 31,
+   "sym": "Ga",
+   "name": "Gallium",
+   "row": 4,
+   "col": 13,
+   "usgs": true,
+   "doe_short": "critical",
+   "china": "licensed",
+   "family": "min",
+   "uses": "Chips, LEDs, radar, defense electronics.",
+   "nir": 100,
+   "nir_q": "",
+   "sources": [
+    "Canada",
+    "Japan",
+    "China",
+    "Germany"
+   ]
+  },
+  {
+   "z": 32,
+   "sym": "Ge",
+   "name": "Germanium",
+   "row": 4,
+   "col": 14,
+   "usgs": true,
+   "doe_assessed": true,
+   "china": "licensed",
+   "family": "min",
+   "uses": "Fiber optics, infrared optics, space solar cells.",
+   "nir": 50,
+   "nir_q": ">",
+   "sources": [
+    "Belgium",
+    "China",
+    "Canada",
+    "Germany"
+   ]
+  },
+  {
+   "z": 33,
+   "sym": "As",
+   "name": "Arsenic",
+   "row": 4,
+   "col": 15,
+   "usgs": true,
+   "family": "non",
+   "uses": "Semiconductors (gallium arsenide).",
+   "nir": 100,
+   "nir_q": "",
+   "sources": [
+    "China (incl. Hong Kong)",
+    "Malaysia",
+    "Morocco"
+   ]
+  },
+  {
+   "z": 34,
+   "sym": "Se",
+   "name": "Selenium",
+   "row": 4,
+   "col": 16,
+   "usgs": false
+  },
+  {
+   "z": 35,
+   "sym": "Br",
+   "name": "Bromine",
+   "row": 4,
+   "col": 17,
+   "usgs": false
+  },
+  {
+   "z": 36,
+   "sym": "Kr",
+   "name": "Krypton",
+   "row": 4,
+   "col": 18,
+   "usgs": false
+  },
+  {
+   "z": 37,
+   "sym": "Rb",
+   "name": "Rubidium",
+   "row": 5,
+   "col": 1,
+   "usgs": true,
+   "family": "min",
+   "uses": "Specialty glass, atomic clocks, research.",
+   "nir": 100,
+   "nir_q": "",
+   "sources": [
+    "China",
+    "Germany",
+    "Russia"
+   ]
+  },
+  {
+   "z": 38,
+   "sym": "Sr",
+   "name": "Strontium",
+   "row": 5,
+   "col": 2,
+   "usgs": false,
+   "doe_assessed": true
+  },
+  {
+   "z": 39,
+   "sym": "Y",
+   "name": "Yttrium",
+   "row": 5,
+   "col": 3,
+   "usgs": true,
+   "doe_assessed": true,
+   "china": "licensed",
+   "family": "re",
+   "uses": "Phosphors, ceramics, coatings, lasers.",
+   "nir": 100,
+   "nir_q": "",
+   "sources": [
+    "China",
+    "Germany",
+    "Austria",
+    "Republic of Korea"
+   ]
+  },
+  {
+   "z": 40,
+   "sym": "Zr",
+   "name": "Zirconium",
+   "row": 5,
+   "col": 4,
+   "usgs": true,
+   "doe_assessed": true,
+   "family": "str",
+   "uses": "Nuclear cladding, ceramics, chemicals.",
+   "nir": 25,
+   "nir_q": "<",
+   "sources": [
+    "South Africa",
+    "Australia",
+    "Senegal"
+   ],
+   "nir_note": "ores and concentrates"
+  },
+  {
+   "z": 41,
+   "sym": "Nb",
+   "name": "Niobium",
+   "row": 5,
+   "col": 5,
+   "usgs": true,
+   "family": "min",
+   "uses": "High-strength steel, superconducting magnets.",
+   "nir": 100,
+   "nir_q": "",
+   "sources": [
+    "Brazil",
+    "Canada"
+   ]
+  },
+  {
+   "z": 42,
+   "sym": "Mo",
+   "name": "Molybdenum",
+   "row": 5,
+   "col": 6,
+   "usgs": false
+  },
+  {
+   "z": 43,
+   "sym": "Tc",
+   "name": "Technetium",
+   "row": 5,
+   "col": 7,
+   "usgs": false
+  },
+  {
+   "z": 44,
+   "sym": "Ru",
+   "name": "Ruthenium",
+   "row": 5,
+   "col": 8,
+   "usgs": true,
+   "family": "pgm",
+   "uses": "Electronics, chemical catalysts."
+  },
+  {
+   "z": 45,
+   "sym": "Rh",
+   "name": "Rhodium",
+   "row": 5,
+   "col": 9,
+   "usgs": true,
+   "doe_short": "screened",
+   "doe_med": "screened",
+   "family": "pgm",
+   "uses": "Catalytic converters."
+  },
+  {
+   "z": 46,
+   "sym": "Pd",
+   "name": "Palladium",
+   "row": 5,
+   "col": 10,
+   "usgs": true,
+   "doe_short": "screened",
+   "doe_med": "screened",
+   "family": "pgm",
+   "uses": "Catalytic converters, electronics.",
+   "nir": 57,
+   "nir_q": "",
+   "sources": [
+    "South Africa",
+    "Russia",
+    "Belgium",
+    "Canada"
+   ]
+  },
+  {
+   "z": 47,
+   "sym": "Ag",
+   "name": "Silver",
+   "row": 5,
+   "col": 11,
+   "usgs": true,
+   "usgs_new": true,
+   "family": "str",
+   "uses": "Solar cells, electronics, brazing.",
+   "nir": 77,
+   "nir_q": "",
+   "sources": [
+    "Mexico",
+    "Canada",
+    "Chile",
+    "Turkey"
+   ],
+   "nir_note": "silver"
+  },
+  {
+   "z": 48,
+   "sym": "Cd",
+   "name": "Cadmium",
+   "row": 5,
+   "col": 12,
+   "usgs": false
+  },
+  {
+   "z": 49,
+   "sym": "In",
+   "name": "Indium",
+   "row": 5,
+   "col": 13,
+   "usgs": true,
+   "doe_assessed": true,
+   "family": "min",
+   "uses": "Touchscreens, semiconductors, solders.",
+   "nir": 100,
+   "nir_q": "",
+   "sources": [
+    "Republic of Korea",
+    "Japan",
+    "China",
+    "Canada"
+   ]
+  },
+  {
+   "z": 50,
+   "sym": "Sn",
+   "name": "Tin",
+   "row": 5,
+   "col": 14,
+   "usgs": true,
+   "family": "str",
+   "uses": "Solder for electronics, coatings.",
+   "nir": 77,
+   "nir_q": "",
+   "sources": [
+    "Peru",
+    "Bolivia",
+    "Indonesia",
+    "Brazil"
+   ],
+   "nir_note": "refined"
+  },
+  {
+   "z": 51,
+   "sym": "Sb",
+   "name": "Antimony",
+   "row": 5,
+   "col": 15,
+   "usgs": true,
+   "china": "licensed",
+   "family": "min",
+   "uses": "Flame retardants, lead-acid batteries, ammunition.",
+   "nir": 91,
+   "nir_q": "",
+   "sources": [
+    "China",
+    "Belgium",
+    "Thailand",
+    "India"
+   ]
+  },
+  {
+   "z": 52,
+   "sym": "Te",
+   "name": "Tellurium",
+   "row": 5,
+   "col": 16,
+   "usgs": true,
+   "doe_assessed": true,
+   "family": "min",
+   "uses": "Thin-film solar cells, thermoelectrics.",
+   "nir": 25,
+   "nir_q": ">",
+   "sources": [
+    "Canada",
+    "Philippines",
+    "Japan",
+    "Germany"
+   ]
+  },
+  {
+   "z": 53,
+   "sym": "I",
+   "name": "Iodine",
+   "row": 5,
+   "col": 17,
+   "usgs": false
+  },
+  {
+   "z": 54,
+   "sym": "Xe",
+   "name": "Xenon",
+   "row": 5,
+   "col": 18,
+   "usgs": false
+  },
+  {
+   "z": 55,
+   "sym": "Cs",
+   "name": "Cesium",
+   "row": 6,
+   "col": 1,
+   "usgs": true,
+   "family": "min",
+   "uses": "Drilling fluids, atomic clocks, research.",
+   "nir": 100,
+   "nir_q": "",
+   "sources": [
+    "China",
+    "Germany"
+   ]
+  },
+  {
+   "z": 56,
+   "sym": "Ba",
+   "name": "Barium",
+   "row": 6,
+   "col": 2,
+   "usgs": false
+  },
+  {
+   "z": 57,
+   "sym": "La",
+   "name": "Lanthanum",
+   "row": 9,
+   "col": 3,
+   "usgs": true,
+   "doe_assessed": true,
+   "family": "re",
+   "uses": "Refining catalysts, optics, nickel-metal-hydride batteries.",
+   "nir": 67,
+   "nir_q": "",
+   "sources": [
+    "China",
+    "Malaysia",
+    "Estonia",
+    "Japan"
+   ],
+   "nir_note": "rare earths (compounds and metals), reported as a group"
+  },
+  {
+   "z": 58,
+   "sym": "Ce",
+   "name": "Cerium",
+   "row": 9,
+   "col": 4,
+   "usgs": true,
+   "family": "re",
+   "uses": "Catalytic converters, glass polishing, metallurgy.",
+   "nir": 67,
+   "nir_q": "",
+   "sources": [
+    "China",
+    "Malaysia",
+    "Estonia",
+    "Japan"
+   ],
+   "nir_note": "rare earths (compounds and metals), reported as a group"
+  },
+  {
+   "z": 59,
+   "sym": "Pr",
+   "name": "Praseodymium",
+   "row": 9,
+   "col": 5,
+   "usgs": true,
+   "doe_short": "near",
+   "doe_med": "critical",
+   "family": "re",
+   "uses": "High-performance magnets (with neodymium), alloys.",
+   "nir": 67,
+   "nir_q": "",
+   "sources": [
+    "China",
+    "Malaysia",
+    "Estonia",
+    "Japan"
+   ],
+   "nir_note": "rare earths (compounds and metals), reported as a group"
+  },
+  {
+   "z": 60,
+   "sym": "Nd",
+   "name": "Neodymium",
+   "row": 9,
+   "col": 6,
+   "usgs": true,
+   "doe_short": "critical",
+   "family": "re",
+   "uses": "Permanent magnets for EV motors, wind turbines, electronics.",
+   "nir": 67,
+   "nir_q": "",
+   "sources": [
+    "China",
+    "Malaysia",
+    "Estonia",
+    "Japan"
+   ],
+   "nir_note": "rare earths (compounds and metals), reported as a group"
+  },
+  {
+   "z": 61,
+   "sym": "Pm",
+   "name": "Promethium",
+   "row": 9,
+   "col": 7,
+   "usgs": false
+  },
+  {
+   "z": 62,
+   "sym": "Sm",
+   "name": "Samarium",
+   "row": 9,
+   "col": 8,
+   "usgs": true,
+   "china": "licensed",
+   "family": "re",
+   "uses": "Samarium-cobalt magnets for defense and aerospace.",
+   "nir": 67,
+   "nir_q": "",
+   "sources": [
+    "China",
+    "Malaysia",
+    "Estonia",
+    "Japan"
+   ],
+   "nir_note": "rare earths (compounds and metals), reported as a group"
+  },
+  {
+   "z": 63,
+   "sym": "Eu",
+   "name": "Europium",
+   "row": 9,
+   "col": 9,
+   "usgs": true,
+   "china": "added",
+   "family": "re",
+   "uses": "Phosphors, lasers, nuclear control.",
+   "nir": 67,
+   "nir_q": "",
+   "sources": [
+    "China",
+    "Malaysia",
+    "Estonia",
+    "Japan"
+   ],
+   "nir_note": "rare earths (compounds and metals), reported as a group"
+  },
+  {
+   "z": 64,
+   "sym": "Gd",
+   "name": "Gadolinium",
+   "row": 9,
+   "col": 10,
+   "usgs": true,
+   "china": "licensed",
+   "family": "re",
+   "uses": "MRI contrast, magnets, nuclear.",
+   "nir": 67,
+   "nir_q": "",
+   "sources": [
+    "China",
+    "Malaysia",
+    "Estonia",
+    "Japan"
+   ],
+   "nir_note": "rare earths (compounds and metals), reported as a group"
+  },
+  {
+   "z": 65,
+   "sym": "Tb",
+   "name": "Terbium",
+   "row": 9,
+   "col": 11,
+   "usgs": true,
+   "doe_short": "critical",
+   "china": "licensed",
+   "family": "re",
+   "uses": "Heat-resistant magnets, phosphors.",
+   "nir": 67,
+   "nir_q": "",
+   "sources": [
+    "China",
+    "Malaysia",
+    "Estonia",
+    "Japan"
+   ],
+   "nir_note": "rare earths (compounds and metals), reported as a group"
+  },
+  {
+   "z": 66,
+   "sym": "Dy",
+   "name": "Dysprosium",
+   "row": 9,
+   "col": 12,
+   "usgs": true,
+   "doe_short": "critical",
+   "china": "licensed",
+   "family": "re",
+   "uses": "Heat-resistant magnets, nuclear control rods, lasers.",
+   "nir": 67,
+   "nir_q": "",
+   "sources": [
+    "China",
+    "Malaysia",
+    "Estonia",
+    "Japan"
+   ],
+   "nir_note": "rare earths (compounds and metals), reported as a group"
+  },
+  {
+   "z": 67,
+   "sym": "Ho",
+   "name": "Holmium",
+   "row": 9,
+   "col": 13,
+   "usgs": true,
+   "china": "added",
+   "family": "re",
+   "uses": "Strong magnets, lasers, nuclear.",
+   "nir": 67,
+   "nir_q": "",
+   "sources": [
+    "China",
+    "Malaysia",
+    "Estonia",
+    "Japan"
+   ],
+   "nir_note": "rare earths (compounds and metals), reported as a group"
+  },
+  {
+   "z": 68,
+   "sym": "Er",
+   "name": "Erbium",
+   "row": 9,
+   "col": 14,
+   "usgs": true,
+   "china": "added",
+   "family": "re",
+   "uses": "Fiber-optic amplifiers, lasers.",
+   "nir": 67,
+   "nir_q": "",
+   "sources": [
+    "China",
+    "Malaysia",
+    "Estonia",
+    "Japan"
+   ],
+   "nir_note": "rare earths (compounds and metals), reported as a group"
+  },
+  {
+   "z": 69,
+   "sym": "Tm",
+   "name": "Thulium",
+   "row": 9,
+   "col": 15,
+   "usgs": true,
+   "china": "added",
+   "family": "re",
+   "uses": "Portable X-ray sources, lasers.",
+   "nir": 67,
+   "nir_q": "",
+   "sources": [
+    "China",
+    "Malaysia",
+    "Estonia",
+    "Japan"
+   ],
+   "nir_note": "rare earths (compounds and metals), reported as a group"
+  },
+  {
+   "z": 70,
+   "sym": "Yb",
+   "name": "Ytterbium",
+   "row": 9,
+   "col": 16,
+   "usgs": true,
+   "china": "added",
+   "family": "re",
+   "uses": "Fiber lasers, atomic clocks, alloys.",
+   "nir": 67,
+   "nir_q": "",
+   "sources": [
+    "China",
+    "Malaysia",
+    "Estonia",
+    "Japan"
+   ],
+   "nir_note": "rare earths (compounds and metals), reported as a group"
+  },
+  {
+   "z": 71,
+   "sym": "Lu",
+   "name": "Lutetium",
+   "row": 9,
+   "col": 17,
+   "usgs": true,
+   "china": "licensed",
+   "family": "re",
+   "uses": "Medical imaging scintillators, catalysts.",
+   "nir": 67,
+   "nir_q": "",
+   "sources": [
+    "China",
+    "Malaysia",
+    "Estonia",
+    "Japan"
+   ],
+   "nir_note": "rare earths (compounds and metals), reported as a group"
+  },
+  {
+   "z": 72,
+   "sym": "Hf",
+   "name": "Hafnium",
+   "row": 6,
+   "col": 4,
+   "usgs": true,
+   "family": "min",
+   "uses": "Nuclear control rods, superalloys, chip insulators.",
+   "nir_note": "not enough data (USGS)"
+  },
+  {
+   "z": 73,
+   "sym": "Ta",
+   "name": "Tantalum",
+   "row": 6,
+   "col": 5,
+   "usgs": true,
+   "family": "min",
+   "uses": "Capacitors for electronics, superalloys.",
+   "nir": 100,
+   "nir_q": "",
+   "sources": [
+    "China",
+    "Australia",
+    "Germany",
+    "Indonesia"
+   ]
+  },
+  {
+   "z": 74,
+   "sym": "W",
+   "name": "Tungsten",
+   "row": 6,
+   "col": 6,
+   "usgs": true,
+   "china": "licensed",
+   "family": "min",
+   "uses": "Cutting tools, armor-piercing ammunition, electronics.",
+   "nir": 50,
+   "nir_q": ">",
+   "sources": [
+    "China",
+    "Germany",
+    "Bolivia",
+    "Vietnam"
+   ]
+  },
+  {
+   "z": 75,
+   "sym": "Re",
+   "name": "Rhenium",
+   "row": 6,
+   "col": 7,
+   "usgs": true,
+   "usgs_new": true,
+   "family": "min",
+   "uses": "Jet-engine superalloys, catalysts.",
+   "nir": 75,
+   "nir_q": "",
+   "sources": [
+    "Chile",
+    "Canada",
+    "Germany",
+    "Poland"
+   ]
+  },
+  {
+   "z": 76,
+   "sym": "Os",
+   "name": "Osmium",
+   "row": 6,
+   "col": 8,
+   "usgs": false
+  },
+  {
+   "z": 77,
+   "sym": "Ir",
+   "name": "Iridium",
+   "row": 6,
+   "col": 9,
+   "usgs": true,
+   "doe_short": "critical",
+   "family": "pgm",
+   "uses": "Hydrogen electrolyzers, spark plugs, crucibles."
+  },
+  {
+   "z": 78,
+   "sym": "Pt",
+   "name": "Platinum",
+   "row": 6,
+   "col": 10,
+   "usgs": true,
+   "doe_short": "near",
+   "doe_med": "critical",
+   "family": "pgm",
+   "uses": "Catalysts, fuel cells, electrolyzers.",
+   "nir": 89,
+   "nir_q": "",
+   "sources": [
+    "South Africa",
+    "Belgium",
+    "Germany",
+    "Italy"
+   ]
+  },
+  {
+   "z": 79,
+   "sym": "Au",
+   "name": "Gold",
+   "row": 6,
+   "col": 11,
+   "usgs": false
+  },
+  {
+   "z": 80,
+   "sym": "Hg",
+   "name": "Mercury",
+   "row": 6,
+   "col": 12,
+   "usgs": false
+  },
+  {
+   "z": 81,
+   "sym": "Tl",
+   "name": "Thallium",
+   "row": 6,
+   "col": 13,
+   "usgs": false
+  },
+  {
+   "z": 82,
+   "sym": "Pb",
+   "name": "Lead",
+   "row": 6,
+   "col": 14,
+   "usgs": true,
+   "usgs_new": true,
+   "family": "str",
+   "uses": "Batteries, radiation shielding.",
+   "nir": 33,
+   "nir_q": "",
+   "sources": [
+    "Canada",
+    "Republic of Korea",
+    "Mexico",
+    "Australia"
+   ],
+   "nir_note": "refined"
+  },
+  {
+   "z": 83,
+   "sym": "Bi",
+   "name": "Bismuth",
+   "row": 6,
+   "col": 15,
+   "usgs": true,
+   "family": "min",
+   "uses": "Non-toxic alloys, pharmaceuticals, atomic research.",
+   "nir": 92,
+   "nir_q": "",
+   "sources": [
+    "China",
+    "Republic of Korea",
+    "Germany"
+   ]
+  },
+  {
+   "z": 84,
+   "sym": "Po",
+   "name": "Polonium",
+   "row": 6,
+   "col": 16,
+   "usgs": false
+  },
+  {
+   "z": 85,
+   "sym": "At",
+   "name": "Astatine",
+   "row": 6,
+   "col": 17,
+   "usgs": false
+  },
+  {
+   "z": 86,
+   "sym": "Rn",
+   "name": "Radon",
+   "row": 6,
+   "col": 18,
+   "usgs": false
+  },
+  {
+   "z": 87,
+   "sym": "Fr",
+   "name": "Francium",
+   "row": 7,
+   "col": 1,
+   "usgs": false
+  },
+  {
+   "z": 88,
+   "sym": "Ra",
+   "name": "Radium",
+   "row": 7,
+   "col": 2,
+   "usgs": false
+  },
+  {
+   "z": 89,
+   "sym": "Ac",
+   "name": "Actinium",
+   "row": 10,
+   "col": 3,
+   "usgs": false
+  },
+  {
+   "z": 90,
+   "sym": "Th",
+   "name": "Thorium",
+   "row": 10,
+   "col": 4,
+   "usgs": false
+  },
+  {
+   "z": 91,
+   "sym": "Pa",
+   "name": "Protactinium",
+   "row": 10,
+   "col": 5,
+   "usgs": false
+  },
+  {
+   "z": 92,
+   "sym": "U",
+   "name": "Uranium",
+   "row": 10,
+   "col": 6,
+   "usgs": true,
+   "usgs_new": true,
+   "doe_short": "near",
+   "family": "bat",
+   "uses": "Nuclear fuel."
+  },
+  {
+   "z": 93,
+   "sym": "Np",
+   "name": "Neptunium",
+   "row": 10,
+   "col": 7,
+   "usgs": false
+  },
+  {
+   "z": 94,
+   "sym": "Pu",
+   "name": "Plutonium",
+   "row": 10,
+   "col": 8,
+   "usgs": false
+  },
+  {
+   "z": 95,
+   "sym": "Am",
+   "name": "Americium",
+   "row": 10,
+   "col": 9,
+   "usgs": false
+  },
+  {
+   "z": 96,
+   "sym": "Cm",
+   "name": "Curium",
+   "row": 10,
+   "col": 10,
+   "usgs": false
+  },
+  {
+   "z": 97,
+   "sym": "Bk",
+   "name": "Berkelium",
+   "row": 10,
+   "col": 11,
+   "usgs": false
+  },
+  {
+   "z": 98,
+   "sym": "Cf",
+   "name": "Californium",
+   "row": 10,
+   "col": 12,
+   "usgs": false
+  },
+  {
+   "z": 99,
+   "sym": "Es",
+   "name": "Einsteinium",
+   "row": 10,
+   "col": 13,
+   "usgs": false
+  },
+  {
+   "z": 100,
+   "sym": "Fm",
+   "name": "Fermium",
+   "row": 10,
+   "col": 14,
+   "usgs": false
+  },
+  {
+   "z": 101,
+   "sym": "Md",
+   "name": "Mendelevium",
+   "row": 10,
+   "col": 15,
+   "usgs": false
+  },
+  {
+   "z": 102,
+   "sym": "No",
+   "name": "Nobelium",
+   "row": 10,
+   "col": 16,
+   "usgs": false
+  },
+  {
+   "z": 103,
+   "sym": "Lr",
+   "name": "Lawrencium",
+   "row": 10,
+   "col": 17,
+   "usgs": false
+  },
+  {
+   "z": 104,
+   "sym": "Rf",
+   "name": "Rutherfordium",
+   "row": 7,
+   "col": 4,
+   "usgs": false
+  },
+  {
+   "z": 105,
+   "sym": "Db",
+   "name": "Dubnium",
+   "row": 7,
+   "col": 5,
+   "usgs": false
+  },
+  {
+   "z": 106,
+   "sym": "Sg",
+   "name": "Seaborgium",
+   "row": 7,
+   "col": 6,
+   "usgs": false
+  },
+  {
+   "z": 107,
+   "sym": "Bh",
+   "name": "Bohrium",
+   "row": 7,
+   "col": 7,
+   "usgs": false
+  },
+  {
+   "z": 108,
+   "sym": "Hs",
+   "name": "Hassium",
+   "row": 7,
+   "col": 8,
+   "usgs": false
+  },
+  {
+   "z": 109,
+   "sym": "Mt",
+   "name": "Meitnerium",
+   "row": 7,
+   "col": 9,
+   "usgs": false
+  },
+  {
+   "z": 110,
+   "sym": "Ds",
+   "name": "Darmstadtium",
+   "row": 7,
+   "col": 10,
+   "usgs": false
+  },
+  {
+   "z": 111,
+   "sym": "Rg",
+   "name": "Roentgenium",
+   "row": 7,
+   "col": 11,
+   "usgs": false
+  },
+  {
+   "z": 112,
+   "sym": "Cn",
+   "name": "Copernicium",
+   "row": 7,
+   "col": 12,
+   "usgs": false
+  },
+  {
+   "z": 113,
+   "sym": "Nh",
+   "name": "Nihonium",
+   "row": 7,
+   "col": 13,
+   "usgs": false
+  },
+  {
+   "z": 114,
+   "sym": "Fl",
+   "name": "Flerovium",
+   "row": 7,
+   "col": 14,
+   "usgs": false
+  },
+  {
+   "z": 115,
+   "sym": "Mc",
+   "name": "Moscovium",
+   "row": 7,
+   "col": 15,
+   "usgs": false
+  },
+  {
+   "z": 116,
+   "sym": "Lv",
+   "name": "Livermorium",
+   "row": 7,
+   "col": 16,
+   "usgs": false
+  },
+  {
+   "z": 117,
+   "sym": "Ts",
+   "name": "Tennessine",
+   "row": 7,
+   "col": 17,
+   "usgs": false
+  },
+  {
+   "z": 118,
+   "sym": "Og",
+   "name": "Oganesson",
+   "row": 7,
+   "col": 18,
+   "usgs": false
+  }
+ ],
+ "chart": [
+  {
+   "name": "Arsenic",
+   "nir": 100,
+   "q": "",
+   "sources": [
+    "China (incl. Hong Kong)",
+    "Malaysia",
+    "Morocco"
+   ],
+   "usgs": true
+  },
+  {
+   "name": "Cesium",
+   "nir": 100,
+   "q": "",
+   "sources": [
+    "China",
+    "Germany"
+   ],
+   "usgs": true
+  },
+  {
+   "name": "Fluorspar",
+   "nir": 100,
+   "q": "",
+   "sources": [
+    "Mexico",
+    "Vietnam",
+    "China",
+    "South Africa"
+   ],
+   "usgs": true
+  },
+  {
+   "name": "Gallium",
+   "nir": 100,
+   "q": "",
+   "sources": [
+    "Canada",
+    "Japan",
+    "China",
+    "Germany"
+   ],
+   "usgs": true
+  },
+  {
+   "name": "Graphite (natural)",
+   "nir": 100,
+   "q": "",
+   "sources": [
+    "China",
+    "Canada",
+    "Mozambique",
+    "Mexico"
+   ],
+   "usgs": true
+  },
+  {
+   "name": "Indium",
+   "nir": 100,
+   "q": "",
+   "sources": [
+    "Republic of Korea",
+    "Japan",
+    "China",
+    "Canada"
+   ],
+   "usgs": true
+  },
+  {
+   "name": "Manganese",
+   "nir": 100,
+   "q": "",
+   "sources": [
+    "Gabon",
+    "South Africa",
+    "Malaysia",
+    "Australia"
+   ],
+   "usgs": true
+  },
+  {
+   "name": "Niobium",
+   "nir": 100,
+   "q": "",
+   "sources": [
+    "Brazil",
+    "Canada"
+   ],
+   "usgs": true
+  },
+  {
+   "name": "Rubidium",
+   "nir": 100,
+   "q": "",
+   "sources": [
+    "China",
+    "Germany",
+    "Russia"
+   ],
+   "usgs": true
+  },
+  {
+   "name": "Scandium",
+   "nir": 100,
+   "q": "",
+   "sources": [
+    "Japan",
+    "China"
+   ],
+   "usgs": true
+  },
+  {
+   "name": "Tantalum",
+   "nir": 100,
+   "q": "",
+   "sources": [
+    "China",
+    "Australia",
+    "Germany",
+    "Indonesia"
+   ],
+   "usgs": true
+  },
+  {
+   "name": "Yttrium",
+   "nir": 100,
+   "q": "",
+   "sources": [
+    "China",
+    "Germany",
+    "Austria",
+    "Republic of Korea"
+   ],
+   "usgs": true
+  },
+  {
+   "name": "Titanium sponge",
+   "nir": 100,
+   "q": "",
+   "sources": [
+    "Japan",
+    "Saudi Arabia",
+    "Kazakhstan"
+   ],
+   "usgs": false
+  },
+  {
+   "name": "Asbestos",
+   "nir": 100,
+   "q": "",
+   "sources": [
+    "Brazil"
+   ],
+   "usgs": false
+  },
+  {
+   "name": "Mica (sheet)",
+   "nir": 100,
+   "q": "",
+   "sources": [
+    "China",
+    "Vietnam",
+    "Brazil",
+    "India"
+   ],
+   "usgs": false
+  },
+  {
+   "name": "Strontium",
+   "nir": 100,
+   "q": "",
+   "sources": [
+    "Mexico",
+    "Germany",
+    "China"
+   ],
+   "usgs": false
+  },
+  {
+   "name": "Bismuth",
+   "nir": 92,
+   "q": "",
+   "sources": [
+    "China",
+    "Republic of Korea",
+    "Germany"
+   ],
+   "usgs": true
+  },
+  {
+   "name": "Potash",
+   "nir": 92,
+   "q": "",
+   "sources": [
+    "Canada",
+    "Russia",
+    "Israel"
+   ],
+   "usgs": true
+  },
+  {
+   "name": "Antimony",
+   "nir": 91,
+   "q": "",
+   "sources": [
+    "China",
+    "Belgium",
+    "Thailand",
+    "India"
+   ],
+   "usgs": true
+  },
+  {
+   "name": "Platinum",
+   "nir": 89,
+   "q": "",
+   "sources": [
+    "South Africa",
+    "Belgium",
+    "Germany",
+    "Italy"
+   ],
+   "usgs": true
+  },
+  {
+   "name": "Titanium mineral concentrates",
+   "nir": 88,
+   "q": "",
+   "sources": [
+    "South Africa",
+    "Canada",
+    "Madagascar",
+    "Mozambique"
+   ],
+   "usgs": true
+  },
+  {
+   "name": "Chromium",
+   "nir": 79,
+   "q": "",
+   "sources": [
+    "South Africa",
+    "Kazakhstan",
+    "Finland",
+    "Canada"
+   ],
+   "usgs": true
+  },
+  {
+   "name": "Cobalt",
+   "nir": 79,
+   "q": "",
+   "sources": [
+    "Norway",
+    "Finland",
+    "Canada",
+    "Japan"
+   ],
+   "usgs": true
+  },
+  {
+   "name": "Silver",
+   "nir": 77,
+   "q": "",
+   "sources": [
+    "Mexico",
+    "Canada",
+    "Chile",
+    "Turkey"
+   ],
+   "usgs": true
+  },
+  {
+   "name": "Tin (refined)",
+   "nir": 77,
+   "q": "",
+   "sources": [
+    "Peru",
+    "Bolivia",
+    "Indonesia",
+    "Brazil"
+   ],
+   "usgs": true
+  },
+  {
+   "name": "Rhenium",
+   "nir": 75,
+   "q": "",
+   "sources": [
+    "Chile",
+    "Canada",
+    "Germany",
+    "Poland"
+   ],
+   "usgs": true
+  },
+  {
+   "name": "Barite",
+   "nir": 75,
+   "q": ">",
+   "sources": [
+    "India",
+    "China",
+    "Morocco",
+    "Mexico"
+   ],
+   "usgs": true
+  },
+  {
+   "name": "Bauxite",
+   "nir": 75,
+   "q": ">",
+   "sources": [
+    "Jamaica",
+    "Turkey",
+    "Guyana",
+    "Australia"
+   ],
+   "usgs": false
+  },
+  {
+   "name": "Magnesium metal",
+   "nir": 75,
+   "q": ">",
+   "sources": [
+    "Israel",
+    "Canada",
+    "Turkey",
+    "Czechia"
+   ],
+   "usgs": true
+  },
+  {
+   "name": "Abrasives (silicon carbide)",
+   "nir": 74,
+   "q": "",
+   "sources": [
+    "China",
+    "Brazil"
+   ],
+   "usgs": false
+  },
+  {
+   "name": "Zinc (refined)",
+   "nir": 73,
+   "q": "",
+   "sources": [
+    "Canada",
+    "Mexico",
+    "Peru",
+    "Republic of Korea"
+   ],
+   "usgs": true
+  },
+  {
+   "name": "Alumina",
+   "nir": 71,
+   "q": "",
+   "sources": [
+    "Brazil",
+    "Jamaica",
+    "Australia",
+    "Canada"
+   ],
+   "usgs": false
+  },
+  {
+   "name": "Rare earths (compounds and metals)",
+   "nir": 67,
+   "q": "",
+   "sources": [
+    "China",
+    "Malaysia",
+    "Estonia",
+    "Japan"
+   ],
+   "usgs": true
+  },
+  {
+   "name": "Aluminum",
+   "nir": 60,
+   "q": "",
+   "sources": [
+    "Canada",
+    "United Arab Emirates",
+    "Bahrain",
+    "China"
+   ],
+   "usgs": true
+  },
+  {
+   "name": "Magnesium compounds",
+   "nir": 59,
+   "q": "",
+   "sources": [
+    "China",
+    "Brazil",
+    "Canada",
+    "Israel"
+   ],
+   "usgs": false
+  },
+  {
+   "name": "Copper (refined)",
+   "nir": 57,
+   "q": "",
+   "sources": [
+    "Chile",
+    "Canada",
+    "Peru",
+    "Mexico"
+   ],
+   "usgs": true
+  },
+  {
+   "name": "Palladium",
+   "nir": 57,
+   "q": "",
+   "sources": [
+    "South Africa",
+    "Russia",
+    "Belgium",
+    "Canada"
+   ],
+   "usgs": true
+  },
+  {
+   "name": "Germanium",
+   "nir": 50,
+   "q": ">",
+   "sources": [
+    "Belgium",
+    "China",
+    "Canada",
+    "Germany"
+   ],
+   "usgs": true
+  },
+  {
+   "name": "Lithium",
+   "nir": 50,
+   "q": ">",
+   "sources": [
+    "Chile",
+    "Argentina"
+   ],
+   "usgs": true
+  },
+  {
+   "name": "Silicon (metal and ferrosilicon)",
+   "nir": 50,
+   "q": ">",
+   "sources": [
+    "Brazil",
+    "Canada",
+    "Russia",
+    "Malaysia"
+   ],
+   "usgs": true
+  },
+  {
+   "name": "Tungsten",
+   "nir": 50,
+   "q": ">",
+   "sources": [
+    "China",
+    "Germany",
+    "Bolivia",
+    "Vietnam"
+   ],
+   "usgs": true
+  },
+  {
+   "name": "Nickel",
+   "nir": 41,
+   "q": "",
+   "sources": [
+    "Canada",
+    "Norway",
+    "Australia",
+    "Brazil"
+   ],
+   "usgs": true
+  },
+  {
+   "name": "Vanadium",
+   "nir": 41,
+   "q": "",
+   "sources": [
+    "Canada",
+    "Brazil",
+    "South Africa",
+    "Austria"
+   ],
+   "usgs": true
+  },
+  {
+   "name": "Lead (refined)",
+   "nir": 33,
+   "q": "",
+   "sources": [
+    "Canada",
+    "Republic of Korea",
+    "Mexico",
+    "Australia"
+   ],
+   "usgs": true
+  },
+  {
+   "name": "Tellurium",
+   "nir": 25,
+   "q": ">",
+   "sources": [
+    "Canada",
+    "Philippines",
+    "Japan",
+    "Germany"
+   ],
+   "usgs": true
+  },
+  {
+   "name": "Zirconium (ores and concentrates)",
+   "nir": 25,
+   "q": "<",
+   "sources": [
+    "South Africa",
+    "Australia",
+    "Senegal"
+   ],
+   "usgs": true
+  }
+ ],
+ "others": [
+  {
+   "group": "Ores and concentrates",
+   "name": "Bauxite",
+   "role": "The ore for aluminum.",
+   "nir": 75,
+   "q": ">",
+   "sources": [
+    "Jamaica",
+    "Turkey",
+    "Guyana",
+    "Australia"
+   ],
+   "usgs": false,
+   "doe": "",
+   "note": "Aluminum itself is on the USGS list."
+  },
+  {
+   "group": "Ores and concentrates",
+   "name": "Alumina",
+   "role": "Refined bauxite; the feed for aluminum smelters.",
+   "nir": 71,
+   "q": "",
+   "sources": [
+    "Brazil",
+    "Jamaica",
+    "Australia",
+    "Canada"
+   ],
+   "usgs": false,
+   "doe": "",
+   "note": ""
+  },
+  {
+   "group": "Ores and concentrates",
+   "name": "Titanium mineral concentrates",
+   "role": "Ilmenite and rutile; feed for titanium metal and pigment.",
+   "nir": 88,
+   "q": "",
+   "sources": [
+    "South Africa",
+    "Canada",
+    "Madagascar",
+    "Mozambique"
+   ],
+   "usgs": false,
+   "doe": "",
+   "note": "Titanium is on the USGS list."
+  },
+  {
+   "group": "Ores and concentrates",
+   "name": "Zirconium ores and concentrates",
+   "role": "Zircon sands; feed for nuclear cladding and ceramics.",
+   "nir": 25,
+   "q": "<",
+   "sources": [
+    "South Africa",
+    "Australia",
+    "Senegal"
+   ],
+   "usgs": false,
+   "doe": "",
+   "note": "Zirconium is on the USGS list."
+  },
+  {
+   "group": "Ores and concentrates",
+   "name": "Rare earth mineral concentrates",
+   "role": "Monazite and bastnasite concentrate, before separation.",
+   "nir": null,
+   "q": "",
+   "sources": [],
+   "usgs": false,
+   "doe": "",
+   "note": "USGS lists the US as a net exporter of rare earth mineral concentrates. The shortfall is in separated oxides, metals and magnets."
+  },
+  {
+   "group": "Ores and concentrates",
+   "name": "Fluorspar",
+   "role": "Calcium fluoride ore; feed for fluorochemicals and battery electrolytes.",
+   "nir": 100,
+   "q": "",
+   "sources": [
+    "Mexico",
+    "Vietnam",
+    "China",
+    "South Africa"
+   ],
+   "usgs": true,
+   "doe": "",
+   "note": ""
+  },
+  {
+   "group": "Ores and concentrates",
+   "name": "Barite",
+   "role": "Drilling fluid weighting agent and medical imaging.",
+   "nir": 75,
+   "q": ">",
+   "sources": [
+    "India",
+    "China",
+    "Morocco",
+    "Mexico"
+   ],
+   "usgs": true,
+   "doe": "",
+   "note": ""
+  },
+  {
+   "group": "Ores and concentrates",
+   "name": "Tungsten and antimony ores",
+   "role": "Concentrates shipped to smelters, tracked separately from the metals.",
+   "nir": null,
+   "q": "",
+   "sources": [],
+   "usgs": false,
+   "doe": "",
+   "note": "See the Comtrade section below for US imports of tungsten and antimony ores."
+  },
+  {
+   "group": "Metals and alloys",
+   "name": "Titanium sponge",
+   "role": "The first metal form of titanium, made from concentrates.",
+   "nir": 100,
+   "q": "",
+   "sources": [
+    "Japan",
+    "Saudi Arabia",
+    "Kazakhstan"
+   ],
+   "usgs": false,
+   "doe": "",
+   "note": ""
+  },
+  {
+   "group": "Metals and alloys",
+   "name": "Magnesium metal",
+   "role": "Lightweight alloys and aluminum alloying.",
+   "nir": 75,
+   "q": ">",
+   "sources": [
+    "Israel",
+    "Canada",
+    "Turkey",
+    "Czechia"
+   ],
+   "usgs": true,
+   "doe": "near",
+   "note": "DOE: near-critical short term, critical medium term."
+  },
+  {
+   "group": "Metals and alloys",
+   "name": "Silicon metal and ferrosilicon",
+   "role": "Chip-grade silicon feedstock, solar and steel alloying.",
+   "nir": 50,
+   "q": ">",
+   "sources": [
+    "Brazil",
+    "Canada",
+    "Russia",
+    "Malaysia"
+   ],
+   "usgs": true,
+   "doe": "",
+   "note": ""
+  },
+  {
+   "group": "Metals and alloys",
+   "name": "Electrical steel",
+   "role": "Grain-oriented steel for transformers and motors.",
+   "nir": null,
+   "q": "",
+   "sources": [],
+   "usgs": false,
+   "doe": "near",
+   "note": "DOE: near-critical in both time frames. Not on the USGS list."
+  },
+  {
+   "group": "Metals and alloys",
+   "name": "Permanent magnets (NdFeB, SmCo)",
+   "role": "Where rare earths, cobalt and boron become motors and turbines.",
+   "nir": null,
+   "q": "",
+   "sources": [],
+   "usgs": false,
+   "doe": "",
+   "note": "China's share of US magnet imports is shown from UN Comtrade below."
+  },
+  {
+   "group": "Metals and alloys",
+   "name": "Superalloys (nickel, cobalt, rhenium)",
+   "role": "Jet-engine and turbine blades.",
+   "nir": null,
+   "q": "",
+   "sources": [],
+   "usgs": false,
+   "doe": "",
+   "note": "Rhenium is 75% import-reliant and cobalt 79% (USGS)."
+  },
+  {
+   "group": "Metals and alloys",
+   "name": "Cemented carbide (tungsten carbide)",
+   "role": "Cutting and drilling tools, armor-piercing rounds.",
+   "nir": null,
+   "q": "",
+   "sources": [],
+   "usgs": false,
+   "doe": "",
+   "note": "Tungsten is more than 50% import-reliant; China is the first-listed source (USGS)."
+  },
+  {
+   "group": "Compounds and intermediates",
+   "name": "Rare earth compounds and metals",
+   "role": "Separated oxides and metals, the step before magnets.",
+   "nir": 67,
+   "q": "",
+   "sources": [
+    "China",
+    "Malaysia",
+    "Estonia",
+    "Japan"
+   ],
+   "usgs": true,
+   "doe": "",
+   "note": ""
+  },
+  {
+   "group": "Compounds and intermediates",
+   "name": "Cobalt hydroxide and mixed hydroxide (MHP)",
+   "role": "Crude intermediates from Congo and Indonesia, refined mainly in China.",
+   "nir": null,
+   "q": "",
+   "sources": [],
+   "usgs": false,
+   "doe": "",
+   "note": "Congo's cobalt exports are suspended since 30 November 2026."
+  },
+  {
+   "group": "Compounds and intermediates",
+   "name": "Lithium carbonate and hydroxide",
+   "role": "Battery-grade chemicals made from brine or spodumene.",
+   "nir": 50,
+   "q": ">",
+   "sources": [
+    "Chile",
+    "Argentina"
+   ],
+   "usgs": true,
+   "doe": "",
+   "note": "Lithium is the metal figure from USGS."
+  },
+  {
+   "group": "Compounds and intermediates",
+   "name": "Silicon carbide",
+   "role": "Power electronics and abrasives.",
+   "nir": 74,
+   "q": "",
+   "sources": [
+    "China",
+    "Brazil"
+   ],
+   "usgs": false,
+   "doe": "near",
+   "note": "DOE: near-critical short term, critical medium term (abrasive figure shown)."
+  },
+  {
+   "group": "Compounds and intermediates",
+   "name": "Gallium arsenide and gallium nitride",
+   "role": "Compound semiconductors for radar, 5G and LEDs.",
+   "nir": 100,
+   "q": "",
+   "sources": [
+    "Canada",
+    "Japan",
+    "China",
+    "Germany"
+   ],
+   "usgs": true,
+   "doe": "",
+   "note": "Figures are for gallium, the input."
+  },
+  {
+   "group": "Compounds and intermediates",
+   "name": "Synthetic graphite",
+   "role": "Battery anode material.",
+   "nir": null,
+   "q": "",
+   "sources": [],
+   "usgs": true,
+   "doe": "",
+   "note": "USGS lists synthetic graphite; China refines over 90% of graphite (IEA)."
+  },
+  {
+   "group": "Compounds and intermediates",
+   "name": "Magnesium compounds",
+   "role": "Refractories and chemicals.",
+   "nir": 59,
+   "q": "",
+   "sources": [
+    "China",
+    "Brazil",
+    "Canada",
+    "Israel"
+   ],
+   "usgs": false,
+   "doe": "",
+   "note": ""
+  },
+  {
+   "group": "Energy and industrial minerals",
+   "name": "Natural graphite",
+   "role": "Flake graphite for batteries and refractories.",
+   "nir": 100,
+   "q": "",
+   "sources": [
+    "China",
+    "Canada",
+    "Mozambique",
+    "Mexico"
+   ],
+   "usgs": true,
+   "doe": "critical",
+   "note": "DOE: critical short term."
+  },
+  {
+   "group": "Energy and industrial minerals",
+   "name": "Metallurgical coal",
+   "role": "Coking coal for steelmaking.",
+   "nir": null,
+   "q": "",
+   "sources": [],
+   "usgs": true,
+   "doe": "list",
+   "note": "On the USGS 2025 list and added to the DOE list in May 2025."
+  },
+  {
+   "group": "Energy and industrial minerals",
+   "name": "Phosphate",
+   "role": "Fertilizer and batteries (LFP).",
+   "nir": null,
+   "q": "",
+   "sources": [],
+   "usgs": true,
+   "doe": "",
+   "note": "USGS: phosphate rock net import reliance under 20%."
+  },
+  {
+   "group": "Energy and industrial minerals",
+   "name": "Potash",
+   "role": "Potassium fertilizer.",
+   "nir": 92,
+   "q": "",
+   "sources": [
+    "Canada",
+    "Russia",
+    "Israel"
+   ],
+   "usgs": true,
+   "doe": "",
+   "note": ""
+  },
+  {
+   "group": "Energy and industrial minerals",
+   "name": "Helium",
+   "role": "Cooling for MRI, chips and fiber optics.",
+   "nir": null,
+   "q": "",
+   "sources": [],
+   "usgs": false,
+   "doe": "list",
+   "note": "Added to the DOE critical materials list in October 2026. USGS lists the US as a net exporter."
+  }
+ ],
+ "sources": [
+  {
+   "t": "USGS, Final 2025 List of Critical Minerals (Federal Register, 7 Nov 2025)",
+   "u": "https://www.govinfo.gov/content/pkg/FR-2025-11-07/html/2025-19813.htm"
+  },
+  {
+   "t": "USGS, Mineral Commodity Summaries 2026, Figure 2",
+   "u": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+  },
+  {
+   "t": "DOE, Critical Materials Assessment (July 2023)",
+   "u": "https://www.energy.gov/sites/default/files/2023-07/doe-critical-material-assessment_07312023.pdf"
+  },
+  {
+   "t": "DOE, What are critical minerals and materials",
+   "u": "https://www.energy.gov/cmm/what-are-critical-minerals-and-materials"
+  }
+ ]
+}
