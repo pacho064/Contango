@@ -92,7 +92,15 @@ def yahoo(symbol, code, label, unit, source, group):
 
 # ---------- OPEC basket ----------
 def opec():
-    xml = get("https://www.opec.org/basket/basketDayArchives.xml", "opec.xml", browser=True)
+    xml, errs = None, []
+    for u in ("https://www.opec.org/basket/basketDayArchives.xml", "https://www.opec.org/opec_web/en/data_graphs/40.htm", "https://opec.org/basket/basketDayArchives.xml"):
+        try:
+            xml = get(u, "opec.xml", browser=True)
+            break
+        except Exception as e:  # noqa: BLE001
+            errs.append(f"{u.split('/')[-1]}: {e}")
+    if xml is None:
+        raise RuntimeError("opec.org refused every URL (" + "; ".join(errs) + ")")
     rows = re.findall(r'data="(\d{4}-\d{2}-\d{2})"[^>]*?val="([\d.]+)"', xml)
     if not rows:                                    # attribute order the other way round
         rows = [(d, v) for v, d in re.findall(r'val="([\d.]+)"[^>]*?data="(\d{4}-\d{2}-\d{2})"', xml)]
@@ -111,6 +119,7 @@ MON = {m: i for i, m in enumerate("Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov D
 
 def fujairah():
     html = get("https://shipandbunker.com/prices/emea/me/ae-fjr-fujairah", "shipandbunker.html", browser=True)
+    html = re.sub(r"(?is)<(script|style|noscript)\b.*?</\1>", " ", html)
     text = re.sub(r"<[^>]+>", " ", html)
     text = re.sub(r"&nbsp;|&#160;", " ", text)
     text = re.sub(r"\s+", " ", text)
@@ -118,8 +127,9 @@ def fujairah():
     seg = text[i:i + 600] if i >= 0 else text
     m = re.search(r"\b(?:M|T|W|F|Th|Tu|Mo|We|Fr)\s+([A-Z][a-z]{2})\s+(\d{1,2})\s*\|?\s*(\d{3,4}(?:\.\d{1,2})?)", seg)
     if not m or m.group(1) not in MON:
-        j = text.find("VLSFO")
-        print(f"DEBUG shipandbunker: page length {len(html)}, text length {len(text)}; text near VLSFO: {text[max(0,j-100):j+500]!r}", file=sys.stderr)
+        for k in [mm.start() for mm in re.finditer("VLSFO", text)][:3]:
+            print(f"DEBUG shipandbunker near VLSFO @{k}: {text[max(0,k-150):k+350]!r}", file=sys.stderr)
+        print(f"DEBUG shipandbunker: text starts: {text[:300]!r}", file=sys.stderr)
         raise RuntimeError("could not find the latest VLSFO row on the page")
     mon, day, price = MON[m.group(1)], int(m.group(2)), float(m.group(3))
     year = NOW.year
