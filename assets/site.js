@@ -107,3 +107,16 @@
     });
   }
 })();
+
+/* analysis pages: reveal on scroll and reading progress (pages that have .ph) */
+(function(){
+  if(!document.querySelector('.ph'))return;
+  var bar=document.createElement('div');bar.id='rdbar';bar.setAttribute('aria-hidden','true');document.body.appendChild(bar);
+  var t=false;function upd(){t=false;var h=document.documentElement.scrollHeight-innerHeight;bar.style.width=(h>0?Math.min(100,scrollY/h*100):0)+'%';}
+  addEventListener('scroll',function(){if(!t){t=true;requestAnimationFrame(upd);}},{passive:true});upd();
+  if(!('IntersectionObserver' in window)||(window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches))return;
+  var items=[].slice.call(document.querySelectorAll('.main .sec,.main .stat-row'));if(!items.length)return;
+  document.documentElement.classList.add('rv-on');
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.06,rootMargin:'0px 0px -4% 0px'});
+  items.forEach(function(x){io.observe(x);});
+})();
