@@ -21,7 +21,10 @@ TOPICS = [
     ("Policy", '"critical minerals" stockpile OR "price floor" OR "Project Vault" OR tariff OR "Section 232"'),
     ("Supply chain", '"critical minerals" China OR Congo OR Indonesia OR Australia deal OR supply'),
 ]
-RELEVANT = re.compile(r"mineral|rare.?earth|lithium|cobalt|nickel|graphite|gallium|germanium|antimony|tungsten|copper|magnet|stockpile|vault|export (ban|control|quota)|quota", re.I)
+RELEVANT = re.compile(r"critical mineral|rare.?earth|lithium|cobalt|nickel|graphite|gallium|germanium|antimony|tungsten|copper|magnet|manganese|vanadium", re.I)
+EXCLUDE = re.compile(r"\b(ratio|per share|EBITDA|equity|liabilities|dividends?|photocatal\w*|enterprise value|book value)\b|\b(CSE|NEO|ASX|TSXV|NYSE|NASDAQ):", re.I)
+BLOCK_OUTLETS = {"TradingView", "Facebook", "Bioengineer.org", "Dealroom", "Kalkine", "MarketScreener", "Investing.com"}
+PER_OUTLET = 4
 UA = {"User-Agent": "Mozilla/5.0 (compatible; ContangoBot/1.0; +https://contango-energy.com)"}
 
 def fetch(q):
@@ -48,7 +51,7 @@ def parse(xml, topic):
         if not (title and link and pub and outlet): continue
         try: dt = parsedate_to_datetime(pub).astimezone(datetime.timezone.utc)
         except Exception: continue
-        if not RELEVANT.search(title): continue
+        if outlet in BLOCK_OUTLETS or EXCLUDE.search(title) or not RELEVANT.search(title): continue
         out.append({"title": title, "url": link, "outlet": outlet, "published": dt.strftime("%Y-%m-%dT%H:%M:%SZ"), "topic": topic})
     return out
 
@@ -68,12 +71,15 @@ def main():
         print("all queries failed", file=sys.stderr); sys.exit(1)
     rows = [r for r in items.values() if r["published"] >= cutoff.strftime("%Y-%m-%dT%H:%M:%SZ") and r["published"] <= now.strftime("%Y-%m-%dT%H:%M:%SZ")]
     rows.sort(key=lambda r: r["published"], reverse=True)
-    rows = rows[:MAX_ITEMS]
+    per, kept = {}, []
+    for r in rows:
+        per[r["outlet"]] = per.get(r["outlet"], 0) + 1
+        if per[r["outlet"]] <= PER_OUTLET: kept.append(r)
+    rows = kept[:MAX_ITEMS]
     if not rows:
         print("no items; leaving previous file", file=sys.stderr); sys.exit(1)
     OUT.parent.mkdir(exist_ok=True)
     OUT.write_text(json.dumps({"generated_utc": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "source": "Google News RSS search, publisher as reported by Google", "window_days": WINDOW_DAYS, "status": status, "items": rows}, indent=1, ensure_ascii=False))
     print("wrote", len(rows), "items")
 if __name__ == "__main__": main()
-# trigger
-# t2
+
