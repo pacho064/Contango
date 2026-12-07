@@ -97,3 +97,21 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 .hb-bar{height:8px;background:var(--card-alt);border:1px solid var(--border);position:relative}
 .hb-bar i{position:absolute;left:0;top:0;bottom:0;background:var(--navy)}
 .hb-v{font-family:var(--mono);font-size:12px;text-align:right;color:var(--ink)}
+
+/* ---- analysis pages v4 (pages that use .ph) ---- */
+.ph{background:#0d0d0c !important;border-bottom:1px solid #2a2a28 !important;padding:58px 0 32px !important;position:relative;overflow:hidden;color:#ece6d8}
+.ph::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(55% 70% at 85% 10%,rgba(108,154,214,.2),transparent 70%),radial-gradient(40% 50% at 8% 100%,rgba(224,86,31,.14),transparent 70%),repeating-linear-gradient(90deg,rgba(255,255,255,.03) 0 1px,transparent 1px 84px)}
+.ph-inner{position:relative;z-index:1}
+.ph-label{color:#9c978d !important}
+.ph-title{color:#ece6d8 !important;font-size:clamp(38px,5.8vw,78px) !important;font-weight:500 !important;letter-spacing:-.015em;line-height:.98 !important;margin-bottom:16px !important}
+.ph-sub{color:#cfc9bc !important;font-size:clamp(16px,1.5vw,19px) !important;max-width:44em !important}
+.ph-src{color:#7d7a72 !important;border-top-color:#2a2a28 !important}
+.rv-on .main .sec,.rv-on .main .stat-row{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv-on .main .sec.in,.rv-on .main .stat-row.in{opacity:1;transform:none}
+.sidebar{position:sticky;top:112px;align-self:start;max-height:calc(100vh - 130px);overflow-y:auto;scrollbar-width:thin}
+.sc{transition:border-color .25s,transform .35s cubic-bezier(.2,.7,.2,1)}
+.sc:hover{border-color:var(--ink-4)}
+#rdbar{position:fixed;left:0;top:0;height:2px;width:0;background:var(--navy,#1d4480);z-index:500;pointer-events:none}
+@media(max-width:900px){.sidebar{position:static;max-height:none;overflow:visible}}
+@media print{.rv-on .main .sec{opacity:1 !important;transform:none !important}}
+@media(prefers-reduced-motion:reduce){.rv-on .main .sec,.rv-on .main .stat-row{opacity:1;transform:none;transition:none}}

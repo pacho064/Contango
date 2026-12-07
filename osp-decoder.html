@@ -354,7 +354,7 @@ body{animation:fadeIn .25s ease-in}
 
   <!-- Why current situation is different -->
   <div class="sec">
-    <div class="sec-label">Current situation</div>
+    <div class="sec-label">April 2026 situation</div>
     <h2 class="sec-title">Why +$11.84 is unlike any previous OSP cycle</h2>
     <div class="body">
       <p>In normal market conditions, a large positive OSP differential reflects Aramco's confidence in Asian demand, or a temporary tightening of sour crude supply, or competition-squeezing against UAE's Murban. The differential moves a dollar or two. It is a market signal.</p>
@@ -376,9 +376,17 @@ body{animation:fadeIn .25s ease-in}
 <!-- SIDEBAR -->
 <div class="sidebar">
 
+  <div class="sc sc-navy" id="osp-live">
+    <div class="sc-head">
+      <div class="sc-title">Latest OSP ledger</div>
+      <div class="sc-meta" id="osp-live-meta">Loading…</div>
+    </div>
+    <div class="sc-body" id="osp-live-body"></div>
+  </div>
+
   <div class="sc sc-red">
     <div class="sc-head">
-      <div class="sc-title">Current OSP snapshot</div>
+      <div class="sc-title">April 2026 snapshot (archived)</div>
       <div class="sc-meta">April 2026 loading · Aramco</div>
     </div>
     <div class="sc-body">
@@ -533,5 +541,22 @@ document.addEventListener('DOMContentLoaded', renderOSPChart);
 <script>/* live "data last updated" stamp from data/prices.json — stays hidden on any failure */
 (function(){fetch('data/prices.json?_='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():null;}).then(function(d){if(!d||!d._updated)return;var t=new Date(d._updated);if(isNaN(t.getTime()))return;var box=document.getElementById('data-updated'),el=document.getElementById('data-updated-date');if(box&&el){el.textContent=t.toLocaleDateString('en-US',{year:'numeric',month:'short',day:'numeric'});box.style.display='';}}).catch(function(){});})();
 </script>
-<script src="assets/site.js" defer></script></body>
+<script src="assets/site.js" defer></script><script>
+(function(){
+  function h(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}
+  fetch('data/osp.json?_='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():null;}).then(function(d){
+    var meta=document.getElementById('osp-live-meta'),body=document.getElementById('osp-live-body');
+    if(!d||!Array.isArray(d.entries)){meta.textContent='Ledger not available';return;}
+    meta.textContent=(d.cycle_label||'Latest cycle')+' · ledger updated '+(d._updated||'');
+    d.entries.forEach(function(e){
+      var row=h('div','sc-row');row.appendChild(h('span','sc-l',e.grade));
+      var v=typeof e.diff==='number'?((e.diff>0?'+':e.diff<0?'\u2212':'')+'$'+Math.abs(e.diff).toFixed(2)):'level not found';
+      row.appendChild(h('span','sc-v'+(typeof e.diff==='number'&&e.diff>0?' sc-v-red':''),v));body.appendChild(row);
+      var s=h('div','sc-note',(typeof e.diff==='number'?'vs '+e.basis_label+' · ':'')+(e.reported?'reported '+e.reported:'report date not shown')+' · '+(e.source_name||''));s.style.margin='0 0 8px';body.appendChild(s);
+    });
+    body.appendChild(h('div','sc-note','Differentials as reported by the named outlet. The decoder text on this page is from the dated analysis below; this card is the live ledger.'));
+  }).catch(function(){var m=document.getElementById('osp-live-meta');if(m)m.textContent='Ledger not available';});
+})();
+</script>
+</body>
 </html>
