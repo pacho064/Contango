@@ -22,8 +22,8 @@ TOPICS = [
     ("Supply chain", '"critical minerals" China OR Congo OR Indonesia OR Australia deal OR supply'),
 ]
 RELEVANT = re.compile(r"critical mineral|rare.?earth|lithium|cobalt|nickel|graphite|gallium|germanium|antimony|tungsten|copper|magnet|manganese|vanadium", re.I)
-EXCLUDE = re.compile(r"\b(ratio|per share|EBITDA|equity|liabilities|dividends?|photocatal\w*|enterprise value|book value)\b|\b(CSE|NEO|ASX|TSXV|NYSE|NASDAQ):", re.I)
-BLOCK_OUTLETS = {"TradingView", "Facebook", "Bioengineer.org", "Dealroom", "Kalkine", "MarketScreener", "Investing.com"}
+EXCLUDE = re.compile(r"\b(ratio|per share|EBITDA|equity|liabilities|dividends?|photocatal\w*|enterprise value|book value)\b|stock price|company profile|quote &|\b(CSE|NEO|ASX|TSXV|NYSE|NASDAQ):", re.I)
+BLOCK_OUTLETS = {"TradingView", "Facebook", "Bioengineer.org", "Dealroom", "Kalkine", "MarketScreener", "Investing.com", "Britannica", "Nature", "Wikipedia", "Yahoo! Finance Canada", "Simply Wall St"}
 PER_OUTLET = 4
 UA = {"User-Agent": "Mozilla/5.0 (compatible; ContangoBot/1.0; +https://contango-energy.com)"}
 

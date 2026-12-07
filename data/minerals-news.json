@@ -1,27 +1,27 @@
 {
- "generated_utc": "2026-12-07T06:00:17Z",
+ "generated_utc": "2026-12-07T06:01:19Z",
  "source": "Google News RSS search, publisher as reported by Google",
  "window_days": 10,
  "status": {
   "Rare earths": {
    "ok": true,
-   "items": 34
+   "items": 25
   },
   "Battery metals": {
    "ok": true,
-   "items": 30
+   "items": 29
   },
   "Minor metals": {
    "ok": true,
-   "items": 94
+   "items": 50
   },
   "Policy": {
    "ok": true,
-   "items": 26
+   "items": 20
   },
   "Supply chain": {
    "ok": true,
-   "items": 37
+   "items": 33
   }
  },
  "items": [
@@ -37,20 +37,6 @@
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSWwwbVJaRktYYzRQeE8zR1oteG9iWGVqYXVKYWpNNDhKY3FKQXQwa29IOC05M3RUY2JTRFltTFhuM1BsRE9KcTFrMjgyLXp6eUxiM2FNaC05OHZfSnQ1SXBlYmZScGFjbHFjY0FlQTJSRlN0cDFjZGtpOE5jSS1nVUhGRmkxQnVPc2c?oc=5",
    "outlet": "Yahoo Finance Australia",
    "published": "2026-12-07T00:12:00Z",
-   "topic": "Minor metals"
-  },
-  {
-   "title": "Normandy Minerals Reports 92.5% Average Gold Recovery from Halleys Stockpile Metallurgical Testwork",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUW1uclJEeUJyaFBSQXdLc1lyTnZkaEZaN3BENjRIWHNiaWxiV1lPSGRaU3lUcy1NMXE0NjhVTUhZWVpRcVV6NU4zR3ljLW90WGlWODAxZ0VPRHFHLTZWbnYtVHBLcGhWYmZnZEVuUUFlQ1RWX3V5S3hFVW5pT01ubGIwd1NrTGY1SjVrWGRaUWw1MW5TSkJYcjZpMzZua29adDVnQ3JmVmpDcXkyc2t3Z0VFSE81WXJWV0R3Y0x3YzBTb19xcFp5LWI0dHdZYTcwNkxuNXZ3?oc=5",
-   "outlet": "Kalkine",
-   "published": "2026-12-06T23:15:02Z",
-   "topic": "Policy"
-  },
-  {
-   "title": "Sweden's Grafir wins $2.03M grant to scale forest-waste graphite",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaFVPUXhJOGM3SGlrdzNUMlI0dmVNYnI5MWJYSnBwdUhvSEt3ZzBLUlZkU0Z3cDUwUzNQYTFId0lJNkxDMWFwRzB6RWR1bDFyMFBmODNqT2VXOUY2ZkU0REhyd2k5OXRfa2N4STdFOEdFOWw2OXVyQU90WTNnVXRzank4U1BVLWZMMkFOdTAxOUx3YWp6ZG5PT2c3OF9EUQ?oc=5",
-   "outlet": "Dealroom",
-   "published": "2026-12-06T22:58:02Z",
    "topic": "Minor metals"
   },
   {
@@ -75,13 +61,6 @@
    "topic": "Battery metals"
   },
   {
-   "title": "Theoretical study finds single-atom tungsten anchors holes in carbon nitride photocatalysts",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTkFoX1JPNXFYZFhkNUpuenB1OHhCdUM2RG1GaFhzSWhXaDRnTWd3cVdTclZYcEtFdUdUYlQxWUhFQWV3QVBmZ0E2RUNJWHR4c1VpQm9tZi1NZEotOE16cmpacUxMa1ZzbGZjNjE0eldFd2JBREl5VHNlU3ZhZ2trNktPNklFS3phMVhfRHJNY2wwbGJiaUhiUDFVX1pFY0xHaktzNkZIWE8wVGxhc3MxSlFVSnJOSlk?oc=5",
-   "outlet": "Bioengineer.org",
-   "published": "2026-12-06T13:51:58Z",
-   "topic": "Minor metals"
-  },
-  {
    "title": "Huge tungsten belt could double China’s reserves vital to AI chips and weapons",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQaWJkMWkyWFhfMV95bTRxLUJpUkxxMDJva3NGZEZJN1RQUm9GREYxcGliN2RNMXMwQUdXTUZsbVJ3SUdsMVFveFJRaXNBWjhuS0RjeVFwNndjSk9IRG9LbzVIR0xYNi1jR0JzSDIwNFI3eldSN2VqNlBFZ3NadWlBUlFqYkxROXJ1RDlUaG40cEJWQVlvVjNfd3MtVktFM2dHdEw5UGdjNXc0WmZqSUtEb3huYnJodkRVQW96MWNEaVJWeHd6dEV5bUtzY1FjWE3SAc8BQVVfeXFMUG15YzB1WnNWQ0oyYjA0RV9LeFgzVkhkYkVDWGJPWVRwa3Z5SXBTQ1RrenEybHJTbjZBdkZSSjZ0cE5EdHF2eDlLNF96Smp0TzJXVjd6SEZLVk5SVWkxUVF0NGtvNEh5RGJoQlFndWlYN1ZoM2JvS0lGU3BjWnp3RnpBUGhSaDJYbVUzTE8xTE5KcUxidVNuM3Y0UUZwRTJ0WTAxSFBRWDlBYzdkbDM4bnJEckNsdS1BMzQwNXVEWEdPdUw4blg4VjBOeDIyaVNJ?oc=5",
    "outlet": "South China Morning Post",
@@ -103,13 +82,6 @@
    "topic": "Battery metals"
   },
   {
-   "title": "DW News. . While Donald Trump is putting up trade barriers, India is busy expanding its trade partnerships. From Europe and the US to the Gulf region and Latin America, New Delhi is looking for new markets, investment, energy and critical minerals. But can I",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMjRWajRyT2h3amtwSmpJSVFUazhaRkx3WXVTYV9DOEkyamVMNDNMVnFxaFlEcnBienRxbXptbW5pMUVMWWUtc05heko1T19jNE8yWjEwbmtOUWEwTnE1WDBkQ1A1NE9xMEdWekRhYVJXdFU5UEV0OG5KTWxGYXllUnJMeG9hUmZVQzdDcHFWeHVJWVVzeENjN0tka2FLMWgxVU9kNXN3UFNyWmxVQ3NPeVhGcw?oc=5",
-   "outlet": "Facebook",
-   "published": "2026-12-06T06:55:08Z",
-   "topic": "Policy"
-  },
-  {
    "title": "Lithium tax rules tightened . . . Move meant to reap actual value from the mineral",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNN2JqSm53X05sZklaUjR5WWU0cE5tWWpPM1pYNjYtcmpwX0pLQXlPZlAzM0kybE5fOHJtUURqMHMxWFJBUElNLUYwTlJZZWFKdUxIc25zQnc1RVpmOVMxTlpoNWZHdWdtSkhtQkV0cHRCVDFhNE5fUGxiaHUwRnFJajZKbTJ5bnFCTDI4R25DSy1sa0JLNFNYWmZWWklqZFBEa0hBYW5raXhUa214?oc=5",
    "outlet": "Herald.co.zw",
@@ -124,13 +96,6 @@
    "topic": "Battery metals"
   },
   {
-   "title": "Shared-control spin shuttling entangles germanium qubits across separate chip registers",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZW1QT3dVUlR1LVB5OEROMVoxXzBzR0twWWlXaDZoaVI4ZUk0RzVlWjBwajhlUnhqOGVnNkVjV3VINjBWbmQtSncta2RIVl9JNDRpUWJPR3gzZEJJTHFabzRFRGUycERBUUxvancxTDFlZjQ2RG1qcVEwUGN1VDdzeDJUaTI2S1RISXlkZTdjSjJCemtDaEg1dEg3amVqbTVCUnVQcnhxT1JNb05wY28xekVn?oc=5",
-   "outlet": "Bioengineer.org",
-   "published": "2026-12-05T21:30:48Z",
-   "topic": "Minor metals"
-  },
-  {
    "title": "Japan proposes joint initiative among G7 countries to collect critical minerals - World Today News",
    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOLUNkcHdubWQxV041YTAtNVV6SHFUQkdFd2ppUTdIblQ2eU1zdEdmdDd5SjF1d2ZQd1dqWWpSYl83dnpCOV9SdzMtWTZSYlRGeVBoVENiMkIwRDRQVmFjaFFTblE3NzdzUE5lQ0lrZnNsVE5wamxyMGtHQjk1bzNKVUI0eVhERzJ0QU9xWTdlOXJicEswc2toejRRUGNRYzNxbDNJMXRFMHAxV0hKS3VieDhZelY0YU50cTdqSm84Tzlid3dlN1lpc1JWNDM2RVhYb05XSjFnVGF3Vms?oc=5",
    "outlet": "Bota Sot",
@@ -138,46 +103,11 @@
    "topic": "Policy"
   },
   {
-   "title": "Japan May Stockpile US Oil Domestically, PM Says",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOGtOXzRvWHB5aDJWWG0yUVhEZWlLc1NoMVpBdko0c18wdTJENzl0QXQ1ZHhZaEZlZFNMUVhfTDZ1MkpKSkwxM0RrOFNNaUc3RFBVUjc5NTVCd3A5clNjc2ppNVNySHZpTHZZMUJkbUNkU2dyemhGX0N4VFFvNXV0c3RQVkM?oc=5",
-   "outlet": "EnergyNow.com",
-   "published": "2026-12-05T17:47:05Z",
-   "topic": "Policy"
-  },
-  {
-   "title": "Trump May Need to Allow Chinese Minerals as US Industry Struggles to Meet 2027 deadline",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQVJjOHFOWmNIS0syRXFLZW5FVndTN0k5VmJMZjlXeFktb1FhNll1SFNra2RpMlBJOGVNVzk0QjV2UjF6OEg3bHVPQjdHa2dmbW9mWFFwcC1UaFNZOU5vQU41Y054UzdWUnc4T1lJamdyVldVaGtCX2s2WGRlcGpEYUhKVXUxZVhsYVpXQXVPRThjZWJKU3A0enE3OEpHbFN1MlBQSGw3RVgzd3puOUdOWWNqNGhDUDVmSHc?oc=5",
-   "outlet": "EnergyNow.com",
-   "published": "2026-12-05T17:30:35Z",
-   "topic": "Rare earths"
-  },
-  {
-   "title": "How does silicon’s ability to work at high temperatures compare with germanium’s?",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOa1FqU0N2bFE3NWtMaUxBcTM5eUVSUDViV25yb3BtV1FmN3hGZENCV09GU1dzblJlWHJ4Sk9kX2NLVEJPd1Z4WDZfZDFlTDM0OVc5U1Y3N09XaHFRNktMTVpMVU45cDRmZ3BHNWNtdXNrdWY0cEZfOEV2RUUwSERvMjY5VG5wY1VPLVFIM0pXZEJNMmtDMkpNbmxyUmowYXM0cGk0ZHEtZ0ppNTZ4RjIyWTZLWl9DcE0?oc=5",
-   "outlet": "Britannica",
-   "published": "2026-12-05T16:47:53Z",
-   "topic": "Minor metals"
-  },
-  {
    "title": "WA miners dominate $205.7b mid-tier list as global security fears boost critical minerals",
    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNUU9sZGtsTm8tdGZxLXlYTTBsRW5lcWllUzllZTF1eGZPTEpibXdBSU9JZm1WSGtqMHFxWXlUU2FDVjJ6WTJva3lKcGw1c1VFRkVtdkRTSTZpQjYxSmI3ckhlUThYZFlwekRpNXlrVThRS0Frc0h3TEJLT1A3MDk5VDFkVENTZk1HMUxtWkdNY1FzVjllWldPbVByZW82Wl9sWEJlOHMxWDc3M2pOcFRxeFdCbHpNQ0Y3MUlubVhvbmdubjJIRE5HQ3BNWk45Q0djRzUtRlR5VlBoSEtmNEI0Q2NKNDMtbGZCeWJVaXpKaWk?oc=5",
    "outlet": "SMH.com.au",
    "published": "2026-12-05T16:00:00Z",
    "topic": "Supply chain"
-  },
-  {
-   "title": "Pressure-assisted ultralow-temperature crystallization of high-mobility germanium thin films on insulator",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DVVZXY0ZVcUx6X0tfYjFaUnFFSEVnSVltWGltMmxLQnl4b0g3ZDZjWWphaGhRN2tEVmRFNjdKUW9pdUtaeGZCeTFDVDF2RWV1TFhfTk1MbFRhMm4yQXNR?oc=5",
-   "outlet": "Nature",
-   "published": "2026-12-05T13:07:28Z",
-   "topic": "Minor metals"
-  },
-  {
-   "title": "Germanium Mining Corp (YW0.DU) Stock Price, News, Quote & History",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE83dXU1cDV0Tzl4T2k0c1MtakRCTWZPdS13enFMUGU0RzFEN1k4NDk3Ui0tdFBLb25LeWdiSkloVVExcUlzSVhjazF6UWcycFBTenhvSQ?oc=5",
-   "outlet": "Yahoo! Finance Canada",
-   "published": "2026-12-05T11:04:03Z",
-   "topic": "Minor metals"
   },
   {
    "title": "Pentagon reassures arms makers of emergency exemptions from ban on Chinese critical minerals",
@@ -243,13 +173,6 @@
    "topic": "Supply chain"
   },
   {
-   "title": "Abenójar Tungsten, S.A. (R15.F) company profile and facts",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1GUzJqNllFcW5VeTZpNV9DUUpOck00Wi1jeXkya3UwbGNkQWlpZWNIZnQwRzFFRko2dEZIclpJbHQxVTJ4Yk5Fa3NhVVFGaW1RbHhwcHUzcFYwc3ItSlE?oc=5",
-   "outlet": "Yahoo Finance Australia",
-   "published": "2026-12-04T20:47:16Z",
-   "topic": "Minor metals"
-  },
-  {
    "title": "Trump Tightened Rules on Chinese Critical Minerals in July. MP Materials Just Fell 6% as the Pentagon Reportedly Plans Waivers for Defense Contractors",
    "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNMndnaFJaWTZJS1JrMGx3cC1wNkRneDIyNWR3cDUxczRmdWpLZFJ2RmJVblJBbjU5dkF3eEw5NDk3cGkxV29uV1pjQzBaajNKOGpLN0hOcFYtLUJHQXZYYmxkbnhScHJqWHZPell0b3hVWjhvem5VX0VPclJSeTBsTHVXdjJabWRqcTE5RGpEZGwzeFcwQ01NRjM3ZFluSzZzdWV5VUVlQmh4Sl9SWVVfZ1QtX1ZmQzhNamowbUpfaXhNcHI1ZWNkbTQtLWJXYWowTzVMLThXeWl3VU10aVI0TDdEREdDM2lGVTRMSktOVmNNUmM2MlRzWFp2S3NWT3dQNm1PSWtHZzBfSVlUVmx6QW9nbXgwYUhSQTNneGpyTzJybW1IRngxdjhJNkF3LVdYVVhxeVdvdjd3X2drOTlnaTNB?oc=5",
    "outlet": "24/7 Wall St.",
@@ -278,55 +201,6 @@
    "topic": "Supply chain"
   },
   {
-   "title": "Taxes of Tungsten Eagle Development Corp. – CSE:THOR",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQzBaSG5sWWdhOEYtdEtKQjAzV1dYOGFQODcxeGh5dmxydkZtaGQydVBsZ0hGdjhvMWNxb205UzNmcWk1dTlvaXlBUnFEQXAtYUtZRUZoVUlzeGtVYkoyZlNFWFpibl9Pa3E5aENfeXU0YnAtZGNVSDJta0NXOFRkLVRoYUFNdW9rYTdLZA?oc=5",
-   "outlet": "TradingView",
-   "published": "2026-12-04T17:09:41Z",
-   "topic": "Minor metals"
-  },
-  {
-   "title": "Pretax income of Tungsten Eagle Development Corp. – CSE:THOR",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVWo3ZURIdkpRandVTWFFVmpCU25iMUZSOUU2UnpuancwVTVTU3V6aHJ3RWNNLXZDOEN4UlZaMkF5YkUzMmpOZ3ZxZjlHVk1XSE9OaEVvejI5X0JnMGd6RWZvUVlaX2dPWnNCazExcXhPUVRCT1A5QWRQUFRhZm5PbTRubTlkUVotWDE0bllkUWU?oc=5",
-   "outlet": "TradingView",
-   "published": "2026-12-04T16:54:16Z",
-   "topic": "Minor metals"
-  },
-  {
-   "title": "Total equity of Tungsten Eagle Development Corp. – NEO:THOR",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdS1TekhXTWxpajJ2aHBBQms0RXlfdG9MS2FGSkZoQURKQ29kSE1FM0RpYllPaGxBU1BfRVRvTTNkOGRScVBXbnhvUWNqa0FkQk1OZnhCMUc5U1I1RUxHQWxHQ3lNcHhWQnJFQzNwdmh0WTdPdnQxaUFMTXY3YXlDMFgtVW9Sd3p2T19B?oc=5",
-   "outlet": "TradingView",
-   "published": "2026-12-04T16:44:28Z",
-   "topic": "Minor metals"
-  },
-  {
-   "title": "Total assets of Tungsten Eagle Development Corp. – NEO:THOR",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOLWt4MXRWT3IzRkFTakMwWFZlNUVXSEI4Y0RUS2d3OFJiVWtTT1BHNmZ3X0V4NlVXUFNpQ3NLT1JWRDlrakZSWjNPVDZURHZWZC03Vk9wcm11T250ZUtNTFEwLW9FMWNPaUswNG1UYW5wV3l1Yi1BMVdmX2h6YU5yMEZvLTMxaG0wRWlV?oc=5",
-   "outlet": "TradingView",
-   "published": "2026-12-04T16:43:39Z",
-   "topic": "Minor metals"
-  },
-  {
-   "title": "Cash flow from financing activities of Tungsten Eagle Development Corp. – CSE:THOR",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQM1R5akk0aGIwbk9wb1ZoVlVIT0tkZC10eER4S1lVX2J2d3o5NTlsZ01OQU5BR1VoSkZNUmVrT3lHQkQ4QUtYbC00Ymljbmt1SHZuUm91ZERYamZSVmh0Mzl2YkNvV09rYldXYlhULVhucjJ5aUplME9KcXZ5RHg5SkNtU1pJeUVDZ0V5Z1RIYU9aRFRybHJvRGN3?oc=5",
-   "outlet": "TradingView",
-   "published": "2026-12-04T16:38:50Z",
-   "topic": "Minor metals"
-  },
-  {
-   "title": "Total liabilities & shareholders' equities of Tungsten Eagle Development Corp. – NEO:THOR",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONEc1SE1pcWpldnIxY1JCMTJDOGJzcGlNZHJEUUFJcVhHd3luSlB1YnNSZGIxdVlpQkNpZ0Y4Nl9ZbUdwS0hkUVhTcV9wQnBTTnVSSTBITnZwdXQ3Tkhjd1ZtLXFLUXZseG84OWhsWEc4azNEeElFbWdmTV83U0dBWldORTF0Nkx0TmZNbU40NlFkRjk4UURwYUROOW1sdEt1cmpJZzg3Yw?oc=5",
-   "outlet": "TradingView",
-   "published": "2026-12-04T16:38:41Z",
-   "topic": "Minor metals"
-  },
-  {
-   "title": "Equity in earnings of Tungsten Eagle Development Corp. – NEO:THOR",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTDBLWWFHNURsd3M1aThZRG1VUk5zTE1OUUhnQXUtWlJSNTlKWU9nVkZsaGY5amJSM1BTVXVXbDNkOV9qcXNuekFKNkV2a01Yel9XS1ZKenJJSUJPSGJKVmNkYWJjaDdmdG0yTS1vOGVYUDN4RmlJblJETkxQSzFPTzhWckVoYThBLXZhY3Z2blpqWDBwdlhn?oc=5",
-   "outlet": "TradingView",
-   "published": "2026-12-04T16:35:49Z",
-   "topic": "Minor metals"
-  },
-  {
    "title": "Zimbabwe Finance Bill 2026 Taxes Raw Lithium at Sulphate Rates",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUGY2R3lLYnJlZkRwQ0Q4WWJrelR4dXRrMWxkTEFJX2xCZGNKYWhrVHh0cE13T2tNMHF1S1pqLW5ha2ZHZGxtcmM2bGpNMkg5S0VmbVdieHhjck1oOEloR0ZNbUhVT0pIRGU1UWlCN1hrZmZfNm5MdGNkWkNjenBiTjlaZlNXZGpaWFFnMXQ1WGJWejVNTVJsaS1IeGdvTS1VMEE5VDhXdlN6WjM5Sjc1MGRuemR0UUp6b0E?oc=5",
    "outlet": "The Zimbabwe Mail",
@@ -334,235 +208,11 @@
    "topic": "Battery metals"
   },
   {
-   "title": "Price to book ratio of Tungsten Eagle Development Corp. – CSE:THOR",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQUNlRTh0UktiVmxNS3ROaXlyemNzUWI3bFdiVDFrZ1otRUFyZHgtdUpIVmgzRTh0bTdlZzdJaFhzVTJRRFhqWENxeU9jcGFZVkVra1ZNUXp4NzdUWFIyZTB0NnNkcnpJSHBuTHRKRUpfUmJ4Yl9sQ0FoWXBfR1lSX0dHQUplTWtxQVp2RmZQVkV5cWM?oc=5",
-   "outlet": "TradingView",
-   "published": "2026-12-04T16:09:29Z",
-   "topic": "Minor metals"
-  },
-  {
-   "title": "Enterprise value to revenue forward of Tungsten Eagle Development Corp. – CSE:THOR",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRzBpN3Z2OTRiSER1ay0wYkplQ05oVERobG5aNUFPYlZ1NXl1emRVX2MtRmREZS02bGhmUlFUVnFFWDFEa01xOG5ENEs4ZVZTTXpqZVRrajA3TUd0ci1mMDd2ZG1ta1hCb3VNcDZCNmtYaGdnbTdkZkZCY0NRT2k4cGItaC1jQ3RsWEhDanFtTWZqMFREX3pZQ3o4bm5vVDlGMmNGTjZtZHE?oc=5",
-   "outlet": "TradingView",
-   "published": "2026-12-04T16:08:05Z",
-   "topic": "Minor metals"
-  },
-  {
-   "title": "Price to book forward of Tungsten Eagle Development Corp. – CSE:THOR",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNb3ZMVThSUVBKUU80eFNxUVlSSVR6UVFWV1NxRFFlOFpTQXVsenlHMUR4MThyLXpCbnhyNkN1OHFDV1I3TVVzWnQtSGtrS0otRUhMeWlnQzFCR2k4LU0tRExPdHBqV2liOWJYZDlWMVhocWlkVVM4N0dMOGI3Wm1CT0t5MlZaekNWdmpKMnZ3WWxLMlNhNmNXUg?oc=5",
-   "outlet": "TradingView",
-   "published": "2026-12-04T16:05:37Z",
-   "topic": "Minor metals"
-  },
-  {
-   "title": "Quick ratio of Tungsten Eagle Development Corp. – CSE:THOR",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWkpQSnZjU0pRMEprMWRWY1B0MmJCX2xodTg2ZTNaLVp4V1lzQ0VuSm81c2VMWm1HVFkxcWI0V2NRcUVkU2RlZ244Tmh4MGZmY3dkemVMMmNaXzh2WGp6RkNZMFpBRzBrTG93cDMzYndoMXRSeWZtM1RlVVd5VS1lQjExSXhQLXhaR241cUlVekd0VWRD?oc=5",
-   "outlet": "TradingView",
-   "published": "2026-12-04T16:00:36Z",
-   "topic": "Minor metals"
-  },
-  {
-   "title": "Enterprise value of Tungsten Eagle Development Corp. – CSE:THOR",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZ2xVNEdtUnljbjV5Sm1lbUVkX3VPdk5SWkE2RkJIQ1pCVmMybUc1TEI3NXBPWnRxTjBqWE1DTEttYm1wNm9yVjRSbUNJc1h2dUxvdW9zMG9CZW9OQ2I4YjVTNFNLLUYzN1FJZFVzSUxFcEIzYTR2Q2twdHZJLUNHY21sUG10T0hPc0FFUVplNkVzVXQ0cGZ3aENsYw?oc=5",
-   "outlet": "TradingView",
-   "published": "2026-12-04T15:59:43Z",
-   "topic": "Minor metals"
-  },
-  {
-   "title": "Total debt of Tungsten Eagle Development Corp. – NEO:THOR",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaWhISThPMllyNHhIWFpmY0N4OWVESmpTU19KcHVheE40ZzVhWGF3NlBLNlNOZWFzRFlNSzRVb0hvQU5raGtRRGFHTTk1Q2Z5RzJZUG1pdUFJejJQTWh0aDNuVFQ1QXNZNjR3NGxXdlFaOHpxR1J1RklxYUVmNk1udnZJYzdTQXQt?oc=5",
-   "outlet": "TradingView",
-   "published": "2026-12-04T15:59:24Z",
-   "topic": "Minor metals"
-  },
-  {
-   "title": "Average basic shares outstanding of Tungsten Eagle Development Corp. – CSE:THOR",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYXM4M3pCSjFkODhndTRpMU1VMHJaMl9sSE9PUHlUYlQxVmFabjNzT3RnTDhPdDJFY1QzNmFsQWtHQ3huS3dTN0YxV2tRbk82VjhydmlvX0NldDFHSjRVZHp5bE5tU2VKemFvQ3ZvTlM2TU9JTDVVcEJoX0xabmNuRldOZ1JCU201UWQ4bmNxSGV3ZGl5Q1pzQU1nZ3VWbUk?oc=5",
-   "outlet": "TradingView",
-   "published": "2026-12-04T15:59:15Z",
-   "topic": "Minor metals"
-  },
-  {
-   "title": "Discontinued operations of Tungsten Eagle Development Corp. – CSE:THOR",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQODMySmc4TWh1VV9RZlFfNG5zNS1sdDBFN09uanhIczR0MzU0TUFwYV9KMDVoQ25BYV96R19fSnprcTJTMkNCWXNXNzlmMENXNXNaY1ZoUDJKYUpncDRQMS1NMmNKY3RNMTd6QUFxNzJ5T2hwQk5pbHMxMy00eEgzd3ZoQlNldktVeFFPWkhjQ05FLXpXNEpSYlZXLUN0UQ?oc=5",
-   "outlet": "TradingView",
-   "published": "2026-12-04T15:55:11Z",
-   "topic": "Minor metals"
-  },
-  {
-   "title": "Diluted shares outstanding of Tungsten Eagle Development Corp. – CSE:THOR",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeW0zTUtSMFVrZmdnOEpPdVJndF9MaUJTNWhLRXBmWldsNlBDTTJGLThIaVFXX1VfeWxFcVVPYllBUnhOVUlnSWtmZWExWElVNEtFOVdrdWc1TTRqME8wc2ozaFQ5LXU5c3BSRGlKUGRya3hUU1pVdm5ia0Fnd2JnVXNndFV0TGgyUGpxOXVZeDZzTzFhUkh4VnJwMjlMai02X0E?oc=5",
-   "outlet": "TradingView",
-   "published": "2026-12-04T15:54:22Z",
-   "topic": "Minor metals"
-  },
-  {
-   "title": "Preferred dividends of Tungsten Eagle Development Corp. – CSE:THOR",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSkExWWVMSzFpcjk2MjlIR0ZkM2tObloxUGhVWi1fUUt2bFBQOVM1eGk3Q1VoYTh4MkJuMXVmckMtSTBLdmx4aU5RMzNfVlpGZll1d3VTVHMyR0FSYmVNWFhWN2xaRVRNSG9URlRzUEo3eElZaW05YVpPY25WbHduT29oR24zOWMxNGJTZDV3OUc1RlhmX1VNSQ?oc=5",
-   "outlet": "TradingView",
-   "published": "2026-12-04T15:54:05Z",
-   "topic": "Minor metals"
-  },
-  {
-   "title": "Net margin % of Tungsten Eagle Development Corp. – CSE:THOR",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTllSMDltUWswYXZVdmlseTNOb1UxTjVIcnpDSm9uVS1PYnZqSldHc0pOR0Q5b0VrUnVsd0U3Vkc1bHRMZEF0RjNaTExNanI1TUhLajZGRDJZNUxHWmlzSzc2VG9SZzg0cHUxRlUweWRJOXMtb1B1MzQ5c2s5QVIyaUJaVDYtNVlkUEZmeFJ2aHh2ZU0?oc=5",
-   "outlet": "TradingView",
-   "published": "2026-12-04T15:52:54Z",
-   "topic": "Minor metals"
-  },
-  {
-   "title": "Tangible book value per share of Tungsten Eagle Development Corp. – CSE:THOR",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTnBuN1E0bHRoNkZpb2tDRl9YZTJnY0ZnYktISnc5UC1iZHhBalFWS2NfMlNMX3o5Q0FXaVZKWDRfMV8tM3lPbFMxRWw2c0FOTEhjMGRxVHVwRjhDUVRIRnVjVl9vYnM1SUpndk1maURVUzBGNmF1Mk5TR0NyREVGS3VLVmEzRDlNUW9PYVQ2YzUzV2IyU3pSUE52cXNzdHNtNGVTcg?oc=5",
-   "outlet": "TradingView",
-   "published": "2026-12-04T15:51:54Z",
-   "topic": "Minor metals"
-  },
-  {
-   "title": "Asset turnover of Tungsten Eagle Development Corp. – CSE:THOR",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUXZ2VnlKTzR2UTkzelZkLU9wMG9VU2l2dWJQTTlNOVZFcmgyN0F6STZpNHE0eV9GVmQ3SmJ3N1NPMHhJTlQ1ODlNWmZtLWFlYkdmS0JydU41blBwSURnNlQxOFM0bmg5U2xKWEY2WVdscHY4a25lOWFDOFBaSnFVLV9yWlhMWTUwWXozcWQ3OTNJbk9PV3V2VA?oc=5",
-   "outlet": "TradingView",
-   "published": "2026-12-04T15:51:49Z",
-   "topic": "Minor metals"
-  },
-  {
-   "title": "Revenue per share of Tungsten Eagle Development Corp. – CSE:THOR",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcDI1LTA4TGc5WlBZN3RicTVSejJ1OGdkZ1I1UkRWc3lfdy1vZWZ0XzdpbnYyZE03VXhyaVU2XzZsQXlfbVhCSjlLWWFzeHZ5LXFudF9TbnhaaEJXVktPSF85dHVFT2haNHk3TE5zY3JwSGlwYmt2dks1aUc5OEZBUVowX2o1OWZwYk41VWJud29ySjZlUWFGM1V4T3k?oc=5",
-   "outlet": "TradingView",
-   "published": "2026-12-04T15:51:05Z",
-   "topic": "Minor metals"
-  },
-  {
-   "title": "Enterprise value to EBITDA ratio of Tungsten Eagle Development Corp. – CSE:THOR",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbXp6dFZXOFZKSFMwbDVRY0ExZExBMFk0VEh5dC12ZXloU2xySmk3R1U1VXhrby1KR3VWcFVZNXdKNS1OVFNVbUk0MVlueTdpaU1WeWdMVGFyeVM1YnN6aFE3enh0c1luSTJUeWNIci1zN3o4SjVCZ0xjdUhQdEdabEtRSktveUVreEsxdVRwN0VFeTVKeDBDVklzdU4yNWl1TW8tUg?oc=5",
-   "outlet": "TradingView",
-   "published": "2026-12-04T15:49:56Z",
-   "topic": "Minor metals"
-  },
-  {
-   "title": "EBITDA per share of Tungsten Eagle Development Corp. – CSE:THOR",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORmN4ejBTVUFkYnNYd0g3WkRhX1VzQXNQaWlpX1hBRUw2QlBzZzVMaTJUQVZpNGt0V1BGMXpNVmJXVVJ3UW1MemRmVzlSRHJ5S2oxRTBCcEZtNFFZVUhZMDNPM0hrYmpla2FoSk9pek5RVzZCWE1Da0Q4a3F6dVR4ZHQzbEI0NXpFVnoxX3NIWXNZbF9sUDNDcGFNWQ?oc=5",
-   "outlet": "TradingView",
-   "published": "2026-12-04T15:49:49Z",
-   "topic": "Minor metals"
-  },
-  {
-   "title": "Net income before discontinued operations of Tungsten Eagle Development Corp. – CSE:THOR",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbzhyUlNWSUNfWXFQZElwZnVBbGRMdHFEcTdVU0tMTFU1Zm1lbnJrTTlma3I0dlU2UVE3LU9QR0hoSVpwLVNaVFhkY3dBbUtCcHZPS2I2eTlIcW5TQ3UwM2dNbDNaclU2OFNsWFBnOEdwY3RiTWRsajRNQ2E1OEdScmFXbWhlN195RVppai1ONWxRNEJRZ1ZFOVVfdUVuYXM?oc=5",
-   "outlet": "TradingView",
-   "published": "2026-12-04T15:49:35Z",
-   "topic": "Minor metals"
-  },
-  {
-   "title": "Book value per share of Tungsten Eagle Development Corp. – CSE:THOR",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMWl3dVpFX2ExUTBaQUFCVTltUjRIekxqblNEbUZhbDVXYVJKYU9aX3VRRUpfbU9hWWZDbnlJTkJQU1BuVkptelZxamhFbHYxTXJuRlVhYVFtNm9aZTk2WTZFcjExcUFTQWhfN1FRRVdmeUFTMklRVm9Bbk44SFJ2cjdhNWdsb1ZXWjBxM1pVdXp3dzltZkxNOFdfWWhVLWpO?oc=5",
-   "outlet": "TradingView",
-   "published": "2026-12-04T15:49:14Z",
-   "topic": "Minor metals"
-  },
-  {
-   "title": "Free cash flow per share of Tungsten Eagle Development Corp. – CSE:THOR",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVzlOR0YxMl9aalpLdzhlbnc3enJyYWctMC1YU2ZuSXJ4Ni02NGI0NXM3bXNNTVM2eFpqNl9VR2lJQjNXcy1BS3ZKNEgtWjF4SUJZOTU5dG5tYnBjeTlybTVGSjB6WHpGd0Jldlh5RWxublVZc3RMdHJoX0FPNkllNzA1YVlEM2R3SlZHV0FYWkFQeUEtN09MMmpWV0ZSek50bXlvRWJR?oc=5",
-   "outlet": "TradingView",
-   "published": "2026-12-04T15:48:33Z",
-   "topic": "Minor metals"
-  },
-  {
-   "title": "Debt to equity ratio of Tungsten Eagle Development Corp. – CSE:THOR",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUlpNMTFpeDBYUjkxWlV6bVN2MmtKbnZGaUhKeVIyUXc1NFJ4b1VtbjRNSDIxMFJZQ2xIMWJjU1kzT1JzZlBQa0xwbEtDaHcxUE5Oc1YxN2haMG54VXA5NENPREF5ZDc5R0dwOHRXa2dLM2VOUnhITlEwdl9HWGNlR0JEaXcxSFhYbVVlekpST25vdzZ6S0pIWQ?oc=5",
-   "outlet": "TradingView",
-   "published": "2026-12-04T15:48:19Z",
-   "topic": "Minor metals"
-  },
-  {
-   "title": "EBITDA margin % of Tungsten Eagle Development Corp. – CSE:THOR",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYXJnX1AySDF2Z1lvT0RHVkJrX2dNeUFQT2ZqWFB3Y2ZMR0kxQU1rQUR6NHVDRDhRYkxEQ0JPVHFEZjJTM1F0WlJCdk9JVHZ3R0RuaVV2NUxYdFlEamZWTUsycFJlUVNZalN6SDB6NkItUFZPdHlKQkMtbmFYdmhmc1RUM0pWOHY4QkhGRWI4c2lRNEFoZHRV?oc=5",
-   "outlet": "TradingView",
-   "published": "2026-12-04T15:47:18Z",
-   "topic": "Minor metals"
-  },
-  {
-   "title": "Total debt per share of Tungsten Eagle Development Corp. – CSE:THOR",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYWYtY0k4X3ZFMjRrYXRfMEdsZTZJR1dtRThhWGtCSzN4VjVQeVRJMnc5TS1TTmFaLWJFQTlmS0o5aEJudUJwTnhUNXJnVlU5eWFTWDBYY01faFE3OFFWS29SMUxvYl9VMXMxZWZBUS1uNkdzQ2N1dHB3TzE3ZHNWVlZ4TkI0QW5jZnV1QWV5cThwc0FfNnFfSXRlX0JQN3lC?oc=5",
-   "outlet": "TradingView",
-   "published": "2026-12-04T15:46:51Z",
-   "topic": "Minor metals"
-  },
-  {
    "title": "Zimbabwe targets raw lithium exports with new tax measures",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE52THh4N29LZzFyWVdjMllTRWhaU1VJWXI4NDBzcGpyekw3Z0V5TzZaQXdmdXlNNnNCNVpDUTlmWEV0bFdScnZDSTVNdDU2WDZfUEU1aWhXZ1RxbWcwdm1nSThSQ1MyblZ4eDZYYnBtS1FTZw?oc=5",
    "outlet": "Bulawayo24 News",
    "published": "2026-12-04T15:41:00Z",
    "topic": "Battery metals"
-  },
-  {
-   "title": "Price to earnings ratio of Tungsten Eagle Development Corp. – CSE:THOR",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOV0NzN1M4dmkwVC0wQTVzcXJqbnJCSnJEYXRBR0ZHZldnWFdQX3hRSXFfWUJuX3JtNHQ5RmtEVk5IWEx3REQ0Z21BLTg5MC0tZ1FWSzFWYUp3WnNWMUF2YmNpcXdMcTRuN0tQdWRadkJSbE5vLS14MXdSUVYzS3Rvd2NmZExjNnZEUnVvUDdyT00tdWhmdUFVNA?oc=5",
-   "outlet": "TradingView",
-   "published": "2026-12-04T15:19:04Z",
-   "topic": "Minor metals"
-  },
-  {
-   "title": "Price to sales forward of Tungsten Eagle Development Corp. – CSE:THOR",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNX1JVT0lua2FsVW5mWDc0Y092WnBvNDZEWjU4VkZCLURZWG41Z29RMFJqdnM2Z2xTckh2alRaRVAyTmtOUERHd2ItYVpxTDN1QnpicTZnQ0hsMGozc1BKb2JmMVhwNjhzMTFYdXB4c0lPX2JpM0w5TmotQng0Q25QU19Fc09GSzYwRmlkWURVUWFqTkF2RmQxQXFB?oc=5",
-   "outlet": "TradingView",
-   "published": "2026-12-04T15:17:17Z",
-   "topic": "Minor metals"
-  },
-  {
-   "title": "Cash per share of Tungsten Eagle Development Corp. – CSE:THOR",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPa2FtU1dKRVNDWjBoYjlnc1puMDR4Q1pvalNmVGdXZTJwQldYLTlrRXdCWWlzcmtabjIzX1RfYjZ3TENEcWN2TlNoLTc0OVJrS1J0ajFqYTlaeFRMMHNvSU1Vb0ZkOEhLRzdoV2lZRWI1ak5xLUlTRngzN24xOWNkeWxiM3g2QVl4NDltd0hpb1kyZnJuS1ltMg?oc=5",
-   "outlet": "TradingView",
-   "published": "2026-12-04T15:15:43Z",
-   "topic": "Minor metals"
-  },
-  {
-   "title": "Long term debt to total assets ratio of Tungsten Eagle Development Corp. – CSE:THOR",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVUZkbUVyVS1GSTFwbG9INlpSSzVhV1RCVkNpcVRVRENndmk5WEg1SDFyWHBQY2hGS3BXUmtnNU54OFZnaVRsbmcyaURUY2JZMDEyQXc1UG1pbkdvWU40cUJGREV4ZUt5R2x4bUsxbGozYlctMDB0a0FoekdOaFk1WmNDb09XX0dxWHcwSHZLRkNhd0NIZWFqaWZDdDdTTXBkc1FsLXh3?oc=5",
-   "outlet": "TradingView",
-   "published": "2026-12-04T15:15:21Z",
-   "topic": "Minor metals"
-  },
-  {
-   "title": "Price to sales ratio of Tungsten Eagle Development Corp. – CSE:THOR",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTzJpd19aRWNSa2N6TUpoTk5yX3lnem14UHcyR1M1ZExZUGxBcjk1eC01alprcG5QRjRjWnQxNFdjYWp5T1hTUktnb2hIZ21SY1luMWI2N3NKaGE3OXZQNF9QZTYxOVdxc3I3cV9yLUM1UFh2RGVXREc3NmhXaktGdDFZY19ycy1IS05qems2Sk92VFNz?oc=5",
-   "outlet": "TradingView",
-   "published": "2026-12-04T15:15:18Z",
-   "topic": "Minor metals"
-  },
-  {
-   "title": "Return on equity % of Tungsten Eagle Development Corp. – CSE:THOR",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNajV3emNiWWhjc21oZ1lRM3pYQ2dDZUhtLVU4Qmx6a3hudzN4UXBkODZxQXBENVpGRHI5ek53MGJWQklCVWhOUHNETHR4alU0djVMNTN6Sl9tZTNIckZNMUdTZU56WDB1XzVOUk00SmNKVVJ5VWRnT0NVZXZlZktzM2NySG15dDdkcjJ6WGt2WU1VN3lqckdEYVg2QQ?oc=5",
-   "outlet": "TradingView",
-   "published": "2026-12-04T15:13:38Z",
-   "topic": "Minor metals"
-  },
-  {
-   "title": "Debt to assets ratio of Tungsten Eagle Development Corp. – CSE:THOR",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQVBRd2QtY2Y0X1FxVHFQaGhsdEVPV01STjAzVWVLVHN5SHdDdUNGam1iYUV2ZDRUUHFyTWU4VElFMGNJcEw0Ty0zd1J1VzJkTjVhTUhHQUpHaU9TdXhHUlN2YVdtTXd4WG1zN1ZETjJwRzBrSGFRRXlBeXJDcmxVWEFDcF9iblRxYjVqU2VVVnhyNjIwbVJ3?oc=5",
-   "outlet": "TradingView",
-   "published": "2026-12-04T15:13:07Z",
-   "topic": "Minor metals"
-  },
-  {
-   "title": "Long term debt to total equity ratio of Tungsten Eagle Development Corp. – CSE:THOR",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdDFheC1USUk2bk1tTzlpdWhDQVdSR2hEU3FmUzV6ZEdXSS1zMUw2N3otUm54Y3NsSkV3YXBTSXFiU08teUVzaUpUdmlUSjZtTWhFQWFiOUNlNzFScjlwc3BoT2hSelNkcXlyaXpldXVkZGxFaHdIS2RVWGFBNTZQY0RFc3pWVVNCY2Jrd2gtaWFZbUlaalQ4ZjIyMTZ2ZThEb3ZCUnlR?oc=5",
-   "outlet": "TradingView",
-   "published": "2026-12-04T15:12:42Z",
-   "topic": "Minor metals"
-  },
-  {
-   "title": "Free float of Tungsten Eagle Development Corp. – NEO:THOR",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRXNpbDFONHI0OXIxOEJWZ0hoaldXVjJrZEdPdG1BeEVwYUtLVVpqenk2bUtEYzlBZGp3MmNPQ0pQVkFieDhWZDY2Z1B2dXk0WVlIaFJRbHBxMGdOOTdxVXFIWWQyazJMR2xaS0pyNnBvRlRfTFBXRnNtNTdnSkRsdy16SUp3NGFXbGR5U0ZVbVpUZ1R0RzJ6VmR3Rkxpd3RCRTZ0Vm9R?oc=5",
-   "outlet": "TradingView",
-   "published": "2026-12-04T15:11:45Z",
-   "topic": "Minor metals"
-  },
-  {
-   "title": "Basic earnings per share (basic EPS) of Tungsten Eagle Development Corp. – CSE:THOR",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPODBuR2RNb1pfQk5NdWx5bGFyRTZ4aXRSc2tON3hrM2dOcjVwek9jQTlxTFBRblVzelJKaFBXVjFuZmpiRUd2WkN3RDBYQlVxUUl1TVR5V3Yya0tEVzhQYUs3b1Y3aWJxTWFQeU9nSWlfa1BTczJCa19NZmxvTDRIQWZOLTFwU3Vwekp6eV9OYzZaVnZMTlVyTHZpanpnWkE?oc=5",
-   "outlet": "TradingView",
-   "published": "2026-12-04T15:04:57Z",
-   "topic": "Minor metals"
   },
   {
    "title": "World Bank targets $5 billion private investment in critical minerals by 2031, sees key role for India: IFC South Asia Head",
@@ -579,11 +229,319 @@
    "topic": "Rare earths"
   },
   {
-   "title": "Turkey to operate rare earth facility in Beylikova, Eskisehir under state control",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTGlJWlJLZ3Z2V1duZFNCMGF6TEMyRUZiMWtXMEJCbzZldDZ0RGVuSm5TcG9tMm1Xd1JBbktuS2hKWkFfVzl5U1Fyd25zS3cyQm9ySXNKcFpIaUpPVkx6OVdiSl9XSlNKc1NTMXVpcjlKQ21yRVhaYlRGRjBtalR3VDRjU2V2MlJWS2NQMTRzTEVTbzdpcUpFTXFrbXJTZHp0RXRVVHRsaHBCV3prZld1YmJTVnBhWnNaQThRWUdQaHpMQnE4OHc?oc=5",
-   "outlet": "ssbulten.com.tr",
-   "published": "2026-12-04T13:36:50Z",
+   "title": "LaserBond explores carbide alternatives amid tungsten supply chain risks",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTnVVTHJiYUVpLXNlaG9fM3psWXg1ZkRnajRjWnBfQ3dhSGhGaGZBZ1l0UnN3blRMMDlwLXlaaEp4MEEyWkwtaUpfbUdZNU5PMTVlMVBIdzZEeWxHTmkybDkwb05nRzJ5NlZhUXNEelZDWDQwQzItUU43TUxqU3Ftb1BwZnoxd1dXYzUxaTFrZS1OMjJOVkxuNnZsdWQ0N0Nud2lHNEJuRlV6bkhwNTNyazROT19sNE0?oc=5",
+   "outlet": "3D Printing Industry",
+   "published": "2026-12-04T11:17:33Z",
+   "topic": "Minor metals"
+  },
+  {
+   "title": "Congo Halts Cobalt Exports Again. This Time, The Market Has Moved On",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVzdHanJMeGcwWHdQQTdCb0Ewa1g4bGM2d1BlbFQ3Nm1ZbEZSLW50RmVKN2pWQzNlZlBnNmZkMEVsSUd2dUZmOWZzaTZuN2ljbWF3MUs1VmxST0VaWTk1bWFZODNqS29GQWpVakp3MHdkcTk4d29kZGNJN291MFhDaGlULUdPUWs?oc=5",
+   "outlet": "The China-Global South Project",
+   "published": "2026-12-04T09:58:18Z",
+   "topic": "Battery metals"
+  },
+  {
+   "title": "Indonesia Reports Major Rare Earth Find as Critical Minerals Race Intensifies",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5qS214eVZJTVdTSlZKTVpuVUctejF1cmZUMmlkU0Q2R2JNa3NsTTgwdTd0cnp4d1FGQjVPUFEwY0hoQXcxVk5OVEJHOUtMWUlPVGNfOUowQ2NhZzloYlFRRVFzSQ?oc=5",
+   "outlet": "kaohoon international",
+   "published": "2026-12-04T09:48:29Z",
+   "topic": "Supply chain"
+  },
+  {
+   "title": "Indonesia eyes Canadian investment in critical minerals under CEPA",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSnZRRExsWm02aUN3akh4azIwM0Fib3BTZ2JIcnhqV01rZFF1MEhUaXJWQWZnc0pOVFJWVTlWUVRxcU1rY0Q1QVI5Ri15SGlZNFZ3aEVGR0NnWVM0SHRxUTRjVWVnWjZPVWhsM1FKZkFmYkxZcHBmWmJITUZnYlVsZFRmMEZoOHdTQTVoZHdYWmJNYnYwUk9Bam93Z2tlVDhXSGYwMXY5a9IBrAFBVV95cUxPVE5jeUxRdnZKMkF3S2Y4b05JeEtROFZYNTRTMlVKUEFZOUlObnFSSFA0aHZ3R0tmYWNEOGtSY2p5a0EwNmhaclExc1ptWngwdFRlS1AzY3c3MWpwX09DSDlfVjU4TzVKQWJJM2x0UjBWbW12VDlkSTJycC1xT3JNbV95eXRNZlk3UHFSOXdtbFVrWDdUVUNxNzF3UUY3QnpRczdES2pvN2JEVlFf?oc=5",
+   "outlet": "ANTARA News",
+   "published": "2026-12-04T09:27:06Z",
+   "topic": "Policy"
+  },
+  {
+   "title": "Germanium Prices Surge 99% in a Year; Korea Zinc to See Full-Scale Revenue From Next Year",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9KbkFUMHYxZnl1dl9YOXFJaXZyT1RTcUhhTldrQTdRdktfZ2xFY2VXWmJrdUNwOXJGbnFmV3R5SG9WRGdlX0Vzc1hPVDZDNUQxNF9zSHVjdHJBV2U1WDYyNFpWOXlodlNHX2pFRW03eHZBd2RJQkE?oc=5",
+   "outlet": "BigGo Finance",
+   "published": "2026-12-04T08:56:00Z",
+   "topic": "Minor metals"
+  },
+  {
+   "title": "Tungsten Prices Spiral Out of Control, Sparking a 'Perfect Storm' as Mentions on US Corporate Earnings Calls Soar to 373",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE94bjRscl9DZUhlNXpraFFxWW1fU1V3N2hiQ0kwZ3d1cFBkelhYZHdCb3JCVjdUU2ZXbkpuRXlROEM5d25xdldBbmt6R0sybF9MajJKOGxEQkZJcFZiQ0NXLW4wbnZsNk1QYlozM05SbUlxREUzY3c?oc=5",
+   "outlet": "BigGo Finance",
+   "published": "2026-12-04T08:25:00Z",
+   "topic": "Minor metals"
+  },
+  {
+   "title": "NeoTerra Announces Gallium Exploration Target of Up to 66.57 Million Tonnes at Monte Muambe in Mozambique",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMkZmdmJkN3NyY200am56aGhQYjNuS2tBOUU3WEpjYXYyb1B6WDJnYm1rX3dGY1otU1RjaF9WLVZSNzR4ZVdBa2plMml3aHgzd1o5UEFpeFpxWEpEN2NtM0FaWmt2cHU4Y1FGYTVMTm9wRnVQTUZyXzk1eE12Y3hraklTOWJFY2pnSmJRdnVuclpjYUREcWZfVDhR?oc=5",
+   "outlet": "Yahoo Finance UK",
+   "published": "2026-12-04T08:13:50Z",
+   "topic": "Minor metals"
+  },
+  {
+   "title": "Congo's Four-Month Export Ban Sends Cobalt Up 33% to $43,855 in Three Days",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaG0yaWEwVzg0SzdkNnhuaWhDNzVuMUc2ZjJwYmZKNFdHU1VQZmNkTDdnS183ODM4cThPV2lxM0E3eFA5RU9iQ2V2OFY4RmkzcGZXTW5DaDUyUlNVMjZBZEtKUUJJdmYwMC1COU1NUFBQb2xNVGFGOHVtVG9HOWNnZHBfUl9WZkhiN1JnY1BZSzV6djQxUDNIYXpRZ2VrSjJmX3hpbXFPZG1SWjRvRGFV?oc=5",
+   "outlet": "kalkine.co.uk",
+   "published": "2026-12-04T06:23:00Z",
+   "topic": "Battery metals"
+  },
+  {
+   "title": "MP Materials Sees Robotics Demand Grow as China Export Curbs Drive Magnet Supply Concerns",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQejZZWTRWdWd4ZnVKNjRfQkI5UEpLVWhSYWZSc3JVR3FIUUhVbDB1TGlwOFJ4cVFVbnp1MGVxTUxjV0FsZ25RRFZhU0RDcVdCZUdBZFkzYU83amtTSTJ2bjZMcEFjYXNJVUthNWVaVmxyamJVbVcweHRUeHNoVDk2dHZMRW9iNUx4bUpoczItQkpiZ0ViRnVOLUg1WUwzX28?oc=5",
+   "outlet": "Yahoo Finance",
+   "published": "2026-12-04T05:12:00Z",
    "topic": "Rare earths"
+  },
+  {
+   "title": "Two men admit guilt in separate tungsten theft cases in Bradford County",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNbE5KOUdlZXYxZlpxQ1luTkF1aTRhcE1SdTdZUWFDVkl5RzZWdjFkRlU2STZzc09wQ1p4WU8xRlBFTUs5eGRJN2lpRnFpbDF3X0ZLc25wS3NFWUdkdUVRVTc4b3dlcDJKNFRSMkFuNGJmbnQ5XzlYU1VUYnNtNGdPQWNwakNRNEdicDZuVGYzRERsLTgzb3JrS3A4NUlEbkx4OXJLV2UyWThsbnFIa2JrNEk5UDdmejNZQXRqUjdXcWF2empSd0d4MVhRdmllMG8tbG90dktPa2pkOWlXYjdIYjEyM3B2YkJRamlxUlJGUQ?oc=5",
+   "outlet": "The News-Item",
+   "published": "2026-12-04T04:45:00Z",
+   "topic": "Minor metals"
+  },
+  {
+   "title": "Atolia Tungsten Project FAST-41 Status Explained",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1zamxZS3lodXA5U21YakNUeGdGYmFUQUV2VHMtdE5TN0xmZVFuR1JUd0Faa1Zfb3BtVkJxeTJEb0xrTDFpQmF6SUlLdFQ5VEJRSE04dXY1WFRjd0tabUdMRHZ2Sm5OUmJUSF9qa1NtanJQOERSMFE?oc=5",
+   "outlet": "Rare Earth Exchanges",
+   "published": "2026-12-04T03:51:51Z",
+   "topic": "Minor metals"
+  },
+  {
+   "title": "Pinnacle begins tungsten fieldwork in Utah",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQdlMxTzFiMXltLWV4SlEza1dwZGdybFVpbU1pb2gyMFM5RThGMHJKRlVfLXFlWktIeU1rWElyRnk1QTdDTmxtdnVObDhxdkRQNE9kYmk3azFqa3lGaTR2ZW43TTQ1OUZEcGdhY1RtUnFXSUhVTk02QWdodkR1OUxSMlFvdlNxVHNibjhZMk1tZk5xNU04aF95YVVpNWJ4R0E5YW9aVGJwTEQ2M2ZYWk83WU9MVkFodmFJRGpYWUp2Q0h4QXhEaG9EQkw1VEk2aURhV0VOblNnRERhcWtxZ1pUS3BBaGN5OXdka0lDUU1laTd3d3V1S2czRWFVOTc?oc=5",
+   "outlet": "The Australian",
+   "published": "2026-12-04T03:37:00Z",
+   "topic": "Minor metals"
+  },
+  {
+   "title": "Resolution Minerals eyes tungsten growth after Idaho discovery - ICYMI",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOenR3b29mMjJxb2ZmRURQdnhYZXdBMmtvMHVLUEgwaUVhYnVCbVAtaEJoMTVfYmJ3S0xPMnFSbHBkai1WQXBtQjJNYU81bldyUzBNMy11RDZNck1tc0NwSDRINTQyQkFmdGhRYllIVFF1eXZ5UHhHM25lOW1fMnd2UENtSTRxLUlWc2hHUl9zbWxQcTdUbXd0WmJKR3UwR1RIQTN1VnJCY1FxY2haN3dia05RbXhXZUhidENkUFhUZV9TYU5IMWRqY1VZXzVnY2hYTWlKUzJR?oc=5",
+   "outlet": "Proactive financial news",
+   "published": "2026-12-04T00:16:00Z",
+   "topic": "Minor metals"
+  },
+  {
+   "title": "Graphite race beyond China exposes anode processing gap",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbXFXZHgwb2loUHZqaXpsUkxGMnNzd2dwWUxja1EtSGZzUE5Ma2d1MnBpYVdwSHdELXBhTFFJWTJhenJHVXBqSXFkNU4xNWZETnJwaEJ5bmMtSTJsMEM3XzJIeThBcVpOTndNX1o3aTFDc0diX2F4dGdSMTRFVExzbWlEZzEwQjFoX21lSDVJV0RNdEVTTTJEQ01MYktfWDJESHZsWTYyY2UyX0hMb0RjTUZaUDFRRW1tMkw3bzF1MHpGWE9peVRtMXBTTTlLWVk?oc=5",
+   "outlet": "S&P Global",
+   "published": "2026-12-04T00:06:27Z",
+   "topic": "Minor metals"
+  },
+  {
+   "title": "Australia critical minerals funding remains conditional as U.S. seeks supply shift from China",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV0ZSTmI1clZ0cE5iYTlHYXBpSzJhUjU4WFNuTGljRjR0YnJRa01QSTlUN1kzdDZnRDVhRkVvekhYSTNZSmR2NlphYmdLT0lFb3JmeWlXdmQtQXFTLXkwVnJJeE1PcndoMTZOcmI2Y29LRkFXdTgzYVo5RldLcldORzRFT1ExWS1jY3FFbHpvUmVEU0wyeVFaQnJ5ZXNxM2J6UUE?oc=5",
+   "outlet": "Traders Union",
+   "published": "2026-12-03T21:12:47Z",
+   "topic": "Supply chain"
+  },
+  {
+   "title": "Positioning Copper, Critical Minerals for USMCA Nearshoring",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcFVCUmNJV3hWX05GSU9tZEk5RmtWSWdmU0Z0QWpFUGhXN0JhZUg2aXdFVk9tWXFvZkw1NXdQM2xoM2E4Zlg2b0h3emo5SlhBUi1wLXdESXNVaGNscl9uUEc5OW1XUGJlNVlXRVRtZFJ3cm9oZ0M0LTdVLTlaZzJNbTVwT0dBdmMwcklKSTFYV2F5bW4ybGNOLS1R?oc=5",
+   "outlet": "Mexico Business News",
+   "published": "2026-12-03T21:06:10Z",
+   "topic": "Policy"
+  },
+  {
+   "title": "Graphite Arts Center debuts in-house fundraising campaign",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9HYzNXVHdFVzNRV28wZ0NJV1IzUGdrb1pUMWdya2xWbHZkRGUwUGtzemJpbENac3gzR3RWamtkZnJrTjlqcEdIczdUN0ltSE0wNXJFU3lrN2lxUy0wWTQ5X1BTMA?oc=5",
+   "outlet": "Edmonds Beacon",
+   "published": "2026-12-03T20:37:08Z",
+   "topic": "Minor metals"
+  },
+  {
+   "title": "Kazakhstan's tungsten: Washington has placed its bet. Will Europe?",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbDhCVHZndV8teF82d2RtR0RJNHJQVlVoZi1td1VnTkl5SlNJQm1YNjJDVG1Yc01JVTJhSll2RnVoSW1OQk56QzBDU1hzbWNWUFBfVFJmN0JkU2thWGU2LXVPekUzYUVZUW85ZllQczBKVU1xTkdNZWhLdXNsWXhJckVuVGlrMENiTEFKdXhIcjY2SGY0TEo1LXFCMHljMjJxcmRPbFUxRVl4VlF2Z2tGbUhPa1U?oc=5",
+   "outlet": "EU Reporter",
+   "published": "2026-12-03T20:06:43Z",
+   "topic": "Minor metals"
+  },
+  {
+   "title": "Australia faces uphill battle to loosen China's critical minerals grip",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOT01odnVtb0V1TXhNY2R0aExEcmEzUzcwNERfc3ZZSUpSX1NLbmFKUFJOMFJzZW9yamROdjBLRXRjNWdrV2NiaDg1cENkYTA2UmVrM0h4VjU0emx3MnRhRl9zcG5ScGhkaFFJUlRVMHhMa3R3X3dKcHhxTy1qRk5oY2lDNS01clRodzA1eG9jcnJ6TWZLOVI2ZFNnVDlSV1lxM2l2dG5xSE5HRXpLZUVBZzRB?oc=5",
+   "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
+   "published": "2026-12-03T19:30:32Z",
+   "topic": "Supply chain"
+  },
+  {
+   "title": "Zimbabwe’s $14.6 Billion Mining Revenue Forecast Faces a Lithium Stockpile Risk",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZXdnZTkwWDdOMkFKTzk0RWhzeFNQcTV6bWlKa3NtdER4bGJHbFEyQlYwZDRyNUxwMG9BX09Pd0dSN0VlMlJUUU5xMjgxVy1EY2pnbmk4LXZLLWl3YWtVS0VOYzdLM1NBbml2alpxM3dkMlpFbW14R3ZYeUwwNXVnTmxqWXp1bzRndjFnQUd1d0VBcklGWERFTUpTUkZwbEdrWnVYY1JnUE40aWxWQlpfc0ttbzZFUQ?oc=5",
+   "outlet": "The Zimbabwean",
+   "published": "2026-12-03T19:08:00Z",
+   "topic": "Battery metals"
+  },
+  {
+   "title": "Zimbabwe’s $14.6 Billion Mining Revenue Target Faces Mounting Lithium Export Risks",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNDBVbXF0OHRHMEZPUTZCZFdzWnJUZE83WFJMWnNYaFpfY2ZSUjExMUdPNE5mZmpwOTNSOE40QXFycWZpR05ibUk1ZVBvSTVXaExNb09LM05LVXEtVXBOUkJ6YjAwY193Ni1aSUJGeno4bndIZ3BUUFl4VUpTUEFyNklVRnlhUll3dVo3Y2xQQXFYQ3lfcU1vaUJlUUNRSkRKUGxkZEFoRGUxRmNZOWRJ?oc=5",
+   "outlet": "Tech In Africa",
+   "published": "2026-12-03T18:30:10Z",
+   "topic": "Battery metals"
+  },
+  {
+   "title": "Critical Minerals, China Tariffs, Steel Relief: Week in Trade",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTGpwX2VsclQtbmJZNkVJYzVBTlBJMmhwbHExZS1KWnVyQXJLbjJ4SHBtNGlyWTdhdVh5SzJpb3VBQ0hPSkQtZEhNUHhSWFdkYlhMVkhLUG1RTnJPNUYyYjl5Vlozc2Y2NlFaT3BUOW1sMU5Oa002VzBMTXNxN1JmSjl0WEIzeTJwQXVQYjl4eHBMTUtORkdYdWdVWTg2bGxZaWRmSDBJLWxwTXFRcVE?oc=5",
+   "outlet": "Mexico Business News",
+   "published": "2026-12-03T18:29:33Z",
+   "topic": "Policy"
+  },
+  {
+   "title": "IREL plans to source rare earth samples from Vietnam",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSW5YeTdqT2tUSmI0MTlGWkZ0QUFBbmtmMFd3Szl4RVQyTFRRUDVabVlXR1ZXWDhRYnpfcjA1UDFGc1FDUkt2VHkyNmdCMm9VMjI0MXpBaldQRGhhampmRldzXzRVSmQ2b1NGZDFtdTRMNTJwY1VEUWpMMEpwdmxTbzhHMlMwdEZqWXRIOTN3SEl6aHZjUnBxZlViOHhSazhwd3FROWxZNFJyQdIBsAFBVV95cUxNdHl3NThRLWRLNFI5ODhoaTI1b0F3VUZYQ2tINmN2M1FDMVlSSk9IS2UtcENWblN2S29sTXAwTTdWZXJacUE4QndxRHVrM2stczZmMHNoTGg0LXpxTmRpRVFkYU9rRUlydFllTEZLbmNMaV9QZXZzNDVTcm95aTJ1cVlVbC1vX3R1bnhLQ2VsSFlwcXdPelJlMDBKdEdFbndxdDZ4SURZcTJwTmR6TkRLdw?oc=5",
+   "outlet": "The Hindu",
+   "published": "2026-12-03T17:16:42Z",
+   "topic": "Rare earths"
+  },
+  {
+   "title": "MP Materials at 11th Annual Lithium and Battery Supply Chain Conference: rare earth shift",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNVzBIWWg1SU16bEY3VHo3Q1hUZVc5azYwVERqQTgyUGhUaVN3YlFManRETjRxOVhwaGJZd1RDTnJMdWNURUZRSnRaMmVUekdiQkZ3dndjYURGNjJPN0FnbEdDTXY5Mm5PZkd1bC1iYWxjcWZsOXRkNXVIVTc0WHNFUUhFcERrblBrdU93bE56cHlxYVd3ajQ2U082Nm5lU2c0MjhpU01oWXdaTTFuRUlqMTdaV1lXQXpVc2tEeEo4UWphZnNidE5adVFZVE15SUdveWdlUGhlbUtxcFNIaXpJTmJhZw?oc=5",
+   "outlet": "Investing.com UK",
+   "published": "2026-12-03T15:34:00Z",
+   "topic": "Rare earths"
+  },
+  {
+   "title": "Greenland Mines: Widening Rare Earth Supply Deficit and Rising Global Supply Risks Underscore Strategic Importance of Sarfartoq",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOd2c5dGgyckxJU3pOZzgwUXdGOHhSU0dueHZOUm5zN042Q21yblBkVUZHQlZUVllGaVJKa282bi0xWUFQaEh3YVNKaUhPSjVfcEpkWjdBUHV3Q2x0Nkd6V0F4TUJMQkxpd3FjYV9DY084cE11NU1RNWxqcVN6ZlVrM2EyUENZaUZXY203eEZRNWZrVFRDT0pJdFJwSm1UTjNZTGNxQnFVbkVaZ09rV0hjcnZ1QjVBd0N1THN0YnRRdWpDaExCWEN1X00wX0FRLUJXd2RHSEhQazNFcENOWXQ1azlkYTFyWmN0azA2dGZPdFFzSjA4WnNR?oc=5",
+   "outlet": "InvestorNews",
+   "published": "2026-12-03T15:15:41Z",
+   "topic": "Rare earths"
+  },
+  {
+   "title": "Tungsten Explained: Full Series with Claire Patel-Campbell",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeW9SV0lNeTNPeUJkeHlLUE1EUmlEc2pvbEJab0Z2N1I3M1Y4YmlWTnVEVzNLaFNBM1FobEh1TG00YzdYWTVYTldYRURrUEloQXVpUU1UbzZQemdjVThkYXN2dF9iaHJUeS1fVDBnQk1RbV9MeHdlU1ZMVnptZnNVTEY4dGZsa0xHd0dKU0lQOVk1SkpCYlFxRFVwSQ?oc=5",
+   "outlet": "Fastmarkets",
+   "published": "2026-12-03T15:04:29Z",
+   "topic": "Minor metals"
+  },
+  {
+   "title": "Insights from Underground: Rethinking Critical Mineral Stewardship",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU2JNTVJvOVBXV0tfVTBNX0xhVHlSRkdEMURMSHU2Z09Sb3BTMW5JdUx1dDE3R0JoMXMtT3dwQ002VDBPMk01LThaSGdSLVVQZmY0QWZncmlLSHRlaUxTQXV0bHBVMXJfYUozdEZYYkNySU5mUUFaUk9uYUlVTl80QW80b3hwZ3dYTlcwajcybnp4QzZT?oc=5",
+   "outlet": "Eos",
+   "published": "2026-12-03T14:09:16Z",
+   "topic": "Minor metals"
+  },
+  {
+   "title": "Centre links critical mineral processing aid to assured raw material supply",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQemZLM3UydXlnOXROekVzcGl6UHRNWTR4OS1HMTNtZDV4X3FYcG1zMlI1bG91ZXZQamU1LTV1NnJMU2VjZXdwOVJUdnhSQXgyZlAzZVZld3p2bURHc2xhMlFkYlMyN3NvNmpSTXhtLUhSdVI2a1EzTVY3RllsOFFyeVVVanpXVlhlSngwZm02cl9keEI3d0FwanE0V3YyTnYxRGxhYWFDeHRmck5fNFdRdllyTEdHRExqNjVjdHhlbm5ldExNcjlzQm96VVBYOXd5YkVUVXNNVHhRQdIB3wFBVV95cUxNTzJGWkdzUmNvNkVMcDNWNmNKN2VyU1Jac1JZSU5zSkJJWHpDdW0tZjVHSjJPUDZBVHhLODdac3pQMmp1NGJVSGVTT05xNVN0OHA4VGZfWjE4UXB0TUtsSVczSWRVNmxEVDU4eUpKbmVkdGxtbXdJOGR4TGlnNjF1NE9lTmFOcTE2SVFEajl0a0FESDJiRW5kNTVMVDlwWUdpby0tRU10cVVNVS0tQUpNMjhkNEZQRllNZklSY3VWQ2g4YVVEYjlSZkFZT0NZbkx1TnJNU2c3RVJiRG5zWXh3?oc=5",
+   "outlet": "Business Standard",
+   "published": "2026-12-03T13:48:40Z",
+   "topic": "Policy"
+  },
+  {
+   "title": "IMC Rare Earths Delivers Landmark Resource Upgrade at",
+   "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPZVE2Ui1kMHpQOEFCMEJWVFQ1RmtpUkZSTlZNbFdNUU5UTTVuVjJmcnBXRXh1b0d1eEpsSHAyaGdxckhqYnNtRjk3S0s2RUo1cXlZaE1IdVRqQmhMYmUxMDNUVjVOb0NhUXVGeEYtRU1GcTNWVS16OVNuc0JSRTA4aFVFaTRuZGV2RmhrcW9Fb2JCckNzNWZLNjRXR3J4UGdGQTM4UE1GUkRvYkdVX2NYMUFSczA1QWxFZzVWVzVRVVhzeTUyYl93cHpLVHVWVHFFcGg2eXI5TUZjUmpkQWNQZGRNUnE4bmRvWm5fUVJoa0kweFV5WVNjZlFzTkpxdEVyYXQ4R2NBLVRIMHZPQWJPM25MOVZTOVNEWmxzWG9vSVhYaFk?oc=5",
+   "outlet": "GlobeNewswire",
+   "published": "2026-12-03T13:10:00Z",
+   "topic": "Rare earths"
+  },
+  {
+   "title": "Germanium Mining Targets Québec’s Critical Mineral Potential",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUERwQTlxcjBfcDUyeUhJcUxIZ1pNTVVoM3QzU3dXMHk5MmVwcXdmRG5Za3I2czI3N3NfSlY5RFRLb2xiQ3MteUY5ZHZ4ZVc4eWJYWnRHdWY3WkRYT3MzQ0szaFRNNWxHX3BFbVYwRjhfZUc5VWlfdkNQRldjYkZBQmZLbkdCZnBuemM3ZXRQd3NYZkplOVdISlg3a1ZlMGpTazZr?oc=5",
+   "outlet": "Yahoo Finance",
+   "published": "2026-12-03T11:59:00Z",
+   "topic": "Minor metals"
+  },
+  {
+   "title": "India Looks To Vietnam To Cut Its Rare Earth Dependence On China",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdkpKS0NuaHlwQlFGRFZPTHhUR2lVMXpMZ3pIX0hKVXo3MXJEb0dBLVNSSzVnc2Z6UE0tQnNDV2xSWVFqMkoyYmI1ZVBhY1VFUTJnQ1FIbTBLOHFjZnhJY2NnNDVoVWRwaW1pZTlYdVpVakxfZ2NTWm9RZTRHV2JCZHh0VWFhN05kaXN5RDRvSTViSEtFbzd3M25KNjMya2NnRUsxQ3pJbWxKTERkN2fSAbYBQVVfeXFMTXh2LVVzLXI2TV8wTTZLYTRGUXpiUzZPdFBpTVdoWjZXYmVNaEVOZ0p3UmZCYzVXVzViTEd0Q2RBVUxIVVJDYWZYUVZXdkRSVm9DVHBGdlZHUHVJcG5pR0lCLWR0WXp6TGhuOHREdU12NXdhVVZXMUR0V0o5UEoybFlRM3Uwam1ZUkx1NWNpNmFtY1U1RWU2blpxcWo0RVFFcjRjU2ZhSVVGdVhUNmFqcEVOenRPNGc?oc=5",
+   "outlet": "NDTV Profit",
+   "published": "2026-12-03T11:33:34Z",
+   "topic": "Rare earths"
+  },
+  {
+   "title": "Gunnison and Guardian Metal to Test U.S.-Mined Copper-Tungsten for Defense 3D Printing",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNLUdiN2FPdlhOOVdBUTB4VjdaOTU2WnJiaE4xS21wX1ZjdWJCYzluSkFoYUV6bVpCYU9zSkdYZzdncjkxZlJNZlIyb18zNkF1THlvRVY3NmJGbkVoRTNpXzdhUEpJS3NUZFRDVFhOdGN1a0ZudWZMOTNIbXJVUGZ0UDM3MEVCaE5DZjZTdmVueVJ0dUhMWFE2UWh0OW9YSGF6eXpDd1VBT2VVazY2X01lRk5LblFOOEpBWUlKYmFUWGZHZ2RHWDk4bg?oc=5",
+   "outlet": "3D Printing Industry",
+   "published": "2026-12-03T10:28:41Z",
+   "topic": "Minor metals"
+  },
+  {
+   "title": "Top producer Congo bans cobalt exports, sparking China price rally",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONmZKaXpPS2JoVHhadndiQ1BqbTBvMi1jZ0FydzltcWxENDFiUGNjaTBQTEN5UnAxaENUTkRyX0NBT1Vpb2RqMW1iakxLak9RbkdpSEt3QlpUTjJnSU54bXVsYlpDTHAzVGpHODFsTVRyeHlLbHdadkE2OEVyMnpMbmNIZmJZV0VzeF96ZGEwRWY?oc=5",
+   "outlet": "EWN",
+   "published": "2026-12-03T10:01:58Z",
+   "topic": "Battery metals"
+  },
+  {
+   "title": "Pinnacle Minerals Completes APT Tungsten Acquisition, Closes A$1.3M Placement and Starts Maiden Utah Program",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBRZHQyVGZqRGFZTmVqMXl5TUhFYWFzVUpzOVpWYjRxUXJzakhsT2ZzVzlwV19mWjVnT0E2dDlWbU04M0hQRjgyY0FuXzFTOVBOTWRYTGp1MDZkYjF0?oc=5",
+   "outlet": "AZoMining",
+   "published": "2026-12-03T09:50:00Z",
+   "topic": "Minor metals"
+  },
+  {
+   "title": "Graphite India Limited (GRAPHITE.BO) Seasonal returns chart",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zTXBRMWNXNzFrTzdWSzZFdTdYMURONWR4di0yVDZTenZRT2xUZ1RpN0x5Yl9ndFBUeDB6YnBsbHBKWHFGYnBuWHUwcWhBUFBWZXREY1BQSl9kY3JpY2tjY0lzeGVuN0U4SVBZ?oc=5",
+   "outlet": "Yahoo Finance UK",
+   "published": "2026-12-03T09:02:29Z",
+   "topic": "Minor metals"
+  },
+  {
+   "title": "Graphite Oversupply Meets Rising EV and ESS Demand",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9xQmo2Z0pXY0tlbmRsN19keTFiOVI4TWlFVTNqeF9wYy1GaE1rZDBjVk40aXlVNWhQQlhOSS1MdlIzVU9PU1VJRm0xekRmelA4SkRYYTJuQUNpWUVFall0S3RpbzJzcUtVOFBNWlZsSFNnckoxbUhSRg?oc=5",
+   "outlet": "Investing News Network",
+   "published": "2026-12-03T03:45:00Z",
+   "topic": "Minor metals"
+  },
+  {
+   "title": "Pinnacle completes acquisition of APT Tungsten",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBEb1NnR1JhRlNIS3h4RnlnVFJTSUNnZXhydWh2WjNoYXNNemlfQ3hCOGRWc2NiaktSY1VDU1pMNi11WkpFQjNvcWhQc21Zc2F1NVlHUHBvX192Y2pXb3hNX0dMRHFSMWYwS0owbk9fb3pTOV9USVJBOHRCUHVkdw?oc=5",
+   "outlet": "Investing News Network",
+   "published": "2026-12-03T00:50:06Z",
+   "topic": "Minor metals"
+  },
+  {
+   "title": "Graphite refiners seek feedstock supply before mine integration",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONUpiV3hpcURGWmpCNmMxYlQtT0pTQXBtbUVBeUtpZ0RHR0VVb1hmQmtBTHE0UTViVGNqTHhqVTlfMzkxVmprMzVyeGRQc2FBNmxIQjdlYWk0d25RWXg4OXA2T19mUzNySjlMZ2hQTVVtZ1BycnN2VXdjSjJpMExTeUxfX2JkOTNmNlpNMnZnOENudk90OWJpc1piNkN3cUNMMXhpSnBEYURZSU55OUl2b1JUdXNFdGw5eFpzbw?oc=5",
+   "outlet": "Benchmark Source",
+   "published": "2026-12-03T00:00:00Z",
+   "topic": "Minor metals"
+  },
+  {
+   "title": "US copper imports plunge as trade flows shift toward China",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNG9PbTg1WERJMWR6VjlIUnZGcGNiWHpjbm5oa0dVTmFLQm1ldlJlck9PVlQ0dDg3YjVwTlpjeWp3ZDhXTTU5T3VkbzlidVk4ajQyMFU4ZlcwU2JmRkFrUDlMcXl5X3dyVk9lMFRGcjBQNndwYy1aUkNpV2k4eldfS1J3aklqWHRHTGxvTjc2QQ?oc=5",
+   "outlet": "Mining.com",
+   "published": "2026-12-02T22:25:24Z",
+   "topic": "Policy"
+  },
+  {
+   "title": "Unlocking American Critical Minerals: A Community-First Approach | by CELI | Dec, 2026",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZWtHVm9PXzZNM2tWeER0eEltNEpkVlQ1VnJVZHl6R2FnbmEyT0dFb0NRbEhfeUxscE1VTy1adnloVl9yVDRQZXdMUXlVSVZ2MDJGYnVfMkllajhIbUptcWlTMzJZczRkcEJtY2NxZGhyeGxRX0xwLXNINlBDN3BzbXRKdEEzQ0hjZXJUc1pNbGJieWVwZ0U4WG54VmVsdUNqTW5oOWZyRQ?oc=5",
+   "outlet": "Medium",
+   "published": "2026-12-02T21:19:06Z",
+   "topic": "Policy"
+  },
+  {
+   "title": "Delayed publication of antimony trioxide assessments",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNUpjRXNGd2I5cHpiWDdKa0R2M1BzaVRjbDEwRVlKNUtaV0NGd0w0M3JOblpQN2sxSG04S0VDME5iVVo0OTkwaHNPR0Z6dVpUbmxhRGctdkN6Rm14YWxrRDV6REpRLVlEd0ZuY0s3TVR3d3lTYVMzXzlsNTZNVFprbTF2VHBQeUJveFM0LWZzenpHT21CQjg0?oc=5",
+   "outlet": "Fastmarkets",
+   "published": "2026-12-02T18:22:56Z",
+   "topic": "Minor metals"
+  },
+  {
+   "title": "Atlas Critical Minerals Expands Brazil Graphite Resource to 41.2 Million Tonnes",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOV1kzamtLUTN0UnRCX3dsZG5sejMwLTR0eDNKZWVVeDZkTHVod3dLSU0zdnBGR2NEU2NQVm9GSUlBZG0zeWRDanlKUkNMcnNiQVdXV3Y3ZWxuOEJvZU1uWHF5TmZjSEp2WmNEdHA4R3V4bnV6Q1lPanJHUHMyeEt4QndpRFFsYVdzdHpxeEMtNzFZYXJkR1NueXUzd1pPTWhYeGJTbGRicFFPdF82d09UdzdPTDIyQQ?oc=5",
+   "outlet": "ChemAnalyst",
+   "published": "2026-12-02T17:03:11Z",
+   "topic": "Minor metals"
+  },
+  {
+   "title": "Congo artisanal cobalt miners fear deeper hardship after export ban takes effect",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSEpsYk1Lc0RxbmVLUy11dDlrQllacFVVLUd6VEZZUFFhU1J3SlJmbHNGd09wcWtuUjVlYzk1SjEyR00zbVFuNnpCSTJnTUo2a05GM3hvdEF4SWdfOVBjNElZOUpYdTRrZ1lYMVpKVVk0UjViRTZ1ajhOa2pvZjlkb3hrdVVRdTVsRnZab3FXZHFXeXhzTGZmSDhnZ2dzdlFpMmF6MEdvRU9WM3l4?oc=5",
+   "outlet": "Mining.com",
+   "published": "2026-12-02T16:12:24Z",
+   "topic": "Battery metals"
+  },
+  {
+   "title": "United States Antimony Rises 5% as Critical Minerals Extend Week’s Rebound; Critical Metals Jumps 8%, USA Rare Earth Gains 6%",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbGs5a0Rza3liTWhVcHVjUG1tQmU5ZGhaV19QaUpxM3oyUE43NUVaUmpfY2c5cmF1YW42SGNPVU96XzVvRVlvS252Z3RYdWxzMWRmbGpXSzBvU0pLelZkbEZBVjZWOHZHZ3gySTJ6VEt3YXl4NGdCbzRLTVpkd0JaaHIzT09JQUs2Z3RibC1lZ2J0d0dvWWtyZlI3ckJGWnM1S2c?oc=5",
+   "outlet": "Yahoo Finance",
+   "published": "2026-12-02T15:02:23Z",
+   "topic": "Minor metals"
+  },
+  {
+   "title": "Craig Lindsay on Resolution Minerals’ Significant Tungsten Discovery at Idaho’s Horse Heaven Project",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNbFoyRVNkSTNQcm9tcV9GYjZVbk5la0lIb2NCWWVuVmNuWEc1N0dvUFFzTExrcmt6aDZ5UlZYOWE5ZWlkSmxGOE5aZ2JVOWZVenM5c1VQRkpCRDBmaW1OOC00QkFlOFZUMkpvWjBnNTRlY3lMQ2RnWTJicE5Bbzk5N1F1M0V1RHB0QjFXRWNtdVVHUGxYN3p0VGpxR1ByR0h3TmR4czJnMER4cmJBd0R4MHNTZkFvOTZOamZ1YXVWVWpzU2dDeTd4OXBuR0ZPd083LV9iMlBKdlAxbmF2TGgyVnB6QjVzZFF1N0E?oc=5",
+   "outlet": "InvestorNews",
+   "published": "2026-12-02T14:50:00Z",
+   "topic": "Minor metals"
   }
  ]
 }
