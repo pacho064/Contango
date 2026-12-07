@@ -308,6 +308,44 @@ body{overflow-x:clip}
 .tape-n{font:400 10px/1.5 var(--mono);color:var(--ink-4);margin-top:14px;max-width:80em}
 .tape-n a{text-decoration:underline;text-underline-offset:2px}
 @media(max-width:560px){.tg{grid-template-columns:1fr 1fr}.tl{min-height:124px}.tl .p{font-size:26px}}
+
+/* ---- tape v2: lead + watchlists ---- */
+.lead{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:0;border:1px solid var(--border);border-radius:8px;overflow:hidden;background:var(--card);margin-top:6px}
+.ld{padding:18px 20px 14px;border-right:1px solid var(--border);display:flex;flex-direction:column;gap:3px;min-height:182px}
+.ld:last-child{border-right:none}
+.ld .n{font:500 12px var(--ss);color:var(--ink-3)}
+.ld .p{font-family:var(--cg);font-weight:500;font-size:clamp(40px,4.4vw,60px);line-height:1}
+.ld .p small{font:400 10.5px var(--mono);color:var(--ink-4);margin-left:8px}
+.ld .c{font:500 13px var(--mono)}
+.ld .c.up{color:var(--teal)}.ld .c.dn{color:var(--red)}.ld .c.fl{color:var(--ink-4)}
+.ld svg{display:block;width:100%;height:34px;margin:6px 0 4px}
+.ld svg polyline{fill:none;stroke-width:1.8;vector-effect:non-scaling-stroke}
+.ld .t{font:400 9.5px/1.35 var(--mono);color:var(--ink-4);margin-top:auto;display:flex;gap:6px;align-items:baseline}
+.ld .t i{flex:none;width:7px;height:7px;border-radius:50%;background:var(--ink-4)}
+.ld .t.live i{background:var(--teal)}.ld .t.late i{background:var(--amber)}
+.ld .t a,.tape .wr a{text-decoration:underline;text-underline-offset:2px}
+.wl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;margin-top:20px}
+.wc .tg-h{margin:0 0 6px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.wr{display:grid;grid-template-columns:10px minmax(0,1fr) 64px auto 62px;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--border)}
+.wr:hover{background:var(--card)}
+.wr .dot{width:7px;height:7px;border-radius:50%;background:var(--ink-4);display:block}
+.wr .dot.live{background:var(--teal)}.wr .dot.late{background:var(--amber)}
+.wn b{display:block;font:500 13px var(--ss);color:var(--ink);line-height:1.25}
+.wn small{display:block;font:400 9px/1.3 var(--mono);color:var(--ink-4);margin-top:1px}
+.wr svg{width:64px;height:22px;display:block}
+.wr svg polyline{fill:none;stroke-width:1.5;vector-effect:non-scaling-stroke}
+.nospark{display:block;width:64px}
+.wp{font:500 13.5px var(--mono);text-align:right;color:var(--ink)}
+.wp small{display:block;font-size:8.5px;font-weight:400;color:var(--ink-4)}
+.wr .c{font:500 11px var(--mono);text-align:right}
+.wr .c.up{color:var(--teal)}.wr .c.dn{color:var(--red)}.wr .c.fl{color:var(--ink-4)}
+/* section nav */
+.pgnav{position:sticky;top:50px;z-index:40;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
+.pgnav-in{max-width:var(--maxw);margin:0 auto;padding:0 var(--gutter);display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+.pgnav a{font:400 11px var(--mono);color:var(--ink-3);padding:12px 12px;border-bottom:2px solid transparent;white-space:nowrap;transition:color .2s,border-color .2s}
+.pgnav a:hover{color:var(--ink)}.pgnav a.on{color:var(--navy);border-bottom-color:var(--navy)}
+.sec{scroll-margin-top:110px}
+@media(max-width:980px){.wl{grid-template-columns:1fr;gap:20px}.ld{border-right:none;border-bottom:1px solid var(--border);min-height:0}.ld:last-child{border-bottom:none}}
 </style>
 </head>
 <body>
@@ -327,6 +365,9 @@ body{overflow-x:clip}
     </aside>
   </div>
 </header>
+<div class="pgnav" id="pgnav" role="navigation" aria-label="On this page"><div class="pgnav-in">
+  <a href="#tape">Markets</a><a href="#charts">Price charts</a><a href="#news">Headlines</a><a href="#gulf">Gulf board</a><a href="#corridor">Chokepoints</a><a href="#gasmin">Gas and minerals</a><a href="#minerals">Critical minerals</a><a href="#explore">Explore</a>
+</div></div>
 <section class="tape dk" id="tape" aria-label="Market prices">
   <div class="tape-in">
     <div class="tape-h"><h2>Markets</h2><div class="tape-s" id="tape-s">Loading prices…</div></div>
@@ -342,6 +383,43 @@ body{overflow-x:clip}
 
 
 <main class="wrap">
+  <section class="sec two" id="charts" aria-label="Price and traffic charts">
+    <div class="box">
+      <div class="bh"><h3>Brent and WTI, daily spot</h3><span class="meta" id="oil-meta"></span></div>
+      <div class="bb">
+        <div class="rng" id="oil-rng"><button data-n="30">1M</button><button data-n="90">3M</button><button data-n="250" class="on">1Y</button><button data-n="0">All</button></div>
+        <div id="oil-chart"></div>
+        <div class="legendrow"><span><i style="border-color:var(--navy)"></i>Brent</span><span><i style="border-color:var(--teal)"></i>WTI</span></div>
+        <p class="note" id="oil-note"></p>
+      </div>
+    </div>
+    <div class="box">
+      <div class="bh"><h3>Vessels per day, last 60 days</h3><span class="meta" id="vs-meta"></span></div>
+      <div class="bb">
+        <div id="vs-chart"></div>
+        <div class="legendrow" id="vs-leg"></div>
+        <p class="note">Daily vessel counts by passage (IMF PortWatch, AIS-derived). Counts are vessels, not barrels.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec cols" id="news">
+    <div class="box" aria-labelledby="news-h">
+      <div class="bh"><h3 id="news-h">Headlines</h3><span class="meta" id="news-when"></span></div>
+      <div class="bb">
+        <div class="daily" id="news-daily" style="display:none"></div>
+        <div class="chips" id="news-chips"></div>
+        <div id="news-list"></div>
+        <button class="more" id="news-more" type="button" style="display:none">Show more headlines</button>
+        <p class="note" id="news-note"></p>
+      </div>
+    </div>
+    <div class="box" aria-labelledby="px-h">
+      <div class="bh"><h3 id="px-h">Benchmarks and output</h3><span class="meta">each row dated</span></div>
+      <div class="bb" id="px-body"></div>
+    </div>
+  </section>
+
   <section class="sec" id="gulf" aria-labelledby="gulf-h">
     <div class="sh"><h2 id="gulf-h">Gulf crude price board</h2><span class="meta" id="gulf-meta"></span></div>
     <p class="lede2" id="gulf-lede"></p>
@@ -361,6 +439,47 @@ body{overflow-x:clip}
     <p class="note" id="corr-note"></p>
     </div>
   </section>
+
+  <section class="sec two" id="gasmin" aria-label="Gas storage and critical minerals">
+    <div class="box">
+      <div class="bh"><h3>EU gas storage against last year and the five-year range</h3><span class="meta" id="gas-meta"></span></div>
+      <div class="bb">
+        <div id="gas-chart"></div>
+        <div class="legendrow"><span><i style="border-color:var(--navy)"></i>This year</span><span><i class="dash" style="border-color:var(--ink-3)"></i>Same day last year</span><span><i class="band"></i>Five-year range</span></div>
+        <p class="note" id="gas-note"></p>
+      </div>
+    </div>
+    <div class="box">
+      <div class="bh"><h3>China's share of US imports, critical minerals</h3><span class="meta" id="cm-meta"></span></div>
+      <div class="bb">
+        <div id="cm-chart"></div>
+        <p class="note">Share of the dollar value of US imports declared as coming from China, latest year per commodity, from UN Comtrade (computed). <a href="critical-minerals.html" style="color:var(--navy);text-decoration:underline">Full trade data</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="minerals" aria-labelledby="mx-h">
+    <div class="sh"><h2 id="mx-h">Critical minerals</h2><span class="meta" id="mx-meta"></span></div>
+    <div class="mx">
+      <div class="box">
+        <div class="bh"><h3>Latest headlines</h3><a class="mx-go" href="critical-minerals.html#news">All headlines</a></div>
+        <div id="mx-news"></div>
+      </div>
+      <div class="box">
+        <div class="bh"><h3>Next deadlines</h3><a class="mx-go" href="critical-minerals.html#watch">Watch list</a></div>
+        <div id="mx-watch"></div>
+      </div>
+      <div class="box">
+        <div class="bh"><h3>Our reading</h3><a class="mx-go" href="critical-minerals.html#analysis">More analysis</a></div>
+        <div class="bb" id="mx-an"></div>
+      </div>
+    </div>
+    <div class="mx-links" id="mx-links"></div>
+  </section>
+
+  
+
+  
 
   <section class="sec two" aria-label="Price and traffic charts">
     <div class="box">
@@ -400,24 +519,7 @@ body{overflow-x:clip}
     </div>
   </section>
 
-  <section class="sec" id="minerals" aria-labelledby="mx-h">
-    <div class="sh"><h2 id="mx-h">Critical minerals</h2><span class="meta" id="mx-meta"></span></div>
-    <div class="mx">
-      <div class="box">
-        <div class="bh"><h3>Latest headlines</h3><a class="mx-go" href="critical-minerals.html#news">All headlines</a></div>
-        <div id="mx-news"></div>
-      </div>
-      <div class="box">
-        <div class="bh"><h3>Next deadlines</h3><a class="mx-go" href="critical-minerals.html#watch">Watch list</a></div>
-        <div id="mx-watch"></div>
-      </div>
-      <div class="box">
-        <div class="bh"><h3>Our reading</h3><a class="mx-go" href="critical-minerals.html#analysis">More analysis</a></div>
-        <div class="bb" id="mx-an"></div>
-      </div>
-    </div>
-    <div class="mx-links" id="mx-links"></div>
-  </section>
+  
 
   <section class="sec cols">
     <div class="box" aria-labelledby="news-h">
@@ -436,7 +538,7 @@ body{overflow-x:clip}
     </div>
   </section>
 
-  <section class="sec" aria-labelledby="ex-h">
+  <section class="sec" id="explore" aria-labelledby="ex-h">
     <div class="sh"><h2 id="ex-h">Explore the tracker</h2></div>
     <div class="ex">
       <div><h3>Countries</h3>
@@ -853,32 +955,39 @@ function renderTape(){
   var br=((STATE.prices||{}).benchmarks||{}).brent,wt=((STATE.prices||{}).benchmarks||{}).wti,oh=STATE.oil||{};
   function eia(b,hist,label,code){if(!b||!ok(b.price))return null;var s=(hist||[]).slice(-30).map(function(r){return r[1];});return {code:code,label:label,price:b.price,unit:'$ per barrel',as_of:b.updated+'T00:00:00Z',source:'EIA',change_pct_computed:b.change_pct,spark_daily:s.length>4?s:null,url:'https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm'};}
   var bf=Q.BRENT_FUT,wf=Q.WTI_FUT,sp=null;
-  if(bf&&wf&&!bf.carried&&!wf.carried)sp={code:'SPREAD',label:'Brent minus WTI, futures',price:bf.price-wf.price,unit:'$ per barrel',as_of:(bf.as_of<wf.as_of?bf.as_of:wf.as_of),source:'computed',noSign:false};
+  if(bf&&wf&&!bf.carried&&!wf.carried)sp={code:'SPREAD',label:'Brent minus WTI',price:bf.price-wf.price,unit:'$ per barrel',as_of:(bf.as_of<wf.as_of?bf.as_of:wf.as_of),source:'computed from the two futures'};
+  var lead=[Q.BRENT_FUT,Q.WTI_FUT,sp,Q.TTF_FUT].filter(Boolean);
   var G=[
-   ['Oil and gas',[Q.BRENT_FUT,Q.WTI_FUT,sp,Q.TTF_FUT,Q.HH_FUT,Q.ULSD_FUT,Q.RBOB_FUT]],
+   ['Oil products and US gas',[Q.HH_FUT,Q.ULSD_FUT,Q.RBOB_FUT]],
    ['Gulf benchmarks and bunker',[eia(br,oh.brent,'Brent, EIA spot','EIA_BRENT'),eia(wt,oh.wti,'WTI, EIA spot','EIA_WTI'),Q.DUBAI_IMF_M,Q.VLSFO_AEFUJ_USD,Q.HSFO_AEFUJ_USD,Q.MGO_AEFUJ_USD]],
    ['Metals',[Q.COPPER_FUT,Q.ALUM_FUT,Q.PLAT_FUT,Q.PALL_FUT,Q.GOLD_FUT]]
   ],newest=null,live=0,total=0;
-  G.forEach(function(g){
-    var items=g[1].filter(Boolean);if(!items.length)return;
-    box.appendChild(el('div','tg-h',g[0]));var grid=el('div','tg');
-    items.forEach(function(q){
-      total++;var st=q.code==='SPREAD'?{k:'',t:'Computed from the two futures above'}:tileState(q);if(st.k==='live')live++;
-      var d=pd(q.as_of);if(d&&q.source!=='computed'&&(!newest||d>newest))newest=d;
-      var t=el('div','tl');t.appendChild(el('div','n',q.label));
-      var pr=el('div','p',(q.unit.indexOf('EUR')===0?'€':'$')+(q.price>=1000?Math.round(q.price).toLocaleString('en-US'):q.price.toFixed(2)));pr.appendChild(el('small',null,q.unit.replace(/^\$ |^EUR /,'')));t.appendChild(pr);
-      var ch=q.change_pct_computed;
-      if(ok(ch)){t.appendChild(el('div','c '+(ch>0?'up':ch<0?'dn':'fl'),(ch>0?'▲ +':ch<0?'▼ −':'')+Math.abs(ch).toFixed(2)+'% on the day'));}
-      else t.appendChild(el('div','c fl',' '));
-      var arr=q.spark_daily;if(arr&&arr.length>4)t.appendChild(spark(arr,arr[arr.length-1]>=arr[0]));else{var e=el('div');e.style.height='30px';t.appendChild(e);}
-      var s=el('div','t '+st.k);s.appendChild(el('i'));var a=el('span',null,st.t+' · ');var l=el('a',null,q.source);if(q.url){l.href=safeUrl(q.url);l.target='_blank';l.rel='noopener noreferrer';a.appendChild(l);}else a.appendChild(document.createTextNode(q.source));s.appendChild(a);t.appendChild(s);
-      grid.appendChild(t);
-    });
-    box.appendChild(grid);
-  });
-  $('tape-s').textContent=total?(live?live+' of '+total+' prices delayed about 15 minutes · newest '+nyTime(newest):'No price is inside the 15-minute window; each tile shows its own last trade or date'):'Price feed not loaded yet';
-  $('tape-n').textContent='Futures are front-month contracts from ICE, NYMEX and COMEX via Yahoo Finance, an unofficial public feed that runs about 15 minutes behind and is refreshed here every 15 minutes on weekdays. When a market is closed the tile shows its last trade. EIA spot prices are published with a lag of a few days. Dubai, Murban and Platts assessments are licensed data and are not shown; Gulf official selling prices are in the Gulf board below. Critical-mineral prices (lithium, cobalt, rare earths) have no free live source, so the minerals pages show trade data instead.';
+  function money(q){return (q.unit.indexOf('EUR')===0?'€':'$')+(q.price>=1000?Math.round(q.price).toLocaleString('en-US'):q.price.toFixed(2));}
+  function unitOf(q){return q.unit.replace(/^\$ |^EUR /,'');}
+  function note(q){total++;var st=q.code==='SPREAD'?{k:'',t:'Computed'}:tileState(q);if(st.k==='live')live++;var d=pd(q.as_of);if(d&&q.source!=='computed from the two futures'&&(!newest||d>newest))newest=d;return st;}
+  function stat(st,q){var s=el('div','t '+st.k);s.appendChild(el('i'));var a=el('span',null,st.t+' · ');if(q.url){var l=el('a',null,q.source);l.href=safeUrl(q.url);l.target='_blank';l.rel='noopener noreferrer';a.appendChild(l);}else a.appendChild(document.createTextNode(q.source));s.appendChild(a);return s;}
+  function chg(q){var ch=q.change_pct_computed;return ok(ch)?el('div','c '+(ch>0?'up':ch<0?'dn':'fl'),(ch>0?'▲ +':ch<0?'▼ −':'')+Math.abs(ch).toFixed(2)+'%'):el('div','c fl','');}
+  var L=el('div','lead');
+  lead.forEach(function(q){var st=note(q),t=el('div','ld');t.appendChild(el('div','n',q.label));var p=el('div','p',money(q));p.appendChild(el('small',null,unitOf(q)));t.appendChild(p);var cc=chg(q);cc.appendChild(document.createTextNode(q.code==='SPREAD'?'':' on the day'));t.appendChild(cc);
+    var arr=q.spark_daily;if(arr&&arr.length>4)t.appendChild(spark(arr,arr[arr.length-1]>=arr[0]));t.appendChild(stat(st,q));L.appendChild(t);});
+  box.appendChild(L);
+  var W=el('div','wl');
+  G.forEach(function(g){var items=g[1].filter(Boolean);if(!items.length)return;var col=el('div','wc');col.appendChild(el('div','tg-h',g[0]));
+    items.forEach(function(q){var st=note(q),r=el('div','wr');r.appendChild(el('i','dot '+st.k));
+      var nm=el('div','wn');nm.appendChild(el('b',null,q.label.replace(/ futures.*$/,'').replace(/, front month/,'')));nm.appendChild(el('small',null,st.t));r.appendChild(nm);
+      var arr=q.spark_daily;if(arr&&arr.length>4)r.appendChild(spark(arr,arr[arr.length-1]>=arr[0]));else r.appendChild(el('span','nospark'));
+      var pv=el('div','wp',money(q));pv.appendChild(el('small',null,unitOf(q)));r.appendChild(pv);r.appendChild(chg(q));
+      r.title=q.label+' · '+q.source+' · '+st.t;col.appendChild(r);});
+    W.appendChild(col);});
+  box.appendChild(W);
+  $('tape-s').textContent=total?(live?live+' of '+total+' prices delayed about 15 minutes · newest '+nyTime(newest):'No price is inside the 15-minute window; each row shows its own last trade or date'):'Price feed not loaded yet';
+  $('tape-n').textContent='Futures are front-month contracts from ICE, NYMEX and COMEX via Yahoo Finance, an unofficial public feed about 15 minutes behind, refreshed here every 15 minutes on weekdays. Hover a row for its source and time. A green dot means inside the 15-minute window, amber is a last trade or daily print, grey is a monthly figure or last known value. EIA spot prices lag by a few days. Dubai, Murban and Platts assessments are licensed data and are not shown; Gulf official selling prices are in the Gulf board below. Critical-mineral prices (lithium, cobalt, rare earths) have no free live source, so the minerals pages show trade data instead.';
 }
+
+(function(){var links=[].slice.call(document.querySelectorAll('#pgnav a'));if(!links.length||!('IntersectionObserver' in window))return;
+ var map={};links.forEach(function(a){var t=document.querySelector(a.getAttribute('href'));if(t)map[a.getAttribute('href')]=t;});
+ function upd(){var y=innerHeight*.3,cur=null;Object.keys(map).forEach(function(k){if(map[k].getBoundingClientRect().top<=y)cur=k;});links.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')===cur);});}
+ window.addEventListener('scroll',function(){requestAnimationFrame(upd);},{passive:true});upd();})();
 function renderAll(){renderTape();renderLedes();renderDesks();renderFresh();renderStrip();renderGulf();renderMap();renderTable();renderOil();renderVessels();renderGas();renderMinerals();renderMx();renderNews();renderPrices();renderArchive();}
 document.addEventListener('DOMContentLoaded',function(){
   renderAll();
