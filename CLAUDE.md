@@ -27,3 +27,6 @@ Static site on GitHub Pages. GitHub Actions write JSON into `data/`; pages rende
 - `tools/build_cm_atlas.py` builds `data/cm-atlas.json` (periodic table layers, USGS Figure 2 chart rows, non-element items). Edit values there, re-run, commit both.
 - `critical-minerals.html` renders it: dark hero, pinned periodic table (scroll steps switch layers), import-reliance chart, "Beyond the elements" cards. Motion is IntersectionObserver plus a scroll handler; reduced-motion and under-900px layouts skip pinning.
 - Limits: DOE 2023 per-material scores were not readable, so that layer shows classes only. The UNCTAD dataviewer is not read by the page.
+
+## Homepage
+- `index.html` is generated from a template (markers `<!--FONT-->`, `<!--NAV-->`, `<!--FOOTER-->`) through `tools/sync_shell.py`. v4 adds a dark hero and a "four desks" row (`renderDesks()` in the page script). Positioning: energy and strategic commodities, not Gulf crude only.
