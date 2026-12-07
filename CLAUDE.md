@@ -22,3 +22,8 @@ Static site on GitHub Pages. GitHub Actions write JSON into `data/`; pages rende
 - `comtrade_update.py`: critical minerals (`data/critical-minerals.json`), secret `COMTRADE_API_KEY`.
 - PortWatch chokepoints: `data/chokepoints-live.json`. Headlines: `data/news-feed.json`.
 - `free_prices_update.py` (in the hourly live workflow, no key): Brent/WTI/TTF futures (Yahoo, delayed), OPEC basket Fujairah VLSFO (Ship & Bunker public page, twice a day), Dubai monthly average (IMF via FRED) into `data/free-prices.json`. Failures are recorded in its `status` block; read workflow logs with `gh run view <id> --log`; dispatch with `gh api -X POST repos/pacho064/Contango/actions/workflows/<file>/dispatches -f ref=main`.
+
+## Critical minerals atlas
+- `tools/build_cm_atlas.py` builds `data/cm-atlas.json` (periodic table layers, USGS Figure 2 chart rows, non-element items). Edit values there, re-run, commit both.
+- `critical-minerals.html` renders it: dark hero, pinned periodic table (scroll steps switch layers), import-reliance chart, "Beyond the elements" cards. Motion is IntersectionObserver plus a scroll handler; reduced-motion and under-900px layouts skip pinning.
+- Limits: DOE 2023 per-material scores were not readable, so that layer shows classes only. The UNCTAD dataviewer is not read by the page.
