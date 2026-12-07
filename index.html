@@ -443,10 +443,10 @@ function renderGulf(){
   group('Official selling prices','Asia-bound term prices, '+((o&&o.cycle_label)||'latest cycle'));
   if(!es.length)row({na:true,name:'Official selling prices',sub:'',price:'\u2013',psub:'not loaded',asof:'',src:''});
   es.forEach(function(e){
-    var ind=null;if(ok(e.diff)&&dubOk)ind=dub.price+e.diff;
+    var ind=null;if(ok(e.diff)&&dubOk)ind=dub.price+e.diff;var outr=ok(e.price);
     var dtxt=ok(e.diff)?fmtDiff(e.diff):(ok(e.change)?'cut by $'+Math.abs(e.change).toFixed(2):null);
     var dsub=ok(e.diff)?('vs '+e.basis_label+(ok(e.prior_diff)?' · prior month '+fmtDiff(e.prior_diff):'')):(ok(e.change)?'level not found in a source we can read':'');
-    row({name:e.grade,sub:e.country+' · '+e.seller+' · official price',price:ind!=null?'\u2248$'+ind.toFixed(2):'\u2013',psub:ind!=null?'indicative, computed: live Dubai + differential':(ok(e.diff)?'needs a live Dubai quote':''),diff:dtxt,dsub:dsub,asof:e.reported?'reported '+day(e.reported):'report date not shown',src:e.source_name,url:e.source_url,na:ind==null});
+    row({name:e.grade,sub:e.country+' · '+e.seller+' · official price'+(e.cycle_label?' · '+e.cycle_label:''),price:outr?'$'+e.price.toFixed(2):(ind!=null?'\u2248$'+ind.toFixed(2):'\u2013'),psub:outr?'official outright price, per barrel':(ind!=null?'indicative, computed: live Dubai + differential':(ok(e.diff)?'needs a live Dubai quote':'')),diff:outr?(ok(e.prior_price)?'was $'+e.prior_price.toFixed(2):null):dtxt,dsub:outr?'prior month':dsub,asof:e.reported?'reported '+day(e.reported):'report date not shown',src:e.source_name,url:e.source_url,na:ind==null&&!outr});
   });
   $('gulf-meta').textContent=shown?('quotes to '+when(newest)):'no live quotes loading';
   // notes
