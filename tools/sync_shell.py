@@ -5,7 +5,8 @@ import re,glob,sys,os
 GROUPS=[
  ("Countries",[("saudi-arabia.html","Saudi Arabia","Output, exports and the Yanbu reroute"),("iraq.html","Iraq","Basra exports and the shut-in")]),
  ("Markets",[("buyer-exposure.html","Buyer exposure","Who depends on Gulf crude"),("spare-capacity.html","Spare capacity","What can be switched on"),("opec-compliance.html","OPEC+ compliance","Quotas against output"),("osp-decoder.html","OSP decoder","Official selling prices"),("grades.html","Crude grades","Quality and pricing")]),
- ("Commodities",[("commodities.html","Beyond crude","LNG, helium, naphtha, fertiliser"),("critical-minerals.html","Critical minerals","Rare earths, magnets, battery metals"),("natural-gas.html","Natural gas","EU storage and LNG")]),
+ ("Critical minerals",[("critical-minerals.html","Overview","The hub: all minerals, news, analysis"),("critical-minerals.html#news","Latest news","Updated through the day"),("critical-minerals.html#controls","Export controls and policy","China, Congo, Indonesia, Washington"),("critical-minerals.html#minerals","Mineral by mineral","Supply, demand, price, risk"),("critical-minerals.html#outlook","Supply and demand outlook","IEA, World Bank, USGS"),("critical-minerals.html#companies","Companies","Producers, processors, magnet makers"),("critical-minerals.html#trade","US import dependence","UN Comtrade, China share"),("critical-minerals.html#reading","Think-tank reading list","CSIS, CFR, Atlantic Council, RFF")]),
+ ("Commodities",[("commodities.html","Beyond crude","LNG, helium, naphtha, fertiliser"),("natural-gas.html","Natural gas","EU storage and LNG")]),
  ("AI compute",[("ai-compute.html","Chokepoints","Where AI capacity is constrained"),("compute-atlas.html","Compute Atlas","33 assets on a map")]),
  ("About",[("methodology.html","Methodology","How figures are sourced"),("sources.html","Sources","Every data source"),("roadmap.html","Roadmap","What is next"),("about.html","About","Who runs this")]),
 ]
@@ -24,8 +25,8 @@ def footer_html():
     def col(title,items): return '<div><h4>%s</h4>%s</div>'%(title,''.join('<a href="%s">%s</a>'%(h,t) for h,t,_ in items))
     f=['<footer class="sf"><div class="sf-in"><div><h4>Contango Energy</h4><p>Gulf oil, shipping and critical-mineral trade, tracked from named sources with the date on every figure.</p></div>']
     f.append(col('Countries and markets',GROUPS[0][1]+GROUPS[1][1]))
-    f.append(col('Commodities and compute',GROUPS[2][1]+GROUPS[3][1]))
-    f.append(col('About',GROUPS[4][1]))
+    f.append(col('Minerals, commodities, compute',GROUPS[2][1][:1]+GROUPS[3][1]+GROUPS[4][1]))
+    f.append(col('About',GROUPS[5][1]))
     f.append('</div><div class="sf-base"><span>Not financial advice. Headlines are shown as published, with links to the original.</span><span id="data-updated" style="display:none">Updated: <span id="data-updated-date"></span></span></div></footer>')
     return ''.join(f)
 FONT='<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">'

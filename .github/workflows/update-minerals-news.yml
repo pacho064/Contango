@@ -1,0 +1,35 @@
+name: Update critical minerals headlines
+
+on:
+  schedule:
+    - cron: '27 */3 * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: update-minerals-news
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Fetch headlines
+        run: python minerals_news.py
+      - name: Commit and push if changed
+        run: |
+          git config user.name "Contango Bot"
+          git config user.email "bot@contango-energy.noreply"
+          git add data/minerals-news.json
+          if git diff --staged --quiet; then
+            echo "No change to commit."
+          else
+            git commit -m "minerals: headlines $(date -u +%Y-%m-%dT%H:%MZ)"
+            git pull --rebase origin main
+            git push
+          fi
