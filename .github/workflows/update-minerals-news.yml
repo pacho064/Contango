@@ -1,6 +1,9 @@
 name: Update critical minerals headlines
 
 on:
+  push:
+    branches: [feat/minerals-hub]
+    paths: ['minerals_news.py']
   schedule:
     - cron: '27 */3 * * *'
   workflow_dispatch:

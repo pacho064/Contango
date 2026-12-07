@@ -75,3 +75,4 @@ def main():
     OUT.write_text(json.dumps({"generated_utc": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "source": "Google News RSS search, publisher as reported by Google", "window_days": WINDOW_DAYS, "status": status, "items": rows}, indent=1, ensure_ascii=False))
     print("wrote", len(rows), "items")
 if __name__ == "__main__": main()
+# trigger
