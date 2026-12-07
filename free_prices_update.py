@@ -9,8 +9,9 @@ site drops anything too old) and the reason is written to `status`.
 Sources (all public pages or endpoints):
   Yahoo Finance chart endpoint  Brent (BZ=F), WTI (CL=F) and Dutch TTF gas (TTF=F)
                                 futures, delayed about 15 minutes. Unofficial endpoint.
-  OPEC basket archive (opec.org) OPEC Reference Basket, daily, official.
-  Ship & Bunker (public page)   Fujairah VLSFO, the latest two days shown to non-subscribers.
+  (OPEC's own archive refuses requests from GitHub's servers with HTTP 403, so the
+                                OPEC basket comes from OilPriceAPI when its key is set.)
+  Ship & Bunker (public page)   Fujairah VLSFO, HSFO and MGO, latest trading day.
                                 Fetched twice a day only.
   FRED / IMF                    Dubai crude, monthly average, one month behind.
 
@@ -90,57 +91,60 @@ def yahoo(symbol, code, label, unit, source, group):
     return q
 
 
-# ---------- OPEC basket ----------
-def opec():
-    xml, errs = None, []
-    for u in ("https://www.opec.org/basket/basketDayArchives.xml", "https://www.opec.org/opec_web/en/data_graphs/40.htm", "https://opec.org/basket/basketDayArchives.xml"):
-        try:
-            xml = get(u, "opec.xml", browser=True)
-            break
-        except Exception as e:  # noqa: BLE001
-            errs.append(f"{u.split('/')[-1]}: {e}")
-    if xml is None:
-        raise RuntimeError("opec.org refused every URL (" + "; ".join(errs) + ")")
-    rows = re.findall(r'data="(\d{4}-\d{2}-\d{2})"[^>]*?val="([\d.]+)"', xml)
-    if not rows:                                    # attribute order the other way round
-        rows = [(d, v) for v, d in re.findall(r'val="([\d.]+)"[^>]*?data="(\d{4}-\d{2}-\d{2})"', xml)]
-    rows = [(d, num(v)) for d, v in rows if num(v)]
-    if not rows:
-        raise RuntimeError("no basket rows found in the archive")
-    d, v = max(rows)
-    return {"code": "OPEC_BASKET_USD", "label": "OPEC Reference Basket", "price": round(v, 2),
-            "unit": "$ per barrel", "as_of": d + "T00:00:00Z", "source": "OPEC Secretariat",
-            "url": "https://www.opec.org/opec_web/en/data_graphs/40.htm", "group": "gulf"}
-
-
-# ---------- Ship & Bunker, Fujairah VLSFO ----------
+# ---------- Ship & Bunker, Fujairah bunker fuels ----------
 MON = {m: i for i, m in enumerate("Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(), 1)}
+FUJ_URL = "https://shipandbunker.com/prices/emea/me/ae-fjr-fujairah"
+FUJ_CODES = {"VLSFO": ("VLSFO_AEFUJ_USD", "Fujairah VLSFO bunker"),
+             "HSFO": ("HSFO_AEFUJ_USD", "Fujairah HSFO bunker"),
+             "MGO": ("MGO_AEFUJ_USD", "Fujairah MGO bunker")}
 
 
 def fujairah():
-    html = get("https://shipandbunker.com/prices/emea/me/ae-fjr-fujairah", "shipandbunker.html", browser=True)
+    """Returns a list of quotes. The public table lists, for the latest trading day, each
+    grade as: price, change, high - low, (spread)  i.e. five numbers per grade."""
+    html = get(FUJ_URL, "shipandbunker.html", browser=True)
     html = re.sub(r"(?is)<(script|style|noscript)\b.*?</\1>", " ", html)
     text = re.sub(r"<[^>]+>", " ", html)
     text = re.sub(r"&nbsp;|&#160;", " ", text)
+    text = re.sub(r"&(?:#9660|#9650);", lambda m: "v" if m.group(0) == "&#9660;" else "^", text)
     text = re.sub(r"\s+", " ", text)
-    i = text.find("Latest Prices")
-    seg = text[i:i + 600] if i >= 0 else text
-    m = re.search(r"\b(?:M|T|W|F|Th|Tu|Mo|We|Fr)\s+([A-Z][a-z]{2})\s+(\d{1,2})\s*\|?\s*(\d{3,4}(?:\.\d{1,2})?)", seg)
-    if not m or m.group(1) not in MON:
-        for k in [mm.start() for mm in re.finditer("VLSFO", text)][:3]:
-            print(f"DEBUG shipandbunker near VLSFO @{k}: {text[max(0,k-150):k+350]!r}", file=sys.stderr)
-        print(f"DEBUG shipandbunker: text starts: {text[:300]!r}", file=sys.stderr)
-        raise RuntimeError("could not find the latest VLSFO row on the page")
-    mon, day, price = MON[m.group(1)], int(m.group(2)), float(m.group(3))
-    year = NOW.year
-    d = datetime.date(year, mon, day)
+    h = re.search(r"Date ((?:[A-Za-z]+\s+)+?)(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun), ([A-Z][a-z]{2}) (\d{1,2})\b", text)
+    if not h:
+        for k in [m.start() for m in re.finditer("Latest Prices", text)][:2]:
+            print(f"DEBUG shipandbunker near 'Latest Prices': {text[k:k+500]!r}", file=sys.stderr)
+        raise RuntimeError("could not find the price table header and first row")
+    cols = h.group(1).split()
+    mon, day = h.group(2), int(h.group(3))
+    if mon not in MON:
+        raise RuntimeError(f"unrecognised month {mon!r}")
+    row = text[h.end():]
+    nxt = re.search(r"(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun), [A-Z][a-z]{2} \d{1,2}\b", row)
+    row = row[:nxt.start()] if nxt else row[:400]
+    nums = re.findall(r"[\d,]+\.\d{2}", row)
+    nums = [float(n.replace(",", "")) for n in nums]
+    grade_cols = [c for c in cols if c != "Scrubber" and c != "Spread"]
+    if len(nums) < 5 * len(grade_cols):
+        raise RuntimeError(f"expected {5 * len(grade_cols)} numbers for {grade_cols}, found {len(nums)}")
+    d = datetime.date(NOW.year, MON[mon], day)
     if d > NOW.date() + datetime.timedelta(days=1):
-        d = datetime.date(year - 1, mon, day)
-    if not 100 <= price <= 3000:
-        raise RuntimeError(f"price {price} outside the plausible range")
-    return {"code": "VLSFO_AEFUJ_USD", "label": "Fujairah VLSFO bunker", "price": price,
-            "unit": "$ per tonne", "as_of": d.isoformat() + "T00:00:00Z", "source": "Ship & Bunker",
-            "url": "https://shipandbunker.com/prices/emea/me/ae-fjr-fujairah", "group": "gulf"}
+        d = datetime.date(NOW.year - 1, MON[mon], day)
+    down = {i: ("v" in seg) for i, seg in enumerate(re.split(r"[\d,]+\.\d{2}", row))}  # arrows sit between numbers
+    out = []
+    for i, c in enumerate(grade_cols):
+        if c not in FUJ_CODES:
+            continue
+        price, chg = nums[i * 5], nums[i * 5 + 1]
+        if not 100 <= price <= 4000:
+            raise RuntimeError(f"{c} price {price} outside the plausible range")
+        code, label = FUJ_CODES[c]
+        q = {"code": code, "label": label, "price": price, "unit": "$ per tonne",
+             "as_of": d.isoformat() + "T00:00:00Z", "source": "Ship & Bunker", "url": FUJ_URL, "group": "gulf"}
+        arrow_seg = down.get(i * 5 + 1, False)
+        q["change_abs"] = -chg if arrow_seg else chg
+        out.append(q)
+    if not out:
+        raise RuntimeError("no recognised grades in the table")
+    return out
 
 
 # ---------- FRED / IMF Dubai monthly ----------
@@ -180,29 +184,32 @@ def main():
     fresh = {}
 
     jobs = [(c, (lambda a=a: yahoo(*a)), 0) for a in YAHOO for c in [a[1]]]
-    jobs.append(("OPEC_BASKET_USD", opec, 3))             # daily series: every 3 hours is plenty
-    jobs.append(("VLSFO_AEFUJ_USD", fujairah, 11))        # polite: about twice a day
+    jobs.append(("FUJAIRAH", fujairah, 11))               # polite: about twice a day
     jobs.append(("DUBAI_IMF_M", dubai_monthly, 20))       # monthly series
 
     for code, fn, min_hours in jobs:
-        if not FIX and min_hours and hours_since(existing, code) < min_hours and code in old:
+        probe = "VLSFO_AEFUJ_USD" if code == "FUJAIRAH" else code
+        if not FIX and min_hours and hours_since(existing, probe) < min_hours and probe in old:
             status[code] = "ok (not due)"
             continue
         try:
-            q = fn()
-            q["fetched_utc"] = iso(NOW)
-            fresh[code] = q
+            res = fn()
+            for q in (res if isinstance(res, list) else [res]):
+                q["fetched_utc"] = iso(NOW)
+                fresh[q["code"]] = q
+                print(f"{q['code']}: {q['price']} as_of={q['as_of']}")
             status[code] = "ok"
-            print(f"{code}: {q['price']} as_of={q['as_of']}")
         except Exception as e:  # noqa: BLE001 - report every failure, keep going
             status[code] = f"failed: {str(e)[:200]}"
             print(f"WARNING {code}: {status[code]}", file=sys.stderr)
 
-    quotes = []
-    for code in [j[0] for j in jobs]:
-        q = fresh.get(code) or old.get(code)
-        if q:
+    quotes, seen = [], set()
+    for q in list(fresh.values()) + list(old.values()):
+        if q["code"] not in seen:
+            seen.add(q["code"])
             quotes.append(q)
+    order = [a[1] for a in YAHOO] + ["VLSFO_AEFUJ_USD", "HSFO_AEFUJ_USD", "MGO_AEFUJ_USD", "DUBAI_IMF_M"]
+    quotes.sort(key=lambda q: order.index(q["code"]) if q["code"] in order else 99)
 
     body = {"quotes": quotes, "status": status}
     prev_body = {k: v for k, v in existing.items() if not k.startswith("_")}

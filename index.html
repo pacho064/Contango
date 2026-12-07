@@ -436,8 +436,8 @@ function renderGulf(){
   var dmq=liveReg('DUBAI_IMF_M');
   if(dmq&&ok(dmq.price)&&ageDays(dmq.as_of)<=75){shown++;row({name:'Dubai, monthly average',sub:'IMF series, one month behind · the base OSPs settle on',price:'$'+dmq.price.toFixed(2),psub:'$ per barrel, monthly mean',asof:new Date(dmq.as_of).toLocaleDateString('en-US',{month:'long',year:'numeric',timeZone:'UTC'}),src:'IMF via FRED',url:dmq.url});}
   group('Fujairah bunker fuel','the Gulf of Oman fuel port, $ per tonne');
-  var fjRows=[['VLSFO_AEFUJ_USD','VLSFO','Very low sulphur fuel oil'],['MGO_05S_AEFUJ_USD','MGO 0.5%S','Marine gasoil'],['HFO_380_AEFUJ_USD','HFO 380','High sulphur fuel oil']],fjShown=0;
-  fjRows.forEach(function(x){var e=liveReg(x[0]);if(!liveOk(e,5))return;fjShown++;shown++;if(!newest||e.as_of>newest)newest=e.as_of;row({name:'Fujairah '+x[1],sub:x[2],price:'$'+Math.round(e.price),psub:'per tonne',asof:(/T00:00:00Z$/.test(e.as_of)?day(e.as_of):when(e.as_of)+' · '+ago(e.as_of)),src:e.source||'OilPriceAPI',url:e.url});});
+  var fjRows=[['VLSFO_AEFUJ_USD',null,'VLSFO','Very low sulphur fuel oil'],['MGO_AEFUJ_USD','MGO_05S_AEFUJ_USD','MGO','Marine gasoil'],['HSFO_AEFUJ_USD','HFO_380_AEFUJ_USD','HSFO','High sulphur fuel oil']],fjShown=0;
+  fjRows.forEach(function(x){var e=liveReg(x[0])||(x[1]?liveReg(x[1]):null);if(!liveOk(e,5))return;fjShown++;shown++;if(!newest||e.as_of>newest)newest=e.as_of;row({name:'Fujairah '+x[2],sub:x[3],price:'$'+Math.round(e.price).toLocaleString('en-US'),psub:'per tonne'+(ok(e.change_abs)?' · '+(e.change_abs>0?'+':'\u2212')+'$'+Math.abs(e.change_abs).toFixed(2)+' on the day':''),asof:(/T00:00:00Z$/.test(e.as_of)?day(e.as_of):when(e.as_of)+' \u00b7 '+ago(e.as_of)),src:e.source||'OilPriceAPI',url:e.url});});
   if(!fjShown)row({na:true,name:'Fujairah bunker fuels',sub:'VLSFO, MGO, HFO 380',price:'\u2013',psub:'no current quote',asof:'',src:'OilPriceAPI'});
   var o=STATE.osp,es=(o&&Array.isArray(o.entries))?o.entries:[];
   group('Official selling prices','Asia-bound term prices, '+((o&&o.cycle_label)||'latest cycle'));
@@ -455,7 +455,7 @@ function renderGulf(){
    ['Official selling prices','are set each month by the producer, almost always as a premium or discount to the Oman/Dubai average, and announced in the first days of the month. The ledger keeps the source and report date for every row.'],
    ['Indicative levels','add the official differential to the live Dubai quote. The real price settles on the Platts monthly average, so treat these as a guide to where a cargo would price today, not as a Platts figure.']].forEach(function(x){var p=el('p',null);p.style.cssText='font-size:13.5px;line-height:1.6;margin-bottom:8px;color:var(--ink-2)';p.appendChild(el('b',null,x[0]+' '));p.appendChild(document.createTextNode(x[1]));nb.appendChild(p);});
   nb.appendChild(el('h4',null,'Not yet covered'));
-  var ul=el('ul');['Oman Export Blend outright, Upper Zakum, Das, Umm Lulu and Iranian grades: no free daily source.','Kuwait Export level: reported only as a cut so far.','Platts assessments themselves: licensed data that Contango does not republish.'].forEach(function(x){ul.appendChild(el('li',null,x));});nb.appendChild(ul);
+  var ul=el('ul');['Oman Export Blend outright, Upper Zakum, Das, Umm Lulu and Iranian grades: no free daily source.','Live Dubai, Murban and the OPEC basket: these need an OilPriceAPI key; OPEC itself blocks automated requests.','Kuwait Export level: reported only as a cut so far.','Platts assessments themselves: licensed data that Contango does not republish.'].forEach(function(x){ul.appendChild(el('li',null,x));});nb.appendChild(ul);
   // diverging bars
   var dv=$('dv');dv.textContent='';var rows=es.filter(function(e){return ok(e.diff);});
   if(!rows.length){dv.appendChild(el('div','empty','Official prices have not loaded.'));$('dv-meta').textContent='';return;}
