@@ -1,0 +1,306 @@
+{
+  "as_of": "2026-12-07",
+  "note": "Curated by hand from the named sources, each with a date and link. Every figure is shown with its source on the page. Edit this file to update; the live news feed is separate (data/minerals-news.json).",
+  "headline_numbers": [
+    {"value": "86%", "label": "Share of refining held by the top three countries", "detail": "Average across copper, lithium, nickel, cobalt, graphite and rare earths, 2024. Was 82% in 2020.", "source": "IEA, Global Critical Minerals Outlook 2026", "date": "2026-07", "url": "https://www.iea.org/topics/critical-minerals"},
+    {"value": "~10% a year", "label": "Demand growth for key energy minerals", "detail": "Against about 1% a year for base metals. Energy drove about 75% of demand growth in 2025.", "source": "IEA, Global Critical Minerals Outlook 2026", "date": "2026-07", "url": "https://www.ftmercati.com/en/iea-global-critical-minerals-outlook-2026-demand-surges-while-investment-falls-f-170380.html"},
+    {"value": "-9%", "label": "Critical mineral investment in 2025", "detail": "The first fall since 2020. Lithium-focused companies cut spending by about 40%.", "source": "IEA, Global Critical Minerals Outlook 2026", "date": "2026-07", "url": "https://silmarilmedia.com/article/iea-critical-minerals-outlook-2026-battery-metal-investment-falls-20-percent"},
+    {"value": "0 t", "label": "Congo cobalt exports since 30 November", "detail": "All exports suspended with no end date. Review after four months, around the end of March 2027. Replaced a 96,600 t a year quota.", "source": "ARECOMS, as reported by Reuters", "date": "2026-11-30", "url": "https://stockanalysis.com/news/congo-cobalt-export-ban-takes-effect/"},
+    {"value": "225–250 Mt", "label": "Indonesia's 2027 nickel ore target", "detail": "Down from a 2025 quota of 379 Mt and a revised 2026 quota of 290–300 Mt. Jakarta is aiming at a price near $18,000 a tonne.", "source": "Indonesia ESDM, via SMM and Reuters", "date": "2026-12-01", "url": "https://news.metal.com/newscontent/W7QL3CRB5WSK6DLWZUWYBSHK5N4T4RAJTYMJO3A-smm-nickel-flash-indonesia-eyes-225%E2%80%93250-million-mt-nickel-ore-quota-for-2027"},
+    {"value": "147 to 63", "label": "Restrictive against easing measures on critical minerals", "detail": "Counted by the World Bank for the first nine months of 2026.", "source": "World Bank, Commodity Markets Outlook", "date": "2026-10-28", "url": "https://theoregongroup.com/latest-news/world-bank-metals-prices-2026-copper-forecast/"}
+  ],
+  "watch": [
+    {"date": "2027-01-01", "event": "US Pentagon procurement rules on Chinese-origin critical minerals take effect", "note": "Bloomberg reports the Pentagon will waive them in urgent cases, naming rare-earth magnets and tungsten. Reported plan, not final.", "source": "Mining.com.au citing Bloomberg", "url": "https://mining.com.au/pentagon-eases-chinese-critical-minerals-ban"},
+    {"date": "2027-01-10", "event": "China's suspension of its October 2025 rare-earth controls, and the wider US-China arrangement, run to this date", "note": "MOFCOM Announcement 2026 No. 58 of 9 November 2026 extended the suspension. The April 2025 licensing regime stays in force.", "source": "Thompson Hine; Carra Globe", "url": "https://www.thompsonhinesmartrade.com/2026/11/china-extends-suspension-of-rare-earth-export-controls/"},
+    {"date": "2027-01-27", "event": "China's pause on its gallium, germanium and antimony export ban to the US ends", "note": "Extended from 27 November. The metals remain on the licence list either way.", "source": "S&P Global", "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/112426-china-extends-pause-on-us-minerals-ban-to-january-2027"},
+    {"date": "2027-Q1", "event": "Zimbabwe's lithium export ban expected to bite", "note": "Mysteel expects supply disruption from early 2027.", "source": "Mysteel", "url": "https://www.mysteel.net/analysis/5151379-lithium-daily-lithium-prices-rangebound-amidst-low-inventory-bearish-demand-outlook-caps-rebound"},
+    {"date": "2027-Q1", "event": "Energy Fuels' $1.9bn purchase of VAC (German magnet maker) targeted to close", "note": "Agreed in June 2026. VAC has a plant in Sumter, South Carolina.", "source": "Macroplane", "url": "https://macroplane.com/blog/rare-earth-stocks"},
+    {"date": "2027-03-31", "event": "Congo's regulator reviews the cobalt export suspension (about four months after 30 November)", "note": "The review does not reopen exports by itself. A restart needs a new decision on volumes and quotas.", "source": "China-Global South Project; StockAnalysis", "url": "https://chinaglobalsouth.com/analysis/drc-cobalt-export-ban-china-supply-chains/"}
+  ],
+  "controls": [
+    {
+      "actor": "China",
+      "status": "Suspended, not repealed",
+      "summary": "Beijing paused its October 2025 expansion (five more heavy rare earths, a 0.1% extraterritorial content rule, battery and graphite items) and its US-specific ban on gallium, germanium and antimony. The older licensing regime for gallium, germanium, antimony, graphite, tungsten and rare earths still applies, so exporters still need government approval.",
+      "items": [
+        {"date": "2025-04", "text": "China tightens rare-earth export licensing (USGS).", "source": "USGS MCS 2026", "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-rare-earths-heavy.pdf"},
+        {"date": "2025-10-09", "text": "Adds holmium, erbium, thulium, europium and ytterbium, a 0.1% rule for foreign-made goods, and battery and graphite items.", "source": "Macroplane", "url": "https://macroplane.com/blog/rare-earth-stocks"},
+        {"date": "2025-11-07", "text": "Suspends the October measures for a year after the Trump-Xi meeting in Busan.", "source": "BISI", "url": "https://bisi.org.uk/reports/chinas-rare-earth-processing-dominance-and-what-the-trump-xi-summit-didnt-change"},
+        {"date": "2026-09-28", "text": "MOFCOM says the US-China arrangement runs to 10 January 2027.", "source": "RAWMATERIALS.net", "url": "https://rawmaterials.net/rare-earth-export-controls-china-confirms-extension-of-trade-arrangements-with-u-s/"},
+        {"date": "2026-11-09", "text": "Announcement No. 58 keeps the six October 2025 measures suspended to 10 January 2027. The US extends tariff exclusions on 178 Chinese products and postpones port fees.", "source": "Thompson Hine", "url": "https://www.thompsonhinesmartrade.com/2026/11/china-extends-suspension-of-rare-earth-export-controls/"},
+        {"date": "2026-11-24", "text": "Extends the gallium, germanium and antimony pause to 27 January 2027.", "source": "S&P Global", "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/112426-china-extends-pause-on-us-minerals-ban-to-january-2027"}
+      ]
+    },
+    {
+      "actor": "Congo (DRC)",
+      "status": "All cobalt exports suspended",
+      "summary": "The world's largest cobalt producer, about three-quarters of 2025 mine output, banned exports in February 2025, moved to a quota of 96,600 t a year from October 2025, then suspended every export from 30 November 2026 to deal with oversupply and weak prices. About 64% of its first-half 2026 cobalt exports were declared for China.",
+      "items": [
+        {"date": "2025-10-16", "text": "Quota system starts: 18,125 t for the rest of 2025, then 96,600 t a year for 2026 and 2027 (87,000 t base plus 9,600 t strategic).", "source": "Blog.metalpilot; Fastmarkets", "url": "https://blog.metalpilot.com/guides/cobalt/"},
+        {"date": "2026-11-30", "text": "ARECOMS suspends all cobalt exports, industrial and artisanal, until it formally lifts the ban. Cites falling prices, weak demand and rising inventories.", "source": "Reuters via StockAnalysis", "url": "https://stockanalysis.com/news/congo-cobalt-export-ban-takes-effect/"},
+        {"date": "2026-11-30", "text": "Wuxi Stainless Steel Exchange cobalt futures hit daily limits; the December contract reached 316 yuan/kg, the highest since 18 August.", "source": "Goldinvest", "url": "https://goldinvest.de/en/cobalt-shock-congo-halts-all-exports-prices-surge"},
+        {"date": "2026-12-02", "text": "Artisanal miners fear deeper hardship as the suspension makes it harder to sell ore.", "source": "Reuters via Mining.com", "url": "https://www.mining.com/web/congo-artisanal-cobalt-miners-fear-deeper-hardship-after-export-ban-takes-effect/"}
+      ]
+    },
+    {
+      "actor": "Indonesia",
+      "status": "Cutting nickel ore quotas to support price",
+      "summary": "The largest nickel producer supplies more than half of the roughly 3.9 million tonnes mined worldwide this year. It cut its 2026 ore quota sharply from 379 Mt in 2025, raised the 2026 figure in October to 290–300 Mt, and now plans 225–250 Mt for 2027. Actual 2026 output is estimated near 265 Mt.",
+      "items": [
+        {"date": "2026-10-29", "text": "Energy ministry finalises a revised 2026 quota of 290–300 Mt, up from the initial 260–270 Mt.", "source": "Indonesia Business Post", "url": "https://indonesiabusinesspost.com/7711/energy-and-resources/energy-ministry-approves-raising-nickel-ore-quota-to-300mmt-for-the-rest-of-2026"},
+        {"date": "2026-12-01", "text": "Director General Tri Winarno says the 2027 quota is expected at 225–250 Mt.", "source": "SMM; Bloomberg Technoz", "url": "https://www.bloombergtechnoz.com/detail-news/129427/rkab-2027-batu-bara-tak-lebih-700-juta-ton-nikel-250-juta-ton"},
+        {"date": "2026-12-03", "text": "President Prabowo says Indonesia has found rare-earth deposits worth over $200bn, with no location, size or composition given.", "source": "Reuters via PIQ Markets", "url": "https://piqmarkets.com/story/indonesia-claims-200-billion-rare-earth-find-gives-no-details"}
+      ]
+    },
+    {
+      "actor": "United States",
+      "status": "Stockpile, price floors and procurement rules",
+      "summary": "Washington has moved from lists to tools. It widened the critical minerals list to 60, found imports a national security threat under Section 232 but imposed no tariffs, launched a roughly $12bn stockpile called Project Vault, and convened 55 countries in a new forum, FORGE.",
+      "items": [
+        {"date": "2025-11-07", "text": "USGS final 2025 list names 60 critical minerals, adding boron, copper, lead, metallurgical coal, phosphate, potash, rhenium, silicon, silver and uranium.", "source": "USGS via criticalstrategicmetals.com", "url": "https://criticalstrategicmetals.com/countries/united-states/"},
+        {"date": "2026-01-14", "text": "Proclamation 11001 under Section 232 imposes no tariffs or quotas and orders negotiations with trading partners, including on price floors.", "source": "Mine America Great Again", "url": "https://mineamericagreatagain.com/news-price-floors-section-232"},
+        {"date": "2026-02", "text": "Project Vault: a $10bn EXIM loan plus about $1.67bn private capital for a critical minerals stockpile.", "source": "Pillsbury; Geomechanics", "url": "https://www.geomechanics.io/news/article/project-vault-and-us12bn-stockpile-regulatory-takeaways-for-mine-planners"},
+        {"date": "2026-02-06", "text": "USGS Mineral Commodity Summaries 2026: the US is 100% net import reliant for 13 of 60 critical minerals and over 50% for 20 more.", "source": "ACerS Bulletin; Mining.com", "url": "https://bulletin.ceramics.org/article/us-continues-strengthening-domestic-supply-chains-to-reduce-reliance-on-foreign-sources/"},
+        {"date": "2026-10-15", "text": "Mercuria says it delivered 12,000 t of Congolese copper to Project Vault in the week to 15 October, one of the few physical deliveries so far.", "source": "Rio Times; The Factum", "url": "https://riotimesonline.com/congo-minerals-flow-us-presses-rwanda"},
+        {"date": "2026-12-04", "text": "Bloomberg reports the Pentagon will waive some limits on Chinese critical minerals in urgent cases, ahead of rules starting 1 January 2027.", "source": "Mining.com.au citing Bloomberg", "url": "https://mining.com.au/pentagon-eases-chinese-critical-minerals-ban"}
+      ]
+    }
+  ],
+  "minerals": [
+    {
+      "name": "Rare earths: light (NdPr)", "group": "Rare earths and magnets", "risk": "high",
+      "uses": "Permanent magnets for EV motors, wind turbines, defence systems.",
+      "supply": "China holds an estimated 90% of rare-earth processing and magnet fabrication. China refines over 90% of rare earths (IEA).",
+      "price": "China domestic NdPr oxide about $98/kg on 4 December 2026 (before 13% VAT). S&P Global notes it rose from about $74/kg in December 2025 to about $120/kg in mid-2026. Ex-China prices dipped below the $110/kg floor in MP Materials' and Lynas's US Defense Department agreements in Q3.",
+      "watch": "10 January 2027 end of China's suspension; whether magnet qualifications (GM at MP Materials) convert to revenue.",
+      "sources": [
+        {"t": "MeltValue, NdPr price, 4 Dec 2026", "u": "https://meltvalue.com/rare-earth-oxide-prices"},
+        {"t": "S&P Global, NdPr Market Report, Aug 2026", "u": "https://www.spglobal.com/content/dam/spglobal/global-assets/en/special-reports/critical-mineral-market-reports/Market%20Report%20-%20NdPr%20-%2008052026.pdf"},
+        {"t": "Benchmark, ex-China NdPr below $110/kg", "u": "https://source.benchmarkminerals.com/article/ex-china-ndpr-prices-slip-below-110-kg-price-floor-as-oversupply-builds"},
+        {"t": "BISI, China's rare-earth processing dominance", "u": "https://bisi.org.uk/reports/chinas-rare-earth-processing-dominance-and-what-the-trump-xi-summit-didnt-change"}
+      ]
+    },
+    {
+      "name": "Rare earths: heavy (Dy, Tb, Y)", "group": "Rare earths and magnets", "risk": "high",
+      "uses": "Heat-resistant magnets, defence electronics, phosphors.",
+      "supply": "China controls separation. Ex-China heavy supply is small and mostly at pilot scale; Lynas has established heavy rare earth production and Energy Fuels has made dysprosium and terbium oxide at pilot scale.",
+      "price": "Benchmark: dysprosium oxide CIF Europe rose 150% in Q3 2026 to about 16.3 times the China domestic price. SMM on 30 November put the ex-China premium at about five times.",
+      "watch": "Whether ex-China heavy inventories keep falling; US Defense Department waivers for magnets.",
+      "sources": [
+        {"t": "Benchmark, Q3 2026 Rare Earths Price Review", "u": "https://source.benchmarkminerals.com/article/ex-china-heavy-rare-earths-continue-to-surge-q3-2026-rare-earths-price-review"},
+        {"t": "SMM, ex-China oxide prices, 30 Nov 2026", "u": "https://news.metal.com/newscontent/L47HKC3YQH4CK2WJLBCRTPTPKQQSUPQ6JPE74IQ-rare-earth-oxide-prices-surge-abroad-exceeding-domestic-chinese-levels-by-five-timessmm-analysis"},
+        {"t": "Rare Earth Exchanges, who produces what", "u": "https://rareearthexchanges.com/best-rare-earth-mining-companies-in-the-usa/"}
+      ]
+    },
+    {
+      "name": "Cobalt", "group": "Battery metals", "risk": "high",
+      "uses": "Battery cathodes, superalloys.",
+      "supply": "Congo mined roughly three-quarters of 2025 output. Chinese refineries take most Congolese hydroxide: about 64% of first-half 2026 exports were declared for China.",
+      "price": "Metal rose about 130% in 2025 to $53,005/t by end of December 2025. After the 30 November 2026 halt, the December contract on China's Wuxi exchange hit 316 yuan/kg, the highest since 18 August.",
+      "watch": "End-March 2027 review; whether Glencore and CMOC volumes restart; Indonesian MHP as the alternative source.",
+      "sources": [
+        {"t": "Reuters via StockAnalysis, Congo halts exports", "u": "https://stockanalysis.com/news/congo-cobalt-export-ban-takes-effect/"},
+        {"t": "China-Global South Project", "u": "https://chinaglobalsouth.com/analysis/drc-cobalt-export-ban-china-supply-chains/"},
+        {"t": "The Variables, Congo and cobalt", "u": "https://the-variables.com/en/articles/the-congo-produces-76-of-the-worlds-cobalt-in-2025-it-halted-exports-and-prices-rose"}
+      ]
+    },
+    {
+      "name": "Nickel", "group": "Battery metals", "risk": "elevated",
+      "uses": "Stainless steel, battery cathodes, alloys.",
+      "supply": "Indonesia supplies more than half of world nickel. Its HPAL plants also produce cobalt: 38,324 t in 2025, projected 53,318 t in 2026.",
+      "price": "Indonesia wants to push nickel back towards about $18,000/t by cutting its ore quota. Spot has traded below Bernstein's estimated cash costs. S&P CERA expects the market to move from surplus into deficit in 2029.",
+      "watch": "Final 2027 RKAB approvals (expected clarity in the first half of 2027).",
+      "sources": [
+        {"t": "The Oregon Group, Indonesia cuts 2027 quota", "u": "https://theoregongroup.com/?p=17420"},
+        {"t": "The Star, quota cut to shore up prices", "u": "https://www.thestar.com.my/business/business-news/2026/12/04/nickel-quota-set-for-a-cut-to-shore-up-prices"},
+        {"t": "Discovery Alert, battery materials outlook", "u": "https://discoveryalert.com/analysis/battery-materials-outlook-policy-2035-november-2026/"}
+      ]
+    },
+    {
+      "name": "Lithium", "group": "Battery metals", "risk": "moderate",
+      "uses": "EV and grid batteries.",
+      "supply": "Chinese lithium carbonate output was 123,900 t in November 2026, up 5.2% on October (Mysteel). CATL's Jianxiawo mine cleared security permits to restart, and Australian miners restored operations at higher prices.",
+      "price": "Rebounded strongly in the first half of 2026 (SMM put battery-grade carbonate near 165,250 yuan/t, up 39% year to date, in July), then fell through Q3. In early December Mysteel describes prices as rangebound with low inventory and a bearish demand outlook. China's December battery production schedule is about 266 GWh, down 17.6% month on month.",
+      "watch": "Zimbabwe export ban in early 2027; 2027 glut fears as restarts proceed. IEA sees a lithium supply gap persisting to 2035.",
+      "sources": [
+        {"t": "Mysteel, Lithium Daily, 2 Dec 2026", "u": "https://www.mysteel.net/analysis/5151379-lithium-daily-lithium-prices-rangebound-amidst-low-inventory-bearish-demand-outlook-caps-rebound"},
+        {"t": "Mysteel, 25 Nov 2026, December battery schedule", "u": "https://www.mysteel.net/analysis/5150376-lithium-daily-lithium-prices-fall-on-news-of-reduced-battery-production-scheduling-for-dec"},
+        {"t": "Benchmark, Q3 2026 Lithium Price Review", "u": "https://source.benchmarkminerals.com/article/lithium-price-reversal-gets-respite-then-deepens-q3-2026-lithium-price-review"},
+        {"t": "SMM, lithium outlook to 2030, July 2026", "u": "https://events.metal.com/ai-stack/reports/lithium_en.html"}
+      ]
+    },
+    {
+      "name": "Graphite", "group": "Battery metals", "risk": "high",
+      "uses": "Battery anodes, steelmaking, nuclear.",
+      "supply": "China accounts for over 90% of refining (IEA). Nearly half of US graphite imports come from China (USGS, via Mining.com).",
+      "price": "Benchmark reports feedstock costs rising while anode material prices hold firm (Q3 2026).",
+      "watch": "China has licensed graphite exports since 2023. The October 2025 additions are suspended to 10 January 2027.",
+      "sources": [
+        {"t": "IEA concentration findings, Silmaril Media", "u": "https://silmarilmedia.com/article/iea-2026-outlook-refining-concentration-86-percent-200-billion-pledges"},
+        {"t": "Mining.com on USGS MCS 2026", "u": "https://www.mining.com/?p=1198941"},
+        {"t": "Benchmark, Q3 2026 Anode and Graphite Price Review", "u": "https://source.benchmarkminerals.com/article/lithium-price-reversal-gets-respite-then-deepens-q3-2026-lithium-price-review"}
+      ]
+    },
+    {
+      "name": "Gallium", "group": "Minor and strategic metals", "risk": "high",
+      "uses": "Chips, radar, LEDs, defence electronics.",
+      "supply": "China produces about 95% of refined gallium (Swedish National Board of Trade, 2025). USGS 2026 notes new projects announced in Australia, Canada, Greece, Kazakhstan and South Korea.",
+      "price": "CSIS finds the trade truce has not solved the gallium problem: prices kept rising as supply tightened, instead of falling as a lifted ban would imply.",
+      "watch": "27 January 2027 end of China's US-ban pause.",
+      "sources": [
+        {"t": "CSIS, the trade truce has not solved the gallium problem", "u": "https://www.csis.org/analysis/us-china-trade-truce-has-not-solved-gallium-problem"},
+        {"t": "USGS MCS 2026, gallium", "u": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-gallium.pdf"},
+        {"t": "Swedish National Board of Trade (2025)", "u": "https://ui.se/globalassets/ui.se-eng/publications/other-publications/chinas-mineral-export-restrictions_market-impacts-and-implications_nkk_2025.pdf"}
+      ]
+    },
+    {
+      "name": "Germanium", "group": "Minor and strategic metals", "risk": "high",
+      "uses": "Fibre optics, infrared optics, solar cells for space.",
+      "supply": "Chinese export controls on germanium date from July 2023. The same Swedish study found wrought germanium exports from China to Europe fell by 60% while prices rose 400%.",
+      "price": "SMM on 6 August 2026 reported tight supply continuing to lift germanium prices, with Chinese minor-metal stocks such as Yunnan Germanium rising.",
+      "watch": "27 January 2027 end of China's US-ban pause.",
+      "sources": [
+        {"t": "SMM, 6 Aug 2026, minor metals", "u": "https://news.metal.com/en/newscontent/104046564-tight-supply-supports-the-rise-in-germanium-prices-the-minor-metal-sector-strengthens-yunnan-germanium-and-china-tungste"},
+        {"t": "S&P Global, 24 Nov 2026", "u": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/112426-china-extends-pause-on-us-minerals-ban-to-january-2027"},
+        {"t": "Swedish National Board of Trade (2025)", "u": "https://ui.se/globalassets/ui.se-eng/publications/other-publications/chinas-mineral-export-restrictions_market-impacts-and-implications_nkk_2025.pdf"}
+      ]
+    },
+    {
+      "name": "Antimony", "group": "Minor and strategic metals", "risk": "high",
+      "uses": "Flame retardants, ammunition, batteries.",
+      "supply": "China holds about 48% of mine production and 63% of refining (Swedish National Board of Trade, 2025). China supplies 55% of US antimony imports (USGS, via Mining.com).",
+      "price": "The same study recorded a 437% price spike after controls. Controls date from August 2024; the US-specific ban is paused to 27 January 2027.",
+      "watch": "27 January 2027.",
+      "sources": [
+        {"t": "Swedish National Board of Trade (2025)", "u": "https://ui.se/globalassets/ui.se-eng/publications/other-publications/chinas-mineral-export-restrictions_market-impacts-and-implications_nkk_2025.pdf"},
+        {"t": "Mining.com on USGS MCS 2026", "u": "https://www.mining.com/?p=1198941"}
+      ]
+    },
+    {
+      "name": "Tungsten", "group": "Minor and strategic metals", "risk": "elevated",
+      "uses": "Armour-piercing ammunition, cutting tools, electronics.",
+      "supply": "USGS: China is the world's leading producer, importer and consumer.",
+      "price": "The Ganzhou Tungsten Industry Association raised its February 2026 price forecast. The Pentagon's reported waiver plan names tungsten alongside rare-earth magnets.",
+      "watch": "Pentagon procurement rules on 1 January 2027.",
+      "sources": [
+        {"t": "USGS MCS 2026, tungsten", "u": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-tungsten.pdf"},
+        {"t": "Mining.com.au citing Bloomberg", "u": "https://mining.com.au/pentagon-eases-chinese-critical-minerals-ban"}
+      ]
+    },
+    {
+      "name": "Copper", "group": "Base metals now on critical lists", "risk": "elevated",
+      "uses": "Grids, EVs, data centres, everything electric.",
+      "supply": "IEA sees a copper supply gap persisting to 2035 and copper smelter fees settled at zero. Aurubis will shut its Hamburg smelter for 50 days of maintenance in mid-2027.",
+      "price": "World Bank forecast: copper up 32.7% on average in 2026, a record, within a metals index up about 24.5%. US Section 232 copper action produced a 50% tariff on semi-finished copper products.",
+      "watch": "Project Vault deliveries (12,000 t of Congolese copper so far); smelter-miner talks on fees.",
+      "sources": [
+        {"t": "The Oregon Group, World Bank metals forecast", "u": "https://theoregongroup.com/latest-news/world-bank-metals-prices-2026-copper-forecast/"},
+        {"t": "Exerginity on the IEA outlook", "u": "https://exerginity.com/newshub/iea-global-critical-minerals-outlook-2026-supply-risk"},
+        {"t": "Reuters via Mining.com, Critical Minerals", "u": "https://www.mining.com/category/critical-minerals/"},
+        {"t": "Lexology, Project Vault and the US playbook", "u": "https://www.lexology.com/library/detail.aspx?g=f6892a46-dc26-478d-b736-1c926ed7fb3e"}
+      ]
+    }
+  ],
+  "outlook": [
+    {
+      "org": "IEA", "title": "Global Critical Minerals Outlook 2026", "date": "2026-07", "url": "https://www.iea.org/topics/critical-minerals",
+      "points": [
+        "Demand for key energy minerals grows at close to 10% a year, against about 1% for base metals.",
+        "Supply concentration reached new records in 2025. China leads refining in 19 of 20 strategic minerals tracked, with an average share near 70%.",
+        "About $200bn of government commitments and 55 bilateral agreements since 2020 have not reversed concentration.",
+        "Supply gaps persist to 2035 for copper and lithium. Investment fell 9% in 2025.",
+        "Export controls turned concentration \"from a theoretical vulnerability into an immediate economic security challenge\". About $6.5tn of downstream production is exposed."
+      ]
+    },
+    {
+      "org": "World Bank", "title": "Commodity Markets Outlook, October 2026", "date": "2026-10-28", "url": "https://www.worldbank.org/en/news/press-release/2026/10/28/commodity-markets-outlook-october-2026",
+      "points": [
+        "Commodity prices set to rise 23% in 2026, driven by the Middle East war and other shocks.",
+        "The metals and minerals index is forecast up about 25%, a record annual average. Tin +49.7%, copper +32.7%, aluminium +23.5%, nickel +13.4%.",
+        "147 restrictive measures affecting critical minerals in the first nine months of 2026, against 63 that eased trade."
+      ]
+    },
+    {
+      "org": "USGS", "title": "Mineral Commodity Summaries 2026", "date": "2026-02-06", "url": "https://pubs.usgs.gov/publication/mcs2026",
+      "points": [
+        "Mineral-reliant industries were worth $4.09tn in 2025, over one-eighth of the US economy.",
+        "100% net import reliance for 13 of 60 critical minerals and over 50% for 20 more (down from 28 in the 2024 edition).",
+        "China supplies about 70% of US rare-earth imports, 55% of antimony and nearly half of graphite and arsenic."
+      ]
+    },
+    {
+      "org": "S&P Global Commodity Insights (Platts)", "title": "Critical minerals coverage", "date": "2026-11-24", "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/112426-china-extends-pause-on-us-minerals-ban-to-january-2027",
+      "points": [
+        "Platts reported NdPr oxide sales below the $110/kg support level in North America on 18 August 2026, with little premium over FOB China.",
+        "S&P Global's NdPr report (August 2026) tracks NdPr rising from about $74/kg in December 2025 to about $120/kg in mid-2026.",
+        "Its Metals & Mining desk confirmed China's gallium, germanium and antimony pause now runs to 27 January 2027."
+      ]
+    }
+  ],
+  "analysis": [
+    {
+      "title": "Three January deadlines, one pattern",
+      "body": [
+        "Between 1 and 27 January 2027 three clocks run out: the Pentagon's procurement rules (1 January), China's suspension of its October 2025 rare-earth controls and the wider US-China arrangement (10 January), and China's pause on its gallium, germanium and antimony ban to the US (27 January).",
+        "The recent pattern is rollover in short steps. The 10 November expiry became 10 January with MOFCOM Announcement No. 58 on 9 November, and the gallium pause moved from 27 November to 27 January. Neither extension converts the controls into a deal; both leave the licensing regime in place. Treat this as a pattern, not a forecast: the risk is binary because the extensions are short.",
+        "The US side is quietly hedging. Bloomberg reports the Pentagon will waive its own Chinese-sourcing limits in urgent cases because US suppliers warned they could not make missiles, ammunition and engines from domestic and allied sources alone."
+      ],
+      "basis": "China MOFCOM notice (via Thompson Hine, 9 Nov 2026); S&P Global (24 Nov 2026); Bloomberg via Mining.com.au (4 Dec 2026)."
+    },
+    {
+      "title": "Producer states now write the rules too",
+      "body": [
+        "China's controls were security tools. The newest wave is about price. Congo's full cobalt halt cites falling prices, weak demand and rising inventories. Indonesia is cutting nickel ore from 379 Mt in 2025 toward 225–250 Mt in 2027 and says it is targeting a price near $18,000 a tonne. Zimbabwe has an export ban on lithium coming.",
+        "The World Bank count of 147 restrictive measures against 63 easing ones in nine months is the aggregate version of the same shift. For buyers, the consequence is that diversifying away from China does not remove state-managed supply: Congo's quota capped exports, not mining, and cobalt exports in the first half of 2026 were about 16,600 t against 65,300 t produced.",
+        "Washington's Section 232 route (negotiated floors, not tariffs) and a cobalt or nickel cartel run on opposite logics: one props up Western producers against Chinese oversupply, the other props up producers against everyone."
+      ],
+      "basis": "ARECOMS via Reuters (30 Nov 2026); Indonesia ESDM via SMM (1 Dec 2026); World Bank CMO (28 Oct 2026); China-Global South Project (Dec 2026)."
+    },
+    {
+      "title": "Rare earths have two prices, and a floor only fixes one",
+      "body": [
+        "In China NdPr oxide trades near $98/kg. Outside China it slipped below the $110/kg floor set in the US Defense Department's agreements with MP Materials and Lynas in Q3. So the floor is currently paid by the government, not set by the market.",
+        "Heavy rare earths show the opposite problem. Dysprosium oxide CIF Europe was about 16.3 times the China domestic price at the end of Q3, and SMM puts the ex-China premium near five times in late November. That gap is scarcity, not oversupply, and a light-rare-earth floor does nothing for it.",
+        "The practical test for the companies is magnet qualification and heavy-element separation, not mine output. MP Materials completed GM magnet qualification. USA Rare Earth booked $3m of third-quarter revenue and used $143.7m of operating cash."
+      ],
+      "basis": "Benchmark (Q3 2026); S&P Global (18 Aug 2026); SMM (30 Nov 2026); Rare Earth Exchanges (7 Nov 2026); Motley Fool (4 Dec 2026)."
+    },
+    {
+      "title": "Stockpiles are still mostly announcements",
+      "body": [
+        "Project Vault pairs a $10bn EXIM loan with about $1.67bn of private capital. Its best-documented physical delivery so far is 12,000 t of Congolese copper in October. Columbia's Center on Global Energy Policy estimates a stockpile large enough to shape markets could cost more than six times a defence-oriented one.",
+        "The Atlantic Council argues policy focuses on sourcing and underuses demand-side tools such as substitution and recycling. Taken together, the sources suggest the binding constraint is not money but processing capacity and offtake: IEA finds refining concentration rose even as governments committed about $200bn."
+      ],
+      "basis": "Pillsbury and Geomechanics (Project Vault); Rio Times (Oct 2026); Columbia CGEP; Atlantic Council (5 Jun 2026); IEA (Jul 2026)."
+    }
+  ],
+  "companies": [
+    {"name": "MP Materials", "ticker": "NYSE: MP", "segment": "Rare earths and magnets", "role": "Only fully integrated US rare-earth producer: Mountain Pass mine, separation, metals and magnets.", "latest": "Q3 2026 revenue $147.7m. Completed General Motors magnet qualification. Holds the Defense Department $110/kg NdPr price floor. Targets 10,000 t a year of magnet capacity by 2030.", "as_of": "2026-11-05", "url": "https://rareearthexchanges.com/news/lynas-mp-materials-rare-earth-ratings/"},
+    {"name": "Lynas Rare Earths", "ticker": "ASX: LYC", "segment": "Rare earths and magnets", "role": "Largest producer outside China, with heavy rare-earth separation.", "latest": "FY2026 revenue A$977.9m. Also covered by the $110/kg Defense Department floor.", "as_of": "2026-11-07", "url": "https://rareearthexchanges.com/news/lynas-mp-materials-rare-earth-ratings/"},
+    {"name": "USA Rare Earth", "ticker": "Nasdaq: USAR", "segment": "Rare earths and magnets", "role": "Magnet plant at Stillwater, Oklahoma; Round Top deposit in Texas; planned French plant with Caremag.", "latest": "Q3 revenue $3m; operations used $143.7m of cash. First magnet sales and Brazil shipments reported. Targets a 600 t a year run rate by end-2026.", "as_of": "2026-11-10", "url": "https://247wallst.com/investing/2026/11/10/usa-rare-earth-sinks-11-as-q3-miss-overshadows-first-magnet-sales-energy-fuels-retreats-8-mp-materials-falls-5/"},
+    {"name": "Energy Fuels", "ticker": "NYSE American: UUUU", "segment": "Rare earths and magnets", "role": "Uranium and rare-earth separation at White Mesa, Utah.", "latest": "Agreed in June 2026 to buy German magnet maker VAC for about $1.9bn, closing targeted early 2027. Heavy rare-earth circuit under construction. Announced a $300m purchase of Australian Strategic Materials in January.", "as_of": "2026-11-05", "url": "https://macroplane.com/blog/rare-earth-stocks"},
+    {"name": "Vulcan Elements", "ticker": "Private", "segment": "Rare earths and magnets", "role": "North Carolina magnet maker.", "latest": "Small-scale commercial shipments from Durham. A 10,000 t a year plant at Benson, North Carolina is announced and conditionally financed.", "as_of": "2026-09", "url": "https://rareearthexchanges.com/best-rare-earth-mining-companies-in-the-usa/"},
+    {"name": "Northern Rare Earth / Baotou Steel", "ticker": "China", "segment": "Rare earths and magnets", "role": "China's dominant rare-earth group; sets the concentrate price.", "latest": "Raised the rare-earth concentrate transaction price in January 2026, helping NdPr reach a multi-year high of $97,969/t on 15 January (BMI).", "as_of": "2026-01-15", "url": "https://www.miningweekly.com/article/ndpr-oxide-price-forecast-to-rise-to-90-000t-this-year-report-2026-02-02"},
+    {"name": "Glencore", "ticker": "LSE: GLEN", "segment": "Miners and traders", "role": "Major Congo copper and cobalt producer.", "latest": "Cobalt production down 52%, which it links to Congo's export restrictions and its focus on copper.", "as_of": "2026-11", "url": "https://www.environmentenergyleader.com/articles/45518-indonesia-nickel-congo-cobalt-quotas-reset-battery-supply"},
+    {"name": "CMOC Group", "ticker": "SHA: 603993", "segment": "Miners and traders", "role": "Chinese miner of copper and cobalt in Congo.", "latest": "Secured a 6,500 t cobalt export quota through end-2025; now subject to the November 2026 suspension.", "as_of": "2026-11-30", "url": "https://stockanalysis.com/news/congo-cobalt-export-ban-takes-effect/"},
+    {"name": "Huayou Cobalt", "ticker": "China", "segment": "Miners and traders", "role": "Chinese cobalt refiner; its CDM unit holds Congo export quota.", "latest": "Commented on the November 2026 Congo suspension (Reuters). Quota holder under the October 2025 allocation.", "as_of": "2026-11-30", "url": "https://www.archyde.com/dr-congo-suspends-cobalt-exports-for-four-months-regulator-says/"},
+    {"name": "Mercuria", "ticker": "Private", "segment": "Miners and traders", "role": "Commodity trader supplying Project Vault.", "latest": "Delivered 12,000 t of Congolese copper to Project Vault in the week to 15 October 2026.", "as_of": "2026-10-15", "url": "https://riotimesonline.com/congo-minerals-flow-us-presses-rwanda"},
+    {"name": "CATL", "ticker": "China", "segment": "Battery and lithium", "role": "World's largest battery maker; operates the Jianxiawo lepidolite mine.", "latest": "Jianxiawo cleared security permits to restore activity after a long suspension, adding to 2027 glut fears.", "as_of": "2026-07-07", "url": "https://tradingeconomics.com/commodity/lithium/news/564843"},
+    {"name": "Vale Indonesia", "ticker": "IDX: INCO", "segment": "Battery and lithium", "role": "Nickel producer building the Pomalaa HPAL plant.", "latest": "Targeting a December 2026 inauguration of Pomalaa.", "as_of": "2026-11-24", "url": "https://www.mysteel.net/news/5151362-flash-indonesias-esdm-2027-rkab-nickel-ore-cuts-to-225-250-million-tonnes-to-ease-global-oversupply"},
+    {"name": "Yunnan Germanium; China Tungsten High-Tech", "ticker": "China", "segment": "Minor and strategic metals", "role": "Chinese minor-metal producers.", "latest": "Shares rose on 6 August 2026 as tight germanium and tungsten supply lifted prices.", "as_of": "2026-08-06", "url": "https://news.metal.com/en/newscontent/104046564-tight-supply-supports-the-rise-in-germanium-prices-the-minor-metal-sector-strengthens-yunnan-germanium-and-china-tungste"}
+  ],
+  "reading": [
+    {"org": "IEA", "title": "Global Critical Minerals Outlook 2026", "date": "2026-07", "why": "The standard reference on supply concentration, investment and price.", "url": "https://www.iea.org/topics/critical-minerals"},
+    {"org": "USGS", "title": "Mineral Commodity Summaries 2026", "date": "2026-02-06", "why": "US import reliance and world production, mineral by mineral.", "url": "https://pubs.usgs.gov/publication/mcs2026"},
+    {"org": "World Bank", "title": "Commodity Markets Outlook, October 2026", "date": "2026-10-28", "why": "Price forecasts and the count of trade measures on critical minerals.", "url": "https://www.worldbank.org/en/news/press-release/2026/10/28/commodity-markets-outlook-october-2026"},
+    {"org": "CFR", "title": "Leapfrogging China's Critical Minerals Dominance (Special Report 101)", "date": "2026-02-12", "why": "Argues innovation, not only sourcing, secures US supply chains.", "url": "https://www.cfr.org/report/leapfrogging-chinas-critical-minerals-dominance/"},
+    {"org": "CFR", "title": "The Stockpile Gap", "date": "2026", "why": "Why the US stockpile is small and what Project Vault changes.", "url": "https://www.cfr.org/article/the-stockpile-gap-how-america-can-secure-the-strategic-materials-it-needs-to-win"},
+    {"org": "CSIS", "title": "The U.S.-China Trade Truce Has Not Solved the Gallium Problem", "date": "2026", "why": "Why a pause in a ban did not lower gallium prices.", "url": "https://www.csis.org/analysis/us-china-trade-truce-has-not-solved-gallium-problem"},
+    {"org": "Atlantic Council", "title": "Innovation as resilience: demand-side strategies for critical mineral supply chain security", "date": "2026-06-05", "why": "Policy focuses on sourcing and underuses demand-side tools.", "url": "https://www.atlanticcouncil.org/issue/critical-minerals/"},
+    {"org": "Resources for the Future", "title": "Renewed Efforts at Multilateralism in the Critical Minerals Sector (IB 26-05)", "date": "2026-08", "why": "Explains FORGE, the new 55-country forum.", "url": "https://media.rff.org/documents/IB_26-05.pdf"},
+    {"org": "Resources for the Future", "title": "Critical Mineral Policies for Supply Chain Diversification and Price Hedging (IB 26-06)", "date": "2026-08", "why": "Compares price floors and other hedging tools.", "url": "https://media.rff.org/documents/IB_26-06.pdf"},
+    {"org": "Columbia CGEP", "title": "Critical stockpile report", "date": "2026", "why": "Finds a market-shaping economic stockpile may cost over six times a defence one.", "url": "https://www.energypolicy.columbia.edu/?p=24496"},
+    {"org": "RAND", "title": "Critical mineral policy tools: strengths and weaknesses (RRA5195-1)", "date": "2026", "why": "Assesses the federal toolkit for the National Security Council.", "url": "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA5100/RRA5195-1/RAND_RRA5195-1.pdf"},
+    {"org": "S&P Global (Platts)", "title": "NdPr Market Report", "date": "2026-08", "why": "Price path and cost structure for the key magnet input.", "url": "https://www.spglobal.com/content/dam/spglobal/global-assets/en/special-reports/critical-mineral-market-reports/Market%20Report%20-%20NdPr%20-%2008052026.pdf"}
+  ]
+}

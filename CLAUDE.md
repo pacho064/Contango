@@ -11,13 +11,14 @@ Static site on GitHub Pages. GitHub Actions write JSON into `data/`; pages rende
 - Cream `#f7f7f5`, card `#fbfbf9`, ink `#0f0f0e`, navy `#1d4480`, red `#b33000`, teal `#4a7c6f`, amber `#8a5a00`. Dark mode supported.
 - Fonts: Cormorant Garamond (display), Source Serif 4 (body), IBM Plex Mono (data and labels).
 - Shared layer: `assets/site.css` (tokens, nav, ticker, footer, chart styles), `assets/site.js` (nav behaviour, data ticker), `assets/charts.js` (`ContangoCharts.line`, `.hbars`), `assets/region-map.js` (generated map of the Gulf, Red Sea and Suez).
-- Nav and footer are generated: edit GROUPS in `tools/sync_shell.py`, then run `python3 tools/sync_shell.py`.
+- Nav menus open on hover on desktop (site.js) and by click or keyboard everywhere. Nav and footer are generated: edit GROUPS in `tools/sync_shell.py`, then run `python3 tools/sync_shell.py`.
 
 ## Data pipelines
 - `update-prices.yml`: EIA prices and `oil_history.py` (Brent/WTI daily history, `data/history/oil-daily.json`).
 - `live_update.py` (hourly weekdays): Dubai, Murban, DME Oman, OPEC basket, Fujairah bunkers via OilPriceAPI into `data/live.json`.
 - `data/osp.json`: monthly official selling price ledger (differentials, each row with source and report date). Refresh in the first days of each month; Gulf price board on the homepage reads it.
 - `gie_update.py`: EU gas storage with `seasonal` (last year, five-year range). Uses `type=eu`.
+- `minerals_news.py` (workflow `update-minerals-news.yml`, every 3 hours, no key): critical-minerals headlines from Google News RSS into `data/minerals-news.json` (outlet blocklist, per-outlet cap, keyword filter). `data/minerals-analysis.json` is hand-curated (headline numbers, watch list, controls by government, 11 minerals, agency outlooks, Contango analysis, companies, reading list); every entry needs `source`, `date` and a link; update it when China/Congo/Indonesia/US policy changes and at least monthly. The hub is `critical-minerals.html` (sections: news, watch, controls, analysis, minerals, outlook, companies, trade, reading); the homepage section reads the same two files.
 - `comtrade_update.py`: critical minerals (`data/critical-minerals.json`), secret `COMTRADE_API_KEY`.
 - PortWatch chokepoints: `data/chokepoints-live.json`. Headlines: `data/news-feed.json`.
 - `free_prices_update.py` (in the hourly live workflow, no key): Brent/WTI/TTF futures (Yahoo, delayed), OPEC basket Fujairah VLSFO (Ship & Bunker public page, twice a day), Dubai monthly average (IMF via FRED) into `data/free-prices.json`. Failures are recorded in its `status` block; read workflow logs with `gh run view <id> --log`; dispatch with `gh api -X POST repos/pacho064/Contango/actions/workflows/<file>/dispatches -f ref=main`.

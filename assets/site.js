@@ -22,6 +22,15 @@
   // one dropdown open at a time; close on outside click or Escape
   var dds=[].slice.call(nav.querySelectorAll('.sn-dd'));
   dds.forEach(function(d){ d.addEventListener('toggle',function(){ if(d.open) dds.forEach(function(o){ if(o!==d) o.open=false; }); }); });
+
+  // hover opens a menu on desktop with a mouse; click, touch and keyboard still work
+  if(window.matchMedia && window.matchMedia('(hover:hover) and (min-width:981px)').matches){
+    dds.forEach(function(d){
+      var t=null;
+      d.addEventListener('mouseenter',function(){ clearTimeout(t); dds.forEach(function(o){ if(o!==d) o.open=false; }); d.open=true; });
+      d.addEventListener('mouseleave',function(){ t=setTimeout(function(){ d.open=false; },180); });
+    });
+  }
   document.addEventListener('click',function(e){ if(!nav.contains(e.target)){ dds.forEach(function(d){ d.open=false; }); } });
   document.addEventListener('keydown',function(e){ if(e.key==='Escape'){ dds.forEach(function(d){ d.open=false; }); nav.classList.remove('open'); } });
 

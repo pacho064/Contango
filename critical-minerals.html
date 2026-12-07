@@ -4,13 +4,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
-<title>Critical minerals trade flows — Contango Energy</title>
-<meta name="description" content="Who supplies the United States with rare-earth metals, magnets, graphite, cobalt, lithium, gallium, antimony and tungsten, and how much of world trade China controls. Reported UN Comtrade figures, refreshed monthly.">
+<title>Critical minerals: news, controls, supply and companies — Contango Energy</title>
+<meta name="description" content="Critical minerals hub: live headlines, China, Congo and Indonesia export controls, mineral-by-mineral supply and prices, IEA, World Bank and USGS outlooks, companies, and US import dependence. Every figure sourced and dated.">
 <meta name="theme-color" content="#111110">
 <link rel="canonical" href="https://contango-energy.com/critical-minerals.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Contango Energy">
-<meta property="og:title" content="Critical minerals trade flows — Contango Energy">
+<meta property="og:title" content="Critical minerals: news, controls, supply and companies — Contango Energy">
 <meta property="og:description" content="US import sources and China's share of world exports for rare earths, magnets, graphite, cobalt, lithium, gallium, antimony and tungsten. UN Comtrade.">
 <meta property="og:url" content="https://contango-energy.com/critical-minerals.html">
 <style>
@@ -104,22 +104,173 @@ button{cursor:pointer;background:none;border:none;color:inherit}
   .cc-stat:nth-child(2){border-right:none}
   .cc-stat:nth-child(3){border-top:1px solid var(--border);grid-column:1/-1}
 }
+
+/* ---- hub ---- */
+.hub-sub{position:sticky;top:50px;z-index:150;background:var(--bg);border-bottom:1px solid var(--border)}
+.hub-sub-in{max-width:1300px;margin:0 auto;padding:0 28px;display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+.hub-sub-in::-webkit-scrollbar{display:none}
+.hub-sub a{padding:11px 12px;font-family:var(--mono);font-size:10.5px;letter-spacing:.04em;color:var(--ink-3);white-space:nowrap;border-bottom:2px solid transparent}
+.hub-sub a:hover{color:var(--ink)}.hub-sub a.on{color:var(--navy);border-bottom-color:var(--navy)}
+section.hs{scroll-margin-top:100px}
+.stats6{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border);border:1px solid var(--border);border-radius:4px;overflow:hidden;margin-top:22px}
+.stat6{background:var(--card);padding:16px 18px}
+.stat6 b{display:block;font-family:var(--cg);font-size:34px;font-weight:600;line-height:1;color:var(--ink)}
+.stat6 .l{font-size:13.5px;font-weight:600;margin:7px 0 4px;line-height:1.3}
+.stat6 .d{font-size:12.5px;color:var(--ink-2);line-height:1.45}
+.stat6 .s{font-family:var(--mono);font-size:9.5px;color:var(--ink-4);margin-top:7px}
+.stat6 .s a{text-decoration:underline;text-underline-offset:2px}
+.two-col{display:grid;grid-template-columns:1.5fr 1fr;gap:24px;align-items:start}
+.box{border:1px solid var(--border);border-radius:4px;background:var(--card)}
+.bh{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:12px 16px;border-bottom:1px solid var(--border);background:var(--card-alt)}
+.bh h3{font-family:var(--cg);font-size:20px;font-weight:500}
+.meta{font-family:var(--mono);font-size:9.5px;color:var(--ink-4)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
+.chip{font-family:var(--mono);font-size:10.5px;padding:4px 10px;border:1px solid var(--border);border-radius:99px;color:var(--ink-3);background:var(--bg)}
+.chip:hover{color:var(--ink)}.chip.on{background:var(--navy);border-color:var(--navy);color:#fff}
+.nw{padding:11px 16px;border-bottom:1px solid var(--border)}
+.nw:last-child{border-bottom:none}
+.nw a{font-size:15px;line-height:1.35;color:var(--ink)}.nw a:hover{color:var(--navy);text-decoration:underline}
+.nw .m{font-family:var(--mono);font-size:9.5px;color:var(--ink-4);margin-top:3px}
+.more{display:block;width:100%;padding:10px;font-family:var(--mono);font-size:10.5px;color:var(--navy);border-top:1px solid var(--border)}
+.wl{padding:12px 16px;border-bottom:1px solid var(--border)}.wl:last-child{border-bottom:none}
+.wl .dt{font-family:var(--mono);font-size:11px;font-weight:500;color:var(--red)}
+.wl .ev{font-size:14px;font-weight:600;line-height:1.35;margin:2px 0}
+.wl .nt{font-size:12.5px;color:var(--ink-2);line-height:1.45}
+.wl .sr{font-family:var(--mono);font-size:9.5px;color:var(--ink-4);margin-top:4px}
+.wl .sr a,.src a{text-decoration:underline;text-underline-offset:2px}
+.act{border:1px solid var(--border);border-radius:4px;background:var(--card);margin-bottom:14px}
+.act-h{padding:14px 18px;border-bottom:1px solid var(--border);background:var(--card-alt);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:baseline}
+.act-h h3{font-family:var(--cg);font-size:24px;font-weight:500}
+.badge{font-family:var(--mono);font-size:10px;padding:3px 9px;border-radius:99px;border:1px solid var(--border);color:var(--ink-2)}
+.badge.high{color:var(--red);border-color:var(--red)}.badge.elevated{color:var(--amber);border-color:var(--amber)}.badge.moderate{color:var(--teal);border-color:var(--teal)}
+.act p.sm{padding:14px 18px 6px;font-size:14px;color:var(--ink-2);max-width:900px}
+.tl{padding:6px 18px 14px}
+.tl-i{display:grid;grid-template-columns:92px 1fr;gap:12px;padding:8px 0;border-top:1px solid var(--border);font-size:13.5px}
+.tl-i:first-child{border-top:none}
+.tl-i .d{font-family:var(--mono);font-size:11px;color:var(--ink-3)}
+.tl-i .s{font-family:var(--mono);font-size:9.5px;color:var(--ink-4);margin-top:3px}
+.tl-i .s a{text-decoration:underline;text-underline-offset:2px}
+.an{border-top:2px solid var(--ink);padding:16px 0 10px;margin-bottom:6px}
+.an-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px 40px}
+.an h3{font-family:var(--cg);font-size:26px;font-weight:500;line-height:1.1;margin-bottom:8px}
+.an p{font-size:15px;line-height:1.65;color:var(--ink-2);margin-bottom:10px;max-width:62ch}
+.an .bs{font-family:var(--mono);font-size:9.5px;color:var(--ink-4);line-height:1.6}
+.tagc{display:inline-block;font-family:var(--mono);font-size:9.5px;color:var(--ink-4);border:1px solid var(--border);padding:1px 7px;border-radius:2px;margin-bottom:8px}
+.mn-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.mn{border:1px solid var(--border);border-radius:4px;background:var(--card)}
+.mn-h{padding:13px 16px 10px;border-bottom:1px solid var(--border);display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.mn-h h3{font-family:var(--cg);font-size:22px;font-weight:500;line-height:1.15}
+.mn-h small{display:block;font-family:var(--mono);font-size:9.5px;color:var(--ink-4);margin-top:2px}
+.mn dl{padding:6px 16px 10px}
+.mn dt{font-family:var(--mono);font-size:9px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-4);margin-top:9px}
+.mn dd{font-size:13.5px;color:var(--ink-2);line-height:1.5}
+.src{padding:0 16px 12px;font-family:var(--mono);font-size:9.5px;color:var(--ink-4);line-height:1.7}
+.src span{display:block}
+.og{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.og .box ul{padding:12px 18px 14px 34px;font-size:13.5px;color:var(--ink-2);line-height:1.5}
+.og .box li{margin-bottom:6px}
+.og .bh a{font-family:var(--mono);font-size:9.5px;color:var(--navy);text-decoration:underline}
+.cos{border:1px solid var(--border);border-radius:4px;overflow:hidden}
+.co{display:grid;grid-template-columns:210px 1fr 150px;gap:16px;padding:13px 18px;border-bottom:1px solid var(--border);font-size:13.5px}
+.co:last-child{border-bottom:none}
+.co b{font-family:var(--cg);font-size:19px;font-weight:600;display:block;line-height:1.15}
+.co small{font-family:var(--mono);font-size:9.5px;color:var(--ink-4)}
+.co .ro{color:var(--ink-3);font-size:12.5px;margin-bottom:3px}
+.co .as{font-family:var(--mono);font-size:9.5px;color:var(--ink-4);text-align:right}
+.co .as a{text-decoration:underline;text-underline-offset:2px}
+.rd{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--border);border:1px solid var(--border);border-radius:4px;overflow:hidden}
+.rd a{background:var(--card);padding:12px 16px;display:block}
+.rd a:hover{background:var(--card-alt)}
+.rd b{font-size:14px;line-height:1.35;display:block}
+.rd small{font-family:var(--mono);font-size:9.5px;color:var(--ink-4);display:block;margin-top:3px}
+.rd span{font-size:12.5px;color:var(--ink-3);display:block;margin-top:3px}
+.empty{padding:16px;font-style:italic;font-size:13px;color:var(--ink-4)}
+@media(max-width:980px){.two-col,.an-grid,.mn-grid,.og,.rd{grid-template-columns:1fr}.stats6{grid-template-columns:1fr 1fr}.co{grid-template-columns:1fr}.co .as{text-align:left}.hub-sub-in{padding:0 16px}}
+@media(max-width:560px){.stats6{grid-template-columns:1fr}.tl-i{grid-template-columns:1fr;gap:2px}}
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/site.css"></head>
 <body>
 
-<nav class="sn" aria-label="Main"><div class="sn-in"><a class="sn-brand" href="index.html"><i></i>Contango</a><div class="sn-menu" id="sn-menu"><a class="sn-link" href="index.html">Today</a><details class="sn-dd"><summary>Countries</summary><div class="sn-panel"><a href="saudi-arabia.html">Saudi Arabia<small>Output, exports and the Yanbu reroute</small></a><a href="iraq.html">Iraq<small>Basra exports and the shut-in</small></a></div></details><details class="sn-dd"><summary>Markets</summary><div class="sn-panel"><a href="buyer-exposure.html">Buyer exposure<small>Who depends on Gulf crude</small></a><a href="spare-capacity.html">Spare capacity<small>What can be switched on</small></a><a href="opec-compliance.html">OPEC+ compliance<small>Quotas against output</small></a><a href="osp-decoder.html">OSP decoder<small>Official selling prices</small></a><a href="grades.html">Crude grades<small>Quality and pricing</small></a></div></details><details class="sn-dd"><summary>Commodities</summary><div class="sn-panel"><a href="commodities.html">Beyond crude<small>LNG, helium, naphtha, fertiliser</small></a><a href="critical-minerals.html">Critical minerals<small>Rare earths, magnets, battery metals</small></a><a href="natural-gas.html">Natural gas<small>EU storage and LNG</small></a></div></details><details class="sn-dd"><summary>AI compute</summary><div class="sn-panel"><a href="ai-compute.html">Chokepoints<small>Where AI capacity is constrained</small></a><a href="compute-atlas.html">Compute Atlas<small>33 assets on a map</small></a></div></details><details class="sn-dd"><summary>About</summary><div class="sn-panel"><a href="methodology.html">Methodology<small>How figures are sourced</small></a><a href="sources.html">Sources<small>Every data source</small></a><a href="roadmap.html">Roadmap<small>What is next</small></a><a href="about.html">About<small>Who runs this</small></a></div></details></div><div class="sn-right"><span class="sn-brent" id="sn-brent"></span><button class="sn-btn" id="theme-btn" onclick="toggleTheme()">Dark</button><button class="sn-burger" aria-label="Menu" aria-expanded="false" aria-controls="sn-menu"><span></span></button></div></div></nav>
+<nav class="sn" aria-label="Main"><div class="sn-in"><a class="sn-brand" href="index.html"><i></i>Contango</a><div class="sn-menu" id="sn-menu"><a class="sn-link" href="index.html">Today</a><details class="sn-dd"><summary>Countries</summary><div class="sn-panel"><a href="saudi-arabia.html">Saudi Arabia<small>Output, exports and the Yanbu reroute</small></a><a href="iraq.html">Iraq<small>Basra exports and the shut-in</small></a></div></details><details class="sn-dd"><summary>Markets</summary><div class="sn-panel"><a href="buyer-exposure.html">Buyer exposure<small>Who depends on Gulf crude</small></a><a href="spare-capacity.html">Spare capacity<small>What can be switched on</small></a><a href="opec-compliance.html">OPEC+ compliance<small>Quotas against output</small></a><a href="osp-decoder.html">OSP decoder<small>Official selling prices</small></a><a href="grades.html">Crude grades<small>Quality and pricing</small></a></div></details><details class="sn-dd"><summary>Critical minerals</summary><div class="sn-panel"><a href="critical-minerals.html">Overview<small>The hub: all minerals, news, analysis</small></a><a href="critical-minerals.html#news">Latest news<small>Updated through the day</small></a><a href="critical-minerals.html#controls">Export controls and policy<small>China, Congo, Indonesia, Washington</small></a><a href="critical-minerals.html#minerals">Mineral by mineral<small>Supply, demand, price, risk</small></a><a href="critical-minerals.html#outlook">Supply and demand outlook<small>IEA, World Bank, USGS</small></a><a href="critical-minerals.html#companies">Companies<small>Producers, processors, magnet makers</small></a><a href="critical-minerals.html#trade">US import dependence<small>UN Comtrade, China share</small></a><a href="critical-minerals.html#reading">Think-tank reading list<small>CSIS, CFR, Atlantic Council, RFF</small></a></div></details><details class="sn-dd"><summary>Commodities</summary><div class="sn-panel"><a href="commodities.html">Beyond crude<small>LNG, helium, naphtha, fertiliser</small></a><a href="natural-gas.html">Natural gas<small>EU storage and LNG</small></a></div></details><details class="sn-dd"><summary>AI compute</summary><div class="sn-panel"><a href="ai-compute.html">Chokepoints<small>Where AI capacity is constrained</small></a><a href="compute-atlas.html">Compute Atlas<small>33 assets on a map</small></a></div></details><details class="sn-dd"><summary>About</summary><div class="sn-panel"><a href="methodology.html">Methodology<small>How figures are sourced</small></a><a href="sources.html">Sources<small>Every data source</small></a><a href="roadmap.html">Roadmap<small>What is next</small></a><a href="about.html">About<small>Who runs this</small></a></div></details></div><div class="sn-right"><span class="sn-brent" id="sn-brent"></span><button class="sn-btn" id="theme-btn" onclick="toggleTheme()">Dark</button><button class="sn-burger" aria-label="Menu" aria-expanded="false" aria-controls="sn-menu"><span></span></button></div></div></nav>
 
 <div class="ph">
   <div class="ph-inner">
-    <div class="ph-label">Trade flows · Critical minerals · UN Comtrade</div>
+    <div class="ph-label">Critical minerals · hub</div>
     <h1 class="ph-title">Critical minerals</h1>
-    <div class="ph-sub">Where the United States buys rare-earth metals, magnets, graphite, cobalt, lithium, gallium, antimony and tungsten, and how much of reported world exports comes from China. Customs-reported figures only.</div>
-    <div class="ph-src" id="meta-line">Loading data…</div>
+    <div class="ph-sub">Who controls supply, who is restricting it, what it costs and who is building the alternative. Live headlines, dated policy changes, mineral-by-mineral supply and price, the main agency outlooks, and the companies. Every figure carries its source and date.</div>
+    <div class="ph-src" id="hub-asof">Loading…</div>
+    <div class="stats6" id="stats6"></div>
   </div>
 </div>
+<div class="hub-sub"><div class="hub-sub-in" id="hub-sub">
+  <a href="#news">News</a><a href="#watch">Watch list</a><a href="#controls">Controls and policy</a><a href="#analysis">Analysis</a><a href="#minerals">Minerals</a><a href="#outlook">Outlooks</a><a href="#companies">Companies</a><a href="#trade">US imports</a><a href="#reading">Reading list</a>
+</div></div>
 
 <div class="page-inner">
+  <div id="hub-err" class="status err" style="display:none"></div>
+
+  <section class="hs" id="news">
+    <div class="sec-label">Latest</div>
+    <h2 class="sec-title">News and the dates that matter</h2>
+    <div class="sec-sub">Headlines are shown as the outlet published them, with a link. The list refreshes through the day. The watch list on the right is hand-curated from the sources named.</div>
+    <div class="two-col">
+      <div class="box">
+        <div class="bh"><h3>Headlines</h3><span class="meta" id="news-meta"></span></div>
+        <div style="padding:12px 16px 0"><div class="chips" id="news-chips"></div></div>
+        <div id="news-list"></div>
+        <button class="more" id="news-more" type="button" style="display:none">Show more headlines</button>
+      </div>
+      <div class="box" id="watch">
+        <div class="bh"><h3>Watch list</h3><span class="meta">next deadlines</span></div>
+        <div id="watch-list"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="hs" id="controls">
+    <div class="sec-label">Export controls and policy</div>
+    <h2 class="sec-title">Four governments set the terms</h2>
+    <div class="sec-sub">China, Congo, Indonesia and the United States. Latest status first, then the dated record.</div>
+    <div id="controls-list"></div>
+  </section>
+
+  <section class="hs" id="analysis">
+    <div class="sec-label">Contango analysis</div>
+    <h2 class="sec-title">What the sources add up to</h2>
+    <div class="sec-sub">Our reading of the dated facts on this page. Each piece lists the sources it rests on. These are judgements, not forecasts.</div>
+    <div class="an-grid" id="analysis-list"></div>
+  </section>
+
+  <section class="hs" id="minerals">
+    <div class="sec-label">Mineral by mineral</div>
+    <h2 class="sec-title">Supply, price and risk</h2>
+    <div class="sec-sub">Eleven minerals and groups. Risk is our judgement from concentration and current controls: high, elevated or moderate. Prices are shown only where a dated source gives one.</div>
+    <div class="chips" id="mn-chips"></div>
+    <div class="mn-grid" id="mn-list"></div>
+  </section>
+
+  <section class="hs" id="outlook">
+    <div class="sec-label">Outlooks</div>
+    <h2 class="sec-title">What the agencies say</h2>
+    <div class="sec-sub">IEA, World Bank, USGS and S&amp;P Global (Platts). Points are summarised from the published reports and coverage linked on each card.</div>
+    <div class="og" id="outlook-list"></div>
+  </section>
+
+  <section class="hs" id="companies">
+    <div class="sec-label">Private sector</div>
+    <h2 class="sec-title">Companies to watch</h2>
+    <div class="sec-sub">Producers, processors, magnet makers and traders, with the latest dated item we can source. Inclusion is not a recommendation. Not financial advice.</div>
+    <div class="chips" id="co-chips"></div>
+    <div class="cos" id="co-list"></div>
+  </section>
+
+  <section class="hs" id="trade">
+    <div class="sec-label">Trade data</div>
+    <h2 class="sec-title" style="margin-bottom:2px">US import dependence</h2>
+    <div class="sec-sub" style="margin-bottom:0">Reported customs data from UN Comtrade: where the United States buys, and China's share. Loaded from data/critical-minerals.json. These shares count the declared country of origin for specific customs codes, so they can differ from USGS figures, which cover all forms of a mineral (for example antimony is about 55% from China in USGS data, but antimony oxides, a large part of that trade, are not among the codes tracked here).</div>
+    <div class="ph-src" id="meta-line" style="margin:8px 0 0">Loading data…</div>
+  </section>
+
   <div id="status" class="status" style="display:none"></div>
 
   <div id="lg-sec" style="display:none">
@@ -144,9 +295,15 @@ button{cursor:pointer;background:none;border:none;color:inherit}
     </ul></div>
     <div id="errs"></div>
   </div>
+  <section class="hs" id="reading">
+    <div class="sec-label">Reading list</div>
+    <h2 class="sec-title">Primary sources and think-tank work</h2>
+    <div class="sec-sub">Where to read further. Links open the publisher's page.</div>
+    <div class="rd" id="reading-list"></div>
+  </section>
 </div>
 
-<footer class="sf"><div class="sf-in"><div><h4>Contango Energy</h4><p>Gulf oil, shipping and critical-mineral trade, tracked from named sources with the date on every figure.</p></div><div><h4>Countries and markets</h4><a href="saudi-arabia.html">Saudi Arabia</a><a href="iraq.html">Iraq</a><a href="buyer-exposure.html">Buyer exposure</a><a href="spare-capacity.html">Spare capacity</a><a href="opec-compliance.html">OPEC+ compliance</a><a href="osp-decoder.html">OSP decoder</a><a href="grades.html">Crude grades</a></div><div><h4>Commodities and compute</h4><a href="commodities.html">Beyond crude</a><a href="critical-minerals.html">Critical minerals</a><a href="natural-gas.html">Natural gas</a><a href="ai-compute.html">Chokepoints</a><a href="compute-atlas.html">Compute Atlas</a></div><div><h4>About</h4><a href="methodology.html">Methodology</a><a href="sources.html">Sources</a><a href="roadmap.html">Roadmap</a><a href="about.html">About</a></div></div><div class="sf-base"><span>Not financial advice. Headlines are shown as published, with links to the original.</span><span id="data-updated" style="display:none">Updated: <span id="data-updated-date"></span></span></div></footer>
+<footer class="sf"><div class="sf-in"><div><h4>Contango Energy</h4><p>Gulf oil, shipping and critical-mineral trade, tracked from named sources with the date on every figure.</p></div><div><h4>Countries and markets</h4><a href="saudi-arabia.html">Saudi Arabia</a><a href="iraq.html">Iraq</a><a href="buyer-exposure.html">Buyer exposure</a><a href="spare-capacity.html">Spare capacity</a><a href="opec-compliance.html">OPEC+ compliance</a><a href="osp-decoder.html">OSP decoder</a><a href="grades.html">Crude grades</a></div><div><h4>Minerals, commodities, compute</h4><a href="critical-minerals.html">Overview</a><a href="commodities.html">Beyond crude</a><a href="natural-gas.html">Natural gas</a><a href="ai-compute.html">Chokepoints</a><a href="compute-atlas.html">Compute Atlas</a></div><div><h4>About</h4><a href="methodology.html">Methodology</a><a href="sources.html">Sources</a><a href="roadmap.html">Roadmap</a><a href="about.html">About</a></div></div><div class="sf-base"><span>Not financial advice. Headlines are shown as published, with links to the original.</span><span id="data-updated" style="display:none">Updated: <span id="data-updated-date"></span></span></div></footer>
 
 <script>
 (function(){
@@ -280,6 +437,67 @@ fetch('data/critical-minerals.json?_='+Date.now(),{cache:'no-store'}).then(funct
   st.textContent='The trade data has not been generated yet. It is refreshed by an automated monthly job; no figures are shown until a run completes.';
   document.getElementById('notes-sec').style.display='';
 });
+})();
+</script>
+<script>
+(function(){
+function h(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}
+function ok(u){return typeof u==='string'&&/^https?:\/\//i.test(u);}
+function A(text,url,cls){var a=h('a',cls||null,text);if(ok(url)){a.href=url;a.target='_blank';a.rel='noopener noreferrer';}return a;}
+function d10(s){return (s||'').slice(0,10);}
+function ago(iso){var t=Date.parse(iso);if(isNaN(t))return '';var m=Math.round((Date.now()-t)/60000);if(m<60)return Math.max(m,1)+' min ago';if(m<1440)return Math.round(m/60)+' h ago';return Math.round(m/1440)+' d ago';}
+function get(u){return fetch(u,{cache:'no-cache'}).then(function(r){if(!r.ok)throw new Error(u+' '+r.status);return r.json();});}
+function chips(host,names,cb){host.textContent='';var cur='All';var list=['All'].concat(names);list.forEach(function(n){var b=h('button','chip'+(n==='All'?' on':''),n);b.type='button';b.addEventListener('click',function(){cur=n;[].forEach.call(host.children,function(c){c.classList.toggle('on',c.textContent===n);});cb(n);});host.appendChild(b);});}
+function uniq(a){return a.filter(function(v,i){return a.indexOf(v)===i;});}
+function srcLine(label,url){var sp=h('span');sp.appendChild(document.createTextNode('Source: '));sp.appendChild(A(label,url));return sp;}
+
+// sub-nav highlight
+var links=[].slice.call(document.querySelectorAll('#hub-sub a'));
+var secs=links.map(function(a){return document.getElementById(a.getAttribute('href').slice(1));});
+function spy(){var y=window.scrollY+130,cur=-1;secs.forEach(function(s,i){if(s&&s.offsetTop<=y)cur=i;});links.forEach(function(a,i){a.classList.toggle('on',i===cur);});}
+window.addEventListener('scroll',spy,{passive:true});spy();
+
+function showErr(m){var e=document.getElementById('hub-err');e.textContent=m;e.style.display='block';}
+
+get('data/minerals-analysis.json').then(function(D){
+  document.getElementById('hub-asof').textContent='Curated analysis as of '+D.as_of+' · each item lists its source and date · headlines refresh through the day';
+  var st=document.getElementById('stats6');
+  (D.headline_numbers||[]).forEach(function(n){var c=h('div','stat6');c.appendChild(h('b',null,n.value));c.appendChild(h('div','l',n.label));c.appendChild(h('div','d',n.detail));var s=h('div','s');s.appendChild(A(n.source+', '+n.date,n.url));c.appendChild(s);st.appendChild(c);});
+
+  var wl=document.getElementById('watch-list');
+  (D.watch||[]).forEach(function(w){var r=h('div','wl');r.appendChild(h('div','dt',w.date));r.appendChild(h('div','ev',w.event));r.appendChild(h('div','nt',w.note));var s=h('div','sr');s.appendChild(A(w.source,w.url));r.appendChild(s);wl.appendChild(r);});
+
+  var cl=document.getElementById('controls-list');
+  (D.controls||[]).forEach(function(c){var a=h('div','act');var hd=h('div','act-h');hd.appendChild(h('h3',null,c.actor));hd.appendChild(h('span','badge',c.status));a.appendChild(hd);a.appendChild(h('p','sm',c.summary));var tl=h('div','tl');(c.items||[]).forEach(function(i){var r=h('div','tl-i');r.appendChild(h('div','d',i.date));var b=h('div');b.appendChild(h('div',null,i.text));var s=h('div','s');s.appendChild(A(i.source,i.url));b.appendChild(s);r.appendChild(b);tl.appendChild(r);});a.appendChild(tl);cl.appendChild(a);});
+
+  var an=document.getElementById('analysis-list');
+  (D.analysis||[]).forEach(function(p){var a=h('article','an');a.appendChild(h('span','tagc','Contango analysis'));a.appendChild(h('h3',null,p.title));(p.body||[]).forEach(function(t){a.appendChild(h('p',null,t));});a.appendChild(h('div','bs','Rests on: '+p.basis));an.appendChild(a);});
+
+  var mh=document.getElementById('mn-list');
+  function drawMn(g){mh.textContent='';(D.minerals||[]).filter(function(m){return g==='All'||m.group===g;}).forEach(function(m){var c=h('article','mn');var hd=h('div','mn-h');var t=h('div');t.appendChild(h('h3',null,m.name));t.appendChild(h('small',null,m.group));hd.appendChild(t);hd.appendChild(h('span','badge '+m.risk,m.risk+' risk'));c.appendChild(hd);var dl=h('dl');[['Used for',m.uses],['Supply',m.supply],['Price',m.price],['Watch',m.watch]].forEach(function(r){if(!r[1])return;dl.appendChild(h('dt',null,r[0]));dl.appendChild(h('dd',null,r[1]));});c.appendChild(dl);var s=h('div','src');(m.sources||[]).forEach(function(x){s.appendChild(srcLine(x.t,x.u));});c.appendChild(s);mh.appendChild(c);});}
+  chips(document.getElementById('mn-chips'),uniq((D.minerals||[]).map(function(m){return m.group;})),drawMn);drawMn('All');
+
+  var og=document.getElementById('outlook-list');
+  (D.outlook||[]).forEach(function(o){var b=h('div','box');var hd=h('div','bh');hd.appendChild(h('h3',null,o.org+': '+o.title));hd.appendChild(A('open, '+o.date,o.url));b.appendChild(hd);var ul=h('ul');(o.points||[]).forEach(function(p){ul.appendChild(h('li',null,p));});b.appendChild(ul);og.appendChild(b);});
+
+  var cl2=document.getElementById('co-list');
+  function drawCo(g){cl2.textContent='';(D.companies||[]).filter(function(c){return g==='All'||c.segment===g;}).forEach(function(c){var r=h('div','co');var a=h('div');a.appendChild(h('b',null,c.name));a.appendChild(h('small',null,c.ticker+' · '+c.segment));r.appendChild(a);var b=h('div');b.appendChild(h('div','ro',c.role));b.appendChild(h('div',null,c.latest));r.appendChild(b);var s=h('div','as');s.appendChild(document.createTextNode('as of '+c.as_of));s.appendChild(document.createElement('br'));s.appendChild(A('source',c.url));r.appendChild(s);cl2.appendChild(r);});}
+  chips(document.getElementById('co-chips'),uniq((D.companies||[]).map(function(c){return c.segment;})),drawCo);drawCo('All');
+
+  var rd=document.getElementById('reading-list');
+  (D.reading||[]).forEach(function(r){var a=A('',r.url);a.appendChild(h('b',null,r.title));a.appendChild(h('small',null,r.org+' · '+r.date));a.appendChild(h('span',null,r.why));rd.appendChild(a);});
+}).catch(function(e){showErr('Curated analysis did not load ('+e.message+'). The sections below it need data/minerals-analysis.json.');});
+
+get('data/minerals-news.json').then(function(N){
+  var items=(N.items||[]).slice(),shown=12,topic='All';
+  var list=document.getElementById('news-list'),more=document.getElementById('news-more');
+  document.getElementById('news-meta').textContent='Google News · updated '+ago(N.generated_utc)+' ('+d10(N.generated_utc)+' UTC)';
+  function draw(){list.textContent='';var f=items.filter(function(i){return topic==='All'||i.topic===topic;});if(!f.length){list.appendChild(h('div','empty','No headlines under this topic in the last '+(N.window_days||10)+' days.'));more.style.display='none';return;}
+    f.slice(0,shown).forEach(function(i){var r=h('div','nw');r.appendChild(A(i.title,i.url));r.appendChild(h('div','m',i.outlet+' · '+ago(i.published)+' · '+d10(i.published)));list.appendChild(r);});
+    more.style.display=f.length>shown?'block':'none';}
+  chips(document.getElementById('news-chips'),uniq(items.map(function(i){return i.topic;})),function(n){topic=n;shown=12;draw();});
+  more.addEventListener('click',function(){shown+=12;draw();});draw();
+}).catch(function(){var l=document.getElementById('news-list');l.appendChild(h('div','empty','Headlines have not loaded yet. The feed file is written by the Update critical minerals headlines workflow.'));document.getElementById('news-meta').textContent='no data';});
 })();
 </script>
 <script src="assets/site.js" defer></script></body>
