@@ -257,8 +257,9 @@ def main():
     args = sys.argv[1:]
     api_key = os.environ.get("OILPRICEAPI_KEY", "").strip()
     if not api_key:
-        print("ERROR: OILPRICEAPI_KEY not set.", file=sys.stderr)
-        sys.exit(1)
+        print("NOTICE: OILPRICEAPI_KEY is not set, so OilPriceAPI quotes are skipped. "
+              "The keyless sources (free_prices_update.py) still run.")
+        sys.exit(0)
     if "--list-codes" in args:
         list_codes(api_key)
         return

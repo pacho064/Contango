@@ -2,9 +2,9 @@ name: Update live prices
 
 on:
   schedule:
-    # Hourly on weekdays, 05:00-21:00 UTC (17 runs/day). Each run makes two API
-    # calls (Brent/WTI, then the Gulf grades), about 34 a day, under the free
-    # tier's 50. GitHub may delay scheduled runs by several minutes; that is normal.
+    # Hourly on weekdays, 05:00-21:00 UTC (17 runs/day). The keyless sources run
+    # every time; OilPriceAPI (if its key is set) makes two calls per run.
+    # GitHub may delay scheduled runs by several minutes; that is normal.
     - cron: '7 5-21 * * 1-5'
   workflow_dispatch:  # Allow manual trigger from the GitHub Actions UI
 
@@ -28,18 +28,22 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Fetch live prices
+      - name: Fetch keyless prices (Yahoo, OPEC, Ship & Bunker, IMF)
+        continue-on-error: true
+        run: python free_prices_update.py
+
+      - name: Fetch OilPriceAPI quotes (needs the OILPRICEAPI_KEY secret)
+        continue-on-error: true
         env:
           OILPRICEAPI_KEY: ${{ secrets.OILPRICEAPI_KEY }}
-        # Every run fetches the Gulf grades; a manual run also forces them (--all)
-        # and retries codes the API previously rejected.
+        # A manual run also forces the Gulf grades (--all) and retries rejected codes.
         run: python live_update.py ${{ github.event_name == 'workflow_dispatch' && '--all --retry-unavailable' || '' }}
 
       - name: Commit and push if changed
         run: |
           git config user.name "Contango Bot"
           git config user.email "bot@contango-energy.noreply"
-          git add data/live.json
+          for f in data/live.json data/free-prices.json; do if [ -f "$f" ]; then git add "$f"; fi; done
           if git diff --staged --quiet; then
             echo "No change to commit."
           else
