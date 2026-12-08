@@ -1,0 +1,93 @@
+{
+ "_updated": "2026-12-08",
+ "_note": "Hand-curated country briefs. Every figure carries its source, link and date. Live values (Brent, OSPs, Hormuz vessel counts) are read from the other data files by assets/country.js. Update this file when a source publishes a newer figure.",
+ "saudi": {
+  "name": "Saudi Arabia",
+  "kick": "Country brief · OPEC+ · world's largest crude exporter",
+  "asof": "2026-12-08",
+  "headline": "Output is back near its pre-war level on paper. Exports run through one Red Sea pipeline.",
+  "lede": "Saudi Arabia told OPEC it pumped 10.56 million b/d in October, close to February's 10.88. Independent estimates are lower, at 9.19. Most crude leaves by the East-West pipeline to Yanbu, which drone attacks shut for nine days in September.",
+  "figs": [
+   {"l":"Crude output, October","v":"10.56","u":"million b/d","n":"Self-reported to OPEC. Secondary sources put it at 9.19.","src":"Al Jazeera, 11 Nov 2026","url":"https://www.aljazeera.com/news/2026/11/11/oil-production-near-pre-iran-war-levels-opec-says"},
+   {"l":"Crude exports, October","v":"7.36","u":"million b/d","n":"Official data. Up 253,000 b/d on September.","src":"Arab News","url":"https://www.arabnews.pk/node/853316"},
+   {"l":"East-West pipeline","v":"7.0","u":"million b/d capacity","n":"Kpler: about 5.5 million b/d was moving before the September attack.","src":"OilPrice.com","url":"https://oilprice.com/Energy/Energy-General/Aramco-Restores-East-West-Pipeline-as-War-Risk-Closes-In-on-Yanbu.html"},
+   {"l":"OPEC+ required output, October","v":"10.48","u":"million b/d","n":"Saudi quota, unchanged from September.","src":"Gulf News","url":"https://gulfnews.com/business/energy/opec-keeps-october-oil-output-quota-unchanged-from-september-levels-1.500665366"}
+  ],
+  "live": {"osp":["Arab Light"]},
+  "chart": {
+   "title": "Crude production reported to OPEC, million b/d",
+   "bars": [
+    {"l":"Feb 2026","v":10.882,"n":"pre-war"},
+    {"l":"Sep 2026","v":8.372,"n":"self-reported"},
+    {"l":"Oct 2026","v":10.563,"n":"self-reported"},
+    {"l":"Oct 2026","v":9.19,"n":"secondary sources","alt":true}
+   ],
+   "note": "Other months are not shown because we have not verified them against a primary or wire source.",
+   "src": "OPEC monthly report via Al Jazeera, Oil & Gas 360",
+   "url": "https://www.oilandgas360.com/saudi-output-recovery-adds-pressure-to-oil-markets-despite-hormuz-risks/"
+  },
+  "timeline": [
+   {"d":"2026-02-28","t":"The US-Israeli war on Iran begins. Hormuz shipping is disrupted from this point.","src":"CrudeOilPrice.org","url":"https://crudeoilprice.org/oil-producing-countries/saudi-arabia/"},
+   {"d":"2026-03-02","t":"A drone strike hits the Ras Tanura refinery, the kingdom's largest. Production there is halted as a precaution.","src":"Wikipedia","url":"https://en.wikipedia.org/wiki/2026_Aramco_refinery_attack"},
+   {"d":"2026-09-11","t":"Drone attacks, which Saudi Arabia says came from Iraq, shut the East-West pipeline and halt loadings at Yanbu. Satellite images later show three pumping stations damaged.","src":"Reuters via Tribune","url":"https://tribune.com.pk/story/2630835/saudi-arabia-restarts-east-west-oil-pipeline-sources-say"},
+   {"d":"2026-09-22","t":"The pipeline restarts after nine days, at a low rate. Aramco aims to get back to 4 million b/d.","src":"bne IntelliNews","url":"https://www.intellinews.com/saudi-arabia-restarts-east-west-pipeline-469423/?source=yemen"},
+   {"d":"2026-09-28","t":"About half of normal flows are restored, according to Bloomberg.","src":"Rigzone","url":"https://www.rigzone.com/news/wire/saudi_arabias_key_oil_pipeline_starts_exports-28-sep-2026-184718-article/"},
+   {"d":"2026-11-11","t":"OPEC's monthly report shows October output up by more than 2 million b/d, the highest since February.","src":"Al Jazeera","url":"https://www.aljazeera.com/news/2026/11/11/oil-production-near-pre-iran-war-levels-opec-says"}
+  ],
+  "map": {
+   "focus": ["suez","g2",2.6],
+   "flows": [
+    {"id":"hz","label":"Gulf terminals via Hormuz","kind":"blocked","via":["rastanura","hormuz","g1"],"n":"The normal route for Ras Tanura and Juaymah crude. Vessel counts at the strait are far below normal."},
+    {"id":"ew","label":"East-West pipeline to Yanbu","kind":"active","via":["abq","yanbu"],"n":"1,200 km. Capacity 7 million b/d."},
+    {"id":"rs","label":"Red Sea to Suez and Bab el-Mandeb","kind":"active","via":["yanbu","red1","suez"],"n":"Yanbu cargoes go north to Suez or south past Bab el-Mandeb."},
+    {"id":"rs2","label":"","kind":"active","via":["yanbu","red1","bab"],"n":""}
+   ],
+   "labels": [["Ras Tanura","rastanura",-2,-2,"end"],["Abqaiq","abq",-2,3,"end"],["Yanbu","yanbu",-2.5,2,"end"]]
+  }
+ },
+ "iraq": {
+  "name": "Iraq",
+  "kick": "Country brief · OPEC+ · second-largest OPEC producer",
+  "asof": "2026-12-08",
+  "headline": "Exports have recovered to 3.6 million b/d, mostly through Hormuz. The northern route is small but growing.",
+  "lede": "The oil minister said on 26 November that exports reached 3.6 million b/d, up from about 200,000 in May. Most of that still leaves through the Gulf. The Kirkuk–Ceyhan pipeline to Turkey restarted on 17 November at 120,000 b/d, and Baghdad is negotiating two new export pipelines.",
+  "figs": [
+   {"l":"Crude exports, late November","v":"3.6","u":"million b/d","n":"Oil minister's figure, 26 November. Most still passes Hormuz.","src":"Middle East Observer","url":"https://meobserver.news/energy/2026/12/07/iraq-plans-new-oil-export-routes-through-syria-and-turkey-to-reduce-reliance-on-hormuz/"},
+   {"l":"Kirkuk–Ceyhan pipeline","v":"120,000","u":"b/d at restart","n":"Restarted 17 November after a decade shut. The minister says it could reach 500,000 after repairs.","src":"Middle East Eye","url":"https://www.middleeasteye.net/news/iraq-resumes-shipping-oil-export-turkey-pipeline"},
+   {"l":"Trucked from the south","v":"250,000","u":"b/d to Kirkuk","n":"Basra Oil Company figure, late September.","src":"Al Jazeera","url":"https://www.aljazeera.com/economy/2026/9/28/iraq-looks-for-oil-export-alternatives-to-the-troubled-strait-of-hormuz"},
+   {"l":"OPEC+ required output, October","v":"4.43","u":"million b/d","n":"Second-largest quota in OPEC.","src":"Gulf News","url":"https://gulfnews.com/business/energy/opec-keeps-october-oil-output-quota-unchanged-from-september-levels-1.500665366"}
+  ],
+  "live": {"osp":["Basrah Medium","Basrah Heavy"]},
+  "chart": {
+   "title": "Crude exports, million b/d",
+   "bars": [
+    {"l":"Feb 2026","v":3.36,"n":"pre-war"},
+    {"l":"Apr 2026","v":0.131,"n":"low point"},
+    {"l":"May 2026","v":0.2,"n":"minister"},
+    {"l":"Late Nov 2026","v":3.6,"n":"minister"}
+   ],
+   "note": "Months between are not shown because we have not verified them against a primary or wire source.",
+   "src": "The National, Middle East Observer",
+   "url": "https://www.thenationalnews.com/business/energy/2026/11/17/iraq-resumes-pumping-crude-oil-for-export-through-pipeline-to-turkey/"
+  },
+  "timeline": [
+   {"d":"2026-04","t":"Exports fall to 131,000 b/d in April from 3.36 million in February, as Hormuz closes.","src":"The National","url":"https://www.thenationalnews.com/business/energy/2026/11/17/iraq-resumes-pumping-crude-oil-for-export-through-pipeline-to-turkey/"},
+   {"d":"2026-09-12","t":"Baghdad confirms that the drone strike on Saudi Arabia's East-West pipeline came from Iraqi territory, opens an investigation and closes the border.","src":"Al Jazeera","url":"https://www.aljazeera.com/amp/news/2026/9/12/saudi-arabia-shuts-critical-oil-pipeline-after-drone-attack-what-happened"},
+   {"d":"2026-09-28","t":"About 250,000 b/d is being trucked from the southern fields to storage at Kirkuk. Al Jazeera reports Iraq has been unable to export about 90% of its oil through the Gulf.","src":"Al Jazeera","url":"https://www.aljazeera.com/economy/2026/9/28/iraq-looks-for-oil-export-alternatives-to-the-troubled-strait-of-hormuz"},
+   {"d":"2026-11-17","t":"Iraq restarts crude pumping through the Kirkuk–Ceyhan pipeline to Turkey, starting at 120,000 b/d.","src":"Middle East Eye","url":"https://www.middleeasteye.net/news/iraq-resumes-shipping-oil-export-turkey-pipeline"},
+   {"d":"2026-11-26","t":"The oil minister says exports have reached 3.6 million b/d, up from about 200,000 in May.","src":"Middle East Observer","url":"https://meobserver.news/energy/2026/12/07/iraq-plans-new-oil-export-routes-through-syria-and-turkey-to-reduce-reliance-on-hormuz/"},
+   {"d":"2026-12-06","t":"The oil ministry says it is finalising talks with a US-Qatari consortium on the Basra–Haditha–Baniyas pipeline to Syria and the Haditha–Fishkhabur line to Turkey.","src":"964media","url":"https://en.964media.com/56910/"}
+  ],
+  "map": {
+   "focus": ["ceyhan","hormuz",3.0],
+   "flows": [
+    {"id":"hz","label":"Basra terminals via Hormuz","kind":"active","via":["basra","jubail","hormuz","g1"],"n":"Almost all prewar seaborne exports left from Basra inside the Gulf. Most of today's 3.6 million b/d still does. PortWatch counts far fewer vessels than normal at the strait; reports say Iraq is using ship-to-ship transfers and escorted small boats."},
+    {"id":"kc","label":"Kirkuk–Ceyhan pipeline","kind":"active","via":["kirkuk","ceyhan"],"n":"960 km. Restarted 17 November at 120,000 b/d."},
+    {"id":"tr","label":"Trucks, Basra to Kirkuk","kind":"truck","via":["basra2","haditha","kirkuk"],"n":"About 250,000 b/d in late September."},
+    {"id":"bb","label":"Basra–Haditha–Baniyas (proposed)","kind":"planned","via":["basra2","haditha","baniyas"],"n":"Under negotiation. A Syrian corridor of up to 2 million b/d was floated."},
+    {"id":"hf","label":"Haditha–Fishkhabur (proposed)","kind":"planned","via":["haditha","fishk"],"n":"Under negotiation. Would link to the Turkish border."}
+   ],
+   "labels": [["Basra","basra2",-2,3,"end"],["Kirkuk","kirkuk",-2,-2,"end"],["Ceyhan","ceyhan",-2,-2,"end"],["Haditha","haditha",-2,3,"end"],["Baniyas","baniyas",-2,3,"end"]]
+  }
+ }
+}

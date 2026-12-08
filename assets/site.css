@@ -115,3 +115,56 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 @media(max-width:900px){.sidebar{position:static;max-height:none;overflow:visible}}
 @media print{.rv-on .main .sec{opacity:1 !important;transform:none !important}}
 @media(prefers-reduced-motion:reduce){.rv-on .main .sec,.rv-on .main .stat-row{opacity:1;transform:none;transition:none}}
+
+/* ---- country briefs (assets/country.js) ---- */
+.cy{background:#0d0d0c;color:#ece6d8;padding:0 0 44px;border-bottom:1px solid #2a2926}
+.cy-in{max-width:1200px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.cy-head{padding:44px 0 22px}
+.cy-kick{font:400 11px 'IBM Plex Mono',monospace;color:#9a9486;margin-bottom:14px}
+.cy-head h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(52px,9vw,112px);line-height:.95;letter-spacing:-.01em;color:#ece6d8;margin:0 0 14px}
+.cy-hl{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(22px,2.6vw,34px);line-height:1.15;color:#ece6d8;max-width:30em;margin:0 0 12px}
+.cy-lede{font-size:clamp(14px,1.15vw,16.5px);line-height:1.6;color:#b9b2a2;max-width:44em;margin:0}
+.cy-live{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));border:1px solid #2a2926;background:#161615;margin:8px 0 18px}
+.cy-lv{padding:14px 16px;border-right:1px solid #2a2926;display:flex;flex-direction:column;gap:2px}.cy-lv:last-child{border-right:none}
+.cy-ll{font:400 10.5px 'IBM Plex Mono',monospace;color:#9a9486}
+.cy-lv b{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:38px;line-height:1.05;color:#ece6d8}
+.cy-lv small{font:400 11px 'IBM Plex Mono',monospace;color:#9a9486}
+.cy-lv em{font:400 10px/1.45 'IBM Plex Mono',monospace;color:#7d7871;font-style:normal;margin-top:4px}
+.cy-map-wrap{display:grid;grid-template-columns:minmax(0,1fr) 320px;border:1px solid #2a2926;background:#0b1117;min-height:460px;margin-bottom:22px}
+.cy-map{position:relative;overflow:hidden;border-right:1px solid #2a2926;min-height:420px}
+.cy-map svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.cy-sea{fill:#0b1117}.cy-land{fill:#1b2027;stroke:#2b323b;stroke-width:.22}
+.cy-lane{cursor:pointer;outline:none}.cy-lane .cy-base{transition:stroke-width .2s,opacity .2s;opacity:.85}.cy-lane:hover .cy-base,.cy-lane.sel .cy-base,.cy-lane:focus-visible .cy-base{opacity:1;stroke-width:2.6}
+.cy-run{animation:cyrun 1.6s linear infinite}@keyframes cyrun{to{stroke-dashoffset:-4}}
+.cy-tx{fill:#cfc8b8;font-family:'IBM Plex Mono',monospace;paint-order:stroke;stroke:#0b1117;stroke-linejoin:round}
+.cy-mk{cursor:pointer;outline:none}
+.cy-legend{position:absolute;left:10px;bottom:10px;font:400 9.5px 'IBM Plex Mono',monospace;color:#9a9486;background:rgba(11,17,23,.88);border:1px solid #2a2926;padding:7px 10px;line-height:1.7;max-width:260px;pointer-events:none}
+.cy-legend i{display:inline-block;width:18px;height:0;border-top:3px solid;margin-right:7px;vertical-align:3px}.cy-legend i.blocked{border-top-style:dashed}.cy-legend i.planned{border-top-style:dotted}.cy-legend i.truck{border-top-style:dotted;border-top-width:2px}
+.cy-lgn{color:#7d7871;margin-top:3px;line-height:1.45}
+.cy-panel{background:#161615;overflow:auto}
+.cy-panel h3{font:400 10.5px 'IBM Plex Mono',monospace;color:#ece6d8;background:#232321;padding:9px 14px;margin:0;display:flex;justify-content:space-between;gap:8px}.cy-panel h3 span{color:#9a9486}
+.cy-pn{padding:12px 14px 0;font-size:13px;line-height:1.55;color:#cfc8b8;margin:0}.cy-dim{color:#7d7871!important}
+.cy-kv{display:grid;grid-template-columns:110px 1fr;gap:6px 10px;padding:12px 14px;margin:0;font-size:12.5px}.cy-kv dt{font-weight:600;color:#ece6d8}.cy-kv dd{margin:0;color:#cfc8b8}
+.cy-figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1px;background:#2a2926;border:1px solid #2a2926;margin-bottom:26px}
+.cy-fig{background:#161615;padding:18px 18px 14px;display:flex;flex-direction:column;gap:6px}
+.cy-fl{font:400 10.5px 'IBM Plex Mono',monospace;color:#9a9486}
+.cy-fv{font-family:'Cormorant Garamond',Georgia,serif;font-size:46px;line-height:1;color:#ece6d8}.cy-fv small{display:block;margin-top:5px;font:400 11.5px 'IBM Plex Mono',monospace;color:#9a9486}
+.cy-fn{font-size:13px;line-height:1.5;color:#b9b2a2;margin:0}
+.cy-fs{font:400 10px 'IBM Plex Mono',monospace;color:#7d7871;margin-top:auto;padding-top:6px}.cy-fs a,.cy-cn a,.cy-tl a{color:#9a9486;text-decoration:underline;text-underline-offset:2px}.cy-fs a:hover,.cy-cn a:hover,.cy-tl a:hover{color:#ece6d8}
+.cy-two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:34px;align-items:start}
+.cy-chart h3,.cy-tl h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:24px;color:#ece6d8;margin:0 0 12px}
+.cy-chart svg{display:block;width:100%;height:auto;max-height:300px}.cy-ax{fill:#9a9486;font:400 10.5px 'IBM Plex Mono',monospace}.cy-bv{fill:#ece6d8;font:400 12px 'IBM Plex Mono',monospace}
+.cy-cn{font:400 10.5px/1.5 'IBM Plex Mono',monospace;color:#7d7871;margin:8px 0 0}
+.cy-tl ol{list-style:none;margin:0;padding:0;border-left:1px solid #2e2d29}
+.cy-tl li{display:grid;grid-template-columns:96px 1fr;gap:14px;padding:0 0 18px 16px;position:relative}
+.cy-tl li::before{content:"";position:absolute;left:-4px;top:7px;width:7px;height:7px;border-radius:50%;background:#e0561f}
+.cy-tl time{font:400 11px 'IBM Plex Mono',monospace;color:#9a9486;padding-top:2px}
+.cy-tl p{margin:0 0 4px;font-size:14px;line-height:1.55;color:#d6cfbf}.cy-tl span{font:400 10px 'IBM Plex Mono',monospace;color:#7d7871}
+.cy-r{opacity:0;transform:translateY(10px);transition:opacity .6s,transform .6s}.cy-r.in{opacity:1;transform:none}
+.cy-foot{font:400 10.5px/1.55 'IBM Plex Mono',monospace;color:#7d7871;margin:26px 0 0;max-width:60em}
+.cy-empty{padding:30px;color:#9a9486}
+.cy-archive{max-width:1200px;margin:0 auto;padding:38px clamp(16px,4vw,40px) 0}
+.cy-archive div{border:1px solid var(--border);border-left:3px solid #8a5a00;background:var(--card);padding:14px 18px;font-size:14px;line-height:1.55;color:var(--body)}
+.cy-archive b{font-family:'Cormorant Garamond',Georgia,serif;font-size:20px;font-weight:500;color:var(--ink);display:block;margin-bottom:3px}
+@media(max-width:900px){.cy-map-wrap{grid-template-columns:1fr}.cy-map{min-height:360px;border-right:none;border-bottom:1px solid #2a2926}.cy-two{grid-template-columns:1fr}.cy-lv{border-right:none;border-bottom:1px solid #2a2926}.cy-tl li{grid-template-columns:1fr;gap:2px}.cy-legend{display:none}}
+@media(prefers-reduced-motion:reduce){.cy-run{animation:none}.cy-r{opacity:1;transform:none;transition:none}}
