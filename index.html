@@ -347,7 +347,7 @@ body{overflow-x:clip}
 .sec{scroll-margin-top:110px}
 @media(max-width:980px){.wl{grid-template-columns:1fr;gap:20px}.ld{border-right:none;border-bottom:1px solid var(--border);min-height:0}.ld:last-child{border-bottom:none}}
 /* ---- flow map (scroll-driven) ---- */
-.fl{position:relative;height:calc(var(--n,5)*80vh + 100vh);--stick:92px;background:#0d0d0c;color:#ece6d8}
+.flw{position:relative;height:calc(var(--n,5)*80vh + 100vh);--stick:92px;background:#0d0d0c;color:#ece6d8}
 .fl-s{position:sticky;top:var(--stick);height:calc(100vh - var(--stick));display:flex;flex-direction:column;overflow:hidden;max-width:1400px;margin:0 auto;padding:0 var(--gutter)}
 .fl-head{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end;padding:18px 0 12px;min-height:128px}
 .fl-kick{font:400 10.5px var(--mono);color:#9a9486;margin-bottom:6px}
@@ -398,7 +398,7 @@ body{overflow-x:clip}
 .fl-chips button.on{background:#ece6d8;color:#0d0d0c;border-color:#ece6d8}
 .fl-src{font:400 10px/1.5 var(--mono);color:#7d7871;padding:8px 0 10px}.fl-src a{color:#9a9486;text-decoration:underline}
 @media(max-width:900px),(prefers-reduced-motion:reduce){
-  .fl{height:auto}.fl-s{position:relative;top:0;height:auto;overflow:visible;padding-bottom:10px}
+  .flw{height:auto}.fl-s{position:relative;top:0;height:auto;overflow:visible;padding-bottom:10px}
   .fl-head{grid-template-columns:1fr}.fl-dots{justify-content:flex-start;max-width:none}
   .fl-body{grid-template-columns:1fr;height:auto}.fl-map{height:84vw;min-height:300px;border-right:none;border-bottom:1px solid #2a2926}.fl-legend{display:none}
   .fl-map .world{transition:none}.fl-map .ln.run{animation:none}
@@ -485,7 +485,7 @@ body{overflow-x:clip}
     <div class="box rvx" style="margin-top:14px"><div class="bh"><h3>How to read this board</h3></div><div class="bb notes2" id="gb-notes"></div></div>
   </section>
 
-  <section class="fl dk" id="corridor" aria-labelledby="corr-h" style="--n:5">
+  <section class="flw dk" id="corridor" aria-labelledby="corr-h" style="--n:5">
     <div class="fl-s">
       <div class="fl-head">
         <div class="fl-step" id="fl-step"><p class="fl-kick" id="fl-kick"></p><h2 id="corr-h"></h2><p id="fl-p"></p></div>
@@ -788,7 +788,7 @@ var FL_LANES=[
 ];
 FL_LANES[1].mbd=FL_TOT.crude*.44;FL_LANES[2].share=.6/FL_TOT.crude;FL_LANES[0].mbd=FL_TOT.crude-FL_LANES[1].mbd-FL_LANES[2].mbd;FL_LANES[0].share=FL_LANES[0].mbd/FL_TOT.crude;
 var FL_STEPS=[
- {k:'Oil through the Strait of Hormuz · 2025 average',t:'Twenty million barrels a day leave through one strait.',p:'Crude, condensate and products from Saudi Arabia, Iraq, the UAE, Kuwait, Iran and Qatar. Most of it goes east. Colour bands show where the crude goes; the widths are drawn in proportion to barrels.',f:['hormuz','g8',1.45],lane:null,tab:'Overview'},
+ {k:'Oil through the Strait of Hormuz · 2025 average',t:'Twenty million barrels a day leave through one strait.',p:'Crude, condensate and products from Saudi Arabia, Iraq, the UAE, Kuwait, Iran and Qatar. Most of it goes east. Colour bands show where the crude goes; the widths are drawn in proportion to barrels.',f:['bab','j1',1.08],lane:null,tab:'Overview'},
  {k:'Where the crude goes',t:'Asia takes about four of every five barrels.',p:'China and India together take 44% of the crude. Japan and Korea depend on the strait too, but the IEA publishes no separate figures for them.',f:['g2','sj',1.1],lane:['asia','rest'],tab:'Asia'},
  {k:'The long way round',t:'Europe gets about 4%, by way of Bab el-Mandeb and Suez.',p:'Roughly 600 thousand barrels a day. The route runs through two other chokepoints, so a closure further up the chain hits it as well.',f:['hormuz','europe',1.15],lane:['eu'],tab:'Europe'},
  {k:'Routes around the strait',t:'Only Saudi Arabia and the UAE can go around it.',p:'The East-West pipeline reaches Yanbu on the Red Sea. The Habshan–Fujairah pipeline reaches the Gulf of Oman, outside the strait. Together the spare capacity is estimated at 3.5 to 5.5 million b/d, well short of what normally passes.',f:['yanbu','fujairah',3.0],lane:[],pipes:true,tab:'Bypasses'},
