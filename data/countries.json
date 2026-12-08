@@ -8,41 +8,185 @@
   "headline": "Output is back near its pre-war level on paper. Exports run through one Red Sea pipeline.",
   "lede": "Saudi Arabia told OPEC it pumped 10.56 million b/d in October, close to February's 10.88. Independent estimates are lower, at 9.19. Most crude leaves by the East-West pipeline to Yanbu, which drone attacks shut for nine days in September.",
   "figs": [
-   {"l":"Crude output, October","v":"10.56","u":"million b/d","n":"Self-reported to OPEC. Secondary sources put it at 9.19.","src":"Al Jazeera, 11 Nov 2026","url":"https://www.aljazeera.com/news/2026/11/11/oil-production-near-pre-iran-war-levels-opec-says"},
-   {"l":"Crude exports, October","v":"7.36","u":"million b/d","n":"Official data. Up 253,000 b/d on September.","src":"Arab News","url":"https://www.arabnews.pk/node/853316"},
-   {"l":"East-West pipeline","v":"7.0","u":"million b/d capacity","n":"Kpler: about 5.5 million b/d was moving before the September attack.","src":"OilPrice.com","url":"https://oilprice.com/Energy/Energy-General/Aramco-Restores-East-West-Pipeline-as-War-Risk-Closes-In-on-Yanbu.html"},
-   {"l":"OPEC+ required output, October","v":"10.48","u":"million b/d","n":"Saudi quota, unchanged from September.","src":"Gulf News","url":"https://gulfnews.com/business/energy/opec-keeps-october-oil-output-quota-unchanged-from-september-levels-1.500665366"}
+   {
+    "l": "Crude output, October",
+    "v": "10.56",
+    "u": "million b/d",
+    "n": "Self-reported to OPEC. Secondary sources put it at 9.19.",
+    "src": "Al Jazeera, 11 Nov 2026",
+    "url": "https://www.aljazeera.com/news/2026/11/11/oil-production-near-pre-iran-war-levels-opec-says"
+   },
+   {
+    "l": "Crude exports, October",
+    "v": "7.36",
+    "u": "million b/d",
+    "n": "Official data. Up 253,000 b/d on September.",
+    "src": "Arab News",
+    "url": "https://www.arabnews.pk/node/853316"
+   },
+   {
+    "l": "East-West pipeline",
+    "v": "7.0",
+    "u": "million b/d capacity",
+    "n": "Kpler: about 5.5 million b/d was moving before the September attack.",
+    "src": "OilPrice.com",
+    "url": "https://oilprice.com/Energy/Energy-General/Aramco-Restores-East-West-Pipeline-as-War-Risk-Closes-In-on-Yanbu.html"
+   },
+   {
+    "l": "OPEC+ required output, October",
+    "v": "10.48",
+    "u": "million b/d",
+    "n": "Saudi quota, unchanged from September.",
+    "src": "Gulf News",
+    "url": "https://gulfnews.com/business/energy/opec-keeps-october-oil-output-quota-unchanged-from-september-levels-1.500665366"
+   }
   ],
-  "live": {"osp":["Arab Light"]},
+  "live": {
+   "osp": [
+    "Arab Light"
+   ]
+  },
   "chart": {
    "title": "Crude production reported to OPEC, million b/d",
    "bars": [
-    {"l":"Feb 2026","v":10.882,"n":"pre-war"},
-    {"l":"Sep 2026","v":8.372,"n":"self-reported"},
-    {"l":"Oct 2026","v":10.563,"n":"self-reported"},
-    {"l":"Oct 2026","v":9.19,"n":"secondary sources","alt":true}
+    {
+     "l": "Feb 2026",
+     "v": 10.882,
+     "n": "pre-war"
+    },
+    {
+     "l": "Sep 2026",
+     "v": 8.372,
+     "n": "self-reported"
+    },
+    {
+     "l": "Oct 2026",
+     "v": 10.563,
+     "n": "self-reported"
+    },
+    {
+     "l": "Oct 2026",
+     "v": 9.19,
+     "n": "secondary sources",
+     "alt": true
+    }
    ],
    "note": "Other months are not shown because we have not verified them against a primary or wire source.",
    "src": "OPEC monthly report via Al Jazeera, Oil & Gas 360",
    "url": "https://www.oilandgas360.com/saudi-output-recovery-adds-pressure-to-oil-markets-despite-hormuz-risks/"
   },
   "timeline": [
-   {"d":"2026-02-28","t":"The US-Israeli war on Iran begins. Hormuz shipping is disrupted from this point.","src":"CrudeOilPrice.org","url":"https://crudeoilprice.org/oil-producing-countries/saudi-arabia/"},
-   {"d":"2026-03-02","t":"A drone strike hits the Ras Tanura refinery, the kingdom's largest. Production there is halted as a precaution.","src":"Wikipedia","url":"https://en.wikipedia.org/wiki/2026_Aramco_refinery_attack"},
-   {"d":"2026-09-11","t":"Drone attacks, which Saudi Arabia says came from Iraq, shut the East-West pipeline and halt loadings at Yanbu. Satellite images later show three pumping stations damaged.","src":"Reuters via Tribune","url":"https://tribune.com.pk/story/2630835/saudi-arabia-restarts-east-west-oil-pipeline-sources-say"},
-   {"d":"2026-09-22","t":"The pipeline restarts after nine days, at a low rate. Aramco aims to get back to 4 million b/d.","src":"bne IntelliNews","url":"https://www.intellinews.com/saudi-arabia-restarts-east-west-pipeline-469423/?source=yemen"},
-   {"d":"2026-09-28","t":"About half of normal flows are restored, according to Bloomberg.","src":"Rigzone","url":"https://www.rigzone.com/news/wire/saudi_arabias_key_oil_pipeline_starts_exports-28-sep-2026-184718-article/"},
-   {"d":"2026-11-11","t":"OPEC's monthly report shows October output up by more than 2 million b/d, the highest since February.","src":"Al Jazeera","url":"https://www.aljazeera.com/news/2026/11/11/oil-production-near-pre-iran-war-levels-opec-says"}
+   {
+    "d": "2026-02-28",
+    "t": "The US-Israeli war on Iran begins. Hormuz shipping is disrupted from this point.",
+    "src": "CrudeOilPrice.org",
+    "url": "https://crudeoilprice.org/oil-producing-countries/saudi-arabia/"
+   },
+   {
+    "d": "2026-03-02",
+    "t": "A drone strike hits the Ras Tanura refinery, the kingdom's largest. Production there is halted as a precaution.",
+    "src": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/2026_Aramco_refinery_attack"
+   },
+   {
+    "d": "2026-09-11",
+    "t": "Drone attacks, which Saudi Arabia says came from Iraq, shut the East-West pipeline and halt loadings at Yanbu. Satellite images later show three pumping stations damaged.",
+    "src": "Reuters via Tribune",
+    "url": "https://tribune.com.pk/story/2630835/saudi-arabia-restarts-east-west-oil-pipeline-sources-say"
+   },
+   {
+    "d": "2026-09-22",
+    "t": "The pipeline restarts after nine days, at a low rate. Aramco aims to get back to 4 million b/d.",
+    "src": "bne IntelliNews",
+    "url": "https://www.intellinews.com/saudi-arabia-restarts-east-west-pipeline-469423/?source=yemen"
+   },
+   {
+    "d": "2026-09-28",
+    "t": "About half of normal flows are restored, according to Bloomberg.",
+    "src": "Rigzone",
+    "url": "https://www.rigzone.com/news/wire/saudi_arabias_key_oil_pipeline_starts_exports-28-sep-2026-184718-article/"
+   },
+   {
+    "d": "2026-11-11",
+    "t": "OPEC's monthly report shows October output up by more than 2 million b/d, the highest since February.",
+    "src": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/11/11/oil-production-near-pre-iran-war-levels-opec-says"
+   }
   ],
   "map": {
-   "focus": ["suez","g2",2.6],
-   "flows": [
-    {"id":"hz","label":"Gulf terminals via Hormuz","kind":"blocked","via":["rastanura","hormuz","g1"],"n":"The normal route for Ras Tanura and Juaymah crude. Vessel counts at the strait are far below normal."},
-    {"id":"ew","label":"East-West pipeline to Yanbu","kind":"active","via":["abq","yanbu"],"n":"1,200 km. Capacity 7 million b/d."},
-    {"id":"rs","label":"Red Sea to Suez and Bab el-Mandeb","kind":"active","via":["yanbu","red1","suez"],"n":"Yanbu cargoes go north to Suez or south past Bab el-Mandeb."},
-    {"id":"rs2","label":"","kind":"active","via":["yanbu","red1","bab"],"n":""}
+   "focus": [
+    "suez",
+    "g2",
+    2.6
    ],
-   "labels": [["Ras Tanura","rastanura",-2,-2,"end"],["Abqaiq","abq",-2,3,"end"],["Yanbu","yanbu",-2.5,2,"end"]]
+   "flows": [
+    {
+     "id": "hz",
+     "label": "Gulf terminals via Hormuz",
+     "kind": "blocked",
+     "via": [
+      "rastanura",
+      "hormuz",
+      "g1"
+     ],
+     "n": "The normal route for Ras Tanura and Juaymah crude. Vessel counts at the strait are far below normal."
+    },
+    {
+     "id": "ew",
+     "label": "East-West pipeline to Yanbu",
+     "kind": "active",
+     "via": [
+      "abq",
+      "yanbu"
+     ],
+     "n": "1,200 km. Capacity 7 million b/d."
+    },
+    {
+     "id": "rs",
+     "label": "Red Sea to Suez and Bab el-Mandeb",
+     "kind": "active",
+     "via": [
+      "yanbu",
+      "red1",
+      "suez"
+     ],
+     "n": "Yanbu cargoes go north to Suez or south past Bab el-Mandeb."
+    },
+    {
+     "id": "rs2",
+     "label": "",
+     "kind": "active",
+     "via": [
+      "yanbu",
+      "red1",
+      "bab"
+     ],
+     "n": ""
+    }
+   ],
+   "labels": [
+    [
+     "Ras Tanura",
+     "rastanura",
+     -2,
+     -2,
+     "end"
+    ],
+    [
+     "Abqaiq",
+     "abq",
+     -2,
+     3,
+     "end"
+    ],
+    [
+     "Yanbu",
+     "yanbu",
+     -2.5,
+     2,
+     "end"
+    ]
+   ]
   }
  },
  "iraq": {
@@ -52,42 +196,1069 @@
   "headline": "Exports have recovered to 3.6 million b/d, mostly through Hormuz. The northern route is small but growing.",
   "lede": "The oil minister said on 26 November that exports reached 3.6 million b/d, up from about 200,000 in May. Most of that still leaves through the Gulf. The Kirkuk–Ceyhan pipeline to Turkey restarted on 17 November at 120,000 b/d, and Baghdad is negotiating two new export pipelines.",
   "figs": [
-   {"l":"Crude exports, late November","v":"3.6","u":"million b/d","n":"Oil minister's figure, 26 November. Most still passes Hormuz.","src":"Middle East Observer","url":"https://meobserver.news/energy/2026/12/07/iraq-plans-new-oil-export-routes-through-syria-and-turkey-to-reduce-reliance-on-hormuz/"},
-   {"l":"Kirkuk–Ceyhan pipeline","v":"120,000","u":"b/d at restart","n":"Restarted 17 November after a decade shut. The minister says it could reach 500,000 after repairs.","src":"Middle East Eye","url":"https://www.middleeasteye.net/news/iraq-resumes-shipping-oil-export-turkey-pipeline"},
-   {"l":"Trucked from the south","v":"250,000","u":"b/d to Kirkuk","n":"Basra Oil Company figure, late September.","src":"Al Jazeera","url":"https://www.aljazeera.com/economy/2026/9/28/iraq-looks-for-oil-export-alternatives-to-the-troubled-strait-of-hormuz"},
-   {"l":"OPEC+ required output, October","v":"4.43","u":"million b/d","n":"Second-largest quota in OPEC.","src":"Gulf News","url":"https://gulfnews.com/business/energy/opec-keeps-october-oil-output-quota-unchanged-from-september-levels-1.500665366"}
+   {
+    "l": "Crude exports, late November",
+    "v": "3.6",
+    "u": "million b/d",
+    "n": "Oil minister's figure, 26 November. Most still passes Hormuz.",
+    "src": "Middle East Observer",
+    "url": "https://meobserver.news/energy/2026/12/07/iraq-plans-new-oil-export-routes-through-syria-and-turkey-to-reduce-reliance-on-hormuz/"
+   },
+   {
+    "l": "Kirkuk–Ceyhan pipeline",
+    "v": "120,000",
+    "u": "b/d at restart",
+    "n": "Restarted 17 November after a decade shut. The minister says it could reach 500,000 after repairs.",
+    "src": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/news/iraq-resumes-shipping-oil-export-turkey-pipeline"
+   },
+   {
+    "l": "Trucked from the south",
+    "v": "250,000",
+    "u": "b/d to Kirkuk",
+    "n": "Basra Oil Company figure, late September.",
+    "src": "Al Jazeera",
+    "url": "https://www.aljazeera.com/economy/2026/9/28/iraq-looks-for-oil-export-alternatives-to-the-troubled-strait-of-hormuz"
+   },
+   {
+    "l": "OPEC+ required output, October",
+    "v": "4.43",
+    "u": "million b/d",
+    "n": "Second-largest quota in OPEC.",
+    "src": "Gulf News",
+    "url": "https://gulfnews.com/business/energy/opec-keeps-october-oil-output-quota-unchanged-from-september-levels-1.500665366"
+   }
   ],
-  "live": {"osp":["Basrah Medium","Basrah Heavy"]},
+  "live": {
+   "osp": [
+    "Basrah Medium",
+    "Basrah Heavy"
+   ]
+  },
   "chart": {
    "title": "Crude exports, million b/d",
    "bars": [
-    {"l":"Feb 2026","v":3.36,"n":"pre-war"},
-    {"l":"Apr 2026","v":0.131,"n":"low point"},
-    {"l":"May 2026","v":0.2,"n":"minister"},
-    {"l":"Late Nov 2026","v":3.6,"n":"minister"}
+    {
+     "l": "Feb 2026",
+     "v": 3.36,
+     "n": "pre-war"
+    },
+    {
+     "l": "Apr 2026",
+     "v": 0.131,
+     "n": "low point"
+    },
+    {
+     "l": "May 2026",
+     "v": 0.2,
+     "n": "minister"
+    },
+    {
+     "l": "Late Nov 2026",
+     "v": 3.6,
+     "n": "minister"
+    }
    ],
    "note": "Months between are not shown because we have not verified them against a primary or wire source.",
    "src": "The National, Middle East Observer",
    "url": "https://www.thenationalnews.com/business/energy/2026/11/17/iraq-resumes-pumping-crude-oil-for-export-through-pipeline-to-turkey/"
   },
   "timeline": [
-   {"d":"2026-04","t":"Exports fall to 131,000 b/d in April from 3.36 million in February, as Hormuz closes.","src":"The National","url":"https://www.thenationalnews.com/business/energy/2026/11/17/iraq-resumes-pumping-crude-oil-for-export-through-pipeline-to-turkey/"},
-   {"d":"2026-09-12","t":"Baghdad confirms that the drone strike on Saudi Arabia's East-West pipeline came from Iraqi territory, opens an investigation and closes the border.","src":"Al Jazeera","url":"https://www.aljazeera.com/amp/news/2026/9/12/saudi-arabia-shuts-critical-oil-pipeline-after-drone-attack-what-happened"},
-   {"d":"2026-09-28","t":"About 250,000 b/d is being trucked from the southern fields to storage at Kirkuk. Al Jazeera reports Iraq has been unable to export about 90% of its oil through the Gulf.","src":"Al Jazeera","url":"https://www.aljazeera.com/economy/2026/9/28/iraq-looks-for-oil-export-alternatives-to-the-troubled-strait-of-hormuz"},
-   {"d":"2026-11-17","t":"Iraq restarts crude pumping through the Kirkuk–Ceyhan pipeline to Turkey, starting at 120,000 b/d.","src":"Middle East Eye","url":"https://www.middleeasteye.net/news/iraq-resumes-shipping-oil-export-turkey-pipeline"},
-   {"d":"2026-11-26","t":"The oil minister says exports have reached 3.6 million b/d, up from about 200,000 in May.","src":"Middle East Observer","url":"https://meobserver.news/energy/2026/12/07/iraq-plans-new-oil-export-routes-through-syria-and-turkey-to-reduce-reliance-on-hormuz/"},
-   {"d":"2026-12-06","t":"The oil ministry says it is finalising talks with a US-Qatari consortium on the Basra–Haditha–Baniyas pipeline to Syria and the Haditha–Fishkhabur line to Turkey.","src":"964media","url":"https://en.964media.com/56910/"}
+   {
+    "d": "2026-04",
+    "t": "Exports fall to 131,000 b/d in April from 3.36 million in February, as Hormuz closes.",
+    "src": "The National",
+    "url": "https://www.thenationalnews.com/business/energy/2026/11/17/iraq-resumes-pumping-crude-oil-for-export-through-pipeline-to-turkey/"
+   },
+   {
+    "d": "2026-09-12",
+    "t": "Baghdad confirms that the drone strike on Saudi Arabia's East-West pipeline came from Iraqi territory, opens an investigation and closes the border.",
+    "src": "Al Jazeera",
+    "url": "https://www.aljazeera.com/amp/news/2026/9/12/saudi-arabia-shuts-critical-oil-pipeline-after-drone-attack-what-happened"
+   },
+   {
+    "d": "2026-09-28",
+    "t": "About 250,000 b/d is being trucked from the southern fields to storage at Kirkuk. Al Jazeera reports Iraq has been unable to export about 90% of its oil through the Gulf.",
+    "src": "Al Jazeera",
+    "url": "https://www.aljazeera.com/economy/2026/9/28/iraq-looks-for-oil-export-alternatives-to-the-troubled-strait-of-hormuz"
+   },
+   {
+    "d": "2026-11-17",
+    "t": "Iraq restarts crude pumping through the Kirkuk–Ceyhan pipeline to Turkey, starting at 120,000 b/d.",
+    "src": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/news/iraq-resumes-shipping-oil-export-turkey-pipeline"
+   },
+   {
+    "d": "2026-11-26",
+    "t": "The oil minister says exports have reached 3.6 million b/d, up from about 200,000 in May.",
+    "src": "Middle East Observer",
+    "url": "https://meobserver.news/energy/2026/12/07/iraq-plans-new-oil-export-routes-through-syria-and-turkey-to-reduce-reliance-on-hormuz/"
+   },
+   {
+    "d": "2026-12-06",
+    "t": "The oil ministry says it is finalising talks with a US-Qatari consortium on the Basra–Haditha–Baniyas pipeline to Syria and the Haditha–Fishkhabur line to Turkey.",
+    "src": "964media",
+    "url": "https://en.964media.com/56910/"
+   }
   ],
   "map": {
-   "focus": ["ceyhan","hormuz",3.0],
-   "flows": [
-    {"id":"hz","label":"Basra terminals via Hormuz","kind":"active","via":["basra","jubail","hormuz","g1"],"n":"Almost all prewar seaborne exports left from Basra inside the Gulf. Most of today's 3.6 million b/d still does. PortWatch counts far fewer vessels than normal at the strait; reports say Iraq is using ship-to-ship transfers and escorted small boats."},
-    {"id":"kc","label":"Kirkuk–Ceyhan pipeline","kind":"active","via":["kirkuk","ceyhan"],"n":"960 km. Restarted 17 November at 120,000 b/d."},
-    {"id":"tr","label":"Trucks, Basra to Kirkuk","kind":"truck","via":["basra2","haditha","kirkuk"],"n":"About 250,000 b/d in late September."},
-    {"id":"bb","label":"Basra–Haditha–Baniyas (proposed)","kind":"planned","via":["basra2","haditha","baniyas"],"n":"Under negotiation. A Syrian corridor of up to 2 million b/d was floated."},
-    {"id":"hf","label":"Haditha–Fishkhabur (proposed)","kind":"planned","via":["haditha","fishk"],"n":"Under negotiation. Would link to the Turkish border."}
+   "focus": [
+    "ceyhan",
+    "hormuz",
+    3.0
    ],
-   "labels": [["Basra","basra2",-2,3,"end"],["Kirkuk","kirkuk",-2,-2,"end"],["Ceyhan","ceyhan",-2,-2,"end"],["Haditha","haditha",-2,3,"end"],["Baniyas","baniyas",-2,3,"end"]]
+   "flows": [
+    {
+     "id": "hz",
+     "label": "Basra terminals via Hormuz",
+     "kind": "active",
+     "via": [
+      "basra",
+      "jubail",
+      "hormuz",
+      "g1"
+     ],
+     "n": "Almost all prewar seaborne exports left from Basra inside the Gulf. Most of today's 3.6 million b/d still does. PortWatch counts far fewer vessels than normal at the strait; reports say Iraq is using ship-to-ship transfers and escorted small boats."
+    },
+    {
+     "id": "kc",
+     "label": "Kirkuk–Ceyhan pipeline",
+     "kind": "active",
+     "via": [
+      "kirkuk",
+      "ceyhan"
+     ],
+     "n": "960 km. Restarted 17 November at 120,000 b/d."
+    },
+    {
+     "id": "tr",
+     "label": "Trucks, Basra to Kirkuk",
+     "kind": "truck",
+     "via": [
+      "basra2",
+      "haditha",
+      "kirkuk"
+     ],
+     "n": "About 250,000 b/d in late September."
+    },
+    {
+     "id": "bb",
+     "label": "Basra–Haditha–Baniyas (proposed)",
+     "kind": "planned",
+     "via": [
+      "basra2",
+      "haditha",
+      "baniyas"
+     ],
+     "n": "Under negotiation. A Syrian corridor of up to 2 million b/d was floated."
+    },
+    {
+     "id": "hf",
+     "label": "Haditha–Fishkhabur (proposed)",
+     "kind": "planned",
+     "via": [
+      "haditha",
+      "fishk"
+     ],
+     "n": "Under negotiation. Would link to the Turkish border."
+    }
+   ],
+   "labels": [
+    [
+     "Basra",
+     "basra2",
+     -2,
+     3,
+     "end"
+    ],
+    [
+     "Kirkuk",
+     "kirkuk",
+     -2,
+     -2,
+     "end"
+    ],
+    [
+     "Ceyhan",
+     "ceyhan",
+     -2,
+     -2,
+     "end"
+    ],
+    [
+     "Haditha",
+     "haditha",
+     -2,
+     3,
+     "end"
+    ],
+    [
+     "Baniyas",
+     "baniyas",
+     -2,
+     3,
+     "end"
+    ]
+   ]
+  }
+ },
+ "iran": {
+  "name": "Iran",
+  "slug": "iran",
+  "kick": "Country brief · OPEC member · under a US naval blockade",
+  "asof": "2026-12-08",
+  "headline": "Iran is exporting almost no crude, and the money from earlier cargoes is running out.",
+  "lede": "The US naval blockade, reimposed in mid-July, has stopped Iranian crude leaving the Gulf. Kpler puts production at about 1.8 million b/d, roughly half the pre-war level and close to what Iran uses at home. Kpler expects export revenue to reach zero by mid-December.",
+  "figs": [
+   {
+    "l": "Crude exports beyond the blockade line, November",
+    "v": "0",
+    "u": "barrels",
+    "n": "The fourth month in a row at zero, according to United Against Nuclear Iran, an advocacy group. Kpler's data point the same way.",
+    "src": "United Against Nuclear Iran",
+    "url": "https://www.unitedagainstnucleariran.com/analysis/november-2026-tanker-tracker"
+   },
+   {
+    "l": "Crude production, October",
+    "v": "≈1.8",
+    "u": "million b/d",
+    "n": "About half the pre-war level, per Kpler. Cut because the main export market was shut.",
+    "src": "Iran International, citing Kpler",
+    "url": "https://www.iranintl.com/en/202611190933"
+   },
+   {
+    "l": "Iranian oil on the water outside the blockade",
+    "v": "88.8 → 0",
+    "u": "million barrels",
+    "n": "Peaked on 14 July, then drained to zero as cargoes landed in China. Kpler expects the last payments around mid-December.",
+    "src": "Eurasia Review, citing Kpler",
+    "url": "https://www.eurasiareview.com/21112026-with-oil-revenue-running-out-iran-teases-breaking-us-blockade/"
+   },
+   {
+    "l": "Kharg Island",
+    "v": "up to 90%",
+    "u": "of Iran's oil exports",
+    "n": "Handled through this one terminal. US forces struck the island on 13 March.",
+    "src": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/2026_Kharg_Island_attack"
+   }
+  ],
+  "live": {
+   "osp": []
+  },
+  "chart": {
+   "title": "Iranian crude on the water outside the blockade, million barrels",
+   "unit": "million barrels",
+   "bars": [
+    {
+     "l": "14 Jul 2026",
+     "v": 88.8,
+     "n": "peak"
+    },
+    {
+     "l": "Late Nov 2026",
+     "v": 0,
+     "n": "Kpler"
+    }
+   ],
+   "note": "Barrels still inside the blockade zone are not shown because we found no figure from a primary or wire source.",
+   "src": "Eurasia Review, citing Kpler",
+   "url": "https://www.eurasiareview.com/21112026-with-oil-revenue-running-out-iran-teases-breaking-us-blockade/"
+  },
+  "timeline": [
+   {
+    "d": "2026-02-28",
+    "t": "US and Israeli air strikes on Iran begin the war.",
+    "src": "Argus Media",
+    "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2798127-kuwait-cuts-crude-output-after-hormuz-disruption"
+   },
+   {
+    "d": "2026-03-13",
+    "t": "US forces strike Kharg Island, the terminal that handles most of Iran's oil exports.",
+    "src": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/2026_Kharg_Island_attack"
+   },
+   {
+    "d": "2026-07-14",
+    "t": "The US naval blockade is reinstated after a pause in June. Iranian oil outside the blockade zone peaks at 88.8 million barrels, then starts to drain.",
+    "src": "Eurasia Review",
+    "url": "https://www.eurasiareview.com/21112026-with-oil-revenue-running-out-iran-teases-breaking-us-blockade/"
+   },
+   {
+    "d": "2026-10",
+    "t": "Kpler says Iran has cut production to about 1.8 million b/d, roughly half its pre-war output.",
+    "src": "Iran International",
+    "url": "https://www.iranintl.com/en/202611190933"
+   },
+   {
+    "d": "2026-11-17",
+    "t": "A crude cargo of about 200,000 barrels is transferred between two tankers near Kharg, the first reported since the blockade returned.",
+    "src": "Saudi Gazette",
+    "url": "https://saudigazette.com.sa/article/666407/world/iran-readies-tanker-convoy-at-kharg-island-to-test-us-oil-blockade"
+   },
+   {
+    "d": "2026-11-20",
+    "t": "Satellite images and ship tracking show more than 14 tankers gathered at Kharg in what looks like a convoy to test the blockade.",
+    "src": "Saudi Gazette",
+    "url": "https://saudigazette.com.sa/article/666407/world/iran-readies-tanker-convoy-at-kharg-island-to-test-us-oil-blockade"
+   },
+   {
+    "d": "2026-12-07",
+    "t": "Kpler expects the last payments for Iranian crude to land around mid-December. Its revenue from crude and condensate exports would then hit zero for the first time.",
+    "src": "Energy News Beat",
+    "url": "https://energynewsbeat.co/crude-oil/irans-crude-cash-hits-a-wall-this-month-zero-oil-income-is-a-stretch/"
+   }
+  ],
+  "map": {
+   "focus": [
+    "kharg",
+    "hormuz",
+    5.2
+   ],
+   "flows": [
+    {
+     "id": "kh",
+     "label": "Kharg to China (halted by the US blockade)",
+     "kind": "blocked",
+     "via": [
+      "kharg",
+      "gB",
+      "gC",
+      "hormuz",
+      "g1",
+      "g2"
+     ],
+     "n": "The main route for Iranian crude. About 4.7 million b/d of China's imports once came this way before the blockade, per one report. Nothing has crossed the blockade line since July."
+    }
+   ],
+   "labels": [
+    [
+     "Kharg",
+     "kharg",
+     -2,
+     -2,
+     "end"
+    ]
+   ]
+  }
+ },
+ "uae": {
+  "name": "United Arab Emirates",
+  "slug": "uae",
+  "kick": "Country brief · left OPEC and OPEC+ on 1 May 2026",
+  "asof": "2026-12-08",
+  "headline": "Exports are back above their pre-war level at times, thanks to a pipeline that ends outside the strait.",
+  "lede": "The Habshan–Fujairah pipeline carries Murban crude to the Gulf of Oman coast. UAE exports hit a record low of 2.13 million b/d in March and a one-year high of 3.94 million in June. ADNOC is building a second pipeline to double the capacity by 2027.",
+  "figs": [
+   {
+    "l": "Crude and condensate exports, June",
+    "v": "3.94",
+    "u": "million b/d",
+    "n": "The highest month in a year, per Kpler. March was 2.13, a record low.",
+    "src": "The National",
+    "url": "https://thenationalnews.com/business/energy/2026/11/02/uae-oil-exports-surpass-prewar-levels-despite-hormuz-disruption-uae-energy-minister-says"
+   },
+   {
+    "l": "Habshan–Fujairah pipeline",
+    "v": "1.5–1.8",
+    "u": "million b/d",
+    "n": "ADNOC and S&P put the capacity at 1.5 million. The IEA says 1.8 million.",
+    "src": "S&P Global",
+    "url": "https://www.spglobal.com/energy/en/news-research/latest-news/crude-oil/042826-factbox-uae-opecs-third-largest-producer-charts-new-course-outside-bloc"
+   },
+   {
+    "l": "Production capacity",
+    "v": "4.85",
+    "u": "million b/d",
+    "n": "Maximum sustainable rate. Pre-war output was just under 3.4 million b/d in January.",
+    "src": "The National",
+    "url": "https://www.thenationalnews.com/business/energy/2026/04/28/uae-announces-it-will-leave-opec/"
+   },
+   {
+    "l": "OPEC and OPEC+ membership",
+    "v": "Left",
+    "u": "on 1 May 2026",
+    "n": "Announced 28 April. ADNOC aims for 5 million b/d of capacity by 2027.",
+    "src": "bne IntelliNews",
+    "url": "https://www.intellinews.com/uae-announces-its-withdrawal-from-opec-439870/"
+   }
+  ],
+  "live": {
+   "osp": [
+    "Murban"
+   ]
+  },
+  "chart": {
+   "title": "UAE crude and condensate exports, million b/d",
+   "bars": [
+    {
+     "l": "Mar 2026",
+     "v": 2.13,
+     "n": "record low"
+    },
+    {
+     "l": "Jun 2026",
+     "v": 3.94,
+     "n": "one-year high"
+    },
+    {
+     "l": "Jan 2026",
+     "v": 3.4,
+     "n": "pre-war production",
+     "alt": true
+    }
+   ],
+   "note": "Exports are from Kpler. The amber bar is production, not exports, shown for scale. The minister says exports at times beat the pre-war level but gave no figure.",
+   "src": "The National",
+   "url": "https://thenationalnews.com/business/energy/2026/11/02/uae-oil-exports-surpass-prewar-levels-despite-hormuz-disruption-uae-energy-minister-says"
+  },
+  "timeline": [
+   {
+    "d": "2026-02-28",
+    "t": "The war begins. The UAE shifts exports to Fujairah, outside the strait.",
+    "src": "Al-Monitor",
+    "url": "https://www.al-monitor.com/index%2Ephp/originals/2026/05/uae-fast-track-construction-second-oil-pipeline-bypassing-hormuz-what-know"
+   },
+   {
+    "d": "2026-04-28",
+    "t": "The UAE announces it will leave OPEC and OPEC+ from 1 May, after a review of its production policy and capacity.",
+    "src": "The National",
+    "url": "https://www.thenationalnews.com/business/energy/2026/04/28/uae-announces-it-will-leave-opec/"
+   },
+   {
+    "d": "2026-05-15",
+    "t": "ADNOC is told to fast-track the West-East pipeline, which will double export capacity through Fujairah. The same day a drone hits an ADNOC tanker and Fujairah's oil zone comes under attack.",
+    "src": "BNN Bloomberg",
+    "url": "https://www.bnnbloomberg.ca/business/2026/05/15/uae-to-accelerate-oil-pipeline-project-to-help-bypass-strait-of-hormuz/"
+   },
+   {
+    "d": "2026-11-02",
+    "t": "The energy minister says exports surpassed the pre-war level at times. Kpler's figures show 3.94 million b/d in June.",
+    "src": "The National",
+    "url": "https://thenationalnews.com/business/energy/2026/11/02/uae-oil-exports-surpass-prewar-levels-despite-hormuz-disruption-uae-energy-minister-says"
+   },
+   {
+    "d": "2026-11-24",
+    "t": "Kpler says Saudi Arabia and the UAE have both passed their pre-war crude and condensate export volumes, while Kuwait and Qatar remain below.",
+    "src": "Iran International",
+    "url": "https://www.iranintl.com/en/202611249881"
+   }
+  ],
+  "map": {
+   "focus": [
+    "jdh",
+    "fujairah",
+    5.4
+   ],
+   "flows": [
+    {
+     "id": "hz",
+     "label": "Gulf terminals via Hormuz",
+     "kind": "blocked",
+     "via": [
+      "jdh",
+      "gC",
+      "hormuz",
+      "g1"
+     ],
+     "n": "The normal route for Upper Zakum, Das and Ruwais cargoes."
+    },
+    {
+     "id": "ad",
+     "label": "Habshan–Fujairah pipeline (ADCOP)",
+     "kind": "active",
+     "via": [
+      "hab",
+      "fujairah"
+     ],
+     "n": "About 380 km from Habshan to Fujairah on the Gulf of Oman. Carries most Murban exports."
+    },
+    {
+     "id": "we",
+     "label": "West-East pipeline (planned, 2027)",
+     "kind": "planned",
+     "via": [
+      "hab",
+      "wep",
+      "fujairah"
+     ],
+     "n": "Under construction. ADNOC says it will double export capacity through Fujairah."
+    }
+   ],
+   "labels": [
+    [
+     "Habshan",
+     "hab",
+     -2,
+     3,
+     "end"
+    ],
+    [
+     "Fujairah",
+     "fujairah",
+     2,
+     5
+    ],
+    [
+     "Jebel Dhanna",
+     "jdh",
+     -2,
+     3,
+     "end"
+    ]
+   ]
+  }
+ },
+ "kuwait": {
+  "name": "Kuwait",
+  "slug": "kuwait",
+  "kick": "Country brief · OPEC+ · no pipeline around Hormuz",
+  "asof": "2026-12-08",
+  "headline": "Kuwait has no way around the strait, so its recovery depends on shipping.",
+  "lede": "KPC said on 5 October that it was pumping just over 2 million b/d of crude and products, up from 1.77 million in September but below about 2.6 million before the war. It can move only 2.1 to 2.2 million b/d on its own tankers.",
+  "figs": [
+   {
+    "l": "KPC output, crude and products",
+    "v": "2.0",
+    "u": "million b/d",
+    "n": "Just over, on 5 October. September was 1.77. Pre-war about 2.6.",
+    "src": "OPIS",
+    "url": "https://www.opis.com/resources/energy-market-news-from-opis/kuwaits-kpc-says-oil-output-just-over-2-million-barrels-a-day-could-reach-3-million-if-hormuz-reopens/"
+   },
+   {
+    "l": "Maximum sustainable capacity",
+    "v": "3.0",
+    "u": "million b/d",
+    "n": "If export routes become available again, per KPC's chief executive.",
+    "src": "OPIS",
+    "url": "https://www.opis.com/resources/energy-market-news-from-opis/kuwaits-kpc-says-oil-output-just-over-2-million-barrels-a-day-could-reach-3-million-if-hormuz-reopens/"
+   },
+   {
+    "l": "Own tanker fleet",
+    "v": "2.1–2.2",
+    "u": "million b/d",
+    "n": "What Kuwait can move on its own ships. KPC plans to buy more.",
+    "src": "S&P Global",
+    "url": "https://www.spglobal.com/energy/en/news-research/latest-news/crude-oil/090826-appec-kuwait-preparing-for-long-us-iran-disruption-plans-to-buy-more-ships"
+   },
+   {
+    "l": "Exports through Hormuz, 2025",
+    "v": "1.9 + 0.86",
+    "u": "million b/d crude + products",
+    "n": "Before the war, per Kpler. Kuwait is entirely dependent on the strait.",
+    "src": "Argus Media",
+    "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2798127-kuwait-cuts-crude-output-after-hormuz-disruption"
+   }
+  ],
+  "live": {
+   "osp": [
+    "Kuwait Export"
+   ]
+  },
+  "chart": {
+   "title": "KPC oil output, crude and products, million b/d",
+   "bars": [
+    {
+     "l": "Pre-war",
+     "v": 2.6,
+     "n": "about"
+    },
+    {
+     "l": "Sep 2026",
+     "v": 1.77
+    },
+    {
+     "l": "5 Oct 2026",
+     "v": 2.0,
+     "n": "just over"
+    },
+    {
+     "l": "Capacity",
+     "v": 3.0,
+     "n": "if routes open",
+     "alt": true
+    }
+   ],
+   "note": "The latest figure we could verify is from early October.",
+   "src": "OPIS",
+   "url": "https://www.opis.com/resources/energy-market-news-from-opis/kuwaits-kpc-says-oil-output-just-over-2-million-barrels-a-day-could-reach-3-million-if-hormuz-reopens/"
+  },
+  "timeline": [
+   {
+    "d": "2026-03-07",
+    "t": "KPC cuts crude output and refinery runs and issues force majeure on crude and product exports.",
+    "src": "Argus Media",
+    "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2798127-kuwait-cuts-crude-output-after-hormuz-disruption"
+   },
+   {
+    "d": "2026-03",
+    "t": "Preliminary data show Kuwait's economy shrank 4.6% in the first quarter, with oil-sector GDP down 12.5%. That covers only the first month of the war.",
+    "src": "Hürriyet Daily News",
+    "url": "https://www.hurriyetdailynews.com/amp/no-substitute-kuwaits-future-tied-to-hormuz-strait-fate-225610"
+   },
+   {
+    "d": "2026-09-08",
+    "t": "KPC says it is preparing for a long disruption and plans to buy more ships.",
+    "src": "S&P Global",
+    "url": "https://www.spglobal.com/energy/en/news-research/latest-news/crude-oil/090826-appec-kuwait-preparing-for-long-us-iran-disruption-plans-to-buy-more-ships"
+   },
+   {
+    "d": "2026-10-05",
+    "t": "KPC says output is just over 2 million b/d. Iranian strikes damaged its refineries and headquarters.",
+    "src": "OPIS",
+    "url": "https://www.opis.com/resources/energy-market-news-from-opis/kuwaits-kpc-says-oil-output-just-over-2-million-barrels-a-day-could-reach-3-million-if-hormuz-reopens/"
+   },
+   {
+    "d": "2026-11-24",
+    "t": "Kpler says Kuwait's exports are still below pre-war levels, unlike Saudi Arabia and the UAE.",
+    "src": "Iran International",
+    "url": "https://www.iranintl.com/en/202611249881"
+   }
+  ],
+  "map": {
+   "focus": [
+    "kuwait",
+    "hormuz",
+    4.4
+   ],
+   "flows": [
+    {
+     "id": "kw",
+     "label": "Mina al-Ahmadi via Hormuz (only route)",
+     "kind": "blocked",
+     "via": [
+      "kuwait",
+      "gA",
+      "gB",
+      "gC",
+      "hormuz",
+      "g1"
+     ],
+     "n": "Everything Kuwait exports, crude and products, goes through the strait. The Al-Zour refinery made Kuwait Europe's largest jet fuel supplier."
+    }
+   ],
+   "labels": [
+    [
+     "Kuwait",
+     "kuwait",
+     -2,
+     -2,
+     "end"
+    ]
+   ]
+  }
+ },
+ "bahrain": {
+  "name": "Bahrain",
+  "slug": "bahrain",
+  "kick": "Country brief · smallest Gulf producer · one refinery",
+  "asof": "2026-12-08",
+  "headline": "Bahrain's only refinery is still recovering from six strikes.",
+  "lede": "Sitra can process 405,000 b/d. In August it ran at 100–120,000 b/d. Its operator said on 18 November it was still weeks from full capacity. Before the war about 85% of its output was exported through Hormuz.",
+  "figs": [
+   {
+    "l": "Sitra refinery runs, August",
+    "v": "100–120",
+    "u": "thousand b/d",
+    "n": "Against 420,000 before the war, per Kpler.",
+    "src": "Kpler",
+    "url": "https://www.kpler.com/es/blog/middle-east-refining-under-pressure-damage-export-disruption-and-a-two-speed-recovery"
+   },
+   {
+    "l": "Strikes on Sitra",
+    "v": "6",
+    "u": "since February",
+    "n": "The refinery is still weeks from full capacity, said the Bapco Energies chief executive on 18 November.",
+    "src": "The National",
+    "url": "https://www.thenationalnews.com/business/energy/2026/11/18/bahrains-war-hit-sitra-refinery-weeks-away-from-full-capacity-bapco-energies-ceo-says/"
+   },
+   {
+    "l": "Refinery output exported through Hormuz",
+    "v": "85%",
+    "u": "before the war",
+    "n": "The war has upended where Bapco sells its fuel.",
+    "src": "The National",
+    "url": "https://www.thenationalnews.com/business/energy/2026/11/18/bahrains-war-hit-sitra-refinery-weeks-away-from-full-capacity-bapco-energies-ceo-says/"
+   },
+   {
+    "l": "Nameplate capacity",
+    "v": "405",
+    "u": "thousand b/d",
+    "n": "After a modernisation that raised it by 42%.",
+    "src": "Middle East Monitor",
+    "url": "https://www.middleeastmonitor.com/?p=867139"
+   }
+  ],
+  "live": {
+   "osp": []
+  },
+  "chart": {
+   "title": "Sitra refinery runs, million b/d",
+   "bars": [
+    {
+     "l": "Pre-war",
+     "v": 0.42
+    },
+    {
+     "l": "Aug 2026",
+     "v": 0.11,
+     "n": "midpoint of 100–120"
+    }
+   ],
+   "note": "The August bar is the midpoint of Kpler's 100–120,000 b/d range. We have no later published figure.",
+   "src": "Kpler",
+   "url": "https://www.kpler.com/es/blog/middle-east-refining-under-pressure-damage-export-disruption-and-a-two-speed-recovery"
+  },
+  "timeline": [
+   {
+    "d": "2026-03-09",
+    "t": "Bapco declares force majeure after an Iranian drone strike hits Sitra. It was the second confirmed attack on the refinery since the war began.",
+    "src": "Argus Media",
+    "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2798255-bahrain-s-bapco-issues-force-majeure-after-refinery-hit"
+   },
+   {
+    "d": "2026-06",
+    "t": "Cargoes start loading onto Aframax tankers at Sitra for ship-to-ship transfers outside Hormuz, according to Kpler tracking.",
+    "src": "Argus Media",
+    "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2900066-bapco-draws-on-adnoc-kpc-fleet-to-sustain-exports"
+   },
+   {
+    "d": "2026-08",
+    "t": "Official data show the economy contracted in the first quarter. The refinery is the source of about 70% of government revenue.",
+    "src": "AGBI",
+    "url": "https://www.agbi.com/economy/2026/08/bahrains-economy-contracts-after-iran-war-hits-oil-output/"
+   },
+   {
+    "d": "2026-11-04",
+    "t": "Bapco says it relied on ships controlled by ADNOC and KPC to move products out after its storage tanks filled.",
+    "src": "Argus Media",
+    "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2900066-bapco-draws-on-adnoc-kpc-fleet-to-sustain-exports"
+   },
+   {
+    "d": "2026-11-18",
+    "t": "Bapco's chief executive says Sitra, hit six times, is weeks away from full capacity.",
+    "src": "The National",
+    "url": "https://www.thenationalnews.com/business/energy/2026/11/18/bahrains-war-hit-sitra-refinery-weeks-away-from-full-capacity-bapco-energies-ceo-says/"
+   }
+  ],
+  "map": {
+   "focus": [
+    "sitra",
+    "hormuz",
+    5.4
+   ],
+   "flows": [
+    {
+     "id": "si",
+     "label": "Sitra products via Hormuz",
+     "kind": "blocked",
+     "via": [
+      "sitra",
+      "gC",
+      "hormuz",
+      "g1"
+     ],
+     "n": "The normal export route for fuel from Sitra."
+    },
+    {
+     "id": "sts",
+     "label": "Ship-to-ship transfers outside the strait",
+     "kind": "sts",
+     "via": [
+      "hormuz",
+      "g1",
+      "jask"
+     ],
+     "n": "Aframax cargoes loaded at Sitra are transferred to other ships outside Hormuz, using vessels from ADNOC and KPC."
+    }
+   ],
+   "labels": [
+    [
+     "Sitra",
+     "sitra",
+     -2,
+     3,
+     "end"
+    ]
+   ]
+  }
+ },
+ "qatar": {
+  "name": "Qatar",
+  "slug": "qatar",
+  "kick": "Country brief · world's second-largest LNG exporter",
+  "asof": "2026-12-08",
+  "headline": "LNG exports are climbing back, mostly on ships with their transponders off.",
+  "lede": "Qatar normally ships more than 6.5 million tonnes of LNG a month. Kpler projects November at 3.3 million, the best since the war began. Iranian missiles knocked out about 17% of Ras Laffan's capacity in March, and QatarEnergy keeps extending force majeure month by month.",
+  "figs": [
+   {
+    "l": "LNG loadings, November",
+    "v": "41",
+    "u": "cargoes so far",
+    "n": "Up from 35 in October and 21 in September, per Kpler. Counted to 27 November.",
+    "src": "The National",
+    "url": "https://thenationalnews.com/business/energy/2026/11/27/qatar-lng-exports-hit-highest-level-since-war-began-despite-disruption-in-strait-of-hormuz"
+   },
+   {
+    "l": "Projected November exports",
+    "v": "3.3",
+    "u": "million tonnes",
+    "n": "Against more than 6.5 million tonnes a month before the war.",
+    "src": "The National",
+    "url": "https://thenationalnews.com/business/energy/2026/11/27/qatar-lng-exports-hit-highest-level-since-war-began-despite-disruption-in-strait-of-hormuz"
+   },
+   {
+    "l": "Ras Laffan capacity lost",
+    "v": "17%",
+    "u": "of export capacity",
+    "n": "From Iranian missile strikes in March. QatarEnergy says repairs to damaged units could take three to five years.",
+    "src": "Steptoe",
+    "url": "https://www.steptoe.com/en/news-publications/stepwise-risk-outlook/how-the-us-iran-war-is-shaping-qatars-future-and-the-global-lng-market.html"
+   },
+   {
+    "l": "Lost revenue",
+    "v": "$20bn",
+    "u": "a year",
+    "n": "The chief executive's estimate, as QatarEnergy declared long-term force majeure on contracts with buyers in China, South Korea, Italy and Belgium.",
+    "src": "The National",
+    "url": "https://thenationalnews.com/business/energy/2026/11/27/qatar-lng-exports-hit-highest-level-since-war-began-despite-disruption-in-strait-of-hormuz"
+   }
+  ],
+  "live": {
+   "osp": [
+    "Qatar Marine",
+    "Qatar Land"
+   ]
+  },
+  "chart": {
+   "title": "Qatar LNG loadings per month, cargoes (Kpler)",
+   "unit": "cargoes",
+   "bars": [
+    {
+     "l": "Sep 2026",
+     "v": 21
+    },
+    {
+     "l": "Oct 2026",
+     "v": 35
+    },
+    {
+     "l": "Nov 2026",
+     "v": 41,
+     "n": "to 27 Nov"
+    }
+   ],
+   "note": "Most loadings are AIS-dark, so tracking counts are estimates. Kpler says only about 15% of the Kuwait-bound ones show a signal.",
+   "src": "The National",
+   "url": "https://thenationalnews.com/business/energy/2026/11/27/qatar-lng-exports-hit-highest-level-since-war-began-despite-disruption-in-strait-of-hormuz"
+  },
+  "timeline": [
+   {
+    "d": "2026-03-02",
+    "t": "QatarEnergy halts LNG production after attacks on Ras Laffan and Mesaieed.",
+    "src": "Riviera Maritime Media",
+    "url": "https://www.rivieramm.com/news-content-hub/lng-supply-set-to-be-interrupted-for-weeks-after-qatarenergy-declares-force-majeure-88008"
+   },
+   {
+    "d": "2026-03-04",
+    "t": "QatarEnergy declares force majeure to affected buyers, including India's Petronet.",
+    "src": "Argus Media",
+    "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2795563-qatarenergy-issues-force-majeure-to-some-lng-buyers"
+   },
+   {
+    "d": "2026-09-28",
+    "t": "Force majeure is extended another month. QatarEnergy has been cancelling deliveries roughly once a month since the war began.",
+    "src": "The National",
+    "url": "https://thenationalnews.com/business/energy/2026/09/28/qatar-extends-lng-force-majeure-as-hormuz-disruption-threatens-winter-supply"
+   },
+   {
+    "d": "2026-10-29",
+    "t": "QatarEnergy turns to US LNG with a deal with Woodside to supply buyers while force majeure continues.",
+    "src": "The National",
+    "url": "https://www.thenationalnews.com/business/2026/10/29/qatarenergy-turns-to-us-lng-with-woodside-deal-as-hormuz-force-majeure-drags-on/"
+   },
+   {
+    "d": "2026-11-27",
+    "t": "Exports hit their highest level since the war began. Kpler says the rest of the cargoes loading outside the Gulf are loading dark and heading to Bangladesh, Pakistan, China, India, Japan and South Korea.",
+    "src": "The National",
+    "url": "https://thenationalnews.com/business/energy/2026/11/27/qatar-lng-exports-hit-highest-level-since-war-began-despite-disruption-in-strait-of-hormuz"
+   }
+  ],
+  "map": {
+   "focus": [
+    "rasl",
+    "hormuz",
+    5.2
+   ],
+   "flows": [
+    {
+     "id": "rl",
+     "label": "Ras Laffan LNG via Hormuz",
+     "kind": "blocked",
+     "via": [
+      "rasl",
+      "gC",
+      "hormuz",
+      "g1"
+     ],
+     "n": "The only seaborne route. Regular transits remain largely halted."
+    },
+    {
+     "id": "dk",
+     "label": "AIS-dark LNG transits",
+     "kind": "sts",
+     "via": [
+      "hormuz",
+      "g1",
+      "g2",
+      "g3"
+     ],
+     "n": "Ships crossing with transponders off. Kpler estimates these from other data, so counts are approximate."
+    }
+   ],
+   "labels": [
+    [
+     "Ras Laffan",
+     "rasl",
+     -2,
+     -2,
+     "end"
+    ]
+   ]
+  }
+ },
+ "oman": {
+  "name": "Oman",
+  "slug": "oman",
+  "kick": "Country brief · outside Hormuz · the Gulf's overflow",
+  "asof": "2026-12-08",
+  "headline": "All of Oman's oil and LNG leaves outside the strait, so its coast has become the Gulf's workaround.",
+  "lede": "Oman exported about 897,000 b/d of oil in 2025, mostly from Mina Al Fahal near Muscat. This year Sohar became a hub for ship-to-ship transfers, Duqm is being built up for storage, and Aramco is studying a pipeline across the Empty Quarter. Its terminals have also been targeted by drones.",
+  "figs": [
+   {
+    "l": "Oil exports, 2025 average",
+    "v": "0.90",
+    "u": "million b/d",
+    "n": "897,129 b/d, largely through Mina Al Fahal. Volumes in 2026 are not markedly different, as of June.",
+    "src": "Maritime Executive",
+    "url": "https://maritime-executive.com/index.php/article/omani-oil-exports-back-to-normal-after-drone-attack"
+   },
+   {
+    "l": "Mina Al Fahal loadings",
+    "v": "0.8–0.9",
+    "u": "million b/d",
+    "n": "Mostly to Asian buyers. The terminal sits on the Gulf of Oman, outside the strait.",
+    "src": "Al-Monitor",
+    "url": "https://www.al-monitor.com/index%2Ephp/originals/2026/06/oman-denies-disruption-key-oil-hub-after-reported-drone-attack"
+   },
+   {
+    "l": "Aramco pipeline to Duqm, under study",
+    "v": "$7bn",
+    "u": "1,000–1,200 km",
+    "n": "A route across the Empty Quarter. Aramco is studying it. No project has gone ahead.",
+    "src": "The National",
+    "url": "https://www.thenationalnews.com/business/energy/2026/10/19/oman-could-become-a-cornerstone-of-gulf-energy-security-but-risks-remain/"
+   },
+   {
+    "l": "Duqm crude storage goal",
+    "v": "40",
+    "u": "million barrels",
+    "n": "The long-term target for the onshore tank farm. OQ is also weighing two supertankers as floating storage.",
+    "src": "Transport Topics",
+    "url": "https://www.ttnews.com/articles/oman-boost-oil-storage-hormuz"
+   }
+  ],
+  "live": {
+   "osp": [
+    "Oman Export Blend"
+   ]
+  },
+  "timeline": [
+   {
+    "d": "2026-05",
+    "t": "US forces begin helping scores of ship-to-ship oil transfers to keep Gulf exports flowing, according to reports.",
+    "src": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/09/18/oman-oil-escape-route-how-ship-to-ship-transfers-work-despite-big"
+   },
+   {
+    "d": "2026-06-05",
+    "t": "Reports of a drone attack and explosion at Mina Al Fahal. Petroleum Development Oman says operations continue as normal.",
+    "src": "Maritime Executive",
+    "url": "https://maritime-executive.com/index.php/article/omani-oil-exports-back-to-normal-after-drone-attack"
+   },
+   {
+    "d": "2026-09-17",
+    "t": "Al Jazeera tracks Saudi Arabia's use of dark shipments and ship-to-ship transfers off Oman after the East-West pipeline outage.",
+    "src": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/9/17/from-yanbu-to-sohar-tracking-saudi-arabias-alternative-oil-routes"
+   },
+   {
+    "d": "2026-10-19",
+    "t": "The National reports that drones have attacked Oman's terminals at Mina Al Fahal, Duqm, Salalah and Sohar, and that Aramco is studying a pipeline to Duqm.",
+    "src": "The National",
+    "url": "https://www.thenationalnews.com/business/energy/2026/10/19/oman-could-become-a-cornerstone-of-gulf-energy-security-but-risks-remain/"
+   }
+  ],
+  "map": {
+   "focus": [
+    "sohar",
+    "duqm",
+    4.3
+   ],
+   "flows": [
+    {
+     "id": "mf",
+     "label": "Mina Al Fahal exports",
+     "kind": "active",
+     "via": [
+      "minaf",
+      "g2"
+     ],
+     "n": "Oman's main crude terminal, on the Gulf of Oman outside the strait."
+    },
+    {
+     "id": "so",
+     "label": "Sohar ship-to-ship transfers",
+     "kind": "sts",
+     "via": [
+      "hormuz",
+      "g1",
+      "sohar"
+     ],
+     "n": "A hub for ship-to-ship transfers of Gulf crude, according to Al Jazeera."
+    },
+    {
+     "id": "dq",
+     "label": "Aramco pipeline to Duqm (studied)",
+     "kind": "planned",
+     "via": [
+      "abq",
+      "duqm"
+     ],
+     "n": "Aramco is studying a 1,000–1,200 km line to Duqm, at about $7 billion. The straight line here is schematic."
+    }
+   ],
+   "labels": [
+    [
+     "Mina Al Fahal",
+     "minaf",
+     2,
+     -2
+    ],
+    [
+     "Sohar",
+     "sohar",
+     -2,
+     -2,
+     "end"
+    ],
+    [
+     "Duqm",
+     "duqm",
+     2,
+     3
+    ]
+   ]
   }
  }
 }
