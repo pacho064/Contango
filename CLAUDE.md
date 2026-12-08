@@ -10,7 +10,7 @@ Static site on GitHub Pages. GitHub Actions write JSON into `data/`; pages rende
 ## Design (v3, the original theme, refined)
 - Cream `#f7f7f5`, card `#fbfbf9`, ink `#0f0f0e`, navy `#1d4480`, red `#b33000`, teal `#4a7c6f`, amber `#8a5a00`. Dark mode supported.
 - Fonts: Cormorant Garamond (display), Source Serif 4 (body), IBM Plex Mono (data and labels).
-- Shared layer: `assets/site.css` (tokens, nav, ticker, footer, chart styles), `assets/site.js` (nav behaviour, data ticker), `assets/charts.js` (`ContangoCharts.line`, `.hbars`), `assets/region-map.js` (generated map of the Gulf, Red Sea and Suez).
+- Shared layer: `assets/site.css` (tokens, nav, ticker, footer, chart styles), `assets/site.js` (nav behaviour, data ticker), `assets/charts.js` (`ContangoCharts.line`, `.hbars`), `assets/region-map.js` (older generated map of the Gulf, Red Sea and Suez, no longer used on the homepage), `assets/world-map.js` (Natural Earth 110m world paths plus port coordinates in the same projection, generated offline with world-atlas and d3-geo).
 - Nav menus open on hover on desktop (site.js) and by click or keyboard everywhere. Nav and footer are generated: edit GROUPS in `tools/sync_shell.py`, then run `python3 tools/sync_shell.py`.
 
 ## Data pipelines
@@ -30,3 +30,4 @@ Static site on GitHub Pages. GitHub Actions write JSON into `data/`; pages rende
 
 ## Homepage
 - `index.html` is generated from a template (markers `<!--FONT-->`, `<!--NAV-->`, `<!--FOOTER-->`) through `tools/sync_shell.py`. v4 adds a dark hero and a "four desks" row (`renderDesks()` in the page script). Positioning: energy and strategic commodities, not Gulf crude only.
+- Homepage flow map (`#corridor`, `renderMap()`/`flSet()`): a pinned scroll scene with five steps. Lane volumes come from the IEA Hormuz page (2025: crude 14.95 mb/d, China+India 44%, Europe about 0.6 mb/d, rest computed as the remainder); the split of China from India and the individual destinations are not published, so lanes are grouped. Routes are schematic, not vessel positions. Chokepoint markers use `data/chokepoints-live.json` (IMF PortWatch). If the IEA figures change, edit `FL_TOT`, `FL_LANES` and `FL_STEPS` in `tools/index_template.html`.

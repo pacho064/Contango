@@ -97,7 +97,7 @@ button{cursor:pointer;background:none;border:none;color:inherit;font:inherit}
 }
 
 /* corridor: map + status table */
-.corr{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:0;border:1px solid var(--border);background:var(--card)}
+.corr{display:grid;grid-template-columns:minmax(0,1fr);gap:0;border:1px solid var(--border);background:var(--card)}
 .mapbox{position:relative;border-right:1px solid var(--border);background:var(--card)}
 .mapbox svg{display:block;width:100%;height:auto}
 .mapbox .legend{position:absolute;right:12px;top:10px;font-family:var(--mono);font-size:9px;color:var(--ink-3);background:color-mix(in srgb,var(--bg) 88%,transparent);padding:6px 9px;border:1px solid var(--border);line-height:1.7}
@@ -346,6 +346,63 @@ body{overflow-x:clip}
 .pgnav a:hover{color:var(--ink)}.pgnav a.on{color:var(--navy);border-bottom-color:var(--navy)}
 .sec{scroll-margin-top:110px}
 @media(max-width:980px){.wl{grid-template-columns:1fr;gap:20px}.ld{border-right:none;border-bottom:1px solid var(--border);min-height:0}.ld:last-child{border-bottom:none}}
+/* ---- flow map (scroll-driven) ---- */
+.fl{position:relative;height:calc(var(--n,5)*80vh + 100vh);--stick:92px;background:#0d0d0c;color:#ece6d8}
+.fl-s{position:sticky;top:var(--stick);height:calc(100vh - var(--stick));display:flex;flex-direction:column;overflow:hidden;max-width:1400px;margin:0 auto;padding:0 var(--gutter)}
+.fl-head{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end;padding:18px 0 12px;min-height:128px}
+.fl-kick{font:400 10.5px var(--mono);color:#9a9486;margin-bottom:6px}
+.fl-step h2{font-family:var(--cg);font-weight:500;font-size:clamp(26px,3.3vw,46px);line-height:1.02;margin-bottom:6px;color:#ece6d8}
+.fl-step p#fl-p{font-size:clamp(13px,1.1vw,15.5px);line-height:1.5;color:#b9b2a2;max-width:50em}
+.fl-step.swap{animation:flswap .55s cubic-bezier(.2,.7,.2,1)}
+@keyframes flswap{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.fl-dots{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end;max-width:360px}
+.fl-dots button{font:400 10.5px var(--mono);padding:6px 11px;border:1px solid #2e2d29;border-radius:99px;color:#9a9486;background:transparent;cursor:pointer;transition:all .3s}
+.fl-dots button:hover{color:#ece6d8;border-color:#5a574f}
+.fl-dots button.on{background:#ece6d8;color:#0d0d0c;border-color:#ece6d8}
+.fl-body{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) 340px;border:1px solid #2a2926;background:#0b1117}
+.fl-map{position:relative;min-height:0;overflow:hidden;border-right:1px solid #2a2926}
+.fl-map svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.fl-map .w-sea{fill:#0b1117}.fl-map .w-c{fill:#1b2027;stroke:#2b323b;stroke-width:.35}
+.fl-map .world{transition:transform 1.3s cubic-bezier(.22,.7,.15,1)}
+.fl-map .ln{fill:none;stroke-linecap:round;stroke-linejoin:round;transition:opacity .6s}
+.fl-map .ln.base{opacity:.34}
+.fl-map .ln.run{stroke:#fff;stroke-opacity:.7;stroke-dasharray:.6 4.4;animation:flrun 1.6s linear infinite}
+@keyframes flrun{to{stroke-dashoffset:-5}}
+.fl-map .dim{opacity:.08!important}
+.fl-map .lane{cursor:pointer}
+.fl-map .lane:hover .base,.fl-map .lane.sel .base{opacity:.6}
+.fl-map .pipe{fill:none;stroke:#5fb3a0;stroke-width:.9;stroke-dasharray:2.5 1.6;transition:opacity .6s}
+.fl-map .pt{fill:#ece6d8}.fl-map .tx{fill:#cfc8b8;font:400 4.6px var(--mono);paint-order:stroke;stroke:#0b1117;stroke-width:1.4;stroke-linejoin:round;transition:opacity .6s}
+.fl-map .tx.sea{fill:#5b6b7a;font-style:italic;stroke:none}
+.fl-map .mk{cursor:pointer;outline:none}.fl-map .mk:focus-visible circle.core{stroke:#fff;stroke-width:.7}
+.fl-map .mk .halo{fill:none;stroke-width:.6;opacity:.5}
+.fl-map .mk.sel circle.core{stroke:#fff;stroke-width:.7}
+.fl-map .live-off .halo{display:none}
+.fl-legend{position:absolute;left:12px;bottom:10px;font:400 9.5px var(--mono);color:#9a9486;background:rgba(11,17,23,.86);border:1px solid #2a2926;padding:7px 10px;line-height:1.75;pointer-events:none}
+.fl-legend i{display:inline-block;width:16px;height:4px;margin-right:7px;vertical-align:2px;border-radius:2px}
+.fl-panel{overflow:auto;background:#161615;padding:0 0 12px;font-size:12.5px;color:#cfc8b8}
+.fl-panel h3{font:400 10.5px var(--mono);color:#ece6d8;background:#232321;padding:9px 14px;margin:0;display:flex;justify-content:space-between;gap:8px}
+.fl-panel h3 span{color:#9a9486}
+.fl-kv{display:grid;grid-template-columns:118px 1fr;gap:5px 10px;padding:12px 14px;font-size:12px}
+.fl-kv dt{font-weight:600;color:#ece6d8}.fl-kv dd{margin:0;color:#cfc8b8}
+.fl-kv dd .dn{color:#e0561f}.fl-kv dd .up{color:#5fb3a0}
+.fl-bars{padding:6px 14px 4px}
+.fl-bar{display:grid;grid-template-columns:96px 1fr 52px;gap:8px;align-items:center;margin:7px 0;font:400 10.5px var(--mono);color:#b9b2a2}
+.fl-bar>div{height:10px;background:#232321;position:relative}.fl-bar>div b{position:absolute;left:0;top:0;bottom:0;transition:width .9s cubic-bezier(.22,.7,.15,1)}
+.fl-bar>span:last-child{text-align:right;color:#ece6d8}
+.fl-note{padding:4px 14px;font-size:11px;line-height:1.5;color:#9a9486}
+.fl-chart{padding:4px 14px 0}.fl-chart svg{display:block;width:100%;height:120px}.fl-chart rect{fill:#e0561f}
+.fl-chart .ax{font:400 9px var(--mono);color:#9a9486;display:flex;justify-content:space-between;margin-top:3px}
+.fl-chips{display:flex;flex-wrap:wrap;gap:5px;padding:6px 14px 2px}
+.fl-chips button{font:400 10px var(--mono);padding:4px 9px;border:1px solid #2e2d29;border-radius:99px;background:transparent;color:#9a9486;cursor:pointer}
+.fl-chips button.on{background:#ece6d8;color:#0d0d0c;border-color:#ece6d8}
+.fl-src{font:400 10px/1.5 var(--mono);color:#7d7871;padding:8px 0 10px}.fl-src a{color:#9a9486;text-decoration:underline}
+@media(max-width:900px),(prefers-reduced-motion:reduce){
+  .fl{height:auto}.fl-s{position:relative;top:0;height:auto;overflow:visible;padding-bottom:10px}
+  .fl-head{grid-template-columns:1fr}.fl-dots{justify-content:flex-start;max-width:none}
+  .fl-body{grid-template-columns:1fr;height:auto}.fl-map{height:84vw;min-height:300px;border-right:none;border-bottom:1px solid #2a2926}.fl-legend{display:none}
+  .fl-map .world{transition:none}.fl-map .ln.run{animation:none}
+}
 </style>
 </head>
 <body>
@@ -428,12 +485,25 @@ body{overflow-x:clip}
     <div class="box rvx" style="margin-top:14px"><div class="bh"><h3>How to read this board</h3></div><div class="bb notes2" id="gb-notes"></div></div>
   </section>
 
-  <section class="sec band dk" id="corridor" aria-labelledby="corr-h">
+  <section class="fl dk" id="corridor" aria-labelledby="corr-h" style="--n:5">
+    <div class="fl-s">
+      <div class="fl-head">
+        <div class="fl-step" id="fl-step"><p class="fl-kick" id="fl-kick"></p><h2 id="corr-h"></h2><p id="fl-p"></p></div>
+        <div class="fl-dots" id="fl-dots" role="tablist" aria-label="Flow map steps"></div>
+      </div>
+      <div class="fl-body">
+        <div class="fl-map" id="fl-map"></div>
+        <aside class="fl-panel" id="fl-panel" aria-live="polite"></aside>
+      </div>
+      <p class="fl-src" id="fl-src">Lane volumes: <a href="https://www.iea.org/about/oil-safety-and-emergency-response/strait-of-hormuz">IEA, Strait of Hormuz</a>, 2025 averages. The IEA does not split China from India or name every buyer, so lanes are grouped. Routes are schematic and are not vessel positions. Ship counts: <a href="https://portwatch.imf.org/">IMF PortWatch</a>.</p>
+    </div>
+  </section>
+
+  <section class="sec band dk" id="corr-tab" aria-label="Chokepoint vessel counts">
     <div class="band-in">
-    <div class="sh"><h2 id="corr-h">Ships through the corridor</h2><span class="meta" id="corr-meta">IMF PortWatch · vessels per day</span></div>
+    <div class="sh"><h2>Ship counts at each chokepoint</h2><span class="meta" id="corr-meta">IMF PortWatch · vessels per day</span></div>
     <p class="lede2" id="corr-lede"></p>
     <div class="corr rvx">
-      <div class="mapbox" id="mapbox"></div>
       <div class="ckt" id="ckt"></div>
     </div>
     <p class="note" id="corr-note"></p>
@@ -574,7 +644,7 @@ body{overflow-x:clip}
   </details>
 </main>
 <!--FOOTER-->
-<script src="assets/region-map.js"></script>
+<script src="assets/world-map.js"></script>
 <script src="assets/charts.js"></script>
 <script src="assets/site.js" defer></script>
 <script>
@@ -708,44 +778,189 @@ function renderGulf(){
   $('dv-meta').textContent=(o.cycle_label||'')+' · as reported';
 }
 
-/* ---------- map ---------- */
-function renderMap(){
-  var M=window.REGION_MAP,box=$('mapbox');box.textContent='';
+/* ---------- flow map ---------- */
+var FL={built:false,cur:-1,sel:null,svg:null,world:null,live:null,lbls:[]};
+var FL_TOT={crude:14.95,prod:4.93,all:19.87};
+var FL_LANES=[
+ {id:'rest',label:'Japan, Korea and the rest',share:null,mbd:null,col:'#d9a04a',via:['hormuz','g1','g2','g3','g4','g5','g6','g7','g8','g9','g10','j1','korea'],stub:[['korea','japan']],off:5,note:'Everything that is not China, India or Europe, including Japan, Korea, other Asia and the Americas. Computed as the remainder.'},
+ {id:'asia',label:'China and India',share:.44,mbd:null,col:'#e0561f',via:['hormuz','g1','g2','g3','g4','g5','g6','g7','g8','g9','g10','china'],stub:[['g2','india']],off:-5,note:'The IEA reports the two together (44% of Hormuz crude exports in 2025) and does not split them.'},
+ {id:'eu',label:'Europe',share:null,mbd:.6,col:'#6c9ad6',via:['hormuz','g1','g2','ad','bab','red1','suez','med1','med2','gib','at1','at2','ch1','ch2','europe'],stub:[],off:0,note:'About 600 kb/d, or 4% of Hormuz crude, reaches Europe through Bab el-Mandeb and Suez.'}
+];
+FL_LANES[1].mbd=FL_TOT.crude*.44;FL_LANES[2].share=.6/FL_TOT.crude;FL_LANES[0].mbd=FL_TOT.crude-FL_LANES[1].mbd-FL_LANES[2].mbd;FL_LANES[0].share=FL_LANES[0].mbd/FL_TOT.crude;
+var FL_STEPS=[
+ {k:'Oil through the Strait of Hormuz · 2025 average',t:'Twenty million barrels a day leave through one strait.',p:'Crude, condensate and products from Saudi Arabia, Iraq, the UAE, Kuwait, Iran and Qatar. Most of it goes east. Colour bands show where the crude goes; the widths are drawn in proportion to barrels.',f:['hormuz','g8',1.45],lane:null,tab:'Overview'},
+ {k:'Where the crude goes',t:'Asia takes about four of every five barrels.',p:'China and India together take 44% of the crude. Japan and Korea depend on the strait too, but the IEA publishes no separate figures for them.',f:['g2','sj',1.1],lane:['asia','rest'],tab:'Asia'},
+ {k:'The long way round',t:'Europe gets about 4%, by way of Bab el-Mandeb and Suez.',p:'Roughly 600 thousand barrels a day. The route runs through two other chokepoints, so a closure further up the chain hits it as well.',f:['hormuz','europe',1.15],lane:['eu'],tab:'Europe'},
+ {k:'Routes around the strait',t:'Only Saudi Arabia and the UAE can go around it.',p:'The East-West pipeline reaches Yanbu on the Red Sea. The Habshan–Fujairah pipeline reaches the Gulf of Oman, outside the strait. Together the spare capacity is estimated at 3.5 to 5.5 million b/d, well short of what normally passes.',f:['yanbu','fujairah',3.0],lane:[],pipes:true,tab:'Bypasses'},
+ {k:'Ship counts · IMF PortWatch',t:'Now: vessel counts at the chokepoints.',p:'',f:['hormuz','bab',2.3],lane:[],live:true,tab:'Right now'}
+];
+function flPts(keys){var X=window.WORLD_MAP.xy;return keys.map(function(k){return X[k];});}
+function flOffset(P,d){ if(!d)return P; return P.map(function(p,i){var a=P[Math.max(0,i-1)],b=P[Math.min(P.length-1,i+1)];var dx=b[0]-a[0],dy=b[1]-a[1],L=Math.hypot(dx,dy)||1;return[p[0]-dy/L*d,p[1]+dx/L*d];}); }
+function flCurve(P){ if(P.length<3)return 'M'+P.map(function(p){return p.join(',');}).join('L');
+  var d='M'+P[0][0].toFixed(1)+','+P[0][1].toFixed(1);
+  for(var i=0;i<P.length-1;i++){var p0=P[Math.max(0,i-1)],p1=P[i],p2=P[i+1],p3=P[Math.min(P.length-1,i+2)];
+    var c1=[p1[0]+(p2[0]-p0[0])/6,p1[1]+(p2[1]-p0[1])/6],c2=[p2[0]-(p3[0]-p1[0])/6,p2[1]-(p3[1]-p1[1])/6];
+    d+='C'+c1[0].toFixed(1)+','+c1[1].toFixed(1)+' '+c2[0].toFixed(1)+','+c2[1].toFixed(1)+' '+p2[0].toFixed(1)+','+p2[1].toFixed(1);}
+  return d;}
+function flWide(){return window.matchMedia('(min-width:901px)').matches&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches;}
+function flBuild(){
+  var M=window.WORLD_MAP,box=$('fl-map');box.textContent='';
   if(!M){box.appendChild(el('div','empty','Map data did not load.'));return;}
-  var svg=svgEl('svg',{viewBox:'0 170 '+M.W+' 520',role:'img','aria-label':'Map of the Gulf, Red Sea and Suez with vessel counts at Hormuz, Bab el-Mandeb and Suez'});
-  svgEl('rect',{x:0,y:0,width:M.W,height:M.H,class:'mp-sea'},svg);
-  M.countries.forEach(function(c){var p=svgEl('path',{d:c.d,class:'mp-c'},svg);var t=svgEl('title',{},p);t.textContent=c.n;});
-  M.seas.forEach(function(s){var t=svgEl('text',{x:s.xy[0],y:s.xy[1],class:'mp-s'},svg);t.textContent=s.n;});
-  M.labels.forEach(function(s){var t=svgEl('text',{x:s.xy[0],y:s.xy[1],class:'mp-t'},svg);t.textContent=s.n;});
-  svgEl('polyline',{points:M.route.map(function(p){return p.join(',');}).join(' '),class:'mp-route'},svg);
-  svgEl('polyline',{points:M.pipeline.map(function(p){return p.join(',');}).join(' '),class:'mp-pipe'},svg);
-  M.ports.forEach(function(p){
-    svgEl('rect',{x:p.xy[0]-3,y:p.xy[1]-3,width:6,height:6,class:'mp-port'},svg);
-    var t=svgEl('text',{x:p.xy[0]+7,y:p.xy[1]+3,class:'mp-pl'},svg);t.textContent=p.n;
+  var V=M.view,svg=svgEl('svg',{viewBox:V.join(' '),role:'img','aria-label':'World map of oil leaving the Strait of Hormuz by destination, with the two bypass pipelines and chokepoint vessel counts','preserveAspectRatio':'xMidYMid meet'});
+  svgEl('rect',{x:V[0]-400,y:V[1]-400,width:V[2]+800,height:V[3]+800,class:'w-sea'},svg);
+  var w=svgEl('g',{class:'world'},svg);
+  M.countries.forEach(function(c){svgEl('path',{d:c.d,class:'w-c'},w);});
+  var X=M.xy;
+  // bypass pipelines
+  FL.pipes=[];
+  [['East-West pipeline','abq','yanbu'],['Habshan–Fujairah pipeline','hab','fujairah']].forEach(function(p){var e=svgEl('path',{d:flCurve([X[p[1]],X[p[2]]]),class:'pipe',opacity:.55},w);var t=svgEl('title',{},e);t.textContent=p[0];FL.pipes.push(e);});
+  // lanes: widest first so thin ones sit on top
+  var PX=1.15;FL.lane={};
+  FL_LANES.slice().sort(function(a,b){return b.mbd-a.mbd;}).forEach(function(L){
+    var g=svgEl('g',{class:'lane',tabindex:0,role:'button','aria-label':L.label+', '+L.mbd.toFixed(1)+' million barrels a day'},w),wd=Math.max(1.3,L.mbd*PX*.42);
+    var segs=[flOffset(flPts(L.via),L.off*.3)].concat(L.stub.map(function(s){return flOffset(flPts(s),L.off*.3);}));
+    L.els=[];
+    segs.forEach(function(P,i){var d=flCurve(P),sw=i?Math.max(1.1,wd*.55):wd;
+      L.els.push(svgEl('path',{d:d,class:'ln base',stroke:L.col,'stroke-width':sw},g));
+      L.els.push(svgEl('path',{d:d,class:'ln run','stroke-width':Math.max(.5,sw*.16)},g));});
+    var tt=svgEl('title',{},g);tt.textContent=L.label+': '+L.mbd.toFixed(1)+' million b/d';
+    g.addEventListener('click',function(){flSelect('lane:'+L.id);});
+    g.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();flSelect('lane:'+L.id);}});
+    L.g=g;FL.lane[L.id]=L;
   });
-  var first=true;
-  ['hormuz','bab_el_mandeb','suez'].forEach(function(k){
-    var d=ckD(k),xy=M.choke[k],g=svgEl('g',{class:'mp-mk',tabindex:0},svg),L=d&&d.latest&&ok(d.latest.n_total)?d.latest.n_total:null;
-    var pc=d&&ok(d.change_vs_year_earlier_pct_computed)?d.change_vs_year_earlier_pct_computed:null;
-    var col=pc==null?'#7d7871':pc<=-20?'#b33000':pc<0?'#8a5a00':'#4a7c6f';
-    var r=L==null?8:Math.min(30,9+Math.sqrt(L)*2.1);
-    var halo=svgEl('circle',{cx:xy[0],cy:xy[1],r:r+5,class:'mp-halo',stroke:col},g);
-    if(first&&L!=null&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){svgEl('animate',{attributeName:'r',values:(r+3)+';'+(r+11)+';'+(r+3),dur:'3s',repeatCount:'indefinite'},halo);svgEl('animate',{attributeName:'opacity',values:'.6;.05;.6',dur:'3s',repeatCount:'indefinite'},halo);first=false;}
-    svgEl('circle',{cx:xy[0],cy:xy[1],r:r,fill:col,'fill-opacity':.88},g);
-    var left=k==='suez'?false:true;
-    var tx=xy[0]+(left?-(r+10):(r+10)),anchor=left?'end':'start';
-    if(k==='hormuz'){tx=xy[0]+r+10;anchor='start';}
-    var n=svgEl('text',{x:tx,y:xy[1]-3,class:'mp-mn','text-anchor':anchor},g);n.textContent=CK_LABELS[k];
-    var v=svgEl('text',{x:tx,y:xy[1]+12,class:'mp-ml','text-anchor':anchor},g);v.textContent=L==null?'no count':L+' vessels'+(pc==null?'':' · '+sgn(pc,0)+'% y/y');
-    var tt=svgEl('title',{},g);tt.textContent=CK_LABELS[k]+(L==null?'':': '+L+' vessels on '+day(d.latest.date));
-  });
-  box.appendChild(svg);
-  var lg=el('div','legend');
-  [['#b33000','down 20% or more on a year earlier'],['#8a5a00','down less than 20%'],['#4a7c6f','up on a year earlier']].forEach(function(x){var r=el('div');var i=el('i');i.style.background=x[0];r.appendChild(i);r.appendChild(document.createTextNode(x[1]));lg.appendChild(r);});
-  var r2=el('div');r2.textContent='Dots sized by vessels a day. Dashed line: indicative route.';lg.appendChild(r2);
-  var r3=el('div');r3.textContent='Green dashes: East-West pipeline to Yanbu.';lg.appendChild(r3);
+  // labels
+  FL.lbls=[];
+  function lbl(n,key,dx,dy,cls,anchor){var xy=X[key];var t=svgEl('text',{x:xy[0]+dx,y:xy[1]+dy,class:'tx '+(cls||''),'text-anchor':anchor||'start'},w);t.textContent=n;FL.lbls.push(t);return t;}
+  [['China','china',-2.5,-3,'','end'],['India','india',0,5,'','middle'],['Korea','korea',-3,-2.5,'','end'],['Japan','japan',2.5,1.5],['Europe','europe',3,-2],['Yanbu','yanbu',-2.5,3,'','end'],['Fujairah','fujairah',2.5,6]].forEach(function(a){lbl.apply(null,a);});
+  FL.mkg=svgEl('g',{},w);
+  svg.appendChild(w);FL.svg=svg;FL.world=w;box.appendChild(svg);
+  var lg=el('div','fl-legend');
+  FL_LANES.forEach(function(L){var r=el('div');var i=el('i');i.style.background=L.col;r.appendChild(i);r.appendChild(document.createTextNode(L.label+' · '+L.mbd.toFixed(1)+' mb/d'));lg.appendChild(r);});
+  var r2=el('div');var i2=el('i');i2.style.background='transparent';i2.style.borderTop='2px dashed #5fb3a0';i2.style.height='0';r2.appendChild(i2);r2.appendChild(document.createTextNode('Bypass pipelines'));lg.appendChild(r2);
+  var r3=el('div','');r3.textContent='Crude only. Width is proportional to barrels.';r3.style.color='#7d7871';lg.appendChild(r3);
   box.appendChild(lg);
+  // dots
+  var dots=$('fl-dots');dots.textContent='';
+  FL_STEPS.forEach(function(s,i){var b=el('button',null,s.tab);b.type='button';b.setAttribute('role','tab');b.addEventListener('click',function(){flGo(i);});dots.appendChild(b);});
+  FL.built=true;
 }
+function flMarkers(){
+  if(!FL.built)return;var M=window.WORLD_MAP,X=M.xy,g=FL.mkg;g.textContent='';FL.lbls=FL.lbls.filter(function(t){return t.isConnected;});
+  var show=FL_STEPS[FL.cur]&&FL_STEPS[FL.cur].live;
+  var pos={hormuz:'hormuz',bab_el_mandeb:'bab',suez:'suez',cape:'cape'};
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  CK_ORDER.forEach(function(k){
+    var d=ckD(k),xy=X[pos[k]],L=d&&d.latest&&ok(d.latest.n_total)?d.latest.n_total:null,pc=d&&ok(d.change_vs_year_earlier_pct_computed)?d.change_vs_year_earlier_pct_computed:null;
+    var col=pc==null?'#7d7871':pc<=-20?'#e0561f':pc<0?'#d9a04a':'#5fb3a0';
+    var r=L==null?1.6:Math.min(4.6,1.3+Math.sqrt(L)*.5);
+    var m=svgEl('g',{class:'mk'+(FL.sel===k?' sel':''),tabindex:0,role:'button','aria-label':CK_LABELS[k]+(L==null?'':': '+L+' vessels')},g);
+    var h=svgEl('circle',{cx:xy[0],cy:xy[1],r:r+1.5,class:'halo',stroke:col},m);
+    if(show&&!reduce&&L!=null){svgEl('animate',{attributeName:'r',values:(r+1)+';'+(r+5)+';'+(r+1),dur:'2.8s',repeatCount:'indefinite'},h);svgEl('animate',{attributeName:'opacity',values:'.7;.05;.7',dur:'2.8s',repeatCount:'indefinite'},h);}
+    svgEl('circle',{cx:xy[0],cy:xy[1],r:r,class:'core',fill:col,'fill-opacity':.92},m);
+    var t=svgEl('text',{x:xy[0]+r+2.5,y:xy[1]+1.5,class:'tx'},m);t.textContent=CK_LABELS[k]+(show&&L!=null?' · '+L:'');FL.lbls.push(t);
+    m.addEventListener('click',function(){flSelect(k);});
+    m.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();flSelect(k);}});
+  });
+  flScaleLabels();
+}
+function flScaleLabels(){var s=FL.scale||1;FL.lbls.forEach(function(t){if(t.isConnected===false)return;t.style.fontSize=(4.6/s).toFixed(2)+'px';t.style.strokeWidth=(1.4/s).toFixed(2)+'px';});}
+function flBars(rows,max,unit){
+  var b=el('div','fl-bars');
+  rows.forEach(function(r){var row=el('div','fl-bar');row.appendChild(el('span',null,r.n));var t=el('div');var f=document.createElement('b');f.style.background=r.c;f.style.width='0%';t.appendChild(f);row.appendChild(t);row.appendChild(el('span',null,r.v));b.appendChild(row);
+    requestAnimationFrame(function(){requestAnimationFrame(function(){f.style.width=Math.max(1.5,r.x/max*100)+'%';});});});
+  return b;}
+function flKV(rows){var dl=el('dl','fl-kv');rows.forEach(function(r){dl.appendChild(el('dt',null,r[0]));var dd=el('dd');if(r[2]){dd.appendChild(el('span',r[2],r[1]));}else dd.textContent=r[1];dl.appendChild(dd);});return dl;}
+function flChart(series){
+  var ser=(series||[]).filter(function(r){return r&&ok(r.n_total);}),box=el('div','fl-chart');
+  if(!ser.length){box.appendChild(el('div','empty','No daily series.'));return box;}
+  var svg=svgEl('svg',{viewBox:'0 0 300 120',preserveAspectRatio:'none',role:'img','aria-label':'Vessels per day, last 60 days'}),max=Math.max.apply(null,[1].concat(ser.map(function(r){return r.n_total;}))),w=300/ser.length;
+  [0,.5,1].forEach(function(f){svgEl('line',{x1:0,x2:300,y1:118-f*110,y2:118-f*110,stroke:'#2a2926','stroke-width':.5},svg);});
+  ser.forEach(function(r,i){var h=Math.max(.8,r.n_total/max*110);var rc=svgEl('rect',{x:(i*w+.4).toFixed(1),y:(118-h).toFixed(1),width:Math.max(.5,w-.8).toFixed(1),height:h.toFixed(1)},svg);var t=svgEl('title',{},rc);t.textContent=day(r.date)+': '+r.n_total+' vessels';});
+  box.appendChild(svg);var ax=el('div','ax');ax.appendChild(el('span',null,dayS(ser[0].date)));ax.appendChild(el('span',null,'peak '+max+' a day'));ax.appendChild(el('span',null,dayS(ser[ser.length-1].date)));box.appendChild(ax);return box;}
+function flPanelChoke(k){
+  var P=$('fl-panel');P.textContent='';var d=ckD(k);
+  var h=el('h3');h.appendChild(document.createTextNode(CK_LABELS[k]));h.appendChild(el('span',null,'PortWatch'));P.appendChild(h);
+  if(!d||!d.latest||!ok(d.latest.n_total)){P.appendChild(el('div','fl-note','No count in the latest PortWatch update.'));return;}
+  var L=d.latest,a=d.avg7_computed,y=d.avg7_year_earlier_computed,pc=d.change_vs_year_earlier_pct_computed;
+  var rows=[['Data day',day(L.date)],['Vessels',String(L.n_total)+(ok(L.n_tanker)?' ('+L.n_tanker+' tankers)':'')],['7-day average',a&&ok(a.value)?a.value.toFixed(1):'n/a']];
+  if(y&&ok(y.value))rows.push(['Year earlier',y.value.toFixed(1)+' (same 7 days)']);
+  if(ok(pc))rows.push(['Change',sgn(pc,0)+'%',pc<0?'dn':'up']);
+  P.appendChild(flKV(rows));P.appendChild(flChart(d.series));
+  P.appendChild(el('div','fl-note','Vessels counted by AIS, not barrels. Last 60 days. IMF PortWatch publishes several days late.'));
+  var c=el('div','fl-chips');CK_ORDER.forEach(function(q){var b=el('button',q===k?'on':'',CK_LABELS[q]);b.type='button';b.addEventListener('click',function(){flSelect(q);});c.appendChild(b);});P.appendChild(c);
+}
+function flPanelLane(id){
+  var P=$('fl-panel');P.textContent='';var L=FL.lane[id];
+  var h=el('h3');h.appendChild(document.createTextNode(L.label));h.appendChild(el('span',null,'IEA · 2025'));P.appendChild(h);
+  P.appendChild(flKV([['Crude','≈ '+L.mbd.toFixed(1)+' million b/d'],['Share',(L.share*100).toFixed(0)+'% of Hormuz crude exports']]));
+  P.appendChild(el('div','fl-note',L.note));
+  P.appendChild(flBars(FL_LANES.map(function(q){return{n:q.label.replace('Japan, Korea and the rest','Japan, Korea, rest'),c:q.col,x:q.mbd,v:q.mbd.toFixed(1)};}),FL_TOT.crude*.6));
+  P.appendChild(el('div','fl-note','Computed from the IEA’s published shares of 14.95 million b/d of crude. Million barrels a day.'));
+}
+function flPanelStep(i){
+  var P=$('fl-panel');P.textContent='';var S=FL_STEPS[i];
+  if(i===0){
+    var h=el('h3');h.appendChild(document.createTextNode('Hormuz oil flows'));h.appendChild(el('span',null,'IEA · 2025'));P.appendChild(h);
+    P.appendChild(flKV([['Crude oil',FL_TOT.crude.toFixed(2)+' million b/d'],['Products',FL_TOT.prod.toFixed(2)+' million b/d'],['Total',FL_TOT.all.toFixed(2)+' million b/d'],['Share of seaborne oil','about 25%'],['Bound for Asia','about 80%']]));
+    P.appendChild(flBars([{n:'Crude',c:'#e0561f',x:FL_TOT.crude,v:FL_TOT.crude.toFixed(1)},{n:'Products',c:'#d9a04a',x:FL_TOT.prod,v:FL_TOT.prod.toFixed(1)}],FL_TOT.all*.8));
+    P.appendChild(el('div','fl-note','Tap a lane or a chokepoint on the map for detail.'));
+  }else if(i===1||i===2){
+    flPanelLane(i===1?'asia':'eu');
+  }else if(i===3){
+    var h2=el('h3');h2.appendChild(document.createTextNode('Bypass pipelines'));h2.appendChild(el('span',null,'IEA · 2025–26'));P.appendChild(h2);
+    P.appendChild(flBars([{n:'Normal Hormuz flow',c:'#e0561f',x:FL_TOT.all,v:'19.9'},{n:'Spare, high end',c:'#5fb3a0',x:5.5,v:'5.5'},{n:'Spare, low end',c:'#5fb3a0',x:3.5,v:'3.5'}],FL_TOT.all));
+    P.appendChild(flKV([['East-West','Abqaiq to Yanbu. Design 5 mb/d; about 2 mb/d in use early 2026'],['Habshan–Fujairah','UAE, 400 km. Nameplate 1.5 mb/d; exports about 1.1 mb/d'],['Iran Jask','Reported 1 mb/d, effectively not operating']]));
+    P.appendChild(el('div','fl-note','Million barrels a day. Bypass spare capacity is the IEA’s estimate of 3.5 to 5.5 million b/d combined.'));
+  }else{ flPanelChoke(FL.sel&&CK_ORDER.indexOf(FL.sel)>=0?FL.sel:'hormuz'); }
+}
+function flSelect(id){
+  if(id.indexOf('lane:')===0){FL.sel=id;flPanelLane(id.slice(5));}
+  else{FL.sel=id;flPanelChoke(id);}
+  flMarkers();
+}
+function flApply(){
+  var S=FL_STEPS[FL.cur],X=window.WORLD_MAP.xy,V=window.WORLD_MAP.view;
+  // camera
+  var A=X[S.f[0]],B=X[S.f[1]],fx=(A[0]+B[0])/2,fy=(A[1]+B[1])/2,sc=S.f[2];
+  var cx=V[0]+V[2]/2,cy=V[1]+V[3]/2;
+  FL.scale=sc;FL.world.style.transform='translate('+(cx-fx*sc).toFixed(1)+'px,'+(cy-fy*sc).toFixed(1)+'px) scale('+sc+')';
+  // lanes
+  FL_LANES.forEach(function(L){var on=!S.lane||S.lane.indexOf(L.id)>=0;L.els.forEach(function(e){e.classList.toggle('dim',!!(!on||S.pipes||S.live));});});
+  FL.pipes.forEach(function(p){p.style.opacity=S.pipes?1:(S.live?.0:.45);});
+  flMarkers();
+}
+function flSet(i,force){
+  if(!FL.built)return;i=Math.max(0,Math.min(FL_STEPS.length-1,i));if(i===FL.cur&&!force)return;
+  var changed=i!==FL.cur;FL.cur=i;if(changed)FL.sel=null;
+  var S=FL_STEPS[i],st=$('fl-step');
+  $('fl-kick').textContent=S.k;$('corr-h').textContent=S.t;
+  var p=S.p;
+  if(S.live){var h=ckD('hormuz'),L=h&&h.latest;
+    if(L&&ok(L.n_total)){var a=h.avg7_computed,y=h.avg7_year_earlier_computed,pc=h.change_vs_year_earlier_pct_computed;
+      p=L.n_total+' vessel'+(L.n_total===1?'':'s')+' crossed the Strait of Hormuz on '+day(L.date)+'.'+(a&&y&&ok(a.value)&&ok(y.value)?' The 7-day average is '+a.value.toFixed(1)+' a day, against '+y.value.toFixed(1)+' for the same days a year earlier'+(ok(pc)?' ('+sgn(pc,0)+'%)':'')+'.':'')+' Counts are vessels, not barrels, and PortWatch runs several days behind. Tap a marker for its 60-day history.';
+    }else p='Vessel counts have not loaded yet. They come from IMF PortWatch and refresh once a day.';
+  }
+  $('fl-p').textContent=p;
+  if(changed){st.classList.remove('swap');void st.offsetWidth;st.classList.add('swap');}
+  [].forEach.call($('fl-dots').children,function(b,k){b.classList.toggle('on',k===i);b.setAttribute('aria-selected',k===i?'true':'false');});
+  flApply();flPanelStep(i);
+}
+function flGo(i){
+  if(flWide()){var pin=$('corridor'),total=pin.offsetHeight-innerHeight,top=pin.getBoundingClientRect().top+scrollY;window.scrollTo({top:top+((i+.5)/FL_STEPS.length)*total,behavior:'smooth'});}
+  else flSet(i);
+}
+function renderMap(){
+  if(!FL.built){flBuild();if(!FL.built)return;flSet(0,true);}
+  else flSet(FL.cur<0?0:FL.cur,true);
+}
+(function(){
+  var tick=false;
+  function on(){tick=false;if(!FL.built||!flWide())return;var pin=$('corridor');if(!pin)return;var r=pin.getBoundingClientRect(),total=pin.offsetHeight-innerHeight;if(r.top<=innerHeight&&r.bottom>=0){var p=Math.min(.9999,Math.max(0,-(r.top-92)/total));flSet(Math.floor(p*FL_STEPS.length));}}
+  var hero=document.getElementById('top'),hin=hero&&hero.querySelector('.h4-in'),hbg=hero&&hero.querySelector('.h4-bg'),still=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function mast(){if(!hin||still)return;var p=Math.min(1,Math.max(0,scrollY/(hero.offsetHeight*.8)));hin.style.opacity=String(1-p*1.1);hin.style.transform='translateY('+(p*-36)+'px)';if(hbg)hbg.style.transform='translateY('+(scrollY*.16)+'px)';}
+  window.addEventListener('scroll',function(){mast();if(!tick){tick=true;requestAnimationFrame(on);}},{passive:true});
+  window.addEventListener('resize',on);mast();
+})();
 
 /* ---------- chokepoint table ---------- */
 function miniBars(series){
