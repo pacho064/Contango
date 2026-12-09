@@ -184,13 +184,15 @@ body{animation:fadeIn .25s ease-in}
 
 <div class="ph">
   <div class="ph-inner">
-    <div class="ph-label">Analysis · OPEC+ · Updated July 2026</div>
+    <div class="ph-label">Analysis · OPEC+ compliance · Current figures 9 Dec 2026</div>
     <h1 class="ph-title">The pattern, not the snapshot</h1>
     <div class="ph-sub">Iraq overproduced its quota for 16 consecutive months before force majeure. Kazakhstan broke records. Russia runs soft. The current month's compliance number is the wrong thing to watch — the 12-month pattern reveals the politics.</div>
     <div class="ph-src">Sources: OPEC JMMC communiqués 2024–2026 · Argus Media · Commodity Context (Rory Johnston) · Reuters output survey · IEA Oil Market Report · OPEC secondary source estimates · March 2026</div>
   </div>
 </div>
 
+<section class="cy" id="an-root" aria-label="Current figures"><div class="cy-in"><p class="cy-empty">Loading current figures…</p></div></section>
+<div class="cy-arch"><div><b>The analysis below is older</b>Written July 2026 and March 2026. Dates are given where it quotes numbers. Where it disagrees with the current figures above, use the figures above.</div></div>
 <div class="main">
 <div class="content">
 
@@ -582,5 +584,5 @@ document.addEventListener('DOMContentLoaded', renderChart);
 <script>/* live "data last updated" stamp from data/prices.json — stays hidden on any failure */
 (function(){fetch('data/prices.json?_='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():null;}).then(function(d){if(!d||!d._updated)return;var t=new Date(d._updated);if(isNaN(t.getTime()))return;var box=document.getElementById('data-updated'),el=document.getElementById('data-updated-date');if(box&&el){el.textContent=t.toLocaleDateString('en-US',{year:'numeric',month:'short',day:'numeric'});box.style.display='';}}).catch(function(){});})();
 </script>
-<script src="assets/site.js" defer></script></body>
+<script src="assets/site.js" defer></script><script src="assets/country.js"></script><script src="assets/analysis.js"></script><script>renderAnalysis("an-root","opec");</script></body>
 </html>

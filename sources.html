@@ -149,6 +149,11 @@
       </div>
     </section>
 
+    <section class="card" id="health">
+      <div class="head">Data health</div>
+      <div class="body"><p class="p" id="health-note">Checking how old each data file is…</p><div class="list" id="health-list"></div></div>
+    </section>
+
     <section class="card">
       <div class="head">Coverage gaps to close next</div>
       <div class="body">
@@ -161,6 +166,15 @@
     <p class="foot">Contango Energy · Source registry v1</p>
   <div id="data-updated" style="display:none;text-align:center;font-family:var(--mono,monospace);font-size:9px;letter-spacing:.04em;opacity:.6;padding:10px 0 4px">Updated: <span id="data-updated-date"></span></div>
 </main>
+<script>(function(){var n=document.getElementById('health-note'),L=document.getElementById('health-list');if(!n)return;
+fetch('data/health.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).then(function(H){
+ if(!H){n.textContent='The freshness report did not load.';return;}
+ var st=H.files.filter(function(f){return f.status!=='fresh';}).length;
+ n.textContent='Report built '+H._updated.slice(0,10)+'. '+(st?st+' of '+H.files.length+' files are older than their normal refresh interval.':'All '+H.files.length+' files are within their refresh interval.');
+ H.files.forEach(function(f){var it=document.createElement('div');it.className='item';var k=document.createElement('div');k.className='k';k.textContent=f.status+(f.age_hours!=null?' · '+(f.age_hours>=48?Math.round(f.age_hours/24)+' days old':Math.round(f.age_hours)+' hours old'):'');
+ if(f.status!=='fresh')k.style.color='#b33000';
+ var v=document.createElement('div');v.className='v';v.textContent=f.label+' ('+f.file+'). '+f.how+'.';it.appendChild(k);it.appendChild(v);L.appendChild(it);});
+}).catch(function(){n.textContent='The freshness report did not load.';});})();</script>
 <script>/* live "data last updated" stamp from data/prices.json — stays hidden on any failure */
 (function(){fetch('data/prices.json?_='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():null;}).then(function(d){if(!d||!d._updated)return;var t=new Date(d._updated);if(isNaN(t.getTime()))return;var box=document.getElementById('data-updated'),el=document.getElementById('data-updated-date');if(box&&el){el.textContent=t.toLocaleDateString('en-US',{year:'numeric',month:'short',day:'numeric'});box.style.display='';}}).catch(function(){});})();
 </script>

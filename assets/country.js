@@ -60,7 +60,7 @@
  function chart(C){
   var box=el('div','cy-chart');box.appendChild(el('h3',null,C.title));var mx=Math.max.apply(null,C.bars.map(function(b){return b.v;}))*1.12;
   var W=520,H=210,pad=34,bw=(W-pad*2)/C.bars.length,svg=sv('svg',{viewBox:'0 0 '+W+' '+H,role:'img','aria-label':C.title});
-  [0,.5,1].forEach(function(f){var y=H-30-f*(H-64);sv('line',{x1:pad-6,x2:W-pad+6,y1:y,y2:y,stroke:'#2e2d29','stroke-width':1},svg);var t=sv('text',{x:pad-10,y:y+3,'text-anchor':'end',class:'cy-ax'},svg);t.textContent=(mx*f/1.12*1.12).toFixed(0);});
+  [0,.5,1].forEach(function(f){var y=H-30-f*(H-64);sv('line',{x1:pad-6,x2:W-pad+6,y1:y,y2:y,stroke:'#2e2d29','stroke-width':1},svg);var t=sv('text',{x:pad-10,y:y+3,'text-anchor':'end',class:'cy-ax'},svg);var tv=mx*f/1.12;t.textContent=tv>=10?tv.toFixed(0):tv>=1?tv.toFixed(1):tv.toFixed(2);});
   C.bars.forEach(function(b,i){var hh=Math.max(2,b.v/mx*(H-64)),x=pad+i*bw+bw*.18,w=bw*.64,y=H-30-hh;
    var r=sv('rect',{x:x,y:H-30,width:w,height:0,fill:b.alt?'#d9a04a':'#5fb3a0',class:'cy-bar'},svg);r.dataset.y=y;r.dataset.h=hh;
    var vt=sv('text',{x:x+w/2,y:y-6,'text-anchor':'middle',class:'cy-bv'},svg);vt.textContent=b.v===0?'0':b.v<1?b.v.toFixed(2):b.v%1?b.v.toFixed(b.v>=10?1:2):String(b.v);
@@ -72,6 +72,7 @@
   return box;}
  function timeline(T){var box=el('div','cy-tl');box.appendChild(el('h3',null,'What has happened'));var ol=el('ol');T.forEach(function(e){var li=el('li','cy-r');li.appendChild(el('time',null,fmtDate(e.d)));var d=el('div');d.appendChild(el('p',null,e.t));var s=el('span');s.appendChild(link(e.src,e.url));d.appendChild(s);li.appendChild(d);ol.appendChild(li);});box.appendChild(ol);return box;}
 
+ window.CY={timeline:timeline,el:el,sv:sv,fj:fj,link:link,fmtDate:fmtDate,figCard:figCard,chart:chart,ok:ok};
  window.renderCountry=function(rootId,key){
   var root=document.getElementById(rootId);if(!root)return;
   Promise.all([fj('data/countries.json'),fj('data/osp.json'),fj('data/free-prices.json'),fj('data/chokepoints-live.json')]).then(function(r){
