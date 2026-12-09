@@ -164,13 +164,15 @@ body{animation:fadeIn .25s ease-in}
 
 <div class="ph">
   <div class="ph-inner">
-    <div class="ph-label">Analysis · OSP system · Updated March 2026</div>
+    <div class="ph-label">Analysis · OSP decoder · Current figures 9 Dec 2026</div>
     <h1 class="ph-title">Reading the number behind the number</h1>
     <div class="ph-sub">The Arab Light OSP differential is not a market price. It is a political decision published once a month. When Aramco moves it by $2.40 in a single month, that is a signal. This page explains what the signal says — and why the current situation is unlike any previous OSP cycle.</div>
     <div class="ph-src">Sources: Saudi Aramco monthly OSP releases · Argaam · Arab News · Zawya · Business Standard · MacroMicro OSP series · S&P Platts · March 2026</div>
   </div>
 </div>
 
+<section class="cy" id="an-root" aria-label="Current figures"><div class="cy-in"><p class="cy-empty">Loading current figures…</p></div></section>
+<div class="cy-arch"><div><b>The analysis below is older</b>Written March and April 2026. Dates are given where it quotes numbers. Where it disagrees with the current figures above, use the figures above.</div></div>
 <div class="main">
 <div class="content">
 
@@ -541,7 +543,7 @@ document.addEventListener('DOMContentLoaded', renderOSPChart);
 <script>/* live "data last updated" stamp from data/prices.json — stays hidden on any failure */
 (function(){fetch('data/prices.json?_='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():null;}).then(function(d){if(!d||!d._updated)return;var t=new Date(d._updated);if(isNaN(t.getTime()))return;var box=document.getElementById('data-updated'),el=document.getElementById('data-updated-date');if(box&&el){el.textContent=t.toLocaleDateString('en-US',{year:'numeric',month:'short',day:'numeric'});box.style.display='';}}).catch(function(){});})();
 </script>
-<script src="assets/site.js" defer></script><script>
+<script src="assets/site.js" defer></script><script src="assets/country.js"></script><script src="assets/analysis.js"></script><script>renderAnalysis("an-root","osp");</script><script>
 (function(){
   function h(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}
   fetch('data/osp.json?_='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():null;}).then(function(d){

@@ -1,0 +1,122 @@
+{
+ "_updated": "2026-12-09T14:25:53Z",
+ "files": [
+  {
+   "file": "data/free-prices.json",
+   "label": "Futures, bunker fuel and Dubai benchmark",
+   "how": "Automatic, weekdays every 15 minutes",
+   "max_age_hours": 72,
+   "stamp": "2026-12-09T02:44:03Z",
+   "age_hours": 11.7,
+   "status": "fresh"
+  },
+  {
+   "file": "data/prices.json",
+   "label": "EIA benchmarks, production, chokepoint list",
+   "how": "Automatic, weekdays. Some fields inside are hand-typed",
+   "max_age_hours": 96,
+   "stamp": "2026-12-09T03:24:16.395794Z",
+   "age_hours": 11.0,
+   "status": "fresh"
+  },
+  {
+   "file": "data/chokepoints-live.json",
+   "label": "Ship counts at chokepoints (IMF PortWatch)",
+   "how": "Automatic, daily",
+   "max_age_hours": 72,
+   "stamp": "2026-12-08T20:40:30Z",
+   "age_hours": 17.8,
+   "status": "fresh"
+  },
+  {
+   "file": "data/gas-storage.json",
+   "label": "EU gas storage",
+   "how": "Automatic, daily",
+   "max_age_hours": 72,
+   "stamp": "2026-12-08T19:44:51Z",
+   "age_hours": 18.7,
+   "status": "fresh"
+  },
+  {
+   "file": "data/news-feed.json",
+   "label": "Latest headlines",
+   "how": "Automatic, every 2 hours",
+   "max_age_hours": 12,
+   "stamp": "2026-12-09T03:38:54Z",
+   "age_hours": 10.8,
+   "status": "fresh"
+  },
+  {
+   "file": "data/minerals-news.json",
+   "label": "Critical-minerals headlines",
+   "how": "Automatic, every 3 hours",
+   "max_age_hours": 12,
+   "stamp": "2026-12-09T11:49:55Z",
+   "age_hours": 2.6,
+   "status": "fresh"
+  },
+  {
+   "file": "data/critical-minerals.json",
+   "label": "US import dependence (UN Comtrade)",
+   "how": "Automatic, monthly",
+   "max_age_hours": 1080,
+   "stamp": "2026-12-03T05:15:12Z",
+   "age_hours": 153.2,
+   "status": "fresh"
+  },
+  {
+   "file": "data/osp.json",
+   "label": "Official selling prices ledger",
+   "how": "By hand, monthly (Aramco publishes about the 5th)",
+   "max_age_hours": 960,
+   "stamp": "2026-12-07",
+   "age_hours": 62.4,
+   "status": "fresh"
+  },
+  {
+   "file": "data/analysis.json",
+   "label": "Current figures on the four analysis pages",
+   "how": "By hand, after each IEA report",
+   "max_age_hours": 840,
+   "stamp": "2026-12-09",
+   "age_hours": 14.4,
+   "status": "fresh"
+  },
+  {
+   "file": "data/countries.json",
+   "label": "Country briefs",
+   "how": "By hand, monthly",
+   "max_age_hours": 840,
+   "stamp": "2026-12-08",
+   "age_hours": 38.4,
+   "status": "fresh"
+  },
+  {
+   "file": "data/minerals-analysis.json",
+   "label": "Critical-minerals analysis",
+   "how": "By hand",
+   "max_age_hours": 1440,
+   "stamp": "2026-12-07",
+   "age_hours": 62.4,
+   "status": "fresh"
+  },
+  {
+   "file": "data/cm-atlas.json",
+   "label": "Critical-minerals atlas",
+   "how": "Built by script",
+   "max_age_hours": 1440,
+   "stamp": "2026-12-07",
+   "age_hours": 62.4,
+   "status": "fresh"
+  },
+  {
+   "file": "data/events.json",
+   "label": "Older OPEC+ and country statistics",
+   "how": "By hand. Stale since July",
+   "max_age_hours": 1440,
+   "stamp": "2026-07-29",
+   "age_hours": 3206.4,
+   "status": "stale"
+  }
+ ]
+}
