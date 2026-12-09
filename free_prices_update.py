@@ -90,15 +90,22 @@ def yahoo(symbol, code, label, unit, source, group):
     price, ts = num(meta.get("regularMarketPrice")), meta.get("regularMarketTime")
     if price is None or not ts:
         raise RuntimeError("missing price or time")
-    prev = num(meta.get("chartPreviousClose")) or num(meta.get("previousClose"))
+    closes = ((res[0].get("indicators") or {}).get("quote") or [{}])[0].get("close") or []
+    daily = [round(c, 4) for c in closes if num(c) is not None]
+    # Yahoo's chartPreviousClose is the close BEFORE THE WHOLE 1-month RANGE, not yesterday's close,
+    # so it must not be used for a one-day change. Use the prior daily close instead: when the last
+    # bar is today's (it matches the live price) the prior close is the bar before it; otherwise the
+    # last bar is already the prior close.
+    prev = None
+    if daily:
+        prev = daily[-2] if (len(daily) >= 2 and abs(daily[-1] - price) <= 0.005 * abs(price)) else daily[-1]
     q = {"code": code, "label": label, "price": round(price, 2), "unit": unit,
          "as_of": iso(datetime.datetime.fromtimestamp(int(ts), datetime.timezone.utc)),
          "source": source, "url": f"https://finance.yahoo.com/quote/{symbol}", "group": group}
     if prev:
         q["change_pct_computed"] = round((price - prev) / prev * 100, 2)
         q["prev_close"] = round(prev, 4)
-    closes = ((res[0].get("indicators") or {}).get("quote") or [{}])[0].get("close") or []
-    spark = [round(c, 4) for c in closes if num(c) is not None][-30:]
+    spark = daily[-30:]
     if len(spark) >= 5:
         q["spark_daily"] = spark
     return q
