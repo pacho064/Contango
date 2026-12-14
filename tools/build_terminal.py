@@ -12,7 +12,7 @@ h=f'''<!DOCTYPE html>
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
 <title>Prices — Contango Energy</title>
 <meta name="description" content="{d}">
-<meta name="theme-color" content="#111110">
+<meta name="theme-color" content="#0a0d12">
 <link rel="canonical" href="https://contango-energy.com/terminal.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Contango Energy">

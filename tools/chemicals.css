@@ -2,8 +2,8 @@
 /* ---- critical chemicals page (prefix ch-) ---- */
 :root{--k-rival:#d9531e;--k-neighbour:#3f9b86;--k-hub:#8d6bc8;--k-ally:#4a82cf;--k-other:#cf9a2e}
 .ch-wall{--cols:43;--rows:15;--t:min(calc((100vw - 56px - 2px*var(--cols))/var(--cols)),calc((100vh - var(--stick) - 372px)/var(--rows)));display:grid;grid-template-columns:repeat(var(--cols),var(--t));grid-auto-rows:var(--t);gap:2px}
-.ch-t{display:block;border:0;padding:0;border-radius:2px;background:#26251f;opacity:.4;transition:background-color .7s,opacity .7s,transform .18s;cursor:pointer;outline:0}
-.ch-t:hover,.ch-t.sel{transform:scale(1.55);z-index:5;opacity:1!important;box-shadow:0 6px 22px rgba(0,0,0,.6);outline:1px solid #ece6d8}
+.ch-t{display:block;border:0;padding:0;border-radius:2px;background:#1e2735;opacity:.4;transition:background-color .7s,opacity .7s,transform .18s;cursor:pointer;outline:0}
+.ch-t:hover,.ch-t.sel{transform:scale(1.55);z-index:5;opacity:1!important;box-shadow:0 6px 22px rgba(0,0,0,.6);outline:1px solid #e8eef6}
 .ch-leg{max-width:1300px;margin:0 auto;width:100%;padding:8px 28px 2px;display:flex;flex-wrap:wrap;gap:6px 18px;font:400 10.5px var(--mono);color:var(--ink-3);min-height:30px}
 .ch-leg span{display:inline-flex;align-items:center;gap:7px}
 .ch-leg i{width:11px;height:11px;border-radius:2px;display:inline-block}

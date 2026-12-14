@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
 <title>Satellite tracker: where critical minerals come from — Contango Energy</title>
 <meta name="description" content="An interactive world map of US critical-mineral supply routes, trade lines and the sea chokepoints they pass. USGS, UN Comtrade and IMF PortWatch, each figure dated.">
-<meta name="theme-color" content="#111110">
+<meta name="theme-color" content="#0a0d12">
 <link rel="canonical" href="https://contango-energy.com/tracker-satellite.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Contango Energy">
@@ -19,13 +19,13 @@ html{font-size:15px;-webkit-font-smoothing:antialiased}
 :root{
   --cg:'Cormorant Garamond',serif;--ss:'Source Serif 4',serif;--mono:'IBM Plex Mono',monospace;
   --bg:#f7f7f5;--card:#f7f7f5;--card-alt:#f3f0eb;--border:#e8e5e0;
-  --ink:#0f0f0e;--ink-2:#3a3830;--ink-3:#9a9590;--ink-4:#b0b0a8;
+  --ink:#0f0f0e;--ink-2:#2a3547;--ink-3:#9a9590;--ink-4:#b0b0a8;
   --navy:#1d4480;--red:#b33000;--teal:#4a7c6f;--amber:#8a5a00;
 }
 [data-theme=dark]{
-  --bg:#111110;--card:#1a1a19;--card-alt:#1a1a19;--border:#272726;
-  --ink:#ddd6c8;--ink-2:#cec8bc;--ink-3:#909090;--ink-4:#787878;
-  --navy:#4a80c0;--red:#c84000;--teal:#4a9c8a;--amber:#c89040;
+  --bg:#0a0d12;--card:#10151d;--card-alt:#10151d;--border:#1e2735;
+  --ink:#e8eef6;--ink-2:#b6c2d4;--ink-3:#8896ab;--ink-4:#667389;
+  --navy:#5b8def;--red:#e4513f;--teal:#3fb8af;--amber:#c89040;
 }
 body{font-family:var(--ss);background:var(--bg);color:var(--ink);line-height:1.55;transition:background .2s,color .2s}
 a{color:inherit;text-decoration:none}
@@ -191,7 +191,7 @@ section.hs{scroll-margin-top:100px}
 /* ---- atlas: scroll-driven sections ---- */
 html{scroll-behavior:smooth}
 :root{--stick:91px}
-.dk{--bg:#0d0d0c;--card:#161615;--card-alt:#1b1b1a;--border:#2a2a28;--ink:#ece6d8;--ink-2:#cfc9bc;--ink-3:#9c978d;--ink-4:#7d7a72;--navy:#6c9ad6;--red:#e0561f;--teal:#5fb3a0;--amber:#d9a04a;background:#0d0d0c;color:var(--ink)}
+.dk{--bg:#0a0d12;--card:#161615;--card-alt:#1b1b1a;--border:#1e2735;--ink:#e8eef6;--ink-2:#cfc9bc;--ink-3:#9c978d;--ink-4:#7d7a72;--navy:#6c9ad6;--red:#e4513f;--teal:#3fb8af;--amber:#d4a24a;background:#0a0d12;color:var(--ink)}
 .hero2{position:relative;min-height:calc(100vh - 50px);display:flex;align-items:center;overflow:hidden}
 .hero2-bg{position:absolute;inset:0;display:grid;grid-template-columns:repeat(18,1fr);grid-auto-rows:calc(100vw/18);gap:3px;padding:0 14px;opacity:.9;will-change:transform;pointer-events:none;align-content:center}
 .hero2-bg i{display:block;border-radius:3px;background:#141413;transition:background-color 1.2s,opacity 1.2s}
@@ -219,7 +219,7 @@ html{scroll-behavior:smooth}
 .at-layers{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end}
 .lay{font-family:var(--mono);font-size:10.5px;padding:6px 12px;border:1px solid var(--border);border-radius:99px;color:var(--ink-3);background:transparent;transition:all .3s}
 .lay:hover{color:var(--ink);border-color:var(--ink-4)}
-.lay.on{background:var(--ink);border-color:var(--ink);color:#0d0d0c}
+.lay.on{background:var(--ink);border-color:var(--ink);color:#0a0d12}
 .pt-wrap{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;padding:0 14px}
 .ptable{--t:min(calc((100vw - 56px)/18),calc((100vh - var(--stick) - 350px)/9.4));display:grid;grid-template-columns:repeat(18,var(--t));grid-template-rows:repeat(7,var(--t)) calc(var(--t)*.3) repeat(2,var(--t));gap:3px;font-size:calc(var(--t)*.3)}
 .tile{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;border-radius:4px;background:var(--bg,#171716);opacity:var(--op,.3);transition:background-color .8s cubic-bezier(.3,.7,.2,1),opacity .8s,transform .25s;color:#fff;border:0;padding:0;font-family:var(--cg);cursor:pointer;outline-offset:2px}
@@ -228,7 +228,7 @@ html{scroll-behavior:smooth}
 .tile em{font:400 calc(var(--t)*.15)/1.1 var(--mono);font-style:normal;margin-top:2px;opacity:.8;max-width:96%;overflow:hidden;white-space:nowrap;text-overflow:clip}
 .tile i{position:absolute;right:3px;top:2px;font:500 calc(var(--t)*.17)/1 var(--mono);font-style:normal}
 .tile:hover,.tile:focus-visible,.tile.sel{transform:scale(1.22);z-index:4;opacity:1;box-shadow:0 8px 26px rgba(0,0,0,.55)}
-.tile.ph{background:transparent;border:1px dashed #333330;color:var(--ink-4);cursor:default;opacity:.7}
+.tile.ph{background:transparent;border:1px dashed #2a3547;color:var(--ink-4);cursor:default;opacity:.7}
 .tile.ph strong{font-size:calc(var(--t)*.2);font-family:var(--mono);font-weight:400}
 .tile.ph em{display:none}.tile.ph b{display:none}
 .at-detail{max-width:1300px;margin:0 auto;width:100%;padding:8px 28px 14px;min-height:104px}
@@ -244,7 +244,7 @@ html{scroll-behavior:smooth}
 .dt .cn{color:var(--red);font-weight:600}
 .at-src{max-width:1300px;margin:0 auto;width:100%;padding:0 28px 10px;font:400 9.5px/1.5 var(--mono);color:var(--ink-4)}
 .at-src a{text-decoration:underline;text-underline-offset:2px}
-.edge{height:140px;background:linear-gradient(#0d0d0c,var(--bg))}
+.edge{height:140px;background:linear-gradient(#0a0d12,var(--bg))}
 .wx{max-width:1300px;margin:0 auto;padding:0 28px}
 .rv{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
 .rv.in{opacity:1;transform:none}
@@ -306,7 +306,7 @@ html{scroll-behavior:smooth}
 .gt-f button.on{background:var(--ink);color:#0a0d12;border-color:var(--ink)}
 .gt-list{overflow:auto;flex:1;padding:0 6px 10px;scrollbar-width:thin}
 .gt-it{display:grid;grid-template-columns:36px 1fr 52px;gap:8px;align-items:center;width:100%;text-align:left;background:none;border:0;border-radius:6px;padding:7px 8px;color:var(--ink);cursor:pointer}
-.gt-it:hover{background:rgba(232,238,246,.07)}.gt-it.on{background:rgba(95,179,160,.18)}
+.gt-it:hover{background:rgba(232,238,246,.07)}.gt-it.on{background:rgba(63,184,175,.18)}
 .gt-it b{font-family:var(--mono);font-weight:500;font-size:13px;width:34px;height:30px;border-radius:5px;background:var(--tc,#4f86c9);color:#0a0d12;display:flex;align-items:center;justify-content:center}
 .gt-it span{font-family:var(--cg);font-size:17px;line-height:1.1}.gt-it span small{display:block;font-family:var(--mono);font-size:10px;color:var(--ink-3)}
 .gt-it em{font-style:normal;font-family:var(--mono);font-size:11px;text-align:right;color:var(--ink-2)}
@@ -329,7 +329,7 @@ html{scroll-behavior:smooth}
 .gt-pill.r{background:#e4513f;border-color:#e4513f;color:#0a0d12}.gt-pill.a{background:#6fa8e6;border-color:#6fa8e6;color:#0a0d12}.gt-pill.b{background:#5b8def;border-color:#5b8def;color:#0a0d12}
 .gt-bar{position:absolute;left:50%;transform:translateX(-50%);top:14px;display:flex;gap:6px;background:rgba(12,16,22,.88);border:1px solid rgba(232,238,246,.14);border-radius:24px;padding:5px;backdrop-filter:blur(8px)}
 .gt-bar button{background:none;border:0;color:var(--ink-3);font-family:var(--mono);font-size:11px;padding:6px 12px;border-radius:18px;cursor:pointer}
-.gt-bar button.on{background:rgba(95,179,160,.22);color:var(--ink)}
+.gt-bar button.on{background:rgba(63,184,175,.22);color:var(--ink)}
 .gt-leg{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);font-family:var(--mono);font-size:10.5px;color:var(--ink-3);background:rgba(12,16,22,.8);border-radius:6px;padding:6px 12px;white-space:nowrap}
 .gt-intro{max-width:1240px;margin:0 auto;padding:46px 28px 70px}
 .gt-intro h2{font-family:var(--cg);font-weight:500;font-size:clamp(30px,4vw,52px);margin:0 0 14px}

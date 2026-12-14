@@ -4,7 +4,7 @@ function $(i){return document.getElementById(i);}
 function h(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}
 function clamp(v,a,b){return Math.max(a,Math.min(b,v));}
 var KIND={rival:['Strategic rival','#d9531e'],neighbour:['Neighbour','#3f9b86'],hub:['Trade hub','#8d6bc8'],ally:['Ally','#4a82cf'],other:['Other supplier','#cf9a2e']};
-var GOLD='#d9a04a',NEUT='#3a3934',CREAM='#ece6d8';
+var GOLD='#d4a24a',NEUT='#2a3547',CREAM='#e8eef6';
 function usd(m){if(m>=1000){var b=m/1000;return '$'+(b>=100?Math.round(b):b.toFixed(1))+'bn';}return '$'+Math.round(m)+'m';}
 function pct(v,d){return v.toFixed(d==null?0:d)+'%';}
 function sum(a,f){var s=0;for(var i=0;i<a.length;i++)s+=f(a[i]);return s;}
@@ -50,7 +50,7 @@ layoutWall();window.addEventListener('resize',layoutWall);
 
 var lenses=[
  {k:'Every line',h:function(){return N+' chemical lines. '+usd(TOT)+'.';},p:function(){return 'Each tile is one product line the US imported in 2024, ordered by value; the largest sit top left. Hover or tap a tile for its suppliers.';},
-  leg:function(){return [['linear-gradient(90deg,rgba(236,230,216,.15),#ece6d8)','Brighter = larger import value (lines ranked by value)']];},
+  leg:function(){return [['linear-gradient(90deg,rgba(232,238,246,.15),#e8eef6)','Brighter = larger import value (lines ranked by value)']];},
   paint:function(x,i){var n=Math.pow(1-i/N,1.6);return [CREAM,.1+.9*n];}},
  {k:'Top supplier',h:function(){return 'Who supplies each line.';},p:function(){return 'Colour shows the kind of country that supplies most of each line. The groupings are ours; see the method.';},
   leg:function(){return Object.keys(KIND).map(function(k){return [KIND[k][1],KIND[k][0]];});},

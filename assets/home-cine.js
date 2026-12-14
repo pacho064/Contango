@@ -25,7 +25,7 @@
     var sx = function (i) { return pad.l + i / Math.max(1, n - 1) * (W - pad.l - pad.r); }, sy = function (v) { return pad.t + (1 - (v - mn) / (mx - mn || 1)) * (H - pad.t - pad.b); };
     var g = svg("svg", { viewBox: "0 0 " + W + " " + H, class: "hc-svg", role: "img", "aria-label": opt.label || "chart" }), parts = [];
     (opt.grid || []).forEach(function (v) { g.appendChild(svg("line", { x1: pad.l, x2: W - pad.r, y1: sy(v), y2: sy(v), stroke: "rgba(232,238,246,.14)" })); var t = svg("text", { x: W - pad.r, y: sy(v) - 3, "text-anchor": "end", fill: "#7f8da3", "font-size": "9.5", "font-family": MONO }); t.textContent = opt.yfmt ? opt.yfmt(v) : String(v); g.appendChild(t); });
-    if (opt.band) { var d = "M" + opt.band.hi.map(function (v, i) { return sx(i).toFixed(1) + "," + sy(v).toFixed(1); }).join("L") + "L" + opt.band.lo.map(function (v, i) { return sx(i).toFixed(1) + "," + sy(v).toFixed(1); }).reverse().join("L") + "Z"; g.appendChild(svg("path", { d: d, fill: "rgba(95,179,160,.16)" })); }
+    if (opt.band) { var d = "M" + opt.band.hi.map(function (v, i) { return sx(i).toFixed(1) + "," + sy(v).toFixed(1); }).join("L") + "L" + opt.band.lo.map(function (v, i) { return sx(i).toFixed(1) + "," + sy(v).toFixed(1); }).reverse().join("L") + "Z"; g.appendChild(svg("path", { d: d, fill: "rgba(63,184,175,.16)" })); }
     opt.series.forEach(function (s) {
       var pts = s.pts.map(function (v, i) { return sx(i).toFixed(1) + "," + sy(v).toFixed(1); }).join(" ");
       if (s.area) { g.appendChild(svg("polygon", { points: sx(0).toFixed(1) + "," + (H - pad.b) + " " + pts + " " + sx(s.pts.length - 1).toFixed(1) + "," + (H - pad.b), fill: s.col, opacity: ".12" })); }
