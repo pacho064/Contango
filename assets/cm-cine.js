@@ -31,29 +31,29 @@
     var top = Object.keys(fc).map(function (k) { return [k, fc[k]]; }).sort(function (a, b) { return b[1] - a[1]; });
     var US = [236, 136];
 
-    var map = new FlowMap(cv); map.start();
+    var map = new FlowMap(cv, { drift: 5 }); map.start();
     var ov = $("cine-ov"), N = 7, scenes = [];
-    var COL = { China: "#e0561f" }, PAL = ["#d9a04a", "#5fb3a0", "#6c9ad6", "#b9a27a", "#e6c76a", "#8fd0c0", "#e89a6a", "#8fb0d8"];
+    var COL = { China: "#e4513f" }, PAL = ["#5b8def", "#3fb8af", "#8aa3c4", "#4cc3d9", "#9b8cf0", "#7fd1a8", "#c0cde0", "#6fa8e6"];
     top.forEach(function (t, i) { if (!COL[t[0]]) COL[t[0]] = PAL[i % PAL.length]; });
 
     // arc sets
     var chinaArcs = [], cC = FlowMap.centre("China");
-    for (var i = 0; i < chFirst.length; i++) chinaArcs.push({ a: cC, b: US, col: "#e0561f", w: 1.1, lift: 0.14 + rnd(i) * 0.3, np: 2, ph: rnd(i + 9), speed: 0.1 + rnd(i + 3) * 0.1, p: 0, a2: 1 });
+    for (var i = 0; i < chFirst.length; i++) chinaArcs.push({ a: cC, b: US, col: "#e4513f", w: 1.1, lift: 0.14 + rnd(i) * 0.3, np: 2, ph: rnd(i + 9), speed: 0.1 + rnd(i + 3) * 0.1, p: 0, a2: 1 });
     var srcArcs = [];
     top.forEach(function (t, i) {
       if (t[0] === "China") return; var a = FlowMap.centre(t[0]); if (!a) return;
       srcArcs.push({ a: a, b: US, col: COL[t[0]], w: 0.9 + t[1] * 0.28, lift: 0.18 + rnd(i) * 0.15, np: 2 + (t[1] > 4 ? 1 : 0), ph: rnd(i + 2), speed: 0.12 + rnd(i + 5) * 0.08, p: 0, a2: 1, n: t[1] });
     });
-    var chinaMain = { a: cC, b: US, col: "#e0561f", w: 0.9 + (fc.China || 0) * 0.28, lift: 0.22, np: 4, ph: 0.1, speed: 0.12, p: 0, a2: 1 };
+    var chinaMain = { a: cC, b: US, col: "#e4513f", w: 0.9 + (fc.China || 0) * 0.28, lift: 0.22, np: 4, ph: 0.1, speed: 0.12, p: 0, a2: 1 };
     map.arcs = chinaArcs.concat(srcArcs, [chinaMain]);
     function setArcs(list, p, a2) { list.forEach(function (x) { x.p = p; x.a2 = a2; }); }
 
     // pulses and labels
     var srcPulses = top.map(function (t) { var c = FlowMap.centre(t[0]); return c ? { x: c[0], y: c[1], col: COL[t[0]], r: 4 + Math.min(10, t[1] * 0.7), a: 0 } : null; }).filter(Boolean);
-    var usP = { x: US[0], y: US[1], col: "#6c9ad6", r: 8, a: 0 };
-    var CH = [["hormuz", "Strait of Hormuz", [56.3, 26.5], "#e0561f"], ["bab_el_mandeb", "Bab el-Mandeb", [43.4, 12.6], "#d9a04a"], ["suez", "Suez", [32.5, 30.2], "#5fb3a0"], ["cape", "Cape of Good Hope", [18.5, -34.4], "#6c9ad6"]];
+    var usP = { x: US[0], y: US[1], col: "#5b8def", r: 8, a: 0 };
+    var CH = [["hormuz", "Strait of Hormuz", [56.3, 26.5], "#e4513f"], ["bab_el_mandeb", "Bab el-Mandeb", [43.4, 12.6], "#6fa8e6"], ["suez", "Suez", [32.5, 30.2], "#3fb8af"], ["cape", "Cape of Good Hope", [18.5, -34.4], "#5b8def"]];
     var chP = CH.map(function (c) { var q = FlowMap.project(c[2][0], c[2][1]); return { x: q[0], y: q[1], col: c[3], r: 9, a: 0 }; });
-    var chL = CH.map(function (c, i) { return { x: chP[i].x, y: chP[i].y, t: c[1], a: 0, dx: 12, col: "#ece6d8" }; });
+    var chL = CH.map(function (c, i) { return { x: chP[i].x, y: chP[i].y, t: c[1], a: 0, dx: 12, col: "#e8eef6" }; });
     var usL = { x: US[0], y: US[1], t: "United States", a: 0, dx: 12, col: "#9fbce0" };
     var cnL = top.slice(0, 7).map(function (t) { var c = FlowMap.centre(t[0]); return c ? { x: c[0], y: c[1], t: t[0] + " " + t[1], a: 0, dx: 10, dy: -12, col: COL[t[0]] } : null; }).filter(Boolean);
     map.pulses = srcPulses.concat([usP], chP); map.labels = [usL].concat(chL, cnL);
@@ -75,44 +75,43 @@
     scenes.push({ el: s1, cam: { cx: 510, cy: 150, k: 1.2, sx: 0.03, sy: -0.06 }, cvo: 1, upd: function (u, v) {
       var q = sm(0.08, 0.7, u); n1b.textContent = String(Math.round(chFirst.length * q));
       setArcs(chinaArcs, q, v); setArcs([chinaMain], q, v * 0.0); setArcs(srcArcs, 0, 0); setP(srcPulses, 0); setP([usP], v); usL.a = v * 0.9; setP(cnL, 0); setP(chP, 0); setP(chL, 0);
-      map.hi = { China: { col: "#e0561f", a: 0.38 * v } };
+      map.hi = { China: { col: "#e4513f", a: 0.38 * v } };
       var cl = FlowMap.centre("China"); srcPulses.forEach(function (p) { if (Math.abs(p.x - cl[0]) < 0.1 && Math.abs(p.y - cl[1]) < 0.1) p.a = v; });
     } });
 
-    // ---- S2: reliance
-    var s2 = scene("s2"), sp2 = h("div", "cs-split"), left2 = h("div"), side2 = h("div", "cs-side");
+    // ---- S2: reliance (ring gauge + one tile per element)
+    var s2 = scene("s2"), sp2 = h("div", "cs-split"), left2 = h("div"), side2 = h("div", "cs-side cs-wide");
     var n2 = h("div", "cs-num"), n2b = h("b", null, "0"); n2.appendChild(n2b); n2.appendChild(h("small", null, "of " + withNir.length));
     left2.appendChild(n2); left2.appendChild(h("p", "cs-cap", "listed elements are at least half imported by the United States."));
-    left2.appendChild(h("p", "cs-src", "Computed from USGS MCS 2026, Figure 2 (net import reliance as a share of apparent consumption, 2025)."));
-    side2.appendChild(h("p", "cs-h", "Elements by import reliance"));
-    var bands = [["Under 25%", 0, 25, "#3f8f7e"], ["25–50%", 25, 50, "#7fae8a"], ["50–75%", 50, 75, "#d9a04a"], ["75–99%", 75, 100, "#e0803a"], ["100%", 100, 101, "#e0561f"]], bEls = [];
-    bands.forEach(function (b) { var n = withNir.filter(function (e) { return e.nir >= b[1] && e.nir < b[2]; }).length; var row = h("div", "hb"); row.style.setProperty("--hbc", b[3]); var bar = h("i"); row.appendChild(h("span", null, b[0])); row.appendChild(bar); var em = h("em", null, String(n)); row.appendChild(em); side2.appendChild(row); bEls.push([bar, n]); });
-    var maxB = Math.max.apply(null, bEls.map(function (b) { return b[1]; })) || 1;
-    side2.appendChild(h("p", "cs-h", "Imported in full"));
-    var tl2 = h("div", "tiles"), tiles2 = full100.map(function (e) { var t = h("div", "tl", e.sym); t.style.setProperty("--tc", "#e0561f"); tl2.appendChild(t); return t; }); side2.appendChild(tl2);
+    left2.appendChild(h("p", "cs-src", "Computed from USGS MCS 2026, Figure 2 (net import reliance as a share of apparent consumption, 2025). Each tile is one element, ordered from most to least imported."));
+    var bands = [["Under 25%", 0, 25, "#3fb8af"], ["25\u201350%", 25, 50, "#5b8def"], ["50\u201375%", 50, 75, "#9b8cf0"], ["75\u201399%", 75, 100, "#e8895f"], ["100%", 100, 101, "#e4513f"]];
+    function bandOf(v) { for (var i = 0; i < bands.length; i++) if (v >= bands[i][1] && v < bands[i][2]) return bands[i]; return bands[4]; }
+    var rg = Viz.ring(withNir.length, { size: 150, stroke: 13, color: "#e4513f", label: "Elements at least half imported", fmt: function (v) { return Math.round(v / withNir.length * 100) + "%"; } });
+    var top2 = h("div", "cs-row"); var rgw = h("div", "cs-ringw"); rgw.appendChild(rg.el); top2.appendChild(rgw);
+    var key = h("div", "viz-key"); bands.forEach(function (b) { var n = withNir.filter(function (e) { return e.nir >= b[1] && e.nir < b[2]; }).length; var sp = h("span"); var i = h("i"); i.style.background = b[3]; sp.appendChild(i); sp.appendChild(document.createTextNode(b[0] + ": " + n)); key.appendChild(sp); });
+    top2.appendChild(key); side2.appendChild(top2);
+    var strip2 = Viz.strip(withNir.slice().sort(function (a, b) { return b.nir - a.nir || a.sym.localeCompare(b.sym); }).map(function (e) { return { sym: e.sym, val: e.nir, color: bandOf(e.nir)[3], title: e.name + ": " + (e.nir_q || "") + e.nir + "% imported" }; }));
+    side2.appendChild(strip2.el);
     sp2.appendChild(left2); sp2.appendChild(side2); s2.appendChild(sp2);
     scenes.push({ el: s2, cam: { cx: 500, cy: 235, k: 1, sx: -0.1, sy: -0.04 }, cvo: 0.28, upd: function (u, v) {
-      n2b.textContent = String(Math.round(imp50 * sm(0.06, 0.55, u)));
-      bEls.forEach(function (b, i) { b[0].style.width = (b[1] / maxB * 100 * sm(0.1 + i * 0.07, 0.4 + i * 0.07, u)) + "%"; });
-      tiles2.forEach(function (t, i) { t.classList.toggle("in", u > 0.35 + i * 0.012); });
+      var q = sm(0.06, 0.55, u); n2b.textContent = String(Math.round(imp50 * q)); rg.set(imp50 * q); strip2.reveal(sm(0.1, 0.8, u));
       setArcs(map.arcs, 0, 0); setP(srcPulses, 0); setP([usP], 0); usL.a = 0; setP(cnL, 0); setP(chP, 0); setP(chL, 0); map.hi = {};
     } });
 
-    // ---- S3: who sells
-    var s3 = scene("s3"), sp3 = h("div", "cs-split"), left3 = h("div"), side3 = h("div", "cs-side");
+    // ---- S3: who sells (treemap of countries by number of elements)
+    var s3 = scene("s3"), sp3 = h("div", "cs-split"), left3 = h("div"), side3 = h("div", "cs-side cs-wide");
     left3.appendChild(h("p", "cs-kick", "Where the list comes from"));
     left3.appendChild(h("h2", "cs-big sm", "One name tops most of the list."));
-    left3.appendChild(h("p", "cs-src", "Count of listed elements whose largest import source (2021–24) is that country. Computed from USGS MCS 2026, Figure 2. Taiwan and Hong Kong are folded into China or omitted where USGS does so."));
-    side3.appendChild(h("p", "cs-h", "Largest source, by elements"));
-    var tb = h("table", "tab"), tbody = h("tbody"), trs = [], rowsN = top.slice(0, 8), mx3 = rowsN[0] ? rowsN[0][1] : 1;
-    rowsN.forEach(function (t, i) { var tr = h("tr"), n = h("td", "n", String(t[1])), c = h("td", "c", t[0]), bar = h("span", "bar"); bar.style.setProperty("--bc", COL[t[0]]); c.appendChild(bar); var m = h("td", "m", (fex[t[0]] || []).slice(0, 7).join(" ")); tr.appendChild(n); tr.appendChild(c); tr.appendChild(m); tbody.appendChild(tr); trs.push([tr, bar, t[1] / mx3]); });
-    tb.appendChild(tbody); side3.appendChild(tb); sp3.appendChild(left3); sp3.appendChild(side3); s3.appendChild(sp3);
+    left3.appendChild(h("p", "cs-src", "Area shows how many listed elements have that country as their largest import source (2021\u201324). Computed from USGS MCS 2026, Figure 2. Taiwan and Hong Kong are folded into China or omitted where USGS does so."));
+    side3.appendChild(h("p", "cs-h", "Largest source, by number of elements"));
+    var tm = Viz.treemap(top.map(function (t) { return { label: t[0], value: t[1], color: COL[t[0]], sub: (fex[t[0]] || []).join(" ") }; }), 560, 340, { label: "Largest source country by number of elements" });
+    side3.appendChild(tm.el);
+    sp3.appendChild(left3); sp3.appendChild(side3); s3.appendChild(sp3);
     scenes.push({ el: s3, cam: { cx: 500, cy: 200, k: 1, sx: 0, sy: -0.1 }, cvo: 1, upd: function (u, v) {
-      var q = sm(0.06, 0.6, u);
-      trs.forEach(function (r, i) { r[0].classList.toggle("in", u > 0.1 + i * 0.05); r[1].style.width = (r[2] * 100 * sm(0.12 + i * 0.05, 0.4 + i * 0.05, u)) + "%"; });
+      var q = sm(0.06, 0.6, u); tm.reveal(sm(0.08, 0.5, u));
       setArcs(srcArcs, q, v); setArcs(chinaArcs, 0, 0); setArcs([chinaMain], q, v);
       setP(srcPulses, v); setP([usP], v); usL.a = v * 0.9; cnL.forEach(function (l) { l.a = v * sm(0.3, 0.6, u); }); setP(chP, 0); setP(chL, 0);
-      var hi = { China: { col: "#e0561f", a: 0.3 * v } }; top.forEach(function (t) { if (t[0] !== "China") hi[t[0]] = hi[t[0]] || { col: COL[t[0]], a: 0.18 * v }; }); hi["United States of America"] = { col: "#6c9ad6", a: 0.2 * v }; map.hi = hi;
+      var hi = { China: { col: "#e4513f", a: 0.3 * v } }; top.forEach(function (t) { if (t[0] !== "China") hi[t[0]] = hi[t[0]] || { col: COL[t[0]], a: 0.18 * v }; }); hi["United States of America"] = { col: "#5b8def", a: 0.2 * v }; map.hi = hi;
     } });
 
     // ---- S4: China controls
@@ -122,16 +121,16 @@
     left4.appendChild(h("p", "cs-src", "Elements with an export licence in force or newly added, as recorded in Contango's atlas (data/cm-atlas.json). See the Controls section for the dated measures and sources."));
     side4.appendChild(h("p", "cs-h", "Licensed"));
     var tl4a = h("div", "tiles"), tl4b = h("div", "tiles"), t4 = [];
-    lic.forEach(function (e) { var t = h("div", "tl", e.sym); t.style.setProperty("--tc", "#e0561f"); tl4a.appendChild(t); t4.push(t); });
+    lic.forEach(function (e) { var t = h("div", "tl", e.sym); t.style.setProperty("--tc", "#e4513f"); tl4a.appendChild(t); t4.push(t); });
     side4.appendChild(tl4a);
-    if (added.length) { side4.appendChild(h("p", "cs-h", "Added")); added.forEach(function (e) { var t = h("div", "tl", e.sym); t.style.setProperty("--tc", "#d9a04a"); tl4b.appendChild(t); t4.push(t); }); side4.appendChild(tl4b); }
+    if (added.length) { side4.appendChild(h("p", "cs-h", "Added")); added.forEach(function (e) { var t = h("div", "tl", e.sym); t.style.setProperty("--tc", "#6fa8e6"); tl4b.appendChild(t); t4.push(t); }); side4.appendChild(tl4b); }
     sp4.appendChild(left4); sp4.appendChild(side4); s4.appendChild(sp4);
     var licN = lic.length + added.length;
     scenes.push({ el: s4, cam: { cx: 770, cy: 150, k: 2.3, sx: 0.12, sy: -0.02 }, cvo: 0.9, upd: function (u, v) {
       n4b.textContent = String(Math.round(licN * sm(0.06, 0.5, u)));
       t4.forEach(function (t, i) { t.classList.toggle("in", u > 0.12 + i * 0.022); });
       setArcs(map.arcs, 0, 0); setP(srcPulses, 0); setP([usP], 0); usL.a = 0; setP(cnL, 0); setP(chP, 0); setP(chL, 0);
-      map.hi = { China: { col: "#e0561f", a: 0.5 * v } }; var cl = FlowMap.centre("China"); srcPulses.forEach(function (p) { if (Math.abs(p.x - cl[0]) < 0.1 && Math.abs(p.y - cl[1]) < 0.1) p.a = v; });
+      map.hi = { China: { col: "#e4513f", a: 0.5 * v } }; var cl = FlowMap.centre("China"); srcPulses.forEach(function (p) { if (Math.abs(p.x - cl[0]) < 0.1 && Math.abs(p.y - cl[1]) < 0.1) p.a = v; });
     } });
 
     // ---- S5: chokepoints
@@ -148,7 +147,7 @@
       var pts = ser.map(function (s, k) { return (k / Math.max(1, ser.length - 1) * 86).toFixed(1) + "," + (26 - s.n_total / mxs * 24).toFixed(1); }).join(" ");
       sv.appendChild(svg("polyline", { points: pts, fill: "none", stroke: c[3], "stroke-width": "1.8", "stroke-linejoin": "round" }));
       var chg = d.change_vs_year_earlier_pct_computed, dd = h("div", "d"); dd.appendChild(document.createTextNode(d.latest.date + "  ·  7-day avg vs a year earlier "));
-      if (chg != null) { var u2 = h("u", null, (chg > 0 ? "+" : "") + Math.round(chg) + "%"); if (chg > 0) u2.style.color = "#5fb3a0"; dd.appendChild(u2); }
+      if (chg != null) { var u2 = h("u", null, (chg > 0 ? "+" : "") + Math.round(chg) + "%"); if (chg > 0) u2.style.color = "#3fb8af"; dd.appendChild(u2); }
       row.appendChild(b); row.appendChild(vv); row.appendChild(sv); row.appendChild(dd); side5.appendChild(row); cks.push(row);
     });
     left5.style.alignSelf = "flex-start"; sp5.appendChild(left5); sp5.appendChild(side5); s5.appendChild(sp5);

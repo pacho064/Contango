@@ -24,7 +24,7 @@
     var mn = opt.ymin != null ? opt.ymin : Math.min.apply(null, all), mx = opt.ymax != null ? opt.ymax : Math.max.apply(null, all);
     var sx = function (i) { return pad.l + i / Math.max(1, n - 1) * (W - pad.l - pad.r); }, sy = function (v) { return pad.t + (1 - (v - mn) / (mx - mn || 1)) * (H - pad.t - pad.b); };
     var g = svg("svg", { viewBox: "0 0 " + W + " " + H, class: "hc-svg", role: "img", "aria-label": opt.label || "chart" }), parts = [];
-    (opt.grid || []).forEach(function (v) { g.appendChild(svg("line", { x1: pad.l, x2: W - pad.r, y1: sy(v), y2: sy(v), stroke: "rgba(236,230,216,.14)" })); var t = svg("text", { x: W - pad.r, y: sy(v) - 3, "text-anchor": "end", fill: "#8a8678", "font-size": "9.5", "font-family": MONO }); t.textContent = opt.yfmt ? opt.yfmt(v) : String(v); g.appendChild(t); });
+    (opt.grid || []).forEach(function (v) { g.appendChild(svg("line", { x1: pad.l, x2: W - pad.r, y1: sy(v), y2: sy(v), stroke: "rgba(232,238,246,.14)" })); var t = svg("text", { x: W - pad.r, y: sy(v) - 3, "text-anchor": "end", fill: "#7f8da3", "font-size": "9.5", "font-family": MONO }); t.textContent = opt.yfmt ? opt.yfmt(v) : String(v); g.appendChild(t); });
     if (opt.band) { var d = "M" + opt.band.hi.map(function (v, i) { return sx(i).toFixed(1) + "," + sy(v).toFixed(1); }).join("L") + "L" + opt.band.lo.map(function (v, i) { return sx(i).toFixed(1) + "," + sy(v).toFixed(1); }).reverse().join("L") + "Z"; g.appendChild(svg("path", { d: d, fill: "rgba(95,179,160,.16)" })); }
     opt.series.forEach(function (s) {
       var pts = s.pts.map(function (v, i) { return sx(i).toFixed(1) + "," + sy(v).toFixed(1); }).join(" ");
@@ -32,16 +32,16 @@
       var pl = svg("polyline", { points: pts, fill: "none", stroke: s.col, "stroke-width": s.w || 2, "stroke-linejoin": "round", "stroke-linecap": "round", "stroke-dasharray": s.dash || "" }); g.appendChild(pl); parts.push(pl);
       if (s.dot) { var lp = s.pts.length - 1; g.appendChild(svg("circle", { cx: sx(lp), cy: sy(s.pts[lp]), r: 4.2, fill: s.col })); }
     });
-    (opt.xl || []).forEach(function (t, i) { var x = svg("text", { x: i ? W - pad.r : pad.l, y: H - 5, "text-anchor": i ? "end" : "start", fill: "#8a8678", "font-size": "9.5", "font-family": MONO }); x.textContent = t; g.appendChild(x); });
+    (opt.xl || []).forEach(function (t, i) { var x = svg("text", { x: i ? W - pad.r : pad.l, y: H - 5, "text-anchor": i ? "end" : "start", fill: "#7f8da3", "font-size": "9.5", "font-family": MONO }); x.textContent = t; g.appendChild(x); });
     // draw-on: stroke-dash reveal controlled by caller
     g.reveal = function (p) { parts.forEach(function (pl) { if (pl.getAttribute("stroke-dasharray")) return; if (!pl._L) { try { pl._L = pl.getTotalLength(); } catch (e) { pl._L = 0; } } if (!pl._L) return; pl.style.strokeDasharray = pl._L; pl.style.strokeDashoffset = String(pl._L * (1 - p)); }); };
     return g;
   }
 
   function build(FP, OIL, K, GAS, ATL) {
-    var map = new FlowMap(cv); map.start();
+    var map = new FlowMap(cv, { drift: 5 }); map.start();
     var ov = $("cine-ov"), scenes = [], US = [236, 136];
-    var COL = { red: "#e0561f", amber: "#d9a04a", teal: "#5fb3a0", navy: "#6c9ad6", ink: "#ece6d8" };
+    var COL = { red: "#e4513f", amber: "#6fa8e6", teal: "#3fb8af", navy: "#5b8def", ink: "#e8eef6" };
     function scene(cls) { var el = h("div", "cs " + cls); ov.appendChild(el); return el; }
     function setArcs(l, p, a) { l.forEach(function (x) { x.p = p; x.a2 = a; }); }
     function setP(l, a) { l.forEach(function (x) { x.a = a; }); }
@@ -85,6 +85,19 @@
       scenes.push({ el: s1, cam: { cx: 640, cy: 185, k: 1.9, sx: -0.16, sy: -0.02 }, cvo: 0.9, upd: function (u, v) { var q = sm(0.06, 0.55, u); nb.textContent = (br.price * q).toFixed(2); if (ch1) ch1.reveal(sm(0.12, 0.75, u)); reset(); setArcs(oilArcs, q, v); setP(gulfP, v); } });
     }
 
+    // ---- scene: market tape (sparkline tiles)
+    var tapeCodes = ["WTI_FUT", "TTF_FUT", "HH_FUT", "ULSD_FUT", "COPPER_FUT", "ALUM_FUT", "PLAT_FUT", "GOLD_FUT"].map(quote).filter(function (q) { return q && q.spark_daily && q.spark_daily.length > 5; });
+    if (tapeCodes.length >= 4) {
+      var s5 = scene("s5"); s5.appendChild(h("p", "cs-kick", "Beyond crude")); s5.appendChild(h("h2", "cs-big sm", "Energy and metals, last " + tapeCodes[0].spark_daily.length + " sessions."));
+      var grid = h("div", "spk"); var tiles = tapeCodes.map(function (q) {
+        var d = h("div"), ch = q.change_pct_computed, col = ch == null ? "#7f8da3" : ch >= 0 ? "#3fb8af" : "#e4513f";
+        d.appendChild(h("small", null, q.label.replace(/ futures/i, "").replace(/ \(.*\)/, ""))); d.appendChild(h("b", null, q.price.toLocaleString("en-US", { minimumFractionDigits: q.price < 100 ? 2 : 0, maximumFractionDigits: q.price < 100 ? 2 : 0 })));
+        var u = h("u", null, (ch == null ? "" : (ch > 0 ? "+" : "") + ch.toFixed(1) + "% on the day \u00b7 ") + q.unit); u.style.color = col; d.appendChild(u); d.appendChild(Viz.spark(q.spark_daily, col, 200, 34)); grid.appendChild(d); return d;
+      });
+      s5.appendChild(grid); s5.appendChild(h("p", "cs-src", "ICE, NYMEX, COMEX via Yahoo Finance, delayed; daily change computed from the previous close. As of " + tapeCodes[0].as_of.replace("T", " ").slice(0, 16) + " UTC."));
+      scenes.push({ el: s5, cam: { cx: 560, cy: 190, k: 1, sx: 0, sy: -0.1 }, cvo: 0.3, upd: function (u, v) { reset(); tiles.forEach(function (t, i) { var q = sm(0.04 + i * 0.05, 0.3 + i * 0.05, u); t.style.opacity = String(q); t.style.transform = "translateY(" + (1 - q) * 18 + "px)"; }); } });
+    }
+
     // ---- scene: chokepoints
     if (K && K.chokepoints) {
       var s2 = scene("s2"), sp2 = h("div", "cs-split"), L2 = h("div"), R2 = h("div", "cs-side");
@@ -108,7 +121,7 @@
       L3.appendChild(h("p", "cs-cap", "of EU gas storage is full" + (gap != null ? ", " + Math.abs(gap).toFixed(1) + " points " + (gap < 0 ? "below" : "above") + " the five-year average." : ".")));
       L3.appendChild(h("p", "cs-src", "GIE AGSI, gas day " + eu0.gas_day + ". Five-year average and differences as computed in data/gas-storage.json."));
       R3.appendChild(h("p", "cs-h", "EU storage, last twelve months"));
-      var ch3 = lineChart({ w: 560, h: 210, n: ser.length, ymin: 0, ymax: 100, grid: [25, 50, 75, 100], yfmt: function (v) { return v + "%"; }, band: { lo: ser.map(function (s) { return s.range_5y_min; }), hi: ser.map(function (s) { return s.range_5y_max; }) }, series: [{ pts: ser.map(function (s) { return s.range_5y_mean_computed; }), col: "#8a8678", w: 1.4, dash: "4 3" }, { pts: ser.map(function (s) { return s.full_pct; }), col: COL.teal, w: 2.6, dot: true }], xl: [ser[0].gas_day, ser[ser.length - 1].gas_day], label: "EU gas storage against five-year range" });
+      var ch3 = lineChart({ w: 560, h: 210, n: ser.length, ymin: 0, ymax: 100, grid: [25, 50, 75, 100], yfmt: function (v) { return v + "%"; }, band: { lo: ser.map(function (s) { return s.range_5y_min; }), hi: ser.map(function (s) { return s.range_5y_max; }) }, series: [{ pts: ser.map(function (s) { return s.range_5y_mean_computed; }), col: "#7f8da3", w: 1.4, dash: "4 3" }, { pts: ser.map(function (s) { return s.full_pct; }), col: COL.teal, w: 2.6, dot: true }], xl: [ser[0].gas_day, ser[ser.length - 1].gas_day], label: "EU gas storage against five-year range" });
       R3.appendChild(ch3);
       var lg = h("p", "cs-src", "Shaded band: five-year range. Dashed: five-year mean. Line: this year (storage year ends " + ser[ser.length - 1].gas_day + ")."); R3.appendChild(lg);
       sp3.appendChild(L3); sp3.appendChild(R3); s3.appendChild(sp3);

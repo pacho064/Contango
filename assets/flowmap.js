@@ -13,7 +13,7 @@
   }
   // Centre of each country's largest landmass, in map units
   var C = {"China":[768.8,142.8],"Japan":[849.1,137.6],"Canada":[199.9,94.4],"Malaysia":[763.3,237.6],"Estonia":[559.3,73.1],"Germany":[524.1,100.1],"South Africa":[565.5,330.6],"Mexico":[177.8,176.7],"Brazil":[324.8,285.5],"Australia":[820.8,327.8],"South Korea":[820.4,147.5],"Chile":[272.3,338.7],"Belgium":[512.6,98.8],"Russia":[684.4,66.9],"Peru":[257.7,277.3],"Turkey":[588.4,138.3],"Kazakhstan":[651.6,108.7],"Austria":[534.2,108.6],"Finland":[564.7,65.8],"Norway":[528.1,66.3],"Bolivia":[290.7,296.2],"Indonesia":[779.8,262],"Argentina":[289.5,339.1],"Mozambique":[593.6,309.4],"Israel":[592.2,159.5],"United States of America":[246.2,133.2],"Dem. Rep. Congo":[561.1,272.5],"India":[691.3,181.9],"Saudi Arabia":[614.6,181.5],"Iran":[644.1,155.3],"Iraq":[617.7,152.1],"Kuwait":[628.4,166.3],"Qatar":[637.5,177.6],"United Arab Emirates":[648.1,182.1],"Oman":[654.5,190.6],"Egypt":[583.6,172],"France":[502.4,107.8],"Netherlands":[513.5,95.8],"United Kingdom":[492.8,90.5],"Italy":[530.1,120.6],"Spain":[490.8,125.8],"Ireland":[480.4,91.4],"Vietnam":[760.2,197.9],"Thailand":[748.7,201.3],"Philippines":[799.9,213.5],"Zambia":[573.4,296.4],"Guinea":[470.9,222.4],"Madagascar":[622.5,314.5],"Rwanda":[577.9,263.4],"Gabon":[534.8,260.5],"Ukraine":[580.5,102.5],"Poland":[544.8,96.7],"Taiwan":[802.8,168.3],"Myanmar":[742.4,184.3],"Singapore":[763.5,251.5]};
-  var ALIAS = {"Republic of Korea": "South Korea", "China (incl. Hong Kong)": "China", "Bahrain": "Qatar", "Türkiye": "Turkey", "United States": "United States of America", "USA": "United States of America", "DRC": "Dem. Rep. Congo", "Congo (Kinshasa)": "Dem. Rep. Congo", "Rep. of Korea": "South Korea", "Bolivia (Plurinational State of)": "Bolivia", "Viet Nam": "Vietnam", "China, Hong Kong SAR": "China", "Other Asia, nes": "Taiwan"};
+  var ALIAS = {"Republic of Korea": "South Korea", "China (incl. Hong Kong)": "China", "Bahrain": "Qatar", "Türkiye": "Turkey", "United States": "United States of America", "USA": "United States of America", "DRC": "Dem. Rep. Congo", "Congo (Kinshasa)": "Dem. Rep. Congo", "Rep. of Korea": "South Korea", "Russian Federation": "Russia", "Bolivia (Plurinational State of)": "Bolivia", "Viet Nam": "Vietnam", "China, Hong Kong SAR": "China", "Other Asia, nes": "Taiwan"};
   function centre(name) { var n = ALIAS[name] || name; return C[n] || null; }
 
   var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -21,11 +21,11 @@
   function FlowMap(canvas, opts) {
     opts = opts || {};
     this.cv = canvas; this.ctx = canvas.getContext("2d");
-    this.theme = opts.theme || { bg: "#0d0d0c", dot: "#3a3a2f", dotHi: "#4a4a3c", ink: "#ece6d8", teal: "#5fb3a0", red: "#e0561f", amber: "#d9a04a", navy: "#6c9ad6" };
+    this.theme = opts.theme || { bg: "#0a0d12", dot: "#243146", dotHi: "#34465f", ink: "#e8eef6", teal: "#3fb8af", red: "#e4513f", amber: "#6fa8e6", navy: "#5b8def" };
     this.view = { cx: 500, cy: 260, k: 1, sx: 0, sy: 0 };
     this.tgt = { cx: 500, cy: 260, k: 1, sx: 0, sy: 0 };
     this.ease = opts.ease == null ? 0.07 : opts.ease;
-    this.arcs = []; this.pulses = []; this.hi = {}; this.labels = [];
+    this.arcs = []; this.pulses = []; this.hi = {}; this.labels = []; this.lines = []; this.markers = []; this.drift = opts.drift || 0;
     this.t0 = performance.now(); this.running = false; this.dirty = true;
     this.paths = WM.countries.map(function (c) { return { n: c.n, p: new Path2D(c.d) }; });
     this._dots();
@@ -73,8 +73,8 @@
     var c = this.ctx, th = this.theme, tt = (now - this.t0) / 1000, dpr = this.dpr;
     c.setTransform(dpr, 0, 0, dpr, 0, 0);
     c.fillStyle = th.bg; c.fillRect(0, 0, this.W, this.H);
-    var s = this.base * this.view.k, v = this.view;
-    var ox = this.W / 2 + this.W * v.sx - v.cx * s, oy = this.H / 2 + this.H * v.sy - v.cy * s;
+    var s = this.base * this.view.k, v = this.view, dr = (this.drift && !reduce) ? this.drift : 0;
+    var ox = this.W / 2 + this.W * v.sx - v.cx * s + Math.sin(tt * 0.21) * dr * s, oy = this.H / 2 + this.H * v.sy - v.cy * s + Math.cos(tt * 0.17) * dr * 0.5 * s;
     // dotted land
     var d = this.dots, sz = Math.max(1.2, s * 3.2), W = this.W, H = this.H;
     c.fillStyle = th.dot;
@@ -97,6 +97,22 @@
     }
     c.globalAlpha = 1;
     c.setTransform(dpr, 0, 0, dpr, 0, 0);
+    // schematic lanes
+    for (var ln = 0; ln < this.lines.length; ln++) {
+      var L = this.lines[ln]; if (L.a <= 0.01) continue;
+      c.globalAlpha = L.a; c.strokeStyle = L.col; c.lineWidth = (L.w || 1.4) * Math.min(1.5, Math.max(0.8, s * 0.8)); c.setLineDash(L.dash || []); c.lineDashOffset = -tt * (L.flow || 0);
+      c.beginPath(); for (var q0 = 0; q0 < L.pts.length; q0++) { var px0 = ox + this.wx(L.pts[q0][0]) * s, py0 = oy + L.pts[q0][1] * s; q0 ? c.lineTo(px0, py0) : c.moveTo(px0, py0); } c.stroke();
+    }
+    c.setLineDash([]); c.globalAlpha = 1;
+    // markers
+    for (var mk = 0; mk < this.markers.length; mk++) {
+      var M = this.markers[mk]; if (M.a <= 0.01) continue; var mx = ox + this.wx(M.x) * s, my = oy + M.y * s, r = (M.r || 4) * Math.min(1.5, Math.max(0.8, s * 0.8));
+      c.globalAlpha = M.a; c.fillStyle = M.col; c.strokeStyle = M.col; c.lineWidth = 1.5;
+      if (M.shape === "dia") { c.beginPath(); c.moveTo(mx, my - r * 1.3); c.lineTo(mx + r * 1.3, my); c.lineTo(mx, my + r * 1.3); c.lineTo(mx - r * 1.3, my); c.closePath(); c.stroke(); }
+      else if (M.shape === "sq") c.fillRect(mx - r, my - r, r * 2, r * 2);
+      else { c.beginPath(); c.arc(mx, my, r, 0, 6.283); c.fill(); }
+    }
+    c.globalAlpha = 1;
     // arcs
     for (var a = 0; a < this.arcs.length; a++) this._arc(this.arcs[a], ox, oy, s, tt);
     // pulses
@@ -146,7 +162,18 @@
     if (A.p >= 0.98) { var a0 = pt(0); c.fillStyle = A.col; c.globalAlpha = al; c.beginPath(); c.arc(a0[0], a0[1], w * 1.4 + 1.5, 0, 6.283); c.fill(); }
     c.globalAlpha = 1;
   };
+  // which country is under a screen point (px relative to the canvas)? returns its name or null
+  P.hit = function (x, y) {
+    if (!this._hc) this._hc = document.createElement("canvas").getContext("2d");
+    var c = this._hc, s = this.base * this.view.k, v = this.view;
+    var ox = this.W / 2 + this.W * v.sx - v.cx * s, oy = this.H / 2 + this.H * v.sy - v.cy * s;
+    for (var off = -1; off <= 1; off++) {
+      c.setTransform(s, 0, 0, s, ox + off * 1000 * s, oy);
+      for (var j = this.paths.length - 1; j >= 0; j--) { if (this.paths[j].n === "Antarctica") continue; if (c.isPointInPath(this.paths[j].p, x, y)) return this.paths[j].n; }
+    }
+    return null;
+  };
   P.destroy = function () { this.stop(); window.removeEventListener("resize", this.resize); };
 
-  window.FlowMap = FlowMap; FlowMap.project = project; FlowMap.centre = centre; FlowMap.reduce = reduce;
+  window.FlowMap = FlowMap; FlowMap.norm = function (n) { return ALIAS[n] || n; }; FlowMap.project = project; FlowMap.centre = centre; FlowMap.reduce = reduce;
 })();
