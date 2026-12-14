@@ -404,24 +404,24 @@ body{overflow-x:clip}
   .fl-map .world{transition:none}.fl-map .ln.run{animation:none}
 }
 </style>
+<link rel="stylesheet" href="assets/cine.css">
 </head>
 <body>
 <!--NAV-->
 
-<header class="h4 dk" id="top">
-  <div class="h4-bg" id="h4-bg" aria-hidden="true"></div>
-  <div class="h4-in" id="h4-in">
-    <div>
-      <div class="lab">Open tracker · oil, gas, shipping, minerals, compute</div>
-      <h1>Energy and strategic commodities, tracked in the open.</h1>
-      <p class="lede">Prices, ships, storage, minerals and compute supply chains. Every figure shows its source and date.</p>
-    </div>
-    <aside class="fresh" aria-label="How current each feed is">
+<section class="cine dk" id="top" style="--n:5" aria-label="Opening: energy and commodities in five scenes">
+  <div class="cine-s">
+    <canvas id="cine-cv" aria-hidden="true"></canvas>
+    <div class="cine-vig" aria-hidden="true"></div>
+    <div id="cine-ov"></div>
+    <aside class="fresh" id="fresh-box" aria-label="How current each feed is">
       <div class="lab">Data freshness</div>
       <dl id="fresh"><dt>Prices</dt><dd>checking…</dd></dl>
     </aside>
+    <div class="cine-prog" id="cine-prog" aria-hidden="true"></div>
+    <div class="h2-cue" aria-hidden="true">Scroll</div>
   </div>
-</header>
+</section>
 <div class="pgnav" id="pgnav" role="navigation" aria-label="On this page"><div class="pgnav-in">
   <a href="#tape">Markets</a><a href="#charts">Price charts</a><a href="#news">Headlines</a><a href="#gulf">Gulf board</a><a href="#corridor">Chokepoints</a><a href="#gasmin">Gas and minerals</a><a href="#minerals">Critical minerals</a><a href="#explore">Explore</a>
 </div></div>
@@ -645,6 +645,8 @@ body{overflow-x:clip}
 </main>
 <!--FOOTER-->
 <script src="assets/world-map.js"></script>
+<script src="assets/flowmap.js"></script>
+<script src="assets/home-cine.js"></script>
 <script src="assets/charts.js"></script>
 <script src="assets/site.js" defer></script>
 <script>
@@ -1134,10 +1136,6 @@ function renderDesks(){
   });
 }
 var desksIO=('IntersectionObserver' in window)?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');desksIO.unobserve(e.target);}});},{threshold:.15}):null;
-(function(){var hi=document.getElementById('h4-in'),hb=document.getElementById('h4-bg'),hr=document.getElementById('top'),t=false;
- if(window.matchMedia('(prefers-reduced-motion:reduce)').matches)return;
- window.addEventListener('scroll',function(){if(t)return;t=true;requestAnimationFrame(function(){t=false;var p=Math.min(1,Math.max(0,scrollY/(hr.offsetHeight*.9)));hi.style.opacity=String(1-p*.9);hi.style.transform='translateY('+(p*-36)+'px)';hb.style.transform='translateY('+(scrollY*.2)+'px)';});},{passive:true});})();
-
 function renderLedes(){
   var g=$('gulf-lede'),c=$('corr-lede');
   if(g){var n=0,mn=null,mx=null;((STATE.osp&&STATE.osp.entries)||[]).forEach(function(e){if(ok(e.diff)){n++;if(mn==null||e.diff<mn.diff)mn=e;if(mx==null||e.diff>mx.diff)mx=e;}});

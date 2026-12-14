@@ -33,7 +33,7 @@
 
     var map = new FlowMap(cv); map.start();
     var ov = $("cine-ov"), N = 7, scenes = [];
-    var COL = { China: "#e0561f" }, PAL = ["#d9a04a", "#5fb3a0", "#6c9ad6", "#c28ad0", "#e6c76a", "#8fd0c0", "#e89a6a", "#9aa8e0"];
+    var COL = { China: "#e0561f" }, PAL = ["#d9a04a", "#5fb3a0", "#6c9ad6", "#b9a27a", "#e6c76a", "#8fd0c0", "#e89a6a", "#8fb0d8"];
     top.forEach(function (t, i) { if (!COL[t[0]]) COL[t[0]] = PAL[i % PAL.length]; });
 
     // arc sets
