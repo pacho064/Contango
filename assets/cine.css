@@ -64,3 +64,10 @@
 @media(prefers-reduced-motion:reduce){.cine{height:auto}.cine-s{position:relative;height:auto;min-height:calc(100vh - 50px)}.cine canvas{height:calc(100vh - 50px)}.cs{position:relative;visibility:visible!important;opacity:1!important;min-height:auto;padding-top:40px}.cine-prog{display:none}}
 
 .cs-big.sm{font-size:clamp(36px,5.2vw,78px);max-width:11em}
+
+.hc-svg{width:100%;height:auto;display:block;margin:0 0 10px}
+.cs-side.cs-wide{width:min(600px,48vw)}
+.hc-fresh{position:absolute;right:clamp(18px,5vw,84px);top:clamp(24px,5vh,56px);width:250px;z-index:2;border-top:1px solid rgba(236,230,216,.18);padding-top:12px;transition:opacity .3s}
+.hc-fresh dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;font-size:12px;margin:0}
+.hc-fresh dt{color:var(--ink-4)}.hc-fresh dd{color:var(--ink-2);margin:0}
+@media(max-width:900px){.cs-side.cs-wide{width:100%}.hc-fresh{display:none}}
