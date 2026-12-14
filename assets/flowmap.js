@@ -21,7 +21,7 @@
   function FlowMap(canvas, opts) {
     opts = opts || {};
     this.cv = canvas; this.ctx = canvas.getContext("2d");
-    this.theme = opts.theme || { bg: "#0a0d12", dot: "#243146", dotHi: "#34465f", ink: "#e8eef6", teal: "#3fb8af", red: "#e4513f", amber: "#6fa8e6", navy: "#5b8def" };
+    this.theme = opts.theme || { bg: "#0a0d12", dot: "#3b5174", dotHi: "#5d7fb0", ink: "#e8eef6", teal: "#3fb8af", red: "#e4513f", amber: "#6fa8e6", navy: "#5b8def" };
     this.view = { cx: 500, cy: 260, k: 1, sx: 0, sy: 0 };
     this.tgt = { cx: 500, cy: 260, k: 1, sx: 0, sy: 0 };
     this.ease = opts.ease == null ? 0.07 : opts.ease;
