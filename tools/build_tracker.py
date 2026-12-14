@@ -20,6 +20,6 @@ fonts=re.search(r'<link rel="preconnect" href="https://fonts.googleapis.com">.*?
 nav=re.search(r'<nav class="sn".*?</nav>',rest,flags=re.S).group(0)
 foot=re.search(r'<footer class="sf">.*?</footer>',rest,flags=re.S).group(0)
 theme="<script>(function(){var dark=false;try{dark=localStorage.getItem('theme')==='dark';}catch(e){}function apply(){document.documentElement.setAttribute('data-theme',dark?'dark':'');var b=document.getElementById('theme-btn');if(b)b.textContent=dark?'Light':'Dark';}window.toggleTheme=function(){dark=!dark;try{localStorage.setItem('theme',dark?'dark':'light');}catch(e){}apply();};apply();})();</script>"
-out=head+css+'</style>\n'+fonts+'<body>\n'+nav+'\n'+body+'\n'+foot+'\n'+theme+'\n<script src="assets/world-map.js"></script>\n<script src="assets/flowmap.js"></script>\n<script>\n'+js+'\n</script>\n<script src="assets/site.js" defer></script></body>\n</html>\n'
+out=head+css+'</style>\n'+fonts+'<body>\n'+nav+'\n'+body+'\n'+foot+'\n'+theme+'\n<script src="assets/world-map.js"></script>\n<script src="assets/flowmap.js"></script>\n<script src="assets/viz.js"></script>\n<script>\n'+js+'\n</script>\n<script src="assets/site.js" defer></script></body>\n</html>\n'
 open('tracker.html','w',encoding='utf-8').write(out)
 print('wrote tracker.html',len(out))
