@@ -1,0 +1,106 @@
+<header class="hero2 dk" id="top">
+  <div class="hero2-bg" id="h2-bg" aria-hidden="true"></div>
+  <div class="hero2-in" id="h2-in">
+    <p class="h2-kick">Critical chemicals · atlas</p>
+    <h1 class="h2-title">Minerals have a list.<br>The chemicals in between don't.</h1>
+    <p class="h2-sub">The US names sixty critical minerals and no critical chemicals. This atlas screens every chemical product line the US imports, shows which ones depend on a single supplier, and which trace back to a listed mineral. Every figure is computed from UN Comtrade and dated.</p>
+    <div class="h2-nums" id="h2-nums"></div>
+  </div>
+  <div class="h2-cue" aria-hidden="true">Scroll</div>
+</header>
+<div class="hub-sub"><div class="hub-sub-in" id="hub-sub">
+  <a href="#wall">The wall</a><a href="#suppliers">Suppliers</a><a href="#kinds">Three kinds</a><a href="#gap">The gap</a><a href="#lines">Lines</a><a href="#method">Method</a>
+</div></div>
+
+<section class="pin dk" id="wall" style="--n:5" aria-label="Wall of chemical product lines">
+  <div class="pin-s">
+    <div class="at-head">
+      <div class="at-step" id="ch-step"><h2 id="ch-h"></h2><p id="ch-p"></p></div>
+      <div class="at-layers" id="ch-lay" role="tablist"></div>
+    </div>
+    <div class="pt-wrap"><div class="ch-wall" id="ch-wall"></div></div>
+    <div class="ch-leg" id="ch-leg"></div>
+    <div class="at-detail" id="ch-det" aria-live="polite"></div>
+    <div class="at-src" id="ch-asrc"></div>
+  </div>
+</section>
+<div class="edge" aria-hidden="true"></div>
+
+<div class="wx">
+  <section class="ch-sec" id="suppliers" style="scroll-margin-top:100px">
+    <div class="rv">
+      <h2 class="ch-h">Where the money goes, and how tightly it is held.</h2>
+      <p class="ch-lede" id="su-lede"></p>
+    </div>
+    <div class="ch-two rv">
+      <div class="ch-card"><h3>Largest supplier countries</h3><div class="ch-n" style="margin:0 0 8px">US chemical imports by value, 2024. Colour is the kind of country.</div><div id="su-bars"></div><div class="ch-n" id="su-note"></div></div>
+      <div class="ch-card"><h3>Value by how concentrated the line is</h3><div class="ch-n" style="margin:0 0 8px">Share of import value in lines grouped by the top supplier's share.</div><div id="co-bars"></div><div class="ch-n" id="co-note"></div></div>
+    </div>
+  </section>
+
+  <section class="ch-sec" id="kinds" style="scroll-margin-top:100px">
+    <div class="rv">
+      <h2 class="ch-h">Not all concentration is the same risk.</h2>
+      <p class="ch-lede">Among lines where one country supplies 70% or more, the supplier falls into different kinds. Each kind means a different way supply can fail.</p>
+    </div>
+    <div class="ch-kinds rv" id="kinds-g"></div>
+    <p class="ch-n rv" id="kinds-n" style="font:400 10.5px var(--mono);color:var(--ink-4);margin-top:12px"></p>
+  </section>
+
+  <section class="ch-sec" id="gap" style="scroll-margin-top:100px">
+    <div class="rv">
+      <h2 class="ch-h">Where the lists stop.</h2>
+      <p class="ch-lede">A mineral becomes usable through a chemical step. The US lists the mineral and reviews some end products. The step between has no list.</p>
+    </div>
+    <div class="ch-gap rv">
+      <div class="ch-gb has"><span class="st">Has a list</span><h3>Mineral</h3><p>The USGS list of critical minerals names 60, including phosphate, potash and boron added in 2025.</p><div class="eg">Antimony · graphite · fluorspar · phosphate · potash</div></div>
+      <div class="ch-ar" aria-hidden="true"><svg viewBox="0 0 34 20"><path d="M2 10h28m-8-7l8 7-8 7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></div>
+      <div class="ch-gb none"><span class="st">No US list</span><h3>Chemical</h3><p id="gap-p"></p><div class="eg" id="gap-eg"></div></div>
+      <div class="ch-ar" aria-hidden="true"><svg viewBox="0 0 34 20"><path d="M2 10h28m-8-7l8 7-8 7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></div>
+      <div class="ch-gb part"><span class="st">Partly covered</span><h3>End product</h3><p>Commerce runs Section 232 national-security reviews of pharmaceuticals and of semiconductors. A congressional commission asks for an early-warning system for drug ingredients.</p><div class="eg">Medicines · chips · fertiliser · batteries</div></div>
+    </div>
+    <p class="ch-n rv" style="font:400 10.5px var(--mono);color:var(--ink-4)">Sources: <a href="https://www.federalregister.gov/documents/2025/11/07/2025-19813/final-2025-list-of-critical-minerals" target="_blank" rel="noopener noreferrer" style="text-decoration:underline">USGS, Final 2025 List of Critical Minerals (Federal Register, 7 Nov 2025)</a> · <a href="https://www.bis.gov/232" target="_blank" rel="noopener noreferrer" style="text-decoration:underline">Commerce BIS, Section 232 investigations</a> · <a href="https://www.uscc.gov/sites/default/files/2026-11/2026_Annual_Report_to_Congress.pdf" target="_blank" rel="noopener noreferrer" style="text-decoration:underline">USCC, 2026 Annual Report (Nov 2026)</a></p>
+  </section>
+
+  <section class="ch-sec" id="lines" style="scroll-margin-top:100px">
+    <div class="rv">
+      <h2 class="ch-h">The lines held by one country.</h2>
+      <p class="ch-lede" id="ln-lede"></p>
+    </div>
+    <div class="rv">
+      <div class="ch-chips" id="ln-chips" role="tablist"></div>
+      <div style="overflow-x:auto"><table class="ch-tbl" id="ln-tbl"><thead><tr><th>Product line</th><th class="n">US imports 2024</th><th>Main supplier</th><th class="kc2">Kind</th><th class="mc">USGS mineral</th></tr></thead><tbody id="ln-body"></tbody></table></div>
+      <button class="ch-more" id="ln-more" type="button"></button>
+      <p class="ch-n" style="font:400 10px var(--mono);color:var(--ink-4);margin-top:10px">Source: UN Comtrade, US imports by partner, HS six-digit lines in chapters 28, 29 and 38, calendar 2024. Shares computed by Contango. <a href="data/chemicals.json" style="text-decoration:underline">Data (JSON)</a></p>
+    </div>
+  </section>
+
+  <section class="ch-sec" id="method" style="scroll-margin-top:100px;padding-bottom:80px">
+    <div class="rv">
+      <h2 class="ch-h">How this is built.</h2>
+    </div>
+    <div class="ch-meth rv">
+      <div>
+        <h3>What was measured</h3>
+        <p>US imports in 2024 by supplier country, for every six-digit product line in HS chapters 28 (inorganic chemicals), 29 (organic chemicals) and 38 (miscellaneous chemical products). 645 of 844 lines had imports. Concentration is the top supplier's share of the line's value across named countries.</p>
+        <ul>
+          <li>One year only: 2024, from the free UN Comtrade interface, as reported by the US.</li>
+          <li>Concentration is not criticality. It shows where supply rests on one country, not whether a substitute exists or how essential the use is.</li>
+          <li>Pharmaceutical lines (chapter 30) and fertilisers (chapter 31) are not in this screen.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Groupings are ours</h3>
+        <ul>
+          <li><b>Strategic rival:</b> China, Hong Kong, Russia, Iran.</li>
+          <li><b>Neighbour:</b> Canada, Mexico.</li>
+          <li><b>Trade hub:</b> Ireland, Singapore, Switzerland. The country shown may not be where the product is made.</li>
+          <li><b>Ally:</b> EU members, Norway, UK, Japan, South Korea, Australia, New Zealand, Israel.</li>
+          <li><b>Other supplier:</b> everyone else, including India, Chile, Brazil and Türkiye.</li>
+        </ul>
+        <p>The mineral link matches a line's product description to a mineral on the USGS 2025 list and is a judgement call, made by hand for borderline cases. Organic phosphate esters, silicates, generic catalysts and enriched uranium (nuclear fuel) are excluded. Taiwan appears as "Other Asia (nes)" in US data.</p>
+      </div>
+    </div>
+    <p class="ch-src rv">Primary sources: <a href="https://comtradeplus.un.org/" target="_blank" rel="noopener noreferrer">UN Comtrade (US imports, 2024)</a> · <a href="https://www.federalregister.gov/documents/2025/11/07/2025-19813/final-2025-list-of-critical-minerals" target="_blank" rel="noopener noreferrer">USGS final 2025 list of critical minerals (7 Nov 2025)</a> · <a href="https://cefic.org/facts-and-figures-of-the-european-chemical-industry/" target="_blank" rel="noopener noreferrer">Cefic facts and figures (2025 data)</a> · <a href="https://rhg.com/research/global-impacts-of-chinas-chemicals-buildout/" target="_blank" rel="noopener noreferrer">Rhodium Group (Nov 2026)</a> · <a href="https://single-market-economy.ec.europa.eu/sectors/chemicals/critical-chemicals-alliance_en" target="_blank" rel="noopener noreferrer">EU Critical Chemicals Alliance</a> · <a href="https://www.uscc.gov/sites/default/files/2026-11/2026_Annual_Report_to_Congress.pdf" target="_blank" rel="noopener noreferrer">USCC annual report (Nov 2026)</a></p>
+  </section>
+</div>

@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<!-- Contango Energy · Critical chemicals atlas · data/chemicals.json built by tools/build_chemicals.py -->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Critical chemicals: who supplies what the US imports — Contango Energy</title>
+<meta name="description" content="The US lists critical minerals but no critical chemicals. A screen of 645 chemical import lines shows which depend on one supplier, by kind of country, and which trace to a listed mineral. UN Comtrade, 2024.">
+<meta name="theme-color" content="#111110">
+<link rel="canonical" href="https://contango-energy.com/critical-chemicals.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Contango Energy">
+<meta property="og:title" content="Critical chemicals: who supplies what the US imports — Contango Energy">
+<meta property="og:description" content="The US lists critical minerals but no critical chemicals. A screen of 645 chemical import lines shows which depend on one supplier, by kind of country, and which trace to a listed mineral. UN Comtrade, 2024.">
+<meta property="og:url" content="https://contango-energy.com/critical-chemicals.html">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{font-size:15px;-webkit-font-smoothing:antialiased}
+:root{
+  --cg:'Cormorant Garamond',serif;--ss:'Source Serif 4',serif;--mono:'IBM Plex Mono',monospace;
+  --bg:#f7f7f5;--card:#f7f7f5;--card-alt:#f3f0eb;--border:#e8e5e0;
+  --ink:#0f0f0e;--ink-2:#3a3830;--ink-3:#9a9590;--ink-4:#b0b0a8;
+  --navy:#1d4480;--red:#b33000;--teal:#4a7c6f;--amber:#8a5a00;
+}
+[data-theme=dark]{
+  --bg:#111110;--card:#1a1a19;--card-alt:#1a1a19;--border:#272726;
+  --ink:#ddd6c8;--ink-2:#cec8bc;--ink-3:#909090;--ink-4:#787878;
+  --navy:#4a80c0;--red:#c84000;--teal:#4a9c8a;--amber:#c89040;
+}
+body{font-family:var(--ss);background:var(--bg);color:var(--ink);line-height:1.55;transition:background .2s,color .2s}
+a{color:inherit;text-decoration:none}
+button{cursor:pointer;background:none;border:none;color:inherit}
+.nav{background:var(--bg);border-bottom:1px solid var(--border);height:50px;display:flex;align-items:center;position:sticky;top:0;z-index:200}
+.nav-inner{max-width:1300px;margin:0 auto;padding:0 28px;width:100%;display:flex;align-items:center;justify-content:space-between}
+.brand{font-family:var(--cg);font-size:20px;font-weight:600;color:var(--ink)}
+.nav-links{display:flex;height:50px;overflow-x:auto;scrollbar-width:none;flex:1;margin-left:24px}
+.nav-links::-webkit-scrollbar{display:none}
+.nav-a{display:flex;align-items:center;padding:0 12px;font-size:13px;color:var(--ink-3);border-bottom:2px solid transparent;white-space:nowrap}
+.nav-a:hover{color:var(--ink)}.nav-a.on{color:var(--navy);border-bottom-color:var(--navy)}
+.nav-btn{font-family:var(--mono);font-size:10px;color:var(--ink-3);border:1px solid var(--border);border-radius:3px;padding:4px 10px}
+.ph{background:var(--card);border-bottom:3px solid var(--navy);padding:36px 0 28px}
+.ph-inner,.page-inner,.footer-inner{max-width:1300px;margin:0 auto;padding:0 28px}
+.ph-label{font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-4);margin-bottom:8px}
+.ph-title{font-family:var(--cg);font-size:52px;font-weight:600;line-height:1;margin-bottom:10px}
+.ph-sub{font-size:17px;color:var(--ink-3);max-width:760px;line-height:1.6;margin-bottom:12px}
+.ph-src{font-family:var(--mono);font-size:10px;color:var(--ink-4);line-height:1.7}
+.page-inner{padding-bottom:60px}
+.sec-label{font-family:var(--mono);font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-4);margin:38px 0 6px}
+.sec-title{font-family:var(--cg);font-size:28px;font-weight:500;margin-bottom:6px}
+.sec-sub{font-style:italic;font-size:13px;color:var(--ink-3);margin-bottom:16px;max-width:760px}
+.status{margin:28px 0;padding:14px 18px;border:1px solid var(--border);border-radius:4px;background:var(--card-alt);font-size:13px;color:var(--ink-2)}
+.status.err{border-color:rgba(179,48,0,.35)}
+/* league table */
+.lg{border:1px solid var(--border);border-radius:4px;overflow:hidden}
+.lg-row{display:grid;grid-template-columns:minmax(150px,1.3fr) 2fr 70px 70px;gap:14px;align-items:center;padding:9px 16px;border-bottom:1px solid var(--border);font-size:13px}
+.lg-row:last-child{border-bottom:none}
+.lg-head{background:var(--card-alt);font-family:var(--mono);font-size:9px;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-4)}
+.lg-name{color:var(--ink);font-weight:600}.lg-name small{display:block;font-family:var(--mono);font-weight:400;font-size:9px;color:var(--ink-4)}
+.lg-bar{height:8px;background:var(--border);border-radius:2px;position:relative}
+.lg-bar i{position:absolute;left:0;top:0;bottom:0;background:var(--navy);border-radius:2px}
+.lg-num{font-family:var(--mono);font-size:12px;text-align:right;color:var(--ink)}
+.lg-num.dim{color:var(--ink-4)}
+/* cards */
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--border);border:1px solid var(--border);border-radius:4px;overflow:hidden}
+.cc{background:var(--card)}
+.cc-head{padding:16px 20px 12px;border-bottom:1px solid var(--border)}
+.cc-name{font-family:var(--cg);font-size:22px;font-weight:500;line-height:1.15}
+.cc-hs{font-family:var(--mono);font-size:10px;color:var(--ink-4);margin-top:3px}
+.cc-caution{font-style:italic;font-size:12px;color:var(--ink-3);margin-top:6px}
+.cc-stats{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid var(--border)}
+.cc-stat{padding:10px 14px;border-right:1px solid var(--border)}
+.cc-stat:last-child{border-right:none}
+.st-l{font-family:var(--mono);font-size:8px;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-4);margin-bottom:3px}
+.st-v{font-family:var(--mono);font-size:15px;font-weight:500}
+.st-n{font-style:italic;font-size:10px;color:var(--ink-4);margin-top:2px}
+.cc-sec{padding:12px 20px;border-bottom:1px solid var(--border)}
+.cc-sec:last-child{border-bottom:none}
+.cs-l{font-family:var(--mono);font-size:8px;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-4);margin-bottom:6px;display:flex;justify-content:space-between;gap:8px}
+.tag-ret{color:var(--amber)}
+.org{display:grid;grid-template-columns:1fr auto auto;gap:4px 12px;font-size:12px}
+.org span:nth-child(3n+2),.org span:nth-child(3n){font-family:var(--mono);font-size:11px;text-align:right}
+.org .cn{color:var(--red);font-weight:600}
+.chart{width:100%;max-width:420px;height:auto;display:block}
+.chart text{font-family:var(--mono);font-size:9px;fill:var(--ink-4)}
+.chart .bar{fill:var(--navy)}.chart .bar.cn{fill:var(--red)}
+.nodata{font-style:italic;font-size:12px;color:var(--ink-4)}
+.notes{border:1px solid var(--border);border-radius:4px;background:var(--card-alt);padding:16px 20px;font-size:13px;color:var(--ink-2)}
+.notes li{margin:0 0 6px 18px}
+.notes strong{color:var(--ink)}
+.errs{margin-top:20px;font-size:12px;color:var(--ink-3)}
+.errs summary{cursor:pointer;font-family:var(--mono);font-size:10px;letter-spacing:.06em;text-transform:uppercase}
+.errs li{margin:4px 0 0 18px;font-family:var(--mono);font-size:10px}
+.footer{border-top:1px solid var(--border);background:var(--card);padding:20px 0}
+.footer-inner{display:flex;justify-content:space-between;align-items:center;font-family:var(--mono);font-size:9px;color:var(--ink-4);gap:16px;flex-wrap:wrap}
+.footer-links{display:flex;gap:14px;flex-wrap:wrap}
+.footer-links a:hover{color:var(--navy)}
+@media(max-width:900px){
+  .grid{grid-template-columns:1fr}
+  .nav-links{display:none}
+  .ph-title{font-size:36px}
+  .nav-inner,.ph-inner,.page-inner,.footer-inner{padding-left:16px;padding-right:16px}
+  .lg-row{grid-template-columns:1fr 1fr 56px 56px;gap:8px;padding:9px 12px}
+  .cc-stats{grid-template-columns:1fr 1fr}
+  .cc-stat:nth-child(2){border-right:none}
+  .cc-stat:nth-child(3){border-top:1px solid var(--border);grid-column:1/-1}
+}
+
+/* ---- hub ---- */
+.hub-sub{position:sticky;top:50px;z-index:150;background:var(--bg);border-bottom:1px solid var(--border)}
+.hub-sub-in{max-width:1300px;margin:0 auto;padding:0 28px;display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+.hub-sub-in::-webkit-scrollbar{display:none}
+.hub-sub a{padding:11px 12px;font-family:var(--mono);font-size:10.5px;letter-spacing:.04em;color:var(--ink-3);white-space:nowrap;border-bottom:2px solid transparent}
+.hub-sub a:hover{color:var(--ink)}.hub-sub a.on{color:var(--navy);border-bottom-color:var(--navy)}
+section.hs{scroll-margin-top:100px}
+.stats6{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border);border:1px solid var(--border);border-radius:4px;overflow:hidden;margin-top:22px}
+.stat6{background:var(--card);padding:16px 18px}
+.stat6 b{display:block;font-family:var(--cg);font-size:34px;font-weight:600;line-height:1;color:var(--ink)}
+.stat6 .l{font-size:13.5px;font-weight:600;margin:7px 0 4px;line-height:1.3}
+.stat6 .d{font-size:12.5px;color:var(--ink-2);line-height:1.45}
+.stat6 .s{font-family:var(--mono);font-size:9.5px;color:var(--ink-4);margin-top:7px}
+.stat6 .s a{text-decoration:underline;text-underline-offset:2px}
+.two-col{display:grid;grid-template-columns:1.5fr 1fr;gap:24px;align-items:start}
+.box{border:1px solid var(--border);border-radius:4px;background:var(--card)}
+.bh{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:12px 16px;border-bottom:1px solid var(--border);background:var(--card-alt)}
+.bh h3{font-family:var(--cg);font-size:20px;font-weight:500}
+.meta{font-family:var(--mono);font-size:9.5px;color:var(--ink-4)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
+.chip{font-family:var(--mono);font-size:10.5px;padding:4px 10px;border:1px solid var(--border);border-radius:99px;color:var(--ink-3);background:var(--bg)}
+.chip:hover{color:var(--ink)}.chip.on{background:var(--navy);border-color:var(--navy);color:#fff}
+.nw{padding:11px 16px;border-bottom:1px solid var(--border)}
+.nw:last-child{border-bottom:none}
+.nw a{font-size:15px;line-height:1.35;color:var(--ink)}.nw a:hover{color:var(--navy);text-decoration:underline}
+.nw .m{font-family:var(--mono);font-size:9.5px;color:var(--ink-4);margin-top:3px}
+.more{display:block;width:100%;padding:10px;font-family:var(--mono);font-size:10.5px;color:var(--navy);border-top:1px solid var(--border)}
+.wl{padding:12px 16px;border-bottom:1px solid var(--border)}.wl:last-child{border-bottom:none}
+.wl .dt{font-family:var(--mono);font-size:11px;font-weight:500;color:var(--red)}
+.wl .ev{font-size:14px;font-weight:600;line-height:1.35;margin:2px 0}
+.wl .nt{font-size:12.5px;color:var(--ink-2);line-height:1.45}
+.wl .sr{font-family:var(--mono);font-size:9.5px;color:var(--ink-4);margin-top:4px}
+.wl .sr a,.src a{text-decoration:underline;text-underline-offset:2px}
+.act{border:1px solid var(--border);border-radius:4px;background:var(--card);margin-bottom:14px}
+.act-h{padding:14px 18px;border-bottom:1px solid var(--border);background:var(--card-alt);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:baseline}
+.act-h h3{font-family:var(--cg);font-size:24px;font-weight:500}
+.badge{font-family:var(--mono);font-size:10px;padding:3px 9px;border-radius:99px;border:1px solid var(--border);color:var(--ink-2)}
+.badge.high{color:var(--red);border-color:var(--red)}.badge.elevated{color:var(--amber);border-color:var(--amber)}.badge.moderate{color:var(--teal);border-color:var(--teal)}
+.act p.sm{padding:14px 18px 6px;font-size:14px;color:var(--ink-2);max-width:900px}
+.tl{padding:6px 18px 14px}
+.tl-i{display:grid;grid-template-columns:92px 1fr;gap:12px;padding:8px 0;border-top:1px solid var(--border);font-size:13.5px}
+.tl-i:first-child{border-top:none}
+.tl-i .d{font-family:var(--mono);font-size:11px;color:var(--ink-3)}
+.tl-i .s{font-family:var(--mono);font-size:9.5px;color:var(--ink-4);margin-top:3px}
+.tl-i .s a{text-decoration:underline;text-underline-offset:2px}
+.an{border-top:2px solid var(--ink);padding:16px 0 10px;margin-bottom:6px}
+.an-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px 40px}
+.an h3{font-family:var(--cg);font-size:26px;font-weight:500;line-height:1.1;margin-bottom:8px}
+.an p{font-size:15px;line-height:1.65;color:var(--ink-2);margin-bottom:10px;max-width:62ch}
+.an .bs{font-family:var(--mono);font-size:9.5px;color:var(--ink-4);line-height:1.6}
+.tagc{display:inline-block;font-family:var(--mono);font-size:9.5px;color:var(--ink-4);border:1px solid var(--border);padding:1px 7px;border-radius:2px;margin-bottom:8px}
+.mn-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.mn{border:1px solid var(--border);border-radius:4px;background:var(--card)}
+.mn-h{padding:13px 16px 10px;border-bottom:1px solid var(--border);display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.mn-h h3{font-family:var(--cg);font-size:22px;font-weight:500;line-height:1.15}
+.mn-h small{display:block;font-family:var(--mono);font-size:9.5px;color:var(--ink-4);margin-top:2px}
+.mn dl{padding:6px 16px 10px}
+.mn dt{font-family:var(--mono);font-size:9px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-4);margin-top:9px}
+.mn dd{font-size:13.5px;color:var(--ink-2);line-height:1.5}
+.src{padding:0 16px 12px;font-family:var(--mono);font-size:9.5px;color:var(--ink-4);line-height:1.7}
+.src span{display:block}
+.og{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.og .box ul{padding:12px 18px 14px 34px;font-size:13.5px;color:var(--ink-2);line-height:1.5}
+.og .box li{margin-bottom:6px}
+.og .bh a{font-family:var(--mono);font-size:9.5px;color:var(--navy);text-decoration:underline}
+.cos{border:1px solid var(--border);border-radius:4px;overflow:hidden}
+.co{display:grid;grid-template-columns:210px 1fr 150px;gap:16px;padding:13px 18px;border-bottom:1px solid var(--border);font-size:13.5px}
+.co:last-child{border-bottom:none}
+.co b{font-family:var(--cg);font-size:19px;font-weight:600;display:block;line-height:1.15}
+.co small{font-family:var(--mono);font-size:9.5px;color:var(--ink-4)}
+.co .ro{color:var(--ink-3);font-size:12.5px;margin-bottom:3px}
+.co .as{font-family:var(--mono);font-size:9.5px;color:var(--ink-4);text-align:right}
+.co .as a{text-decoration:underline;text-underline-offset:2px}
+.rd{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--border);border:1px solid var(--border);border-radius:4px;overflow:hidden}
+.rd a{background:var(--card);padding:12px 16px;display:block}
+.rd a:hover{background:var(--card-alt)}
+.rd b{font-size:14px;line-height:1.35;display:block}
+.rd small{font-family:var(--mono);font-size:9.5px;color:var(--ink-4);display:block;margin-top:3px}
+.rd span{font-size:12.5px;color:var(--ink-3);display:block;margin-top:3px}
+.empty{padding:16px;font-style:italic;font-size:13px;color:var(--ink-4)}
+@media(max-width:980px){.two-col,.an-grid,.mn-grid,.og,.rd{grid-template-columns:1fr}.stats6{grid-template-columns:1fr 1fr}.co{grid-template-columns:1fr}.co .as{text-align:left}.hub-sub-in{padding:0 16px}}
+@media(max-width:560px){.stats6{grid-template-columns:1fr}.tl-i{grid-template-columns:1fr;gap:2px}}
+
+/* ---- atlas: scroll-driven sections ---- */
+html{scroll-behavior:smooth}
+:root{--stick:91px}
+.dk{--bg:#0d0d0c;--card:#161615;--card-alt:#1b1b1a;--border:#2a2a28;--ink:#ece6d8;--ink-2:#cfc9bc;--ink-3:#9c978d;--ink-4:#7d7a72;--navy:#6c9ad6;--red:#e0561f;--teal:#5fb3a0;--amber:#d9a04a;background:#0d0d0c;color:var(--ink)}
+.hero2{position:relative;min-height:calc(100vh - 50px);display:flex;align-items:center;overflow:hidden}
+.hero2-bg{position:absolute;inset:0;display:grid;grid-template-columns:repeat(18,1fr);grid-auto-rows:calc(100vw/18);gap:3px;padding:0 14px;opacity:.9;will-change:transform;pointer-events:none;align-content:center}
+.hero2-bg i{display:block;border-radius:3px;background:#141413;transition:background-color 1.2s,opacity 1.2s}
+.hero2-bg i.on{background:#1d2c45}
+.hero2-bg i.lit{background:#2a4673}
+.hero2-bg::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,rgba(13,13,12,.96) 0%,rgba(13,13,12,.82) 38%,rgba(13,13,12,.25) 100%)}
+.hero2-in{position:relative;z-index:2;max-width:1300px;margin:0 auto;padding:60px 28px 80px;width:100%;will-change:transform,opacity}
+.h2-kick{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3);margin-bottom:18px}
+.h2-title{font-family:var(--cg);font-weight:500;font-size:clamp(46px,8.2vw,120px);line-height:.95;letter-spacing:-.02em;margin-bottom:26px}
+.h2-sub{font-size:clamp(17px,1.7vw,22px);line-height:1.5;color:var(--ink-2);max-width:42em;margin-bottom:38px}
+.h2-nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px;max-width:980px}
+.h2-n b{display:block;font-family:var(--cg);font-weight:500;font-size:clamp(44px,6vw,84px);line-height:1;color:var(--ink)}
+.h2-n span{display:block;font-size:14px;line-height:1.4;color:var(--ink-3);margin-top:8px;max-width:22em}
+.h2-n small{display:block;font-family:var(--mono);font-size:9.5px;color:var(--ink-4);margin-top:6px}
+.h2-cue{position:absolute;z-index:2;left:50%;bottom:22px;transform:translateX(-50%);font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-4)}
+.h2-cue::after{content:"";display:block;width:1px;height:34px;margin:8px auto 0;background:linear-gradient(var(--ink-3),transparent);animation:cue 2.2s ease-in-out infinite}
+@keyframes cue{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform:scaleY(1);transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+.pin{position:relative;height:calc(var(--n,5)*85vh + 100vh)}
+.pin-s{position:sticky;top:var(--stick);height:calc(100vh - var(--stick));display:flex;flex-direction:column;overflow:hidden}
+.at-head{max-width:1300px;margin:0 auto;width:100%;padding:18px 28px 6px;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:30px;align-items:end;min-height:150px}
+.at-step h2{font-family:var(--cg);font-weight:500;font-size:clamp(28px,3.6vw,50px);line-height:1;margin-bottom:8px}
+.at-step p{font-size:clamp(13.5px,1.15vw,16px);line-height:1.5;color:var(--ink-2);max-width:46em}
+.at-step.swap{animation:swapin .55s cubic-bezier(.2,.7,.2,1)}
+@keyframes swapin{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.at-layers{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end}
+.lay{font-family:var(--mono);font-size:10.5px;padding:6px 12px;border:1px solid var(--border);border-radius:99px;color:var(--ink-3);background:transparent;transition:all .3s}
+.lay:hover{color:var(--ink);border-color:var(--ink-4)}
+.lay.on{background:var(--ink);border-color:var(--ink);color:#0d0d0c}
+.pt-wrap{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;padding:0 14px}
+.ptable{--t:min(calc((100vw - 56px)/18),calc((100vh - var(--stick) - 350px)/9.4));display:grid;grid-template-columns:repeat(18,var(--t));grid-template-rows:repeat(7,var(--t)) calc(var(--t)*.3) repeat(2,var(--t));gap:3px;font-size:calc(var(--t)*.3)}
+.tile{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;border-radius:4px;background:var(--bg,#171716);opacity:var(--op,.3);transition:background-color .8s cubic-bezier(.3,.7,.2,1),opacity .8s,transform .25s;color:#fff;border:0;padding:0;font-family:var(--cg);cursor:pointer;outline-offset:2px}
+.tile b{position:absolute;left:3px;top:2px;font:400 calc(var(--t)*.18)/1 var(--mono);opacity:.75}
+.tile strong{font-weight:600;font-size:calc(var(--t)*.44);line-height:1}
+.tile em{font:400 calc(var(--t)*.15)/1.1 var(--mono);font-style:normal;margin-top:2px;opacity:.8;max-width:96%;overflow:hidden;white-space:nowrap;text-overflow:clip}
+.tile i{position:absolute;right:3px;top:2px;font:500 calc(var(--t)*.17)/1 var(--mono);font-style:normal}
+.tile:hover,.tile:focus-visible,.tile.sel{transform:scale(1.22);z-index:4;opacity:1;box-shadow:0 8px 26px rgba(0,0,0,.55)}
+.tile.ph{background:transparent;border:1px dashed #333330;color:var(--ink-4);cursor:default;opacity:.7}
+.tile.ph strong{font-size:calc(var(--t)*.2);font-family:var(--mono);font-weight:400}
+.tile.ph em{display:none}.tile.ph b{display:none}
+.at-detail{max-width:1300px;margin:0 auto;width:100%;padding:8px 28px 14px;min-height:104px}
+.dt{display:grid;grid-template-columns:auto minmax(0,1.1fr) minmax(0,1fr) minmax(0,1fr);gap:22px;align-items:start;border-top:1px solid var(--border);padding-top:12px}
+.dt .sym{font-family:var(--cg);font-size:54px;font-weight:600;line-height:.9}
+.dt .sym small{display:block;font:400 10px var(--mono);color:var(--ink-4);margin-top:4px}
+.dt h3{font-family:var(--cg);font-size:24px;font-weight:500;line-height:1.1}
+.dt .fam{font:400 10px var(--mono);color:var(--ink-3);margin-top:3px}
+.dt p{font-size:13px;line-height:1.45;color:var(--ink-2)}
+.dt dl{font-size:12.5px;line-height:1.5;color:var(--ink-2)}
+.dt dt{font:400 9px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--ink-4);margin-top:6px}
+.dt dt:first-child{margin-top:0}
+.dt .cn{color:var(--red);font-weight:600}
+.at-src{max-width:1300px;margin:0 auto;width:100%;padding:0 28px 10px;font:400 9.5px/1.5 var(--mono);color:var(--ink-4)}
+.at-src a{text-decoration:underline;text-underline-offset:2px}
+.edge{height:140px;background:linear-gradient(#0d0d0c,var(--bg))}
+.wx{max-width:1300px;margin:0 auto;padding:0 28px}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.rel-h{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
+.legend{display:flex;gap:18px;flex-wrap:wrap;font:400 10.5px var(--mono);color:var(--ink-3);margin:6px 0 14px}
+.legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px;background:var(--c)}
+.axis{display:grid;grid-template-columns:260px 1fr 70px;gap:16px;font:400 9.5px var(--mono);color:var(--ink-4);position:sticky;top:var(--stick);background:var(--bg);z-index:5;padding:8px 0;border-bottom:1px solid var(--border)}
+.axis div{display:flex;justify-content:space-between}
+.relchart{margin-bottom:8px}
+.rr{display:grid;grid-template-columns:260px 1fr 70px;gap:16px;align-items:center;padding:7px 0;border-bottom:1px solid var(--border)}
+.rn b{display:block;font-size:14.5px;font-weight:600;line-height:1.25}
+.rn span{display:block;font:400 9.5px/1.45 var(--mono);color:var(--ink-4)}
+.rn span u{text-decoration:none;color:var(--red);font-weight:500}
+.rt{height:16px;background:linear-gradient(90deg,transparent calc(25% - .5px),var(--border) calc(25% - .5px) 25%,transparent 25% calc(50% - .5px),var(--border) calc(50% - .5px) 50%,transparent 50% calc(75% - .5px),var(--border) calc(75% - .5px) 75%,transparent 75%),var(--card-alt);border-radius:2px;overflow:hidden}
+.rt i{display:block;height:100%;width:calc(var(--w)*1%);background:var(--navy);border-radius:2px;transform:scaleX(0);transform-origin:left;transition:transform 1.1s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--i)*14ms)}
+.rt i.cr{background:var(--red)}.rt i.ca{background:var(--amber)}
+.rr.in .rt i{transform:scaleX(1)}
+.rv2{font:500 13px var(--mono);text-align:right;color:var(--ink)}
+.rnote{font-size:12.5px;color:var(--ink-3);max-width:70em;margin:10px 0 0}
+.oth{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:6px}
+.oc{border:1px solid var(--border);border-radius:6px;background:var(--card);padding:16px 18px;transition:transform .35s cubic-bezier(.2,.7,.2,1),border-color .3s}
+.oc:hover{transform:translateY(-4px);border-color:var(--ink-4)}
+.oc h3{font-family:var(--cg);font-size:22px;font-weight:500;line-height:1.15;margin-bottom:4px}
+.oc .ro{font-size:13px;color:var(--ink-2);line-height:1.45;margin-bottom:8px}
+.oc .tg{display:flex;gap:5px;flex-wrap:wrap;margin-bottom:8px}
+.oc .tg span{font:400 9.5px var(--mono);padding:2px 8px;border-radius:99px;border:1px solid var(--border);color:var(--ink-3)}
+.oc .tg .u{color:var(--navy);border-color:var(--navy)}.oc .tg .d{color:var(--amber);border-color:var(--amber)}
+.oc .mb{height:6px;background:var(--card-alt);border-radius:3px;overflow:hidden;margin:6px 0 4px}
+.oc .mb i{display:block;height:100%;width:calc(var(--w)*1%);background:var(--navy);transform:scaleX(0);transform-origin:left;transition:transform 1s cubic-bezier(.2,.7,.2,1) .2s}
+.oc.in .mb i{transform:scaleX(1)}
+.oc .nv{font:500 12px var(--mono)}
+.oc .ss{font:400 9.5px/1.45 var(--mono);color:var(--ink-4)}
+.oc .nt{font-size:12.5px;color:var(--ink-3);line-height:1.45;margin-top:8px}
+.glance{margin-top:60px}
+@media(max-width:900px){
+  .pin{height:auto}.pin-s{position:relative;top:0;height:auto;overflow:visible}
+  .at-head{grid-template-columns:1fr;gap:12px;padding:18px 16px 6px}.at-layers{justify-content:flex-start}
+  .pt-wrap{display:block;overflow-x:auto;padding:12px 14px}
+  .ptable{--t:44px}
+  .dt{grid-template-columns:1fr;gap:10px}.at-detail,.at-src,.wx{padding-left:16px;padding-right:16px}
+  .h2-nums{grid-template-columns:1fr;gap:20px}.hero2-in{padding:40px 16px 90px}
+  .axis,.rr{grid-template-columns:130px 1fr 52px;gap:10px}.oth{grid-template-columns:1fr}
+  .hero2-bg{grid-auto-rows:calc(100vw/18)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}.rt i,.oc .mb i{transform:none;transition:none}.h2-cue::after{animation:none}.at-step.swap{animation:none}.tile{transition:none}}
+
+/* ---- critical chemicals page (prefix ch-) ---- */
+:root{--k-rival:#d9531e;--k-neighbour:#3f9b86;--k-hub:#8d6bc8;--k-ally:#4a82cf;--k-other:#cf9a2e}
+.ch-wall{--cols:43;--rows:15;--t:min(calc((100vw - 56px - 2px*var(--cols))/var(--cols)),calc((100vh - var(--stick) - 372px)/var(--rows)));display:grid;grid-template-columns:repeat(var(--cols),var(--t));grid-auto-rows:var(--t);gap:2px}
+.ch-t{display:block;border:0;padding:0;border-radius:2px;background:#26251f;opacity:.4;transition:background-color .7s,opacity .7s,transform .18s;cursor:pointer;outline:0}
+.ch-t:hover,.ch-t.sel{transform:scale(1.55);z-index:5;opacity:1!important;box-shadow:0 6px 22px rgba(0,0,0,.6);outline:1px solid #ece6d8}
+.ch-leg{max-width:1300px;margin:0 auto;width:100%;padding:8px 28px 2px;display:flex;flex-wrap:wrap;gap:6px 18px;font:400 10.5px var(--mono);color:var(--ink-3);min-height:30px}
+.ch-leg span{display:inline-flex;align-items:center;gap:7px}
+.ch-leg i{width:11px;height:11px;border-radius:2px;display:inline-block}
+.ch-det{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr) minmax(0,1.1fr);gap:26px;align-items:start;border-top:1px solid var(--border);padding-top:12px}
+.ch-det .hsc{font:400 10px var(--mono);color:var(--ink-4);letter-spacing:.08em}
+.ch-det h3{font-family:var(--cg);font-size:23px;font-weight:500;line-height:1.1;margin-top:3px}
+.ch-det .kv{font-size:12.5px;line-height:1.5;color:var(--ink-2)}
+.ch-det .kv b{display:block;font:400 9px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--ink-4);margin-top:6px;font-weight:400}
+.ch-det .kv b:first-child{margin-top:0}
+.ch-sup{display:grid;grid-template-columns:92px 1fr 40px;gap:8px;align-items:center;font-size:12px;color:var(--ink-2);margin-bottom:5px}
+.ch-sup i{display:block;height:7px;border-radius:2px;background:var(--ink-3)}
+.ch-sup em{font:400 10px var(--mono);font-style:normal;color:var(--ink-3);text-align:right}
+.ch-pill{display:inline-flex;align-items:center;gap:6px;font:500 10px var(--mono);padding:2px 9px;border-radius:99px;color:#fff;white-space:nowrap}
+.ch-sec{padding:64px 0 10px}
+.ch-h{font-family:var(--cg);font-weight:500;font-size:clamp(32px,4.4vw,56px);line-height:1;letter-spacing:-.01em;margin-bottom:10px}
+.ch-lede{font-size:clamp(15px,1.3vw,18px);line-height:1.55;color:var(--ink-2);max-width:44em;margin-bottom:26px}
+.ch-two{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
+.ch-card{border:1px solid var(--border);border-radius:6px;background:var(--card);padding:18px 20px}
+.ch-card h3{font-family:var(--cg);font-size:22px;font-weight:500;margin-bottom:4px}
+.ch-card .ch-n{font:400 10px var(--mono);color:var(--ink-4);margin-top:12px;line-height:1.5}
+.ch-bar{display:grid;grid-template-columns:104px 1fr 92px;gap:10px;align-items:center;margin:7px 0;font-size:13px}
+.ch-bar .tr{height:18px;background:var(--card-alt);border-radius:3px;overflow:hidden}
+.ch-bar .tr i{display:block;height:100%;border-radius:3px;transform-origin:left;transform:scaleX(0);transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+.in .ch-bar .tr i,.ch-bar.in .tr i{transform:scaleX(1)}
+.ch-bar span.v{font:400 11px var(--mono);color:var(--ink-3);text-align:right}
+.ch-kinds{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.ch-kind{border:1px solid var(--border);border-top:4px solid var(--kc);border-radius:6px;background:var(--card);padding:18px 20px}
+.ch-kind h3{font-family:var(--cg);font-size:26px;font-weight:500;line-height:1.05}
+.ch-kind .def{font-size:13.5px;line-height:1.45;color:var(--ink-2);margin:6px 0 14px;min-height:3em}
+.ch-kind .big{font-family:var(--cg);font-size:48px;font-weight:500;line-height:1;color:var(--kc)}
+.ch-kind .big small{font:400 11px var(--mono);color:var(--ink-3);margin-left:8px}
+.ch-ex{border-top:1px solid var(--border);padding:8px 0;font-size:13px;line-height:1.35}
+.ch-ex b{display:block;font-weight:600}
+.ch-ex span{font:400 10.5px var(--mono);color:var(--ink-3)}
+.ch-gap{display:grid;grid-template-columns:1fr 54px 1.15fr 54px 1fr;align-items:stretch;gap:0;margin:8px 0 14px}
+.ch-gb{border:1px solid var(--border);border-radius:8px;background:var(--card);padding:20px 20px 18px;display:flex;flex-direction:column;gap:8px}
+.ch-gb .st{font:500 10px var(--mono);letter-spacing:.1em;text-transform:uppercase}
+.ch-gb h3{font-family:var(--cg);font-size:32px;font-weight:500;line-height:1}
+.ch-gb p{font-size:13.5px;line-height:1.5;color:var(--ink-2)}
+.ch-gb .eg{font:400 11px/1.55 var(--mono);color:var(--ink-3);margin-top:auto;padding-top:8px;border-top:1px solid var(--border)}
+.ch-gb.has{border-top:5px solid var(--teal)}.ch-gb.has .st{color:var(--teal)}
+.ch-gb.part{border-top:5px solid var(--amber)}.ch-gb.part .st{color:var(--amber)}
+.ch-gb.none{border:2px dashed var(--red);border-top:5px solid var(--red);background:transparent}.ch-gb.none .st{color:var(--red)}
+.ch-ar{display:flex;align-items:center;justify-content:center;color:var(--ink-3)}
+.ch-ar svg{width:34px;height:20px}
+.ch-chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
+.ch-chip{font:400 10.5px var(--mono);padding:6px 12px;border:1px solid var(--border);border-radius:99px;color:var(--ink-3)}
+.ch-chip:hover{color:var(--ink);border-color:var(--ink-4)}
+.ch-chip.on{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.ch-tbl{width:100%;border-collapse:collapse;font-size:13px}
+.ch-tbl th{font:400 9.5px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--ink-4);text-align:left;padding:8px 10px;border-bottom:1px solid var(--ink-4)}
+.ch-tbl td{padding:9px 10px;border-bottom:1px solid var(--border);vertical-align:middle}
+.ch-tbl td.n{font-family:var(--mono);font-size:12px;text-align:right;white-space:nowrap}
+.ch-tbl th.n{text-align:right}
+.ch-tbl .hsc{display:block;font:400 9.5px var(--mono);color:var(--ink-4)}
+.ch-tbl .sh{display:inline-block;height:6px;border-radius:2px;margin-left:8px;vertical-align:middle}
+.ch-tag{font:400 10px var(--mono);color:var(--amber);border:1px solid var(--amber);border-radius:3px;padding:1px 6px;white-space:nowrap}
+.ch-more{margin-top:12px;font:400 11px var(--mono);border:1px solid var(--border);border-radius:99px;padding:8px 16px;color:var(--ink-2)}
+.ch-more:hover{border-color:var(--ink-3)}
+.ch-meth{display:grid;grid-template-columns:1fr 1fr;gap:28px;font-size:14px;line-height:1.55;color:var(--ink-2)}
+.ch-meth h3{font-family:var(--cg);font-size:22px;font-weight:500;color:var(--ink);margin-bottom:6px}
+.ch-meth p+p,.ch-meth ul{margin-top:8px}.ch-meth ul{padding-left:18px}
+.ch-meth li{margin-bottom:4px}
+.ch-meth a{text-decoration:underline;text-underline-offset:2px}
+.ch-src{font:400 10.5px/1.7 var(--mono);color:var(--ink-3);margin-top:22px;border-top:1px solid var(--border);padding-top:12px}
+.ch-src a{text-decoration:underline;text-underline-offset:2px}
+@media(max-width:980px){
+  .ch-two,.ch-kinds,.ch-meth{grid-template-columns:1fr}
+  .ch-gap{grid-template-columns:1fr}.ch-ar{height:34px}.ch-ar svg{transform:rotate(90deg)}
+  .ch-det{grid-template-columns:1fr;gap:10px}
+}
+@media(max-width:900px){
+  .ch-wall{--cols:27;--rows:24;--t:min(calc((100vw - 32px - 2px*var(--cols))/var(--cols)),calc((100vh - var(--stick) - 400px)/var(--rows)))}
+  .ch-det h3{font-size:19px}.ch-leg{padding:6px 16px 0}
+  .ch-bar{grid-template-columns:78px 1fr 78px}
+  .ch-tbl .mc,.ch-tbl .kc2{display:none}
+}
+@media(prefers-reduced-motion:reduce){.ch-t,.ch-bar .tr i{transition:none}.ch-bar .tr i{transform:none}}
+
+.h2-title{font-size:clamp(40px,6.4vw,94px)}
+
+#wall .at-head{height:176px;min-height:176px;overflow:hidden;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);align-items:end}
+#wall .at-step h2{font-size:clamp(26px,3.1vw,44px)}
+#wall .at-step p{max-width:40em}
+@media(max-width:900px){#wall .at-head{height:auto;min-height:150px;overflow:visible;grid-template-columns:1fr;padding:12px 16px 4px}#wall .at-layers{justify-content:flex-start}}
+
+#co-bars .ch-bar{grid-template-columns:104px 1fr 128px}
+@media(max-width:900px){#co-bars .ch-bar{grid-template-columns:78px 1fr 104px}}
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/site.css"></head>
+<body>
+<nav class="sn" aria-label="Main"><div class="sn-in"><a class="sn-brand" href="index.html"><i></i>Contango</a><div class="sn-menu" id="sn-menu"><a class="sn-link" href="index.html">Today</a><details class="sn-dd"><summary>Countries</summary><div class="sn-panel"><a href="saudi-arabia.html">Saudi Arabia<small>Output, exports and the Yanbu reroute</small></a><a href="iraq.html">Iraq<small>Basra exports and the shut-in</small></a><a href="iran.html">Iran<small>Under the US blockade</small></a><a href="uae.html">UAE<small>The Fujairah bypass</small></a><a href="kuwait.html">Kuwait<small>No way around Hormuz</small></a><a href="qatar.html">Qatar<small>LNG and Ras Laffan</small></a><a href="oman.html">Oman<small>The Gulf's overflow</small></a><a href="bahrain.html">Bahrain<small>Sitra refinery</small></a></div></details><details class="sn-dd"><summary>Markets</summary><div class="sn-panel"><a href="terminal.html">Prices<small>Futures, history and daily moves</small></a><a href="buyer-exposure.html">Buyer exposure<small>Who depends on Gulf crude</small></a><a href="spare-capacity.html">Spare capacity<small>What can be switched on</small></a><a href="opec-compliance.html">OPEC+ compliance<small>Quotas against output</small></a><a href="osp-decoder.html">OSP decoder<small>Official selling prices</small></a><a href="grades.html">Crude grades<small>Quality and pricing</small></a></div></details><details class="sn-dd"><summary>Critical minerals</summary><div class="sn-panel"><a href="critical-minerals.html">Overview<small>The hub: all minerals, news, analysis</small></a><a href="critical-minerals.html#atlas">Periodic table<small>Every critical element, five lenses</small></a><a href="critical-chemicals.html">Chemicals<small>What sits between the ore and the product</small></a><a href="critical-minerals.html#reliance">Import reliance chart<small>USGS Figure 2, sources by row</small></a><a href="critical-minerals.html#beyond">Beyond the elements<small>Ores, alloys, compounds</small></a><a href="critical-minerals.html#news">Latest news<small>Updated through the day</small></a><a href="critical-minerals.html#controls">Export controls and policy<small>China, Congo, Indonesia, Washington</small></a><a href="critical-minerals.html#minerals">Mineral by mineral<small>Supply, demand, price, risk</small></a><a href="critical-minerals.html#outlook">Supply and demand outlook<small>IEA, World Bank, USGS</small></a><a href="critical-minerals.html#companies">Companies<small>Producers, processors, magnet makers</small></a><a href="critical-minerals.html#trade">US import dependence<small>UN Comtrade, China share</small></a><a href="critical-minerals.html#reading">Think-tank reading list<small>CSIS, CFR, Atlantic Council, RFF</small></a></div></details><details class="sn-dd"><summary>Commodities</summary><div class="sn-panel"><a href="commodities.html">Beyond crude<small>LNG, helium, naphtha, fertiliser</small></a><a href="natural-gas.html">Natural gas<small>EU storage and LNG</small></a></div></details><details class="sn-dd"><summary>AI compute</summary><div class="sn-panel"><a href="ai-compute.html">Chokepoints<small>Where AI capacity is constrained</small></a><a href="compute-atlas.html">Compute Atlas<small>33 assets on a map</small></a></div></details><details class="sn-dd"><summary>About</summary><div class="sn-panel"><a href="methodology.html">Methodology<small>How figures are sourced</small></a><a href="sources.html">Sources<small>Every data source</small></a><a href="roadmap.html">Roadmap<small>What is next</small></a><a href="about.html">About<small>Who runs this</small></a></div></details></div><div class="sn-right"><span class="sn-brent" id="sn-brent"></span><button class="sn-btn" id="theme-btn" onclick="toggleTheme()">Dark</button><button class="sn-burger" aria-label="Menu" aria-expanded="false" aria-controls="sn-menu"><span></span></button></div></div></nav>
+<header class="hero2 dk" id="top">
+  <div class="hero2-bg" id="h2-bg" aria-hidden="true"></div>
+  <div class="hero2-in" id="h2-in">
+    <p class="h2-kick">Critical chemicals · atlas</p>
+    <h1 class="h2-title">Minerals have a list.<br>The chemicals in between don't.</h1>
+    <p class="h2-sub">The US names sixty critical minerals and no critical chemicals. This atlas screens every chemical product line the US imports, shows which ones depend on a single supplier, and which trace back to a listed mineral. Every figure is computed from UN Comtrade and dated.</p>
+    <div class="h2-nums" id="h2-nums"></div>
+  </div>
+  <div class="h2-cue" aria-hidden="true">Scroll</div>
+</header>
+<div class="hub-sub"><div class="hub-sub-in" id="hub-sub">
+  <a href="#wall">The wall</a><a href="#suppliers">Suppliers</a><a href="#kinds">Three kinds</a><a href="#gap">The gap</a><a href="#lines">Lines</a><a href="#method">Method</a>
+</div></div>
+
+<section class="pin dk" id="wall" style="--n:5" aria-label="Wall of chemical product lines">
+  <div class="pin-s">
+    <div class="at-head">
+      <div class="at-step" id="ch-step"><h2 id="ch-h"></h2><p id="ch-p"></p></div>
+      <div class="at-layers" id="ch-lay" role="tablist"></div>
+    </div>
+    <div class="pt-wrap"><div class="ch-wall" id="ch-wall"></div></div>
+    <div class="ch-leg" id="ch-leg"></div>
+    <div class="at-detail" id="ch-det" aria-live="polite"></div>
+    <div class="at-src" id="ch-asrc"></div>
+  </div>
+</section>
+<div class="edge" aria-hidden="true"></div>
+
+<div class="wx">
+  <section class="ch-sec" id="suppliers" style="scroll-margin-top:100px">
+    <div class="rv">
+      <h2 class="ch-h">Where the money goes, and how tightly it is held.</h2>
+      <p class="ch-lede" id="su-lede"></p>
+    </div>
+    <div class="ch-two rv">
+      <div class="ch-card"><h3>Largest supplier countries</h3><div class="ch-n" style="margin:0 0 8px">US chemical imports by value, 2024. Colour is the kind of country.</div><div id="su-bars"></div><div class="ch-n" id="su-note"></div></div>
+      <div class="ch-card"><h3>Value by how concentrated the line is</h3><div class="ch-n" style="margin:0 0 8px">Share of import value in lines grouped by the top supplier's share.</div><div id="co-bars"></div><div class="ch-n" id="co-note"></div></div>
+    </div>
+  </section>
+
+  <section class="ch-sec" id="kinds" style="scroll-margin-top:100px">
+    <div class="rv">
+      <h2 class="ch-h">Not all concentration is the same risk.</h2>
+      <p class="ch-lede">Among lines where one country supplies 70% or more, the supplier falls into different kinds. Each kind means a different way supply can fail.</p>
+    </div>
+    <div class="ch-kinds rv" id="kinds-g"></div>
+    <p class="ch-n rv" id="kinds-n" style="font:400 10.5px var(--mono);color:var(--ink-4);margin-top:12px"></p>
+  </section>
+
+  <section class="ch-sec" id="gap" style="scroll-margin-top:100px">
+    <div class="rv">
+      <h2 class="ch-h">Where the lists stop.</h2>
+      <p class="ch-lede">A mineral becomes usable through a chemical step. The US lists the mineral and reviews some end products. The step between has no list.</p>
+    </div>
+    <div class="ch-gap rv">
+      <div class="ch-gb has"><span class="st">Has a list</span><h3>Mineral</h3><p>The USGS list of critical minerals names 60, including phosphate, potash and boron added in 2025.</p><div class="eg">Antimony · graphite · fluorspar · phosphate · potash</div></div>
+      <div class="ch-ar" aria-hidden="true"><svg viewBox="0 0 34 20"><path d="M2 10h28m-8-7l8 7-8 7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></div>
+      <div class="ch-gb none"><span class="st">No US list</span><h3>Chemical</h3><p id="gap-p"></p><div class="eg" id="gap-eg"></div></div>
+      <div class="ch-ar" aria-hidden="true"><svg viewBox="0 0 34 20"><path d="M2 10h28m-8-7l8 7-8 7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></div>
+      <div class="ch-gb part"><span class="st">Partly covered</span><h3>End product</h3><p>Commerce runs Section 232 national-security reviews of pharmaceuticals and of semiconductors. A congressional commission asks for an early-warning system for drug ingredients.</p><div class="eg">Medicines · chips · fertiliser · batteries</div></div>
+    </div>
+    <p class="ch-n rv" style="font:400 10.5px var(--mono);color:var(--ink-4)">Sources: <a href="https://www.federalregister.gov/documents/2025/11/07/2025-19813/final-2025-list-of-critical-minerals" target="_blank" rel="noopener noreferrer" style="text-decoration:underline">USGS, Final 2025 List of Critical Minerals (Federal Register, 7 Nov 2025)</a> · <a href="https://www.bis.gov/232" target="_blank" rel="noopener noreferrer" style="text-decoration:underline">Commerce BIS, Section 232 investigations</a> · <a href="https://www.uscc.gov/sites/default/files/2026-11/2026_Annual_Report_to_Congress.pdf" target="_blank" rel="noopener noreferrer" style="text-decoration:underline">USCC, 2026 Annual Report (Nov 2026)</a></p>
+  </section>
+
+  <section class="ch-sec" id="lines" style="scroll-margin-top:100px">
+    <div class="rv">
+      <h2 class="ch-h">The lines held by one country.</h2>
+      <p class="ch-lede" id="ln-lede"></p>
+    </div>
+    <div class="rv">
+      <div class="ch-chips" id="ln-chips" role="tablist"></div>
+      <div style="overflow-x:auto"><table class="ch-tbl" id="ln-tbl"><thead><tr><th>Product line</th><th class="n">US imports 2024</th><th>Main supplier</th><th class="kc2">Kind</th><th class="mc">USGS mineral</th></tr></thead><tbody id="ln-body"></tbody></table></div>
+      <button class="ch-more" id="ln-more" type="button"></button>
+      <p class="ch-n" style="font:400 10px var(--mono);color:var(--ink-4);margin-top:10px">Source: UN Comtrade, US imports by partner, HS six-digit lines in chapters 28, 29 and 38, calendar 2024. Shares computed by Contango. <a href="data/chemicals.json" style="text-decoration:underline">Data (JSON)</a></p>
+    </div>
+  </section>
+
+  <section class="ch-sec" id="method" style="scroll-margin-top:100px;padding-bottom:80px">
+    <div class="rv">
+      <h2 class="ch-h">How this is built.</h2>
+    </div>
+    <div class="ch-meth rv">
+      <div>
+        <h3>What was measured</h3>
+        <p>US imports in 2024 by supplier country, for every six-digit product line in HS chapters 28 (inorganic chemicals), 29 (organic chemicals) and 38 (miscellaneous chemical products). 645 of 844 lines had imports. Concentration is the top supplier's share of the line's value across named countries.</p>
+        <ul>
+          <li>One year only: 2024, from the free UN Comtrade interface, as reported by the US.</li>
+          <li>Concentration is not criticality. It shows where supply rests on one country, not whether a substitute exists or how essential the use is.</li>
+          <li>Pharmaceutical lines (chapter 30) and fertilisers (chapter 31) are not in this screen.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Groupings are ours</h3>
+        <ul>
+          <li><b>Strategic rival:</b> China, Hong Kong, Russia, Iran.</li>
+          <li><b>Neighbour:</b> Canada, Mexico.</li>
+          <li><b>Trade hub:</b> Ireland, Singapore, Switzerland. The country shown may not be where the product is made.</li>
+          <li><b>Ally:</b> EU members, Norway, UK, Japan, South Korea, Australia, New Zealand, Israel.</li>
+          <li><b>Other supplier:</b> everyone else, including India, Chile, Brazil and Türkiye.</li>
+        </ul>
+        <p>The mineral link matches a line's product description to a mineral on the USGS 2025 list and is a judgement call, made by hand for borderline cases. Organic phosphate esters, silicates, generic catalysts and enriched uranium (nuclear fuel) are excluded. Taiwan appears as "Other Asia (nes)" in US data.</p>
+      </div>
+    </div>
+    <p class="ch-src rv">Primary sources: <a href="https://comtradeplus.un.org/" target="_blank" rel="noopener noreferrer">UN Comtrade (US imports, 2024)</a> · <a href="https://www.federalregister.gov/documents/2025/11/07/2025-19813/final-2025-list-of-critical-minerals" target="_blank" rel="noopener noreferrer">USGS final 2025 list of critical minerals (7 Nov 2025)</a> · <a href="https://cefic.org/facts-and-figures-of-the-european-chemical-industry/" target="_blank" rel="noopener noreferrer">Cefic facts and figures (2025 data)</a> · <a href="https://rhg.com/research/global-impacts-of-chinas-chemicals-buildout/" target="_blank" rel="noopener noreferrer">Rhodium Group (Nov 2026)</a> · <a href="https://single-market-economy.ec.europa.eu/sectors/chemicals/critical-chemicals-alliance_en" target="_blank" rel="noopener noreferrer">EU Critical Chemicals Alliance</a> · <a href="https://www.uscc.gov/sites/default/files/2026-11/2026_Annual_Report_to_Congress.pdf" target="_blank" rel="noopener noreferrer">USCC annual report (Nov 2026)</a></p>
+  </section>
+</div>
+
+<footer class="sf"><div class="sf-in"><div><h4>Contango Energy</h4><p>Gulf oil, shipping and critical-mineral trade, tracked from named sources with the date on every figure.</p></div><div><h4>Countries and markets</h4><a href="saudi-arabia.html">Saudi Arabia</a><a href="iraq.html">Iraq</a><a href="iran.html">Iran</a><a href="uae.html">UAE</a><a href="kuwait.html">Kuwait</a><a href="qatar.html">Qatar</a><a href="oman.html">Oman</a><a href="bahrain.html">Bahrain</a><a href="terminal.html">Prices</a><a href="buyer-exposure.html">Buyer exposure</a><a href="spare-capacity.html">Spare capacity</a><a href="opec-compliance.html">OPEC+ compliance</a><a href="osp-decoder.html">OSP decoder</a><a href="grades.html">Crude grades</a></div><div><h4>Minerals, commodities, compute</h4><a href="critical-minerals.html">Overview</a><a href="commodities.html">Beyond crude</a><a href="natural-gas.html">Natural gas</a><a href="ai-compute.html">Chokepoints</a><a href="compute-atlas.html">Compute Atlas</a></div><div><h4>About</h4><a href="methodology.html">Methodology</a><a href="sources.html">Sources</a><a href="roadmap.html">Roadmap</a><a href="about.html">About</a></div></div><div class="sf-base"><span>Not financial advice. Headlines are shown as published, with links to the original.</span><span id="data-updated" style="display:none">Updated: <span id="data-updated-date"></span></span></div></footer>
+<script>(function(){var dark=false;try{dark=localStorage.getItem('theme')==='dark';}catch(e){}function apply(){document.documentElement.setAttribute('data-theme',dark?'dark':'');var b=document.getElementById('theme-btn');if(b)b.textContent=dark?'Light':'Dark';}window.toggleTheme=function(){dark=!dark;try{localStorage.setItem('theme',dark?'dark':'light');}catch(e){}apply();};apply();})();</script>
+<script>
+(function(){
+var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;
+function $(i){return document.getElementById(i);}
+function h(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}
+function clamp(v,a,b){return Math.max(a,Math.min(b,v));}
+var KIND={rival:['Strategic rival','#d9531e'],neighbour:['Neighbour','#3f9b86'],hub:['Trade hub','#8d6bc8'],ally:['Ally','#4a82cf'],other:['Other supplier','#cf9a2e']};
+var GOLD='#d9a04a',NEUT='#3a3934',CREAM='#ece6d8';
+function usd(m){if(m>=1000){var b=m/1000;return '$'+(b>=100?Math.round(b):b.toFixed(1))+'bn';}return '$'+Math.round(m)+'m';}
+function pct(v,d){return v.toFixed(d==null?0:d)+'%';}
+function sum(a,f){var s=0;for(var i=0;i<a.length;i++)s+=f(a[i]);return s;}
+function label(n){var p=n.split(';').map(function(s){return s.trim();});var s;if(p.length===1)s=p[0];else{var d=p[p.length-1];s=(p[0].length<=26&&d.length>2)?p[0]+': '+d:p[0];}s=s.charAt(0).toUpperCase()+s.slice(1);return s.length>62?s.slice(0,60)+'…':s;}
+function top(x){return x.t[0][1];}
+
+// reveal
+var io=('IntersectionObserver' in window)?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12,rootMargin:'0px 0px -6% 0px'}):null;
+[].forEach.call(document.querySelectorAll('.rv'),function(el){if(!io||reduce){el.classList.add('in');return;}io.observe(el);});
+
+// hero tile background
+(function(){
+  var bg=$('h2-bg'),hero=$('top');if(!bg)return;
+  var cols=18,rows=Math.ceil((window.innerHeight||900)/(window.innerWidth/cols))+2,N=cols*rows,tiles=[];
+  for(var i=0;i<N;i++){var t=document.createElement('i');bg.appendChild(t);tiles.push(t);}
+  var seed=7;function rnd(){seed=(seed*16807)%2147483647;return seed/2147483647;}
+  var cl=['on','lit'];for(var k=0;k<N*.34;k++){var t=tiles[Math.floor(rnd()*N)];t.className=rnd()<.28?'lit':'on';}
+  if(!reduce){setInterval(function(){var a=tiles[Math.floor(Math.random()*N)];a.className=a.className?'':(Math.random()<.3?'lit':'on');},260);}
+  window.addEventListener('scroll',function(){var y=window.scrollY;if(y<(hero.offsetHeight||800)){bg.style.transform='translateY('+(y*.18)+'px)';var inn=$('h2-in');if(inn&&!reduce){inn.style.opacity=clamp(1-y/(hero.offsetHeight*.75),0,1);inn.style.transform='translateY('+(y*-.08)+'px)';}}},{passive:true});
+})();
+
+fetch('data/chemicals.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json();}).then(init).catch(function(e){var p=$('ch-p');if(p)p.textContent='The chemicals data did not load ('+e.message+').';});
+
+function init(D){
+var L=D.lines,N=L.length,TOT=sum(L,function(x){return x.v;});
+var c50=L.filter(function(x){return top(x)>=50;}),c70=L.filter(function(x){return top(x)>=70;}),c90=L.filter(function(x){return top(x)>=90;});
+var mins=L.filter(function(x){return x.m;}),m70=c70.filter(function(x){return x.m;});
+var cn70=L.filter(function(x){return x.cn>=70;});
+var V50=sum(c50,function(x){return x.v;}),V70=sum(c70,function(x){return x.v;}),V90=sum(c90,function(x){return x.v;});
+var chinaSup=D.sup.filter(function(s){return s[0]==='China';})[0];
+
+// hero numbers
+var hn=$('h2-nums');
+[[String(N),'chemical product lines the US imported in 2024','UN Comtrade, HS chapters 28, 29 and 38'],[usd(V50),'of '+usd(TOT)+' sits in lines where one country supplies at least half','computed from import values by supplier'],[String(c70.length),'lines where a single country supplies 70% or more','computed; see method']].forEach(function(r){var d=h('div','h2-n');d.appendChild(h('b',null,r[0]));d.appendChild(h('span',null,r[1]));d.appendChild(h('small',null,r[2]));hn.appendChild(d);});
+
+// ---- wall ----
+var wall=$('ch-wall'),tiles=[];
+var lvmin=Math.log(Math.min.apply(null,L.map(function(x){return x.v;}))),lvmax=Math.log(Math.max.apply(null,L.map(function(x){return x.v;})));
+function wcols(){return matchMedia('(max-width:900px)').matches?27:43;}
+L.forEach(function(x,i){var b=h('button','ch-t');b.type='button';b.tabIndex=-1;b.setAttribute('aria-label',label(x.n)+', '+usd(x.v));b.dataset.i=i;wall.appendChild(b);tiles.push(b);});
+function layoutWall(){var c=wcols();wall.style.setProperty('--cols',c);wall.style.setProperty('--rows',Math.ceil(N/c));}
+layoutWall();window.addEventListener('resize',layoutWall);
+
+var lenses=[
+ {k:'Every line',h:function(){return N+' chemical lines. '+usd(TOT)+'.';},p:function(){return 'Each tile is one product line the US imported in 2024, ordered by value; the largest sit top left. Hover or tap a tile for its suppliers.';},
+  leg:function(){return [['linear-gradient(90deg,rgba(236,230,216,.15),#ece6d8)','Brighter = larger import value (lines ranked by value)']];},
+  paint:function(x,i){var n=Math.pow(1-i/N,1.6);return [CREAM,.1+.9*n];}},
+ {k:'Top supplier',h:function(){return 'Who supplies each line.';},p:function(){return 'Colour shows the kind of country that supplies most of each line. The groupings are ours; see the method.';},
+  leg:function(){return Object.keys(KIND).map(function(k){return [KIND[k][1],KIND[k][0]];});},
+  paint:function(x){return [KIND[x.ty][1],.95];}},
+ {k:'Concentration',h:function(){return c70.length+' lines have one country above 70%.';},p:function(){return usd(V70)+', '+pct(V70/TOT*100)+' of the value. Dimmed tiles have no country above 70%. In '+c90.length+' lines one country supplies 90% or more.';},
+  leg:function(){return Object.keys(KIND).map(function(k){return [KIND[k][1],KIND[k][0]];}).concat([[NEUT,'Below 70%']]);},
+  paint:function(x){return top(x)>=70?[KIND[x.ty][1],.98]:[NEUT,.3];}},
+ {k:'Mineral link',h:function(){return 'Few trace back to a listed mineral.';},p:function(){return mins.length+' lines ('+usd(sum(mins,function(x){return x.v;}))+') are made from a USGS-listed mineral, matched by product description. Only '+m70.length+' of the '+c70.length+' concentrated lines are among them ('+usd(sum(m70,function(x){return x.v;}))+').';},
+  leg:function(){return [[GOLD,'Mineral-linked, one country above 70%'],['rgba(217,160,74,.5)','Mineral-linked, less concentrated'],[NEUT,'No listed mineral']];},
+  paint:function(x){return x.m?(top(x)>=70?[GOLD,1]:[GOLD,.5]):[NEUT,.28];}},
+ {k:'China',h:function(){return 'China leads '+cn70.length+' lines at 70% or more.';},p:function(){return 'China supplies '+pct(chinaSup[1]/TOT*100,0)+' of all chemical import value, so its hold sits in smaller lines such as vitamins and amino acids: '+usd(sum(cn70,function(x){return x.v;}))+' in total.';},
+  leg:function(){return [[KIND.rival[1],'China supplies 70% or more'],['rgba(217,83,30,.5)','China supplies 50–70%'],[NEUT,'Less than 50%']];},
+  paint:function(x){return x.cn>=70?[KIND.rival[1],1]:x.cn>=50?[KIND.rival[1],.5]:[NEUT,.26];}}
+];
+var cur=-1,stepEl=$('ch-step');
+function setLens(i){
+  if(i===cur)return;cur=i;var ln=lenses[i];
+  $('ch-h').textContent=ln.h();$('ch-p').textContent=ln.p();
+  if(!reduce){stepEl.classList.remove('swap');void stepEl.offsetWidth;stepEl.classList.add('swap');}
+  for(var j=0;j<L.length;j++){var c=ln.paint(L[j],j);tiles[j].style.backgroundColor=c[0].indexOf('gradient')>-1?CREAM:c[0];tiles[j].style.opacity=c[1];}
+  var lg=$('ch-leg');lg.textContent='';ln.leg().forEach(function(r){var s=h('span');var sw=h('i');sw.style.background=r[0];s.appendChild(sw);s.appendChild(document.createTextNode(r[1]));lg.appendChild(s);});
+  [].forEach.call($('ch-lay').children,function(b,k){b.classList.toggle('on',k===i);b.setAttribute('aria-selected',k===i);});
+}
+var lay=$('ch-lay');
+lenses.forEach(function(ln,i){var b=h('button','lay',ln.k);b.type='button';b.setAttribute('role','tab');b.addEventListener('click',function(){var pin=$('wall');var span=pin.offsetHeight-window.innerHeight+91;var y=pin.getBoundingClientRect().top+window.scrollY-91+span*((i+.5)/lenses.length);window.scrollTo({top:y,behavior:reduce?'auto':'smooth'});setLens(i);});lay.appendChild(b);});
+// detail
+var det=$('ch-det'),selT=null;
+function show(i,sel){
+  var x=L[i];det.textContent='';
+  var g=h('div','ch-det');
+  var a=h('div');a.appendChild(h('div','hsc','HS '+x.h));a.appendChild(h('h3',null,label(x.n)));
+  var b=h('div','kv');b.appendChild(h('b',null,'US imports, 2024'));b.appendChild(document.createTextNode(usd(x.v)));
+  b.appendChild(h('b',null,'Main supplier kind'));var pl=h('span','ch-pill',KIND[x.ty][0]);pl.style.background=KIND[x.ty][1];b.appendChild(pl);
+  if(x.m){b.appendChild(h('b',null,'USGS mineral'));b.appendChild(document.createTextNode(x.m));}
+  var c=h('div');x.t.forEach(function(s){var r=h('div','ch-sup');r.appendChild(h('span',null,s[0]));var tr=h('span');var bar=h('i');bar.style.width=s[1]+'%';bar.style.background=KIND[x.ty][1];bar.style.opacity=s===x.t[0]?1:.55;tr.appendChild(bar);r.appendChild(tr);r.appendChild(h('em',null,s[1].toFixed(0)+'%'));c.appendChild(r);});
+  g.appendChild(a);g.appendChild(b);g.appendChild(c);det.appendChild(g);
+  if(selT)selT.classList.remove('sel');if(sel){selT=tiles[i];selT.classList.add('sel');}
+}
+wall.addEventListener('mouseover',function(e){var t=e.target.closest&&e.target.closest('.ch-t');if(t)show(+t.dataset.i,true);});
+wall.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('.ch-t');if(t)show(+t.dataset.i,true);});
+show(0,false);
+$('ch-asrc').appendChild(document.createTextNode('Source: UN Comtrade, US imports by partner, 2024; supplier groupings and mineral links by Contango (see method).'));
+// scroll -> lens
+var pin=$('wall'),tick=false;
+function onScroll(){tick=false;var r=pin.getBoundingClientRect();var span=pin.offsetHeight-window.innerHeight+91;var p=clamp((91-r.top)/span,0,.9999);setLens(Math.floor(p*lenses.length));}
+window.addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(onScroll);}},{passive:true});
+setLens(0);onScroll();
+
+// ---- suppliers ----
+$('su-lede').textContent='Ireland leads by value, driven by '+(function(){var t=L[0];return 'one line, '+label(t.n).toLowerCase()+' ('+usd(t.v)+')';})()+'. China is second at '+pct(chinaSup[1]/TOT*100,0)+'. Value and concentration tell different stories: the largest flows are not the most concentrated.';
+var sb=$('su-bars'),mx=D.sup[0][1];
+D.sup.forEach(function(s){var r=h('div','ch-bar');r.appendChild(h('span',null,s[0]));var tr=h('span','tr');var b=h('i');b.style.width=(s[1]/mx*100)+'%';b.style.background=KIND[s[2]][1];tr.appendChild(b);r.appendChild(tr);r.appendChild(h('span','v',usd(s[1])+' · '+pct(s[1]/TOT*100,0)));sb.appendChild(r);});
+$('su-note').textContent='Top 12 of all named supplier countries, summed across 645 lines. Source: UN Comtrade, 2024.';
+var bands=[[0,30,'Under 30%','#3f9b86'],[30,50,'30–50%','#7aa85a'],[50,70,'50–70%','#cf9a2e'],[70,90,'70–90%','#d9531e'],[90,101,'90% and above','#a8321a']];
+var cb=$('co-bars');
+bands.forEach(function(b){var ls=L.filter(function(x){return top(x)>=b[0]&&top(x)<b[1];});var v=sum(ls,function(x){return x.v;});var r=h('div','ch-bar');r.appendChild(h('span',null,b[2]));var tr=h('span','tr');var bar=h('i');bar.style.width=(v/TOT*100)+'%';bar.style.background=b[3];tr.appendChild(bar);r.appendChild(tr);r.appendChild(h('span','v',usd(v)+' · '+ls.length+' lines'));cb.appendChild(r);});
+$('co-note').textContent='Top supplier\'s share of each line, then lines grouped. '+pct(V50/TOT*100)+' of value sits in lines where one country supplies at least half.';
+
+// ---- kinds ----
+var kg=$('kinds-g');
+var defs={rival:['Strategic rival','China, Hong Kong, Russia or Iran supplies most of the line.','Supply can be cut for political reasons.'],neighbour:['Neighbour','Canada or Mexico supplies most of the line.','Failure comes from rail, pipelines and plant outages more than politics.'],hub:['Trade hub','Ireland, Singapore or Switzerland supplies most of the line.','The country shown may be a trading or tax hub, not the maker.']};
+['rival','neighbour','hub'].forEach(function(k){
+  var ls=c70.filter(function(x){return x.ty===k;});var v=sum(ls,function(x){return x.v;});
+  var c=h('div','ch-kind');c.style.setProperty('--kc',KIND[k][1]);
+  c.appendChild(h('h3',null,defs[k][0]));c.appendChild(h('p','def',defs[k][1]+' '+defs[k][2]));
+  var big=h('div','big',String(ls.length));big.appendChild(h('small',null,'lines · '+usd(v)));c.appendChild(big);
+  ls.slice(0,3).forEach(function(x){var e=h('div','ch-ex');e.appendChild(h('b',null,label(x.n)));e.appendChild(h('span',null,x.t[0][0]+' '+x.t[0][1].toFixed(0)+'% · '+usd(x.v)));c.appendChild(e);});
+  kg.appendChild(c);
+});
+var ao=c70.filter(function(x){return x.ty==='ally'||x.ty==='other';});
+$('kinds-n').textContent='Allies and other suppliers lead another '+ao.length+' of the '+c70.length+' concentrated lines ('+usd(sum(ao,function(x){return x.v;}))+'). Lines shown are ranked by import value. Groupings are ours.';
+
+// ---- gap ----
+$('gap-p').textContent='No US list ranks chemicals. This atlas screens '+N+' import lines worth '+usd(TOT)+'; '+c70.length+' are held by one country at 70% or more, and only '+m70.length+' of those trace to a listed mineral.';
+$('gap-eg').textContent=[0,1,2].map(function(i){return label(c70.filter(function(x){return x.ty==='rival';})[i].n);}).join(' · ');
+
+// ---- lines table ----
+$('ln-lede').textContent=c70.length+' lines, ranked by import value. Filter by kind, or by the mineral link.';
+var filt='all',showAll=false,body=$('ln-body');
+var chips=[['all','All'],['rival','Strategic rival'],['neighbour','Neighbour'],['hub','Trade hub'],['ally','Ally or other'],['mineral','Mineral-linked']];
+var cw=$('ln-chips');
+chips.forEach(function(c){var b=h('button','ch-chip',c[1]);b.type='button';b.addEventListener('click',function(){filt=c[0];showAll=false;[].forEach.call(cw.children,function(q){q.classList.toggle('on',q===b);});render();});if(c[0]==='all')b.classList.add('on');cw.appendChild(b);});
+function render(){
+  var rows=c70.filter(function(x){return filt==='all'||(filt==='mineral'?!!x.m:filt==='ally'?(x.ty==='ally'||x.ty==='other'):x.ty===filt);});
+  var vis=showAll?rows:rows.slice(0,20);body.textContent='';
+  vis.forEach(function(x){var tr=h('tr');var a=h('td');a.appendChild(h('span',null,label(x.n)));a.appendChild(h('span','hsc','HS '+x.h));tr.appendChild(a);
+    tr.appendChild(h('td','n',usd(x.v)));
+    var s=h('td');s.appendChild(document.createTextNode(x.t[0][0]+' '+x.t[0][1].toFixed(0)+'%'));var sh=h('span','sh');sh.style.width=Math.round(x.t[0][1]*.6)+'px';sh.style.background=KIND[x.ty][1];s.appendChild(sh);tr.appendChild(s);
+    var k=h('td','kc2');var pl=h('span','ch-pill',KIND[x.ty][0]);pl.style.background=KIND[x.ty][1];k.appendChild(pl);tr.appendChild(k);
+    var m=h('td','mc');if(x.m)m.appendChild(h('span','ch-tag',x.m));tr.appendChild(m);body.appendChild(tr);});
+  var mb=$('ln-more');mb.style.display=rows.length>20?'':'none';mb.textContent=showAll?'Show the top 20':'Show all '+rows.length+' lines';
+}
+$('ln-more').addEventListener('click',function(){showAll=!showAll;render();});
+render();
+
+// hub-sub spy
+var links=[].slice.call(document.querySelectorAll('#hub-sub a'));
+function spy(){var y=window.scrollY+300,cur=null;links.forEach(function(a){var s=document.querySelector(a.getAttribute('href'));if(s&&s.getBoundingClientRect().top+window.scrollY<=y)cur=a;});links.forEach(function(a){a.classList.toggle('on',a===cur);});}
+window.addEventListener('scroll',spy,{passive:true});spy();
+}
+})();
+
+</script>
+<script src="assets/site.js" defer></script></body>
+</html>
