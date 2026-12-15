@@ -1,15 +1,15 @@
 {
- "generated_utc": "2026-12-14T14:40:43Z",
+ "generated_utc": "2026-12-15T12:07:35Z",
  "source": "Google News RSS search, publisher as reported by Google",
  "window_days": 10,
  "status": {
   "Rare earths": {
    "ok": true,
-   "items": 33
+   "items": 38
   },
   "Battery metals": {
    "ok": true,
-   "items": 33
+   "items": 34
   },
   "Minor metals": {
    "ok": true,
@@ -21,22 +21,274 @@
   },
   "Supply chain": {
    "ok": true,
-   "items": 45
+   "items": 42
   }
  },
  "items": [
   {
-   "title": "News | Graphite mine that never opened may get another chance amid US-Canada trade tensions",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMkJoSDJvLTNmRUMydy1ObGNGMVBZVE1nX2V1S05fOGhGb0kzU3RQOERRVkNmMjNzVk04b0hqSkppWGJhcFZlOVBaQkhITWFqem9USG4xckhuZDlhRUxveU8tN3RtNDZoRWpKWkNlOVdNNVNMLXh0SjBnLXcyNEVNYm1mNlRZX2RBQlVWdDVmSmVUUGNEUUVQRjVYODBkUEZUMWdVNkR1Y3dEV0FSMGRzV3ZDRmEydjJhbHNJcUEyLUpNZ20y?oc=5",
-   "outlet": "CoStar",
-   "published": "2026-12-14T14:34:49Z",
+   "title": "Guardian Metal Resources: AI isn't only factor driving tungsten demand",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWFZJc1VyN2ZRRDZXS3RqNVZ4Zi1id3dVS2RjdXhUbktMdlh2UzhSYWY5amtrZ2E2T19Vc2FleU5saFhnNE9kWkZYUHNWRC1QcTFjNmJwY3hLZUpyTmlWZ3FGWWZLNmhaQ1ZhUE1vWDV2Y0xLRXFQdTVrNGdUM3hHREQyUWpuaDhDSFAwd0RJSEhXV3A3UVNiYm5NLXpkM1RuM3ZCX2gzUm4yRkpJRG0ybE5OLUNoRmJRTHRV?oc=5",
+   "outlet": "CNBC",
+   "published": "2026-12-15T11:32:31Z",
    "topic": "Minor metals"
   },
   {
+   "title": "India inaugurates first commercial rare earth magnet plant in Hyderabad",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTlFQY3RIRHY0SUc1cjJjZnZ2bVI3SFdUQUZZUFplLUZJbGlZY21yb21lTFVINUFRVzBhcFNzcXNkcG1uMjFSZW9ibUVZX29UUi1wUEVhbmRBSDJSdGNLa0NSckFnRFUzTk9iazZUeUhzWkNSMjR0UGpoMkNEcmd2Y3d2RU9mOEIzLTVtdDg5bmdXSDBZVXJZcUZWa25ndFZ4dFRlcQ?oc=5",
+   "outlet": "DD India",
+   "published": "2026-12-15T11:19:07Z",
+   "topic": "Rare earths"
+  },
+  {
+   "title": "India inaugurates 1st rare earth magnet plant in Hyderabad to reduce import dependence",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRmZqOVVhUzE3SVV2bGRFTUk0NWF2aGc2MTRVRTNyMENMeVZjY3RLd2UzTlZNY0xRN2NGUXZUa1BJaTFWUk9hcVBCNnV0ckN6U29LZjNCNmNBUHd1Z043alVUUkVabjJTNUxQaEdjMEhNc0szX002ckY2SkFCX19MTlBzNHNBckRyLWNBMWRfS2c1MEN2RXdTbkZmTWtZYjVLMXduLVJpaDkwVmV2R3U5ZEwwRW1ZWDFjOG4xS3p1Tm1WQQ?oc=5",
+   "outlet": "IANS LIVE",
+   "published": "2026-12-15T11:05:00Z",
+   "topic": "Rare earths"
+  },
+  {
+   "title": "Not a calm year: how rules, policies shape cobalt market – Cobalt Institute",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbHVWTzF1QTNhQkk0Q0VzR0lsVFZOajNFWEkzOUdsTl9MYTJ6Rm4yUGdacllTaGh5bXVSSEdzekFNWWRTZWR2QWxKX2pNTkhqc1pkbVdqc2E4VHdvVElZeXB4SmI3MTBoTkVMNjJxdDdQb1RNRjhGaUNvU2RzcExyclJENWlQbjZtTUJjbnhGd2ZnM3l1dmUxQVRpWkI2eVRYQkwyd1NwYVhtMW5kYUE?oc=5",
+   "outlet": "Fastmarkets",
+   "published": "2026-12-15T11:03:28Z",
+   "topic": "Battery metals"
+  },
+  {
+   "title": "India Opens First Commercial Rare Earth Magnet Plant in Hyderabad",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPR2hqUU4zdFI5N19rNjZQQ2ZISHc0UXR1YTl2aV91WnJGek94MFV2UFdYQk16bzdadXZoUzlBWGZiRUVaMDdSaWE4MFphSjJKNlM1RzVRYjBWZDVZa1FKN3g3cGhTMWJxOHFMYVZUUFVOUWlwa3BDOFI0UG1xaGZvNDJzWHhsR3B3cl9XRDBXUVZkTUpPa1ZveERFcnd2SE9xd0VSU0FJNmxlaHVz?oc=5",
+   "outlet": "Business News This Week",
+   "published": "2026-12-15T09:59:58Z",
+   "topic": "Rare earths"
+  },
+  {
+   "title": "US, DRC-backed Buenassa aims to capitalize on built-up cobalt stockpiles",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV28wQkFNSU9hZWpkWlRMTWo2a0N6VWtYeGJBRndVOFlWZE02RGVZNVg0M0VuZFo4T0poOThoNGY0ZHZYQnlZTG9MR0l5VWpuOC1MSm04ZFlGZmJ3blhETlpmdXdUVExTdkVPNlJPRmJidmp1dWwyUWFWZEh5eTg0d2dMVFVwQjRGMlBCLWc4REZXQVVGanhHWVV3S1REdDNfSGxpOWpBODl0dDM0cEE?oc=5",
+   "outlet": "Fastmarkets",
+   "published": "2026-12-15T09:56:47Z",
+   "topic": "Battery metals"
+  },
+  {
+   "title": "Tungsten Automation Weighs Where AI and Stablecoins Belong in 2027",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOX1A2TGxWeE5ET1RVUmZ1Q3ZKeWpSaThuVFU2RlpfY29SdU1Zc2cxdnF5cUhLbHdjMS01ek9rMzdpdDJxdHhOM0lpSV85ekw0LTA0a1VOcy1BZTBDeDc3Y05ubl9RYVpXLWQ2YU43Ym5tdS0xVnNiSTlxOFlnMnBVRjdCTF9UQzZHUzhKMjJNUUtsVHFqUDczR2R4UmpnVjFVUlVUUVg5ODFDWW5sTzBTaXJiNnBGbzRyd05Qcw?oc=5",
+   "outlet": "PYMNTS.com",
+   "published": "2026-12-15T09:06:23Z",
+   "topic": "Minor metals"
+  },
+  {
+   "title": "SMM Analysis | Tug-of-War in Nov: Artificial Graphite Anode Prices Stagnate Amid Demand Drop and Cost Decline",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNcThzWTlnZzNKUlRZd2xfMmlMbk53aS12QURkUTVCeHhPU19vUzljWU9ib2hrZVg4ZF93a0FFbTYtaDZINUhWbkI3VVNqYm5yXzkzZ0x4MGhfQkY1ZkxsUjFQQmRoRVZNbUlhWDljVlpqN2RYYjhnUmxjZkRPRTlsX09iU25vS0dEVXR5UkVRTnVLZmhZcmJqQm9LeXVXN0t5R2FxbUE2R2JLZ3FCNkR4TGlKWTFvdXFXckMwZkxGemNqd2Voanc1ZnF3RFNWNENvVEM1bU81Yy1lMG1uaUJveVFRVktDYkExMUZoNU1mM0dBWGE1UWM0aXpBbm1aa0dneVdJQkltdE9ZdmxuRHc?oc=5",
+   "outlet": "Shanghai Metals Market",
+   "published": "2026-12-15T08:11:00Z",
+   "topic": "Minor metals"
+  },
+  {
+   "title": "GreenRoc Reports High-Grade Graphite Intersections of Up to 22.26% TGC From Phase III Drilling at Amitsoq",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUmRmNTZJeG0ySXVna3VRZm9FNnVENWJvN3FON3NOS0pWNE42VUZMcUxyTGlueV9iU1psY091Q1Y2X2s0RS1qS3ZWUzhoNjFZZ0kxQXF4MW50U1JqRTJQLXJUaVRQZkFsSGttLTU4emdfbjdMZlVsZzUzdy1VaFJRLS1PNzZFS242ZW13TTl3?oc=5",
+   "outlet": "Yahoo Finance UK",
+   "published": "2026-12-15T07:45:00Z",
+   "topic": "Minor metals"
+  },
+  {
+   "title": "GreenRoc Strategic Materials unearths high grade graphite results from latest drilling",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYkxNVEdSRFNLRGxiQlRpYnpjSHQxbU1ZQUJpVzZ6cGxaQTEwWDBqZkhFVVEyVGRKNFE5WWZSLUxSa3llSFA0dFRidmRLZndPSkdTRGJ2LWNuUlJlVXN2M1VvVl82OVFNc25tWmUzOU90UHRWY0EtODVFdklVQTBSNUlBQnlRVFFWaXpNM2tneTZXYWJ2blE?oc=5",
+   "outlet": "Yahoo Finance UK",
+   "published": "2026-12-15T07:26:00Z",
+   "topic": "Minor metals"
+  },
+  {
+   "title": "GreenRoc Strategic Materials unearths high grade graphite results from latest drilling - UPDATE",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPalh2SnRKNnNXZEdzZVA1NFp5VnVqUElUM3VYcEJXQTl5RFF5clNia2tRRGVCampiN2JrUlpwRWJzRnJUNzYtM3dkYUxxd2h1UHQ0RW13SUVUMlE5MFQ1REFULW8tUE9aZDNPbEdmTFdDUXlJUzh3S2pOSzdFZ2kzUmpqWUo2ZWZLZ0VwQTU1bFg0dGUzanZvWFNGZ2Y3VDFMTkpSTV9ocHdTdENxQ2NpQ25mdzZPUm5sQUREcGFBMEU2SlBTenk2N0VYMThtLTlNb0xMVDBtQ2FxSWZub1U2Mk5FMll1WG1pdUFoeDJpaGd1WU41cXBB?oc=5",
+   "outlet": "Proactive financial news",
+   "published": "2026-12-15T07:26:00Z",
+   "topic": "Minor metals"
+  },
+  {
+   "title": "Antimony market rebound ends, continued inflow of imported raw materials weighs on prices [SMM Antimony Market Spot Weekly Review]",
+   "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPcmt1QTdGdmRDMnBIOG5yam9BUGZiZ3VLenNWVkRJNVhabGlXRE1UZVVCWTFXUXNvd2Zpa1libDRoRFpXNXBLTXJhZ2xMaWtmVGdtbEJOcUplQW5vNXBqVlBnM2NJZmc4SU96WEJMcnlVdHQxc1RWeXRhVXpTdUF0cVlVMWJOdW1FaGp2Q1VkN2x1LTVqNk9LendWOTlTSU84djFieGFYMVZ3UUdYZEp4U2dXU2UwVkhPRUZWdkYtUVR6M2EtTTE5VWt0WWhnaTZiLUJoQVJ3OTRmNThycDhTdE1FTWc0Y25lejQxbG5zQlQ2MEd0cU9VNnhtekw5QkJlT2xSdXFWODNqckpMejllRlI1dUxING1ZeE9TNDh1aEVWQ21hWFdPNlRR?oc=5",
+   "outlet": "Shanghai Metals Market",
+   "published": "2026-12-15T07:04:00Z",
+   "topic": "Minor metals"
+  },
+  {
+   "title": "Mid-Nickel Cathode Materials Market in the United Kingdom: Size, Trends and Forecast to 2035",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQX3BJcm9ydmt3Vlc4Yzg3UVJHazlsZk1ibWdTREl1bzc0dzNjdGVVdUtrOVotMUZPNkFwQmdrdUtDeGFjVjhuZWdYUS00WWNjSmdXeE9zblZjaWI0cGUzclRLX1o2WG9wOXoxSWp1RjVycmRSUXliYUhaZVlCVE94blQtOWVoT0VLQ2otLXQxVl8za3ZzSnY0My04ZlhSRmVnRzFUMHV2LXpGai1QdnFJWkdiaXNMbzhJMlhPbldGYzVldw?oc=5",
+   "outlet": "IndexBox",
+   "published": "2026-12-15T05:08:02Z",
+   "topic": "Battery metals"
+  },
+  {
+   "title": "India sourced just 6% of critical mineral imports from Australia in FY25, says IEEFA",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTTBnTnJoYXNkdXBvbFhob01kblNCUVpOM1kzclREbTNtNW5GVTg1Y2dDZTNaTlk4UjE3eXJqMEZ0cU9vSUd6NlByVGV5V0ptMDRFVF9IZUljMGFEX1JXY3FkSVVnbXlPaTVMZnMxQndiWEtja2ZVMUs3N2ZZcFhSVnVWejhUQXAyNGdNUDNFd215ZVg2V0ZWX2hSQXlTQ01HeV9BVFVpeC1RRDRfRHdVMzFabTV3dERzTjFidm1OZU95WFdvMzJ2M2JYQ2JKMzVzbllqdGdHajd2OWVxaG1Z0gHkAUFVX3lxTE1nSGNDUXZJMEVLU1JIR3J6V0Rnb2szbVJITzJtWVNiai1PRUZzbTFZcUFUMmt5Wmk5TXVEdEphQlFING8zR2dqcEgzTmFhN0xhN2JNZkYzUUFaT0xYQ1VPSHNDRU4ycDlzMmRYNC1UaUctR3I3c2FiUnd1bkk3RG1MWFEzNHJjYk92YmFoMlR1QXRRaDVrc09wY1NYMlhMSE02UkNwelk4dTZlTG01Tm4ydThhM3dMTlhQQVNmREU2MEJMMGM4aURfZnhLZDk2ZWp3U0dadHFpd2w2aEd5VFhBVmg4Qg?oc=5",
+   "outlet": "ET EnergyWorld",
+   "published": "2026-12-15T05:06:56Z",
+   "topic": "Supply chain"
+  },
+  {
+   "title": "Lithium-Ion Battery Cells Market in Brazil: Size, Trends and Forecast to 2035",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQLTRqYnVvRHZ0Q19Vd0VELWxlMzdRSXRTZ0Jid2VfWG45X0Z3bnNmbmJ5bjN1LXpmOVFGZy1SeTY3MEphUFlaQ1JDYjlCYkRSdDBDaE5uUlMyYWdzSEVGY0ZrQ19sc1QzMkJRSjFtd0taX2p3X3phS1RIeW1wa1hQSkktN0lGbXpCY2F3NERncFlvaHhNcnNQc0ladExHd3JORnRPMlRaOFJlZUtvdC1acWlHYw?oc=5",
+   "outlet": "IndexBox",
+   "published": "2026-12-15T03:34:37Z",
+   "topic": "Battery metals"
+  },
+  {
+   "title": "Charting India-Australia critical minerals partnership",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPT25rRnU4d254LXppUEtHbVhQZ1dWdjJjOExWZTJjTWtYMnhOZl9jY2xlY19JWDhBZE8tOGZwZ0RJNTVkU21zaWw4U1BjS0xPNC1IcEliT3JQNnItT2NoSUxIbHFucVpvZkliWmpDNlNxTHlCTnhrUDNKLW1JVmdQVG40eTNicG5aalE?oc=5",
+   "outlet": "Institute for Energy Economics and Financial Analysis (IEEFA)",
+   "published": "2026-12-15T01:58:28Z",
+   "topic": "Supply chain"
+  },
+  {
+   "title": "LS Eco Energy to begin rare earth metal production in Vietnam",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9fb3FoWTNmZzFDQjl2c2RpTGlwSFNFVmV5VDBIY3hXNjJEWVh6dHNQYlFzSmdQT3NwajZOeU0zZGxYNlNHaWlQQW91QW03djl3ZTh4elNwRQ?oc=5",
+   "outlet": "매일경제",
+   "published": "2026-12-15T01:38:00Z",
+   "topic": "Rare earths"
+  },
+  {
+   "title": "Powermax Minerals Positioned to Benefit as Canada and U.S. Push to Reshore Critical Mineral Supply Chains",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdDBMVVBVcWt1RWNaU0N1a2t2SWtNWHp5QzZKd3BfbmtER19OY3lZSzYtcUw3M0tOX3ZkYkNDUEUzRzJoRDc5S2RVZ2ZjV0lJUWwyaXZtUFQ3OWVjX2xtSWIxQU1ZNldQbGFic0x5eDY5LWtrQTdmOEZrTmpsV05MVlNmdXZhTDBwd0xreVVlelhxSGJ6dlJhdXQ5ZWY0cm5LT3JTQkRPMWZDN0dXOERXZE5OQkxJenV5d3R6RThJOFhkVGRDa2VCTU5qeVFISzRUbEtfSk5n?oc=5",
+   "outlet": "citybuzz -",
+   "published": "2026-12-15T01:30:10Z",
+   "topic": "Policy"
+  },
+  {
+   "title": "Lightning Minerals homes in on maiden tungsten drill targets at Warby",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbW10OWd3UzFyd3FHSFBGcGpjNHo5anRSOVBpVEM4UUlPZTBMVmxwcUxrYU9FNjRiR2lkbGtVckxaNmZWcnRYbGVxcjZwVHNvcmpHRTBUdnktMmpKTFlGTEFuNFZwSzZ5bldHX1BTTERnNzlEQ2pEcnh3YU4tOW5ySEJPWDByTjdaYVV2ZTlpaVc1el81VDdUQ1NqMjQtSjU4b0F0UjVMd3gxT2YwaGtaRm5iYy02MEdoNm0yRWgtb1dLY1FUMjN2ZjNLN3VmTlVYcllHd1lLbw?oc=5",
+   "outlet": "Proactive financial news",
+   "published": "2026-12-14T23:39:00Z",
+   "topic": "Minor metals"
+  },
+  {
+   "title": "China-led team claims 59.8 W/mm record for gallium nitride radio chip at 10 GHz",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZUFycHEyeVhBWmFJbDJpTzNzTllJVUF4MGwtM3J0QlM2eVQybmNCRGdBbnhPV2ZaaGo4YmN4V0NhdWdQbG9kY0xaZ1d3Ykt0cnhmTFZMcE9URVM3VThOQW96Q18zMWFaaEd3cVdjX2V3alFRVWhObmxzSWJpMFNTSEFMVEROWURoZmFiT0pqcWF6YWhselBCMDJJQUk?oc=5",
+   "outlet": "Interesting Engineering",
+   "published": "2026-12-14T22:51:00Z",
+   "topic": "Minor metals"
+  },
+  {
+   "title": "Canada & NATO partners to stockpile critical minerals",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcHRrNWZyYkFlRVJ0MFRRYjJHaHNmZm5XSS1VRVBvNWZ5Q0ZqU0kxUm11X19malVVanZaNnFpY3FzQTctTlhzUm5KWWRhZU44elBtWmNJd2dxMEZJdGh0QTFJcml3Q09YUEs2Yk1BQ2VTd1ZtUjNsa3FVSEJHZ2ROX01jS2xWWHkzaWxMX1R0SGV2VGpIVjVxQ0ZDM1FTSDlOMTN0cXpBMFBxYWl3a2c?oc=5",
+   "outlet": "CTV News",
+   "published": "2026-12-14T22:07:00Z",
+   "topic": "Policy"
+  },
+  {
+   "title": "Graphite Design 2027 Tour AD LL | ML | HL Launch Series Available February 8",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5vZDlIZ2xsUmMtem9IVnJ5aWFGdUg2RFZONkxsUVpJNDNCWVBVenJhQnF4Mzhac2htb3dBeUM4V05jaEFQZ0dOVlB1LVhiQ0o4MUc0RlYyTktDNld4SzdlQUgtR194aTFIWm16NlZKOA?oc=5",
+   "outlet": "The Golf Wire",
+   "published": "2026-12-14T21:55:34Z",
+   "topic": "Minor metals"
+  },
+  {
+   "title": "Diversify, Don’t Decouple: Southeast Asia’s Critical Minerals Ambitions",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOR3g0TXlDUUhVT0Q5M1EwMVQxOEI0aWtSNEZzSDI1NWhuNk16aGlPU1BBMTNQamQyMHpjdl9xeFFaQUdFS2hTRzI1U2JqUEM1RHd5M0l3Sm9tT2ZrZHJnMEt0a2lRMU9rQ1k5Zmh5aVpaZzk4a0hJQVBJbWRsSXdyQWZmTGIxTXprLVc5bERmOTFjdVRTNXVWWFRYNXVVNFNuVXc?oc=5",
+   "outlet": "The National Bureau of Asian Research (NBR)",
+   "published": "2026-12-14T21:32:51Z",
+   "topic": "Policy"
+  },
+  {
+   "title": "Mid-Nickel Cathode Materials Market in Italy: Size, Trends and Forecast to 2035",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPS1FacmJKWkpXU01EOURuZGt3RW9NbG5lUTZvNnduU0MzUzRaZ3cxSHJmTi1jdVRaOFBXeWptc1M3eFNIN1hWMFJJNTJnNGFQLXNXMVNPYlNJWGEwNHA1cGxBdERyWTdOb1ZCdmMzTHpPY1hjaVo4TTZKaW9mYjB1R0hINTdyRmYyRE5TbHFoQ3FLR1pUU0lXb1ctMVZpYjQ0VENoUnBvZTczcGNsVFVza2FySW9kQQ?oc=5",
+   "outlet": "IndexBox",
+   "published": "2026-12-14T21:08:51Z",
+   "topic": "Battery metals"
+  },
+  {
+   "title": "Takaichi Sides with Trump, Criticizes China to Its Face: \"Critical Mineral Supply Chains Threatened\"",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9rd1hQMTJoa3pSZ29NNzlsQktpUGhyQ29IYkRTeFJrcnhyeHVqZjh3UnFPMHp5OVVMRXBXd3RpOEdURzVfeTRvREZzTXZ3aHRBVFR6VEIwZUVXVXVpNklQWk1lUTl3SGNYV0VCNGdB?oc=5",
+   "outlet": "news.sbs.co.kr",
+   "published": "2026-12-14T20:46:23Z",
+   "topic": "Policy"
+  },
+  {
+   "title": "Australia’s Critical Minerals and the Clean Energy Supply Chain: What Homeowners Should Know",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNEZXa19fa3FDelE1clpoZXRhZm9nc0VyLVZuX0FkZlFwLWJjTGJrdlAtYzJnVnhSN3FlT0tHOXkzWUhvRDlaTGY2dm82cDVxVHZoZjZEYnpHQzhnYXhBc2Y1bmtKQUJsTDRkb3hEVWV0aktZSXYwejVSc2xPMC1Gd1cweDlEUklmQXNLU1JpTUNVdE0?oc=5",
+   "outlet": "Energy Matters",
+   "published": "2026-12-14T20:00:00Z",
+   "topic": "Supply chain"
+  },
+  {
+   "title": "Critical minerals held by too few, OECD report warns",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVDBRT2RUTUdVYjVSYUk5NzZ4a3ZyWG1NYy1QNXJZYkdFWXUzcUd0WngxRnlCbFkzS2E0dW14MmROaTQ3Z2NfaEtLV1JMRmRic1dPS2h1eS1xRmZpWFhFdkFrSFpNcF9vNHJhQldTQ1JCTzFzNjJ4aTUzbzl2bHFIQ2Vqak5IcU02S1lfSXdtaW1CbGQwYUVTSWJnVXo?oc=5",
+   "outlet": "Ontario Farmer",
+   "published": "2026-12-14T19:25:38Z",
+   "topic": "Supply chain"
+  },
+  {
+   "title": "World's Finest Assassin Season 2 Premieres January 13: Tungsten Spell Resembles Air Force Study",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOSmNoaGRBYUdoOVpvLWMzNTRJX3pweE9nbk81R3dXU25zZVFJSk1sbTM0ak5jZFZ2dEhEY1J1V2lxOTZ0VVZrT05Uekd3Y254WGFXTWh3ZGZvN2xOdERxbkJPd2txcUpGZHk3U2xHMGFWUG9vVHlXYjU3ZU1YN2pTZEowTVdTdE5MMGlZLUx0a2VYN01VV1UzTHBVOFhVZUQwV0ZCV0JSVXpSSGlrWVJTeFhHWmh1UDlKcmhwY0dvYXZxVmJpU08wY3FfM1hybVNnVTJOZ2ZKY2l0Y09EOHFlcENn?oc=5",
+   "outlet": "Tech Times",
+   "published": "2026-12-14T19:05:30Z",
+   "topic": "Minor metals"
+  },
+  {
+   "title": "Kishan Reddy inaugurates third Critical Minerals Symposium at IIT Hyderabad",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aY2tpYk9UcGUyMlNfMGNfQ0thOFpza0ZidXlLbDdOVm51VmVYMFliVWpzaHFESFVCY0JSNF9mdzZLWWUtaDI3SmZfVDFVbUFYQko5RWROaXhmUEZ3a205alo2Z3VjaVhZNU9NR0Y0UVVOekRhd0E?oc=5",
+   "outlet": "Telangana Today",
+   "published": "2026-12-14T17:47:17Z",
+   "topic": "Supply chain"
+  },
+  {
+   "title": "Urban mining could ease critical minerals shortages: report",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMGlaelR5YldlVnBlVmJhVlRFeFRRV1pnaTlSQWFtYlFEdTJ3anBnWmJaY0N1eEEzQlFJa0dCOUI5dVRvYlk4S1NZMjlEZDVLbVhJQkp1R0JwXzZ3SzZuTlZjQ25Dd1hNQ2d5MDdRbGlLN0tFTHl5bTJqOG9zMzM1LXRYZ00tNWV3dkE?oc=5",
+   "outlet": "Mining.com",
+   "published": "2026-12-14T17:31:37Z",
+   "topic": "Supply chain"
+  },
+  {
+   "title": "Japan warns export curbs on critical minerals and excess capacity threaten global trade",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWGhJYW95Y2p0d19sZWdSY0dHQ2VYLUtsNVlsMkNqSzh6U0F5OElfRGZ6eFNZYlc2TnAxY1gwZG1xSmdnemJ1d242OXo5dzdFV3dDaGRRUXZPVGN1VUNYSFFXU0VRMlRYalFqV1FlVUhkTEZYaVlrZm9wZEJicURXeGQ3ODRFd1VnOG91UWxNNGktTEtkNGdWYWkyNHhxWXJRVElGT2dPNG5qSU1fbl9jOFAwcWN0cWJ3U1hydVhZRl9wWmY3UHNzaXhfZ1l3TlNFZVE?oc=5",
+   "outlet": "Business Upturn",
+   "published": "2026-12-14T17:20:57Z",
+   "topic": "Supply chain"
+  },
+  {
+   "title": "China’s rare earth export controls loom over Trump–Xi talks",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaDFRakVLQkRBVjFXa1o1eWlUNGQyTVBpYkhDWFh0VTB5Y210TjFla3htMFNwWGN1YmV6N213QjNieVU5RG90emNzWHBUY0FFWlJ3enozaUdrcmJlWTJwcGhOUmpEMDhWRzVCMlRnQ1o1RExmWi1WaVdibWZDRFNmVlo1ZmFqV3loOVk5S0Nn?oc=5",
+   "outlet": "Mining.com.au",
+   "published": "2026-12-14T17:15:21Z",
+   "topic": "Rare earths"
+  },
+  {
+   "title": "EU designates Vianode’s graphite plants in Norway and Canada as Strategic Projects",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQenhTbk85SHFXUXhJYzRwbHN4YVRsbWIxeFprQkV4T0hzT1lneGdRRnIzZFVfSVVkWnR6SGNiaVVhMXJrY3pxZVRNX0hmV2ZBRTNDdU1SOGtiVTh2LV9lSFVVX0paNV9PYWh4YXlSUmNRbmR5RmYyT2xFelRlX25wbVlVTE1tV1ZxYmU0Q0FwV2MzeHJua3dSMWhLM1RMdWV3NnJMU1JFMnJzckg5djB6cmNFMVA?oc=5",
+   "outlet": "Charged EVs",
+   "published": "2026-12-14T16:32:49Z",
+   "topic": "Minor metals"
+  },
+  {
+   "title": "News | Graphite mine that never opened may get another chance amid US-Canada trade tensions",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMkJoSDJvLTNmRUMydy1ObGNGMVBZVE1nX2V1S05fOGhGb0kzU3RQOERRVkNmMjNzVk04b0hqSkppWGJhcFZlOVBaQkhITWFqem9USG4xckhuZDlhRUxveU8tN3RtNDZoRWpKWkNlOVdNNVNMLXh0SjBnLXcyNEVNYm1mNlRZX2RBQlVWdDVmSmVUUGNEUUVQRjVYODBkUEZUMWdVNkR1Y3dEV0FSMGRzV3ZDRmEydjJhbHNJcUEyLUpNZ20y?oc=5",
+   "outlet": "CoStar",
+   "published": "2026-12-14T14:35:22Z",
+   "topic": "Minor metals"
+  },
+  {
+   "title": "China could restrict rare earth exports if US passes new chip controls: analyst",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUGdWcEl6MU00X000Q0htdzI5YlloY1pDYXhnbS1DVnJnTzVvbTJ3anV0WGhUSDRHNjUtYjBtd0d4MW51M181UmNpeS0wRXB0TFVtb3NERnk3bVN4ZTZIelpzS1dBMjJzZndCWm1MM3NCcUR2N3lJNHROTndqdUo5ZEtnakFQYWJsTnhmRV91SXFCS3piRy1uZnNrU2VDUjR4THhxaUJBVjc1eWxqYXlFX1RsYU53Y2JzWEJjQzBhcmJUdzNlUURQU0lhaE5idkpNUGQ40gHTAUFVX3lxTE5EdTFURDlkRU1WQV9zeUVBZVdYazZ0Ui1YUG1ILXhXS3lFcmpUd0w1Nm5ZY3g3ckVLVUNrT3U4N1k5SWVrNEpwaU5ZWXJPMU5yRDJZeDN6YVlDaUtMS05vWGZBbGJISFNoODhweTU2ZW5EZ081Yi1EMDRvRVJ1d1RTOUdTWjkwT0tRTEp0QlJEUkNZYzF3NUJTdHdSczgyWjFpemZMeFNNT1VTcUFmdlBjdFhSZC14YnRPWXhpMTlob1FQdUdhN3N6VTBuV0c0eERUQkU?oc=5",
+   "outlet": "South China Morning Post",
+   "published": "2026-12-14T14:00:10Z",
+   "topic": "Rare earths"
+  },
+  {
+   "title": "King Global Critical Minerals Reports UAV LiDAR Survey Confirming 426,107 Cubic Yards of Stockpiles at Black Canyon, Arizona",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOaDEyQmtLQm16c0JHUGJVMk9PS29VVVRPVFViNmlGMWVnN2pudkZ3aWU4NmV6X2EwUlFuNGNlZkxiN2x1N3psR3VKb3JTcHo4T0hJcm53Ymt5bm9QX05nTFE2SG9xWFdQOHNrWW01dHdTSkZmUDF4RGtrOTNkOF9nRGJLdjNERUxiUUxEOTNrc2NTQjRERk56aTVaSVlVQWtDeExDb1c3ZTZUcEZGRlBPUll0cjdZMWRDY1lPeEFhOUM4ckN6TzNRY1pSanpYbXRuaEJXRUYzbjlnWlpCSkQ1blFOZHk5N1ppeC01Vk9UWnJ2cWVPOGFxOWV3RU85dw?oc=5",
+   "outlet": "Kalkine Media",
+   "published": "2026-12-14T13:40:30Z",
+   "topic": "Policy"
+  },
+  {
+   "title": "China, the United States, and the Battle for Critical Minerals: Strategic Control, Supply Chains, and Geopolitical Power",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pd1VBREF5ZkRjUFRqZldmZTBuWTB6M015WlpoQ3AyZzNhNFA3dGdpb1h0X0dzOXI1aTlzUEJCaDVzY2RvWDhLanNpekxVbmJSbnd6S25qRjA4cEE0bjBwSTRQRjc?oc=5",
+   "outlet": "www.inss.org.il",
+   "published": "2026-12-14T13:16:17Z",
+   "topic": "Policy"
+  },
+  {
    "title": "India, Australia must build resilient critical mineral supply chains, says Coal Minister",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOeDBoemVCSEtEdDI3YlI2WV9xM2ZTX3MwMWpXdEtBdlJRN3F1Xy01T0hreXJnWDJMTXVUNGFMdUM5alZBY2xXZjNfX2hBS1hDTmRaVzMwcXJpS2FiOXhTNDdIVmdyWDRFOVlYNjdMSkVBWTVMc05iVWhXakIxNU03Y251cE5TcUo0MlJxNGhha3kwWUxqVWR3Mm1ILTNtbEo5ZjN5TjRXdVJ6OS0zNlNUM0ZSMVNvQzAzSzhYZUU0cVZSZUZyQnV6X0lvdUdZSk00OXppbWNYTXZETVpMc1R4N3FhaFRhdkXSAewBQVVfeXFMUEt1MU1RYVNNQkpMN3plcS1YYzZJd2ZTUUVDMG5JWXR0cWxlaTlBeF9HM2F4UW5VY3VkT0wxOW10b3ZuOHNFc09vUDByenVPbW1NNENSTHZjZVU0ekZ3RVBLNWtJVmZod3ZFWGVJenNZMTM5MElQNm1sU2pnOV9CYjA3YkVZZGI5aFVRUWhDU0NZQWg4RC1LREVjN2dWWWpIRGoyenFzZUI0RDBucFNVNi1CbjN3Q083bE9UWFhoZ3RzQ0taVDJZUzc5TXp2QXJIb0RmT010OUxGaExfUzduempSdEVJRmlBZzUwUzI?oc=5",
-   "outlet": "ET Auto",
-   "published": "2026-12-14T13:24:09Z",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPVTV1ZGd6NVVBR0pYeDZFUS1IZElCUmhBM3FiNFNkNU1pNVo1T2hYYTFMb01LQlhTYXFCZGxfcUc2Vmd1cDZIWkpKUWZ6WEJib29kZ1JhSXppYmRIMWFRU1ZtRWhYSzB5T1ZPZGRJa19MUVhxbDBCT0txRjJSZE11azBfTjQxc2dWMG9pbHI3UGVMbkVaN19nMGdtMjJlX1BRR1cybEQwdWxHOHI4UHY5V05rT25tWnRjNGRVSU1MWThJc3hla3V1NTYteGNMbE90STdSTHBvbGotMUlwNzV2cW0wZVlkdFhXVjl5ZlhEcFFNazQ1Sm5j0gH3AUFVX3lxTE9VNXVkZ3o1VUFHSlh4NkVRLUhkSUJSaEEzcWI0U2Q1TWk1WjVPaFhhMUxvTUtCWFNhcUJkbF9xRzZWZ3VwNkhaSkpRZnpYQmJvb2RnUmFJemliZEgxYVFTVm1FaFhLMHlPVk9kZElrX0xRWHFsMEJPS3FGMlJkTXVrMF9ONDFzZ1Ywb2lscjdQZUxuRVo3X2cwZ20yMmVfUFFHVzJsRDB1bEc4cjhQdjlXTmtPbm1adGM0ZFVJTUxZOElzeGVrdXU1Ni14Y0xsT3RJN1JMcG9sai0xSXA3NXZxbTBlWWR0WFdWOXlmWERwUU1rNDVKbmM?oc=5",
+   "outlet": "ET Government",
+   "published": "2026-12-14T13:09:05Z",
    "topic": "Supply chain"
   },
   {
@@ -45,13 +297,6 @@
    "outlet": "The National Interest",
    "published": "2026-12-14T13:02:14Z",
    "topic": "Policy"
-  },
-  {
-   "title": "India-Canada trade deal opens new critical minerals route away from China",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQckt2RWQzM08wdGVNX1FJc3I5RzF1RjJ4bHpaVEJiUEJJRW5Dd3kxbUZzV0NKcVF0SHNTTElpdU02ZzdXZUYwbXZ0eFdfSmkybElNQTd1TVFyWjRvdHNTZ0s0RV96UHdiQzJ6R2EyOTFMZVRCZ0EwZEZKSXI1b252YzkySTM2NTdobjJVZlpyZF9ZYjRocUNfRFNIQkM4WmEySFVscXlfa2RPMno3ZjZz?oc=5",
-   "outlet": "Industry Odisha",
-   "published": "2026-12-14T13:00:05Z",
-   "topic": "Supply chain"
   },
   {
    "title": "EU Targets Inverters & Magnets in Supply Chain Risk Push",
@@ -68,13 +313,6 @@
    "topic": "Policy"
   },
   {
-   "title": "China’s rare earth export controls loom over Trump–Xi talks",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTUhEMURrTUNTTUJEOGdGNFlpZjFCc1dFQ2RWMERJc0ZFQkhsUlQwaC1fY1hBQ3Z0MzF1OTdKRE9oeGMxOS1DRWtLNlc5U284RVpPbDJIZXNneERFRlYyTVVFLUVqSXRjVDIzSmZoRGE5V2liNmFNQTd0cVVrTmZZQUpFdkVTdEE0?oc=5",
-   "outlet": "Mining.com.au",
-   "published": "2026-12-14T11:30:55Z",
-   "topic": "Rare earths"
-  },
-  {
    "title": "King Global Critical Minerals Reports 426,107 Cubic Yards in Independent Stockpile Survey at Black Canyon Project, Arizona",
    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNVkZtcjJWWDRlSzE3RzVKb0luMmNnRENVanhOdFlhNlpzRnNtWmVqTktnQkJiUUVuaGd5QWI4YksybU9rSU16MHpndERLUEx4Q2I1bnB5WGdKV2lSNDIzWHBKekZSRTE0b3lYd0ZaOF9QNEUxTE1raUhkLWxMNmJiRTlVbUZucmtleDlXakVGcWoxR3JQNXdUUU9oamt3MzhNd0tLbHlsOXpMNS1peWpvZDRlclZfMXRnV25xeEIwOXpqNERjd2gzYUZ6ZkNLZGJoaG9kdjNpUGVrX2NkMTExcEhaUFR1aUdhUDc5azNSOA?oc=5",
    "outlet": "kalkine.ca",
@@ -85,7 +323,7 @@
    "title": "Edge Fund of the Week: Tungsten Capital Management",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRW1qdnF5RmphZ09jcE1qVWVvUG0zRzVzaHdFcVFqRlNUMmgzUDJvR2hoeGxBWVU3dXNwTzF0Zmc0QzNnV29JRHVYbWhGaTFIemxOYlduQmFZQW1heGZoNWhSS1NuTHZrNDkyZGUyZFU0V1A1bUlIQVJKUmlxU3dXLUlB?oc=5",
    "outlet": "Hedgeweek",
-   "published": "2026-12-14T10:35:42Z",
+   "published": "2026-12-14T10:39:19Z",
    "topic": "Minor metals"
   },
   {
@@ -124,6 +362,20 @@
    "topic": "Rare earths"
   },
   {
+   "title": "Can India develop its rare earth industry to challenge China's grip on global supply chains?",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdmdhcWJ4anlieWRMVUxkWkhQVHQtNTNpZ05fbkZHRE90b3Y1SUtVSDNPRTFzSmRJUXQzc1EyV0MtNjdIXzNHUVFPRUVwdENXNnY3amxpWU5aYmVCaElwWUFRaHc3Mkhzbkd0alJEeTNmUWctUzVUSjEwUUlqcFJ3eGcyQjM2czNPWmhYa25qUlY2eGJf0gGUAUFVX3lxTE5aQUVpOGxPYlVzcWlzQWFVRWpMY1gxODh4UnZHRm5mUFlyLVpJdXBZaTJtREt1MHRIM1FEZTJqb05STzNKSndPN2plRVljTTlJYVNFZ0pIR2tKU3NxU3cxaXhmWjBXaEk4X09FQ3I2cVBPVkFMRUcwRExwdlRRZFhWZG0wT00td2QxYzJUcjRLNGJvQnk?oc=5",
+   "outlet": "DW.com",
+   "published": "2026-12-14T07:39:09Z",
+   "topic": "Rare earths"
+  },
+  {
+   "title": "U.S. Rare Earth Supply Shortage Deepens as Trump and Xi Meet: 'Comprehensive Solution Unlikely'",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40akVJdEpDSlBtWmp2YVhwZlFuSGlpNC15enR3TWhLNllWam0zUkdmcEE3Mi0xQmgxOXNjNUhscmZ1ZHdHMzlPVzdlOXNzVGlsa1E?oc=5",
+   "outlet": "뉴스1",
+   "published": "2026-12-14T07:38:24Z",
+   "topic": "Rare earths"
+  },
+  {
    "title": "India launches first $27m rare earth magnet plant in Hyderabad",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBFZjA4SkctTU5zbTdRbC1vUkhXYU85S056WWdFRHdBYlBqYk1mck12NkRLNThmbmN5TllOeDZ1dG5Jc2M2T1VacVNBZExISEdKejZpVzdVdlZIWnhaUVpMV1pSTVRxLV9jVm9ZZEVPdi0tVFBLMVoya2xqTTdMZw?oc=5",
    "outlet": "Manufacturing Today India",
@@ -152,10 +404,10 @@
    "topic": "Supply chain"
   },
   {
-   "title": "Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1aRlU2aGRUeng5b1d5VzhKd2d1WlRQdDh4VGMtd1VZdVJwdFoydWNOR0FDc2RkN1VORGVnLUVqRkkwNmhxbkUwYlBPT0dOZXBfem90OUZhZjluMzh2M1NFTng2YXczVGpGZ3JxZFJRVXhXWlBCMF93NQ?oc=5",
-   "outlet": "The New York Times",
-   "published": "2026-12-14T03:06:06Z",
+   "title": "China Tightens Rare Earth Export Controls Ahead of Trump-Xi Miami Talks",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNm5saTFWeXdxQTRmQURxdlhKbDdOb09vUWM0R1FFSTdTdXM0cEZOdWxuZ1g2Ui1SbkJBTnNVMGpCQXNZMTYzeVNydjl5aFpZMW1Qc1B5ZV90Nm04cXVNeEVPSkRoaE54UDN5ckdLZWIxTVBHNWR0UXIxWTJlbncwQWl4U0h1VHhWdF9zaXVVd1ByTlU?oc=5",
+   "outlet": "gadget.qoo10.co.id",
+   "published": "2026-12-14T02:37:34Z",
    "topic": "Rare earths"
   },
   {
@@ -166,6 +418,13 @@
    "topic": "Rare earths"
   },
   {
+   "title": "U.S. and Allies Team Up on Mining and Magnet Production, Accelerating Supply Chain Expansion to Challenge China’s Rare Earth Monopoly",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hbXhzRFB4ZEk2LTBrVndhWUYzT19jQkhXbTY1UF9sYlNDYUVtbW9KNDEyZk1aRXduZ3dXOW9JLThYd0EwRTNxS1dwZktfWVRPRXotTTJ2NFdLZw?oc=5",
+   "outlet": "economy.ac",
+   "published": "2026-12-14T02:28:31Z",
+   "topic": "Rare earths"
+  },
+  {
    "title": "Rare earth shortages raise the stakes for Trump’s meeting with Xi at G20 summit",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbXQwNHd5UkdlQWR2TVRfZGVUSDlEYTJTb25scG56T3J5LVc4Y3A1WUZtV1NkM24wWFBGX3RXVVBaOHluRHZ4cTduZTVLTHN6QlZza0ptUUFuYlRtbGU2SEZNUzlQVVVIWGJ4dzY0X3JYUUdUZk83cmJTc1B1bERQeEpsUzBaeUlncWJFVVFsNjBHWnFmd3I5OENmOGx2aEtzNmRMb05vdzhaamhrSGc?oc=5",
    "outlet": "The Business Times",
@@ -173,16 +432,9 @@
    "topic": "Rare earths"
   },
   {
-   "title": "Can India develop its rare earth industry to challenge China's grip on global supply chains?",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdmdhcWJ4anlieWRMVUxkWkhQVHQtNTNpZ05fbkZHRE90b3Y1SUtVSDNPRTFzSmRJUXQzc1EyV0MtNjdIXzNHUVFPRUVwdENXNnY3amxpWU5aYmVCaElwWUFRaHc3Mkhzbkd0alJEeTNmUWctUzVUSjEwUUlqcFJ3eGcyQjM2czNPWmhYa25qUlY2eGJf0gGUAUFVX3lxTE5aQUVpOGxPYlVzcWlzQWFVRWpMY1gxODh4UnZHRm5mUFlyLVpJdXBZaTJtREt1MHRIM1FEZTJqb05STzNKSndPN2plRVljTTlJYVNFZ0pIR2tKU3NxU3cxaXhmWjBXaEk4X09FQ3I2cVBPVkFMRUcwRExwdlRRZFhWZG0wT00td2QxYzJUcjRLNGJvQnk?oc=5",
-   "outlet": "DW.com",
-   "published": "2026-12-14T01:32:39Z",
-   "topic": "Rare earths"
-  },
-  {
    "title": "IG6 Advanced Materials valued at 348% premium by RaaS as graphite production nears",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdUM4YmJxZVhmeXV6STgxYUZ0cE1mYS1oZlVVN3NBOXlOSEt0aDViQTZPc1EzRHBqT0VGSlREZDlFMDEzbEhvRHVzTGZzM2lQQ0tfTFBXM0NQZDFOUVM4eGNwY2NlMm9KaWNQZWVySGhDbzJrYV9uMmswRDc4cWdSTko4aVhxcE5RSmRqVDJHTE5uYUxvMWVwUTV4ZVNMZ3M5UElOZDRPYXJKTHM0QzZkQk9VejdDRHZTdWtRYVFfVlVURm1CUjB0UjFxakpKNmI5eHJaSkg5QmpiWmtTaHVzdTFzS3NKdnM?oc=5",
-   "outlet": "Proactive financial news",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMUUzYXhuNmMtSWFLQ2FQdG56ZTJwWnd0ZF95S0ZIZU54eHYwQWNTZG9RSVQwWS04MEFfTTBmWkExTzNfY1ExY2NRY1pJRk84S0VfRHJhUk9xSGRoc2pIejdral80aGw3WFJ2cGVYNllmOVBFZ0hmMVRHenZiSi1yRkF6YU00Sjd4aXc?oc=5",
+   "outlet": "Yahoo Finance Australia",
    "published": "2026-12-14T01:01:00Z",
    "topic": "Minor metals"
   },
@@ -194,6 +446,13 @@
    "topic": "Battery metals"
   },
   {
+   "title": "India-Canada trade deal opens new critical minerals route away from China",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQckt2RWQzM08wdGVNX1FJc3I5RzF1RjJ4bHpaVEJiUEJJRW5Dd3kxbUZzV0NKcVF0SHNTTElpdU02ZzdXZUYwbXZ0eFdfSmkybElNQTd1TVFyWjRvdHNTZ0s0RV96UHdiQzJ6R2EyOTFMZVRCZ0EwZEZKSXI1b252YzkySTM2NTdobjJVZlpyZF9ZYjRocUNfRFNIQkM4WmEySFVscXlfa2RPMno3ZjZz?oc=5",
+   "outlet": "Industry Odisha",
+   "published": "2026-12-14T00:00:05Z",
+   "topic": "Supply chain"
+  },
+  {
    "title": "Rare Earths 100x Outside China: Claimed vs Verified",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVVhwalR3ZjBNbTRIbHFTUXBZNDEyRmwtUWVLMldhSW9aZFNlMGRZV0kzT2NrOHN4Y3hKS2R4TUVLRG1NZkQ0RUlnMlVxc2ZOeEZMWm5IN1QxM2V5RE9rWlRlaS1pVGo3M1VUWHNMaUJWNkdXbnNuZGt3QjNBWUg4dkc0QmRXQUxmX2UxTDN5TEhST3gyRkNGSmdEb2Q2Q05sNzF2S2FCOW1tSmE2MW0yS0Rlbw?oc=5",
    "outlet": "explainx.ai",
@@ -202,17 +461,17 @@
   },
   {
    "title": "Gallium oxide's first buyers: the military and 10,000V wind power",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNc2NPZWlfcks3VUh4ZjFUbnU5NHJjWC1EZzVSR0lsV09SZkJLNUlLQnNCSWo2Q2NmZkp5Zk5kc3I4OHZEWE9PS0pKeHhlUmszYXZEWGhKbEU4UXhfN2diME1PZnJyaFBkbm5pdEpmTWRiUjdhX3hDZFNudGNqTUlhYmpKUS1Bd1pDUVIyWlZHV1hzX0Vrd0RsV19Rb0U4UEJu?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbnRwWU1TYWJGUDhmX25oUzhyTGNjMG51NnFlRDM0YnZIX3BQbjZ6TGFTLThlV09qX05SZS14VmgtLTdRanN1MGp3N3lMNWtIVEdRYjVib01LaWYtYlczVWppQmltRktmZ2tnQVQ1eEZCVWxCVS1JQzd1NjNTYkxta2lCZVBVclZQaDRWVVhpRVhQVFVRcHBZbkFoZ0JkUDFxelVLWE9BdHdlcnc?oc=5",
    "outlet": "digitimes",
    "published": "2026-12-13T23:23:25Z",
    "topic": "Minor metals"
   },
   {
-   "title": "Sangdong tungsten mine spotlighted in Seoul strategic mineral forum",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNU0ZzR2NQamM3aURsTEZ5UGdwQ3FDMzV0Y0EzWjczYklNRjNsYndWS3M5cm5uekxGNHZHejQ5MjZfWW40alZ1aDg5V0N0dk5ielV2dVNTMVRWd3pZQndHcTRtVkx1VVR0TkQ2YjF6VW5ZMm5xSndIUEppZGVTS0Q3LVpadmFtbWx3VEg2dGNMMVhzWHpSN3Y0VkdOTFJXNnc3dGdFbWstNlZXcWFsbEh3MUZqYkdnT25OZkFMYjBiU01Xd9IBxwFBVV95cUxQaEQ3OFFreUhObEdXYktYQTlrUk5IUFJwWE5QRFlycTVkVXZwcUt3V0tKUE9aOWJ3RzB2N1RGT1ZVMWRLUEJ0XzdEY2JpdkEwZHFkWm94UjVnamZLemVESjVpS0xVc0pXY1hZSjM2SC1qRWREZ2VFQXZ6eHhTQ1JDOFg1eFlyempMcmF5SzFkOE00YWNwYkc2SE51RmphS1JMTm5ZLUc5aXR3ZDducXFTbDNtWU1iQkF6TkJrZ0oxNG4wbWFCcE9n?oc=5",
-   "outlet": "The Korea Times",
-   "published": "2026-12-13T22:00:00Z",
-   "topic": "Policy"
+   "title": "Rare-Earth Shortages Raise the Stakes for Trump’s Meeting With Xi",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1aRlU2aGRUeng5b1d5VzhKd2d1WlRQdDh4VGMtd1VZdVJwdFoydWNOR0FDc2RkN1VORGVnLUVqRkkwNmhxbkUwYlBPT0dOZXBfem90OUZhZjluMzh2M1NFTng2YXczVGpGZ3JxZFJRVXhXWlBCMF93NQ?oc=5",
+   "outlet": "The New York Times",
+   "published": "2026-12-13T22:40:07Z",
+   "topic": "Rare earths"
   },
   {
    "title": "Nickel Tabs Market in South Korea: Size, Trends and Forecast to 2035",
@@ -243,20 +502,6 @@
    "topic": "Minor metals"
   },
   {
-   "title": "Nickel Tabs Market in Mexico: Size, Trends and Forecast to 2035",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVnJYeEM2N0x2V29wYWRSSHhzMXhZLXQ2Y2NvUU54NnBkY1RaS0lpLTNpY3lBVGUySUlFZjY4OTFpWDQyVXhWRTBabkV0U1hxYlg5RlkxWDQtNU5HbUdiT2FVejF6Qm04c2JwVHczc1l2blNvc2hUeElGY2w3ejJJcWFibnVucGpmWTRhT1NJYjFqSTAzaUl1cDVqWmJ4aGFN?oc=5",
-   "outlet": "IndexBox",
-   "published": "2026-12-13T13:11:25Z",
-   "topic": "Battery metals"
-  },
-  {
-   "title": "Nickel Tabs Market in Canada: Size, Trends and Forecast to 2035",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQ0t3SVRQM3dXN2tVTDFienNhMHpzWDFKNF80eGMxYldxQTFvMFBsWWk3VFU0eWc1VTNFWDBPdHMzVEFldXlSMmhUQXBTNmFoRG5KUUsyRkQ2alY5NlVXVjdmR09XWXZoM29mNkZlR1J4Sl9ZNW9scXpVQmNsVk5qS1ppcjhEM0tSdzZRS1ZhSWRXSGVqYXZ0MmdqaGlpcV9V?oc=5",
-   "outlet": "IndexBox",
-   "published": "2026-12-13T13:11:25Z",
-   "topic": "Battery metals"
-  },
-  {
    "title": "India-Canada Cepa opens avenues for wider cooperation in critical minerals",
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQaGtFSDZsd0xCVXdDTnBVWnU3RzZTNGRSdlQyOWtEaFpxekhSOTRzRF9tem10eDMwSFFBVENCQnh3RGp1VVRnejFsSFh1UjNVcC1JckRoRlFnMUhUR2pZRmtxZThvYlJmbUJvMGcyR0hyRGd5cFQwZ0FXbFV4Sl8tR2Vac185dTdDOXRwNnd3TmtnLVJZY0lQR296NF81RjdkU0szUXlaOWd2TmZxdG0weG9kR0M2dlVoekhYU05UVHktZHUtaXU0SVF5c3hjX2RES3QxR2pGMETSAd4BQVVfeXFMTVdYVkVxTGJZLTNzMHY2TzFtN1RYNm9aSFRGSGVWLUItQjdwSUFYRFNYSEVlQlV6RjQ0am1vV29LSmYyX1dfYjkzd3NMN19zeTNsT2FrZVZvd2JtZ1laLTRhdXFfejVfNnU3MF9PbjZvQzZmblRueDhJNWdiNGlEQVl3SW1vZDFZNExUYkFGRkhQUWI1eHluSWhuWGFxVWlVVzRYTUNZcEhPWFBIUHJQRVhVR2lVbEhES2QzNlJSTG95cXFmRVlheEkySVhjS1ltQ1RjbW50Vk9YWEhycFJR?oc=5",
    "outlet": "Business Standard",
@@ -285,17 +530,24 @@
    "topic": "Battery metals"
   },
   {
+   "title": "Tungsten Eagle Development Corp. (THOR.CN) Seasonal returns chart",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE93d1dhYW9oR3VfOUJDWEg2ZndoMmF6a0FkYzJGeTgyX3k2MEpxb0ttdU9ZVTI2RjFzOUM1TkhfeUZMX3JWQVVxZUh0bGNtbUZLYkE2ai1BQWFBclVtN2dnSjY1VC1Mdw?oc=5",
+   "outlet": "Yahoo Finance UK",
+   "published": "2026-12-13T06:51:39Z",
+   "topic": "Minor metals"
+  },
+  {
    "title": "Gulf States Can Help US Loosen China’s Grip on Critical Minerals | Alhurra",
    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9CamN4VXR0ZGE3cGpCU0ZnQWxFQ3NvazJseE01Zk52NUhKWENyM3FEMlBMaVpYZzR1TDk4NWpzVExwQQ?oc=5",
    "outlet": "الحرة",
-   "published": "2026-12-13T05:30:00Z",
+   "published": "2026-12-12T22:50:05Z",
    "topic": "Supply chain"
   },
   {
    "title": "India-Canada Trade Pact to Boost Critical Minerals, Energy Access",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQLWR0N1VROFBwNVBtSG5wODEtWDZmQmxSOEs0Q041ODNFTjlzckp5U0hZLXplVS1icGdtNXhZMV8xQ2lHYWdwSlNmRl95UktqbjBTNFQ4SVhVT3htVEdtQW5qQjNKc0V2OUZDUEpkZGduMVgtZV9zd0d3aFJ3Z3VvdC1NNVZiemF2UlpkMEtfaWhscnpQNHBtUWgyUXA3SDlBWTZqTXRtUWFWSVNXeERTZHhyeUc2TmfSAbwBQVVfeXFMTXJCa0V3ZzVhZHdLOFUzbG5jVzZYQzRCQ1EwYTlJQWQ1bHJXVWlJS3E0RlM3U1FVLXFFQzQ2clVvYk9FZVM5MDBqWEg1YXFoMnFydng2YXpDeGZwcloyNFY1enIzWXJibjNYM0FFYkhOX0ZBcWYycUtJTmh3RjZJa3pnRWtDNzRXTHM1ZkFOZkZPMFRoS05fSDBQMDRJeU1POURiUUxyMDVqX3VIVGl6bjlMZmRwVmVJQ1BMbGU?oc=5",
    "outlet": "Rediff MoneyWiz",
-   "published": "2026-12-12T11:42:12Z",
+   "published": "2026-12-12T11:44:58Z",
    "topic": "Policy"
   },
   {
@@ -304,13 +556,6 @@
    "outlet": "Shoreline Area News",
    "published": "2026-12-12T10:55:00Z",
    "topic": "Minor metals"
-  },
-  {
-   "title": "Korea’s LS to supply rare earths to US as defense demand surges",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeGVqd1JQOWxROFBuWWNla0xJQndYMG1PYi1aUlZDLXh5SDZRakI4VkJHT3RVS3JGY2E5QUtmbzNpYzA0YzdxSEpqLW5hUENzWnJwZnhzUHpHbUozWnF6Nk1rV0huZWg1RDBQeERXeldjTlR2dEE4N3J4S29IRWpBVjRhQUZ5ZHlQYVY2Yk52bDFvNXNH?oc=5",
-   "outlet": "Mining.com",
-   "published": "2026-12-12T04:07:51Z",
-   "topic": "Supply chain"
   },
   {
    "title": "QuTech Demonstrates Shared-Control Spin Shuttling and Inter-Register Entanglement in Germanium",
@@ -339,251 +584,6 @@
    "outlet": "Discovery Alert",
    "published": "2026-12-11T22:59:54Z",
    "topic": "Rare earths"
-  },
-  {
-   "title": "South Africa rejects US critical minerals deal mandate",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVjBYTm54UkQtbk0zZnk2RWo5ckYtZXlpR3JucDNmMWZDWHJlUzJQWXlScGlrZjdfU1pJeVljSEFKVEh3aUM1RENvYWsxdFJiZ0ZLd3hYZEdtWk13dGphZWhBRXZjT25FamlwVWpIV0NqSGhYWWk5UVR5RFc4TlNNYjJKRQ?oc=5",
-   "outlet": "Mining.com.au",
-   "published": "2026-12-11T22:03:16Z",
-   "topic": "Supply chain"
-  },
-  {
-   "title": "EU taps British Columbia rare earth project to diversify supply",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbTMtcWl2bDVfV1JjMC1BVzFFbWhCLWc4QnhnZW84MHYyTmt1TzBLbTloaDJTSmo1bnFKWlJYZkVObWs1ZUV5czhFdzdIVWR5ZUxsa2RMdGNCS216UnJ2V1lZckVWREZZV3pxcTBiMGd5dGMxakoycjl6d2NwOUNiY1VNbXpNSTU1MHBqdGF1a2E?oc=5",
-   "outlet": "Mining.com",
-   "published": "2026-12-11T21:03:03Z",
-   "topic": "Supply chain"
-  },
-  {
-   "title": "CONTROL: Who Controls the Critical Minerals Powering AI? – Visual Capitalist",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMTg5Yzg5YUJLazFhNTVzdHVVWWlsd3BYVWFQYW1SeVlVbFFrdmVQRlFmdlpQQUxWY0psYlgweXdOSGVnZndKWHR6Nk1TcXI5aGNhV3UwaUg0T1daWUVHcEdxdmprMEFDOHhUa2lZTXoyZTlmMXpBRU9xMnptSzNkOTJnd3hLWUE2SXlhMmZXNGpLTUNWbFZwaHVR?oc=5",
-   "outlet": "EnergyNow",
-   "published": "2026-12-11T20:59:23Z",
-   "topic": "Supply chain"
-  },
-  {
-   "title": "Watershed Tungsten Project, Australia",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaUZtRUdJeVpXNThNNXBoSGI4Uk5oRERuYkVXSnhoQ0lTNWoxb05ZUXl2NHJ3UEV1QWd5c2dDWlVJdm1mcjV3enU2ZXVkTENFQUM2VnZqaEYwaVFSNHhsOWxWdFhIOXdXYU42ZTZ2cTRib2U0V3NQRm96ZEZLMWRfd0REY0xpckU?oc=5",
-   "outlet": "Mining Technology",
-   "published": "2026-12-11T20:52:16Z",
-   "topic": "Minor metals"
-  },
-  {
-   "title": "Small cap wrap: Snail Games, Thistle Resources, Nine Mile Metals, Fox Tungsten...",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQ1kzTzVaclZZUDgxbEw0anRaUnpUNVJYcDZHZEhmNWpvWEZDQV8weUVrck0tOXd0NVVneVVUYXF3ZEQyamNnbjM4TlNoZVBRZHducVphaTVRZVlxNjBWWDItcWppb2dmM2lVMEp3RzM4NVJMekJTUWRlQ0pDYXhNajRpbC00RVl6blFYVHllTFhGcG5uOW1VTl9JOTQtS01uWk14R3VnNkRIUUl1NDF6WGJqRU5IcjRySV9LVW9jSWFZU1YyQU9ZOGRjVDdDOWFBOW1PWHFfSUYtOVBTaHc?oc=5",
-   "outlet": "Proactive financial news",
-   "published": "2026-12-11T20:25:00Z",
-   "topic": "Minor metals"
-  },
-  {
-   "title": "Uganda Tungsten Supply Deal Could Be A Game Changer For Kennametal (KMT)",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbTR1eEd1TlJVeFNDLTRrTUxTbXVTdDZRR0h3TFUwajBSTVN4QmxqSk4zM0hYbUo0bU1lT0xzRWFLaDJncEt5d1Z2YmNvelpkdkU4WW5JMjhZZ25xM3BRc2xGaHZTcmJGbG5Bd3dqYW8xTUNGdExieE84cGllZmMxbk1tREY4UUxWX1I5d3FHSkozTFFxSkFRZXlic09ZQlU?oc=5",
-   "outlet": "Yahoo Finance",
-   "published": "2026-12-11T19:10:47Z",
-   "topic": "Minor metals"
-  },
-  {
-   "title": "Canada lands 35 deals to unlock C$15.7 billion in critical minerals",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUTV3NlFhaGJWcXdnQWoxZUpJcGxnSnBmREVPc1ZFZUVDaDRYVWZMMFhNX1hZd3FVZHlwMlc1eDkyanYwaV9JaG56VmxxTU52M0FwVjU3am9TeGlIMkNKcTNiZHVmdmlzYmdQSVRvbjhJODZZOVJnSlhmRDFYUGFsaGlMWDlINE5MVEU1bjZzRTkxbElK?oc=5",
-   "outlet": "Mining.com",
-   "published": "2026-12-11T19:04:58Z",
-   "topic": "Supply chain"
-  },
-  {
-   "title": "Fox Tungsten discovers new high-grade zone at RC North as 2026 drilling supports resource growth",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWkRaendXb3NGcG5rTnB1VFJHUkU1Q1FvZHpDR3JfeEdfQkRjRXRGRExMVHIzd0ZDMVRrUTNUV29xYWZkdmFjZk5EQkNrM1hrc0ctSmJSVFhZWFhOUV9Ra3M5RU9pZnNjM2ZOcG9hSnd1bnZ4N2ZCVDdXMzZ3Tmcwa1ktTXlBbnRhZHFyS2dBZ2xleE9wSUsycHpUcnM0N2xFMU8yVXFwMHFHYWtzeUt3bHhZa0lFU3hlclAwZm1OUmItdEhsWjh1dXNPdlg3RFZ0T3ZFWEdQZ2dGWVhLeTlVM2oyTnNXNVBVRU9kdW9nXzY?oc=5",
-   "outlet": "Proactive financial news",
-   "published": "2026-12-11T18:30:24Z",
-   "topic": "Minor metals"
-  },
-  {
-   "title": "Samarium Cobalt Magnets Market Size, Share & Forecast 2036",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BSEZsVjQ0M2x0dVlGRUpuaHdmdjAzU05zVUZvNXJzOUN6T0dpT3M3bTVyMTJOV3gxY0szSG90QUs2c0hsMDN0WWkyQUNjVlZVWlVZMEZJX1RnZ0FXR1BwQkkzWm1QZnhrQ3c3NA?oc=5",
-   "outlet": "Fact.MR",
-   "published": "2026-12-11T18:30:00Z",
-   "topic": "Battery metals"
-  },
-  {
-   "title": "Indonesia’s Critical Minerals: Escaping the New Resource Trap",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONVloUUtLV2pVOFF1UGEyQ3M5NjJ5bUprMHhScDhoTVFjZWNhTmJ2OVhDeUE1dXFtU19Sd3l0MFMtajFnNS1xUElRVFpSZENvUG9BWXVjY1RiMHd1NFBhR1BoWkRSSDFmcEtHTGxPb1B0dEwyZXZ4RnhreHdsTi15c2E4dw?oc=5",
-   "outlet": "Foreign Policy in Focus",
-   "published": "2026-12-11T17:01:50Z",
-   "topic": "Supply chain"
-  },
-  {
-   "title": "Wall Street Cannot Manufacture Tungsten",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQa0FCQi0xanpTcERKOE1Zb2diWnFvLW91aWI1MWlwemVtYnhINHp2QlEtX0V0ODFKLVViUTd6VG5SWmQzZU96R0Q2VzR1YTZEc2dfTzFLdk80UlF1WDd4WEZxZUpkWFhESWxfNHJaLU8xOWZjT041MWtLX29LZGdUdU5YX3IzNEU?oc=5",
-   "outlet": "InvestorNews",
-   "published": "2026-12-11T17:00:16Z",
-   "topic": "Minor metals"
-  },
-  {
-   "title": "Kennametal signs Uganda tungsten supply deal",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMXJVbHlHUk5MZ2N0TjB0S1lyaS1xNEJScFlhRWhTRmRFWlgyMk5sQzcwbFJJSjlmdXRDcWNuQ3NwTDJabHRSbkRSNGx2WXEyM1EzcjY1d01WZG93bldONzJuTnpYaEhxWVI4SUhTcktHTjc2UVYzWTJZVldQcTMzR2ZYUXVYMkNCNTBvNjNmTHNuenNfOWc?oc=5",
-   "outlet": "The Northern Miner",
-   "published": "2026-12-11T16:33:51Z",
-   "topic": "Minor metals"
-  },
-  {
-   "title": "US firms seek African tungsten",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1reTFJbzIxZ2x3RHYwdXRFNlRlT2MzOHB5N0xicHF4SzVaNnNOVUtkeFVzZjRQWmpBTDBmVGg2eTJCRWc5TXhRWHJOZmQ5Y1hNSmJ0dkYxMi1kRnBwb2JsOFo1blBQdFR0MThRY2ZWTVBja1JOcHc3TXZvYklHUQ?oc=5",
-   "outlet": "Semafor",
-   "published": "2026-12-11T16:12:00Z",
-   "topic": "Minor metals"
-  },
-  {
-   "title": "Fujikura Axiom 125 iron shaft review: Steel-like stability with graphite feel",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMEg4dlRLLTRKS0VRbjdXV1doMXhGZVJfQlU4a1FTQzVwQVA1OTY4eElCWExzVU5vamFGQi1WRFVLak5Fem1KZzY5NEJuYXhfa1ZiajVZOUdndVRiNEpqdzBZYUZSeUpnSThZYTVxRWJET2xzakRKTGxzTWw2cU5EdTNTNnlhVXllUVYyeGN6ODQ0Y0pWYl80VnVZbnRZSmpRRXc3UXUyRQ?oc=5",
-   "outlet": "GolfWRX",
-   "published": "2026-12-11T15:08:14Z",
-   "topic": "Minor metals"
-  },
-  {
-   "title": "U.S. Antimony Lays Out Q4 2026 Production Guidance and DLA Delivery Schedule",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSlpad2w3TVRUMlB3bVZvSzAxMHpsNGlJZXZKaFJnWkt2Z19vMWY5MGM1LUNiY0FNXzRMTlB3UkcyeVF1RVhhcDhGOFVhc2pQc1BIdXV1cWt1SWZMWmw1al9JS0hkVTJ1cmUtamJOenRySkptSElWcG1fd3p3cndtU1ZiU2ljd0tlZF9nRHlxZzJUZw?oc=5",
-   "outlet": "Briefs Finance",
-   "published": "2026-12-11T15:00:00Z",
-   "topic": "Minor metals"
-  },
-  {
-   "title": "Chinese Miners Seek Nine-Month Delay to Zimbabwe Lithium Export Ban",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSXcycTRQTGNFQ2tDWlVRb1dFbnl4OF9zSUtJVnpmYmRLUTRHOWFpRno2YThNZFIwRTNCc2luZ05YSkFlU0N4c3A4elVmaTFNa3duUHB1MzFHejhNVGZrSlE2R1Brdm5Wd2lUdllJZzVVekNta2VMS1A0U0Q1X0Z1RVlEY0lMb0k?oc=5",
-   "outlet": "Discovery Alert",
-   "published": "2026-12-11T14:27:51Z",
-   "topic": "Battery metals"
-  },
-  {
-   "title": "Zimbabwe: Lithium concentrate exports ban looms, but miners are not ready",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMGtLcWNJRll2d0oyY2N6RHFCZWhGWjJqaVMwdlR0d2hFOXNLckV2VnBSN3c4aXpNNVRpUnJ5RHVEbnBoZzQ3bXlQWGppXzFIeEI4dXJjaFBtQjZUSmlzSnJyWHhKV0tFcGZfVEdkUEdPOFhoYzc2TGhHSWVWRGtEcGR3ZldxSjlYRWwtT213SVNOeER2UXdpcXlLMVhvRWxrNUxHNFdKU3BrblFjb0Rhcw?oc=5",
-   "outlet": "The Africa Report",
-   "published": "2026-12-11T14:07:04Z",
-   "topic": "Battery metals"
-  },
-  {
-   "title": "China races against time to protect its $2 billion investment as Africa's largest lithium producer prepares export ban in 21 days",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQNmxnX3d1VmJUQkxwVzE3bHNxVTZrMHVOV093TnRWb3poZlY4cV9HUmJNaU5Ucy04aUlJM0VBR0lLMEtTWXVzREY0aW81bnBsc3M5OTdXaGZrQUJYaVNsMDhPWng1WkZCa3RhdmdTVTlhZGZ3TnpLaTBJbk1rbC1QbEdrOS1IQm1fTHNvWENNREZlYXJqQVVRdzhfeFNTcUtMTDhZbDJOT21ZanREUHhCSXVZanFoVnk0T3RSSDAtdkV4V0VlcDh2OVpWb1lLekJQVVVjanQ2Z0N3dw?oc=5",
-   "outlet": "Business Insider Africa",
-   "published": "2026-12-11T13:38:52Z",
-   "topic": "Battery metals"
-  },
-  {
-   "title": "Fox Tungsten Discovers New High-Grade Zone at RC North",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNnFyS3VPUFBlZGFHbW9yRkN0ZWM1WEcxc3RsZGxlUW9qZFdRQ0dyMFpyZkY5VHhwSy1pZzNBc2U4Ym5aS3JfZDZEUTNadkUybTN2UHcwTWtySTVZaFVtMGtsWkZ3cGxJZ1NIcENQeEIybFR3enBRNDB6S1BBaEVPLV9Hcko1QWtYU2ZxMEFJNUNfcWRWUVM0?oc=5",
-   "outlet": "InvestorNews",
-   "published": "2026-12-11T13:33:27Z",
-   "topic": "Minor metals"
-  },
-  {
-   "title": "Rare Earths: The Small Market Behind a Global Power Struggle",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRE9iVW1HbjB1V2s1dmJncUhiNVJsNkV4ci1SYjR2OW5tQXN3RzBVX2RHUmFYUFJ3OE9CYjgzTFlUV2MzNEtyY2c5TV92VmNRZUw2d2lHMFJWSnkyTThHc3VONXV5VFIzTFRITW9YR19XYUN6Nm1FOEJtOWg2SXV6amhWVVZXQUd2WWtqdTFRU0pUcndWbDJMVHMxaVA2LWg1cnc?oc=5",
-   "outlet": "International Banker",
-   "published": "2026-12-11T13:31:34Z",
-   "topic": "Rare earths"
-  },
-  {
-   "title": "Almonty Industries Inc. Commences Phase II Infrastructure Build-Out at Sangdong Tungsten Mine",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbEVBbDBGMENUcjRDc2ljZ1VrWm9pRVpYaUphV0Rqc2tObndDSUxpeFNGLUczazNydWxMY3NsbW1obUx3UVBjQ184LUNOSElLZ2lLd2tORXBacDhfVlZvRG9iT3JCNXREaW9JZ1pUWUVPU2xhc1FKT25TYmxYYVJTY194TS1sLTZ3cklNdS1CUFUxLUxNYTJITGlkejM5LXBCRzJRU3JlbnBmWHBndkw1WTQ1V3VrbGN0cE1CSVlR?oc=5",
-   "outlet": "Nasdaq",
-   "published": "2026-12-11T13:08:00Z",
-   "topic": "Minor metals"
-  },
-  {
-   "title": "DRC cobalt exports: why has the quota system given way to another halt?",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdnZUU0N0VzNYV0JLemdhTjVZQnR3NGxnQUhqNkduaUU2QS04R0p4RWNTSlRTbWZjZXdoWnEzbzNxMFdUWDFsZXhxSHBZV3VYTnRnQkxpSWZqeWNCNUM2SHBFdkhIeDJTbjN0V19mNU5lcFMwcnJ5OG0wRTd2dHlVdE04RWE?oc=5",
-   "outlet": "Energy News Network",
-   "published": "2026-12-11T12:48:46Z",
-   "topic": "Battery metals"
-  },
-  {
-   "title": "News Digest: Foreign Media on Kazakhstan’s Tungsten Potential, Energy Security and More",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZmRWTVFRall4WHBfRWVqdmpOM2Y0ZHJhNUFmTVFzM21WcjdkZkZYVTVvdDlFaV9LVHQ3THl0QzAzbzI3SGVtMHFldnNJeEhWdnJDbF9RUmxsSURTLWdnWmw4U2huSTcySVQ4anpMQXJfZkp3cE1zZzIzcGJ3SHlzNVpCZW9abG5Na2JjQmdzSkJkVzdNVHpSRnBBWmdGZlV0SWd3aW9ONEMtTGp1TGxVMmtKVkZZbG81?oc=5",
-   "outlet": "The Astana Times",
-   "published": "2026-12-11T11:22:39Z",
-   "topic": "Minor metals"
-  },
-  {
-   "title": "Japanese firm strikes joint US$30M Rwanda tungsten, tin deal",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPT0I4Ujd1M3FLN08wNVMxNU1zSWFaRFladzZxZzF1NV9SZE1IdXZkZXBpcjN3SVhHZVgxR2MwUWJ0ZDNFRDByRm4yV0VYbF81WTdGcTVwN0dyajdNWHc5MGlkeVgtbk9GSFhobnFyU2RTSHBBMlphXzZNWG1FSWdpWXJHazhRZkdjR1NnQzY5YkRWQS1LS0pyT2ZEdDJRcHVZeEFfSTI5QkZlbE9RVmtrTGRXVXdiUWhPajA4?oc=5",
-   "outlet": "Mining Magazine",
-   "published": "2026-12-11T10:56:07Z",
-   "topic": "Minor metals"
-  },
-  {
-   "title": "Advances in AI boost trade in critical minerals and heat up business in Latin America",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTlFGQVFXVEs0cS1KSlU0dTkxTFIyREhiQXJ1cjAzYmZYWFR1dkRiWk8tYkVFVzFmaHdVSkx5Mi1NMkUtLUx2cENtSklBVzdtSDZ5eDdCZ3N3NlNzaTdRZ09VVUptR2RsZVd0UDhTOUFEVHNpV2MtRGlBeXFqcVcwYmpIaWFQd0dEUjNFZkVyY1ZDZUV1RXVZN2NXZWJhOUV1dTUwYTlSYWxkYXM3dTdqNDJmQThBWWw2ZEppbnF1R3Awdw?oc=5",
-   "outlet": "BNamericas",
-   "published": "2026-12-11T10:45:45Z",
-   "topic": "Policy"
-  },
-  {
-   "title": "Chinese Lithium Miners Ask Zimbabwe to Delay Upcoming Export Ban",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUXVnWVBTTTZWcDVBRXNzZFFSVDRGSVpHYzBrU2JwaFlvM0FWZTE5cVpsaVQxSWo1MXl6Qmo5MVo1bXpzbjNzX3ZUckZzdGZqQjJicC14NjhnZHNzcmQwd1NXY29RMWxKNUpGMHBySHZlc1NLbFVtMlhVUFpLSFpvNVYyWDZWS1diNVFmZ2lJb001akVOa3dlQTVfXzlOMGUyX2xxUktHMi0xbXB4c1l0dHhicFBUQQ?oc=5",
-   "outlet": "Bloomberg.com",
-   "published": "2026-12-11T10:34:28Z",
-   "topic": "Battery metals"
-  },
-  {
-   "title": "EU €50 Million Magnet Support Plan Rewards Ex-China Rare Earth Refiners",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaGlwTWtBa1NjbUFQaVVWYmQ2eUJEYnZwM2FueTliS1pxNW5EeHlzdHk1LVZmcmhsSS1zc0xoYjA5TEk4X2FRYkJxWDRnalZlN0I3MHFVOTZBckNPWC1ZMlFJTFVHc2JOWXhraGx1SkFkSTlYY3dJeUJ5ck1CQS0zemxBUnNaSVNUNTNINW8wN2lhaUhJQW91S2NEMGhHU05jZXRCQUFITDVCVVE?oc=5",
-   "outlet": "Crux Investor",
-   "published": "2026-12-11T10:25:27Z",
-   "topic": "Rare earths"
-  },
-  {
-   "title": "Tungsten: The Global South’s Chance to Ease an AI Chokepoint",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaGJici14cDh0blFxdklLY1BHNW04V1U0ZVF5SUtoU1BMdFk1M21SQzhZSXBkZEJXZGg4VHZBSkNuVVpMM0czellpb0F2WUJCQWpaVV9oUFNteEpHUEFEOVZxa2JsRnpZc2dSYXJIX3JYWFQ5dU1xVUg0QmltdUtkZ18xWkthcXJKUjgxU2xlZms?oc=5",
-   "outlet": "The China-Global South Project",
-   "published": "2026-12-11T08:28:45Z",
-   "topic": "Minor metals"
-  },
-  {
-   "title": "France-focused tungsten explorer Aquitaine announces IPO in Canada",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSmo0VjMwTnRucXhySkE2M0dXeFJxMUJ4eG5NM1hnNGdwMDdFYWw1WVFFYXJTZ0VtTWpxU083UnJ1WEpaXzlLMy14eGhWLUZRNlp4RkVlRVZKS1RqVE5xM3pZb3dxZmUwY0ZDUVBPZ1lhRkoxODNGRUdZVVZwZ0UwVnltNW9zQ3VGYl9Cd1FiSDJjRFl5NzNvOUtOM0xOSmNBSThpX0NfUXNIZVh5bkN1Y0puOTA?oc=5",
-   "outlet": "Mining Weekly",
-   "published": "2026-12-11T07:29:00Z",
-   "topic": "Minor metals"
-  },
-  {
-   "title": "US industrial giant turns to East African nation for critical mineral America has not mined in over a decade",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZW5OVE5XOWUtNUJ6SFVOT29zY29GV3NpV2ZYeWRleGEtemhGV0xUYzBXTzlNUVBWUHlRd3NzRUhXLTFLZy1IbGNJX1hMZUpUd2dxU2ZzOTEzdzlnM1FnQnk0bnkydkdLM0lRc19XZmRvdHdtcUVzNjNyLVhHeWxVWExPNkRpd0s1VWRYSUJjOEg3QWxJT1A0VlE5NHF4OG9qQV9pMWloV3hrSXdqOVcxMV81WnAyX29DQ1VQbEp4VTAzMWtaM0pJQWlabnJmWlNkdzdLQ0JLU0UyZw?oc=5",
-   "outlet": "Business Insider Africa",
-   "published": "2026-12-11T07:22:04Z",
-   "topic": "Minor metals"
-  },
-  {
-   "title": "Tungsten Explorer Moves Closer to Pilot Production in Portugal",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUDdDcE1DNVBOOEdVZUg3a2xxeTBJZUNkdFBIVjN5Q0tQY0dFREFrdHY3c1BySW9qWDVDR1lwQmt3aXdCV2ZkUUpjVTZfX1AwN2xBb0dNVHJxblBvNnQwdHA0cDZrbHhORnhMMGc0NFQzSDZFUERpeXYzdGhsZC1JZ096TWlMdnJ0X25iQ3ZjbVd6ajJWUGZ0QnZic19CSm15anBHbmxoZTlvek9iNzhfOWdhTnZVZzh4UnN3Vw?oc=5",
-   "outlet": "Streetwise Reports",
-   "published": "2026-12-11T07:15:27Z",
-   "topic": "Minor metals"
-  },
-  {
-   "title": "Turning critical minerals into a national advantage: how to negotiate the ‘valley of death’",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSmhnSFMwQThKRDQwY2MxckZvbVVDT1hLRmpVWU5VRTgwUHFjUGtJUktHYmpBVGktcDF0N0d4QWZ4RjFkQy1JTGI1NkZ1aXU2bWNWaDBDeTRPeGhKN3NSTDZicFhhUnVrS2FweUFVc1VYVDFveVFlcVY1MmRvWmEtS2ZTbGFjdHlVLWhPWmFqclJuS0lHZ2ZMTzJTb0ZLVmN6cFM0U2lBZEkzczdV?oc=5",
-   "outlet": "Investor Strategy News",
-   "published": "2026-12-11T04:13:49Z",
-   "topic": "Supply chain"
-  },
-  {
-   "title": "Canada unlocks C$15.7 billion critical minerals pipeline as competition for Australian mining investment intensifies",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMnU4eVQtcmRlNlNkRTRLS21XUkN6SlVvQ1ZhTkNiNjcxZmtNd0xiMm9ZcnZRcXNYUm9nT3FnMHVOR3JLZEFfVVJQdE1vTkhOZU1lbDR3UF8xNWpSb0NGYlc0QkJVVkZjSUpobk8xYWg0Q0p2N2lrWE9ZSmJXWjdnYTVzWVF4VjNrOFozSDRuRXRwOXBZdGo1VGphcHBIY293TWRicGRTeXVPN0RqMlBELWxlOWIwejN5bUtuOGdB?oc=5",
-   "outlet": "Proactive Investors Australia",
-   "published": "2026-12-11T01:30:49Z",
-   "topic": "Supply chain"
-  },
-  {
-   "title": "Tungsten APT Rotterdam/Baltimore (Fastmarkets)",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMDBPZURLSHFOaUR6Y3ltSzJRajNXai1Jb3R2ZlREd3puakE2NDlsZkpoWTBTaEFOclFLX05aaG1DMnZZZjRoUml0NkVKZk5Xa2FLRnQwQURyZmRHcmtrbVhhYTd1Q3RueGJpaTJxbzhmQUlkMGdxU1oycl9vMU5YZERqS09RU2sycTVwMFBrWHB1MHlVa0tRek9ZaUVIQi1j?oc=5",
-   "outlet": "CME Group",
-   "published": "2026-12-11T00:54:33Z",
-   "topic": "Minor metals"
-  },
-  {
-   "title": "Posco, LG Energy Solution enter Canada's critical minerals supply chain",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1VdUtlYklhbER6RS1FcGdnOVhQM3BrZnVaNjlIbHB6bzZyajNacFdvbVl1bTA1SW9PdmFjcG1OX2tjb1lYQ3VOci1hVHFVSTFsbHBwOXJn?oc=5",
-   "outlet": "헤럴드경제",
-   "published": "2026-12-10T23:52:21Z",
-   "topic": "Supply chain"
   }
  ]
 }
