@@ -1,6 +1,6 @@
 {
   "_note": "Written by gie_update.py from GIE AGSI. gas_day is the source's own day, not the date this file was written.",
-  "_updated": "2026-12-16T03:09:23Z",
+  "_updated": "2026-12-16T18:21:15Z",
   "source": {
     "name": "GIE AGSI",
     "url": "https://agsi.gie.eu/",
@@ -8,19 +8,19 @@
   },
   "eu": {
     "gas_day": "2026-12-14",
-    "full_pct": 57.16,
-    "gas_in_storage_twh": 647.2613,
+    "full_pct": 57.07,
+    "gas_in_storage_twh": 646.2406,
     "working_gas_volume_twh": 1132.3616,
-    "injection_gwh": 748.2,
-    "withdrawal_gwh": 4188.0,
+    "injection_gwh": 704.25,
+    "withdrawal_gwh": 4672.5,
     "status": "E",
     "year_earlier": {
       "gas_day": "2025-12-14",
       "full_pct": 69.73
     },
-    "vs_year_earlier_pts_computed": -12.57,
+    "vs_year_earlier_pts_computed": -12.66,
     "avg_prior_5y_full_pct_computed": 76.65,
-    "vs_avg_prior_5y_pts_computed": -19.49,
+    "vs_avg_prior_5y_pts_computed": -19.58,
     "seasonal": [
       {
         "gas_day": "2025-12-14",
@@ -2936,7 +2936,7 @@
       },
       {
         "gas_day": "2026-12-13",
-        "full_pct": 57.46,
+        "full_pct": 57.42,
         "prior_year_pct": 70.04,
         "range_5y_min": 60.62,
         "range_5y_max": 89.6,
@@ -2944,7 +2944,7 @@
       },
       {
         "gas_day": "2026-12-14",
-        "full_pct": 57.16,
+        "full_pct": 57.07,
         "prior_year_pct": 69.73,
         "range_5y_min": 60.12,
         "range_5y_max": 89.22,
@@ -3426,11 +3426,11 @@
       },
       {
         "gas_day": "2026-12-13",
-        "full_pct": 57.46
+        "full_pct": 57.42
       },
       {
         "gas_day": "2026-12-14",
-        "full_pct": 57.16
+        "full_pct": 57.07
       }
     ]
   }
