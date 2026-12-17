@@ -1,0 +1,40 @@
+name: X drafts
+
+on:
+  schedule:
+    # Every 2 hours, 28 minutes after the headline refresh. Opens drafts as issues; posts nothing.
+    - cron: '40 */2 * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: x-draft
+  cancel-in-progress: false
+
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      issues: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Find post-worthy items and open drafts
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python social/draft.py
+      - name: Commit draft memory
+        run: |
+          git config user.name "Contango Bot"
+          git config user.email "bot@contango-energy.noreply"
+          git add social/state.json
+          if git diff --staged --quiet; then
+            echo "No change to commit."
+          else
+            git commit -m "x: draft state $(date -u +%Y-%m-%dT%H:%MZ)"
+            git pull --rebase origin main
+            git push
+          fi
