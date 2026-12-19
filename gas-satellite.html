@@ -290,97 +290,60 @@ html{scroll-behavior:smooth}
   .hero2-bg{grid-auto-rows:calc(100vw/18)}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}.rt i,.oc .mb i{transform:none;transition:none}.h2-cue::after{animation:none}.at-step.swap{animation:none}.tile{transition:none}}
-
-/* ---- gas hub (prefix gs-) ---- */
-.gs{--bg:#0a0d12;--card:#10151d;--card-alt:#141b26;--border:#1e2735;--ink:#e8eef6;--ink-2:#b6c2d4;--ink-3:#8896ab;--ink-4:#667389;--blue:#5b8def;--lblue:#6fa8e6;--red:#e4513f;--teal:#3fb8af;--amber:#d4a24a;--purple:#9b8cf0;background:var(--bg);color:var(--ink);font-family:var(--ss)}
-.gs a{color:var(--lblue)}
-.gs-hero{position:relative;padding:92px 28px 54px;overflow:hidden;border-bottom:1px solid var(--border)}
-.gs-hero:before{content:"";position:absolute;inset:0;background:radial-gradient(900px 420px at 78% 10%,rgba(91,141,239,.16),transparent 70%),radial-gradient(700px 360px at 12% 90%,rgba(63,184,175,.1),transparent 70%)}
-.gs-in{position:relative;max-width:1300px;margin:0 auto}
-.gs-kick{font:500 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--teal);margin-bottom:14px}
-.gs-title{font-family:var(--cg);font-weight:500;font-size:clamp(42px,6.6vw,96px);line-height:.96;letter-spacing:-.015em;max-width:12em}
-.gs-sub{font-size:clamp(15px,1.35vw,19px);line-height:1.55;color:var(--ink-2);max-width:42em;margin-top:18px}
-.gs-nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin-top:34px}
-.gs-num{border:1px solid var(--border);border-radius:8px;background:rgba(16,21,29,.82);padding:14px 16px}
-.gs-num b{display:block;font-family:var(--cg);font-weight:500;font-size:38px;line-height:1}
-.gs-num span{display:block;font:400 11px/1.45 var(--mono);color:var(--ink-3);margin-top:7px}
-.gs-num em{font-style:normal;color:var(--ink-4)}
-.gs-num.dn b{color:var(--red)}.gs-num.up b{color:var(--teal)}
-.gs-sub2{position:sticky;top:var(--nav-h,56px);z-index:20;background:rgba(10,13,18,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--border)}
-.gs-sub2 div{max-width:1300px;margin:0 auto;padding:0 28px;display:flex;gap:22px;overflow-x:auto;font:400 11px var(--mono);letter-spacing:.06em}
-.gs-sub2 a{color:var(--ink-3);padding:12px 0;white-space:nowrap;text-decoration:none}.gs-sub2 a:hover{color:var(--ink)}
-.gs-sec{max-width:1300px;margin:0 auto;padding:68px 28px 6px;scroll-margin-top:96px}
-.gs-h{font-family:var(--cg);font-weight:500;font-size:clamp(32px,4.4vw,58px);line-height:1;letter-spacing:-.01em;margin-bottom:10px;max-width:16em}
-.gs-lede{font-size:clamp(15px,1.25vw,18px);line-height:1.55;color:var(--ink-2);max-width:46em;margin-bottom:26px}
-.gs-card{border:1px solid var(--border);border-radius:8px;background:var(--card);padding:18px 20px}
-.gs-card h3{font-family:var(--cg);font-size:23px;font-weight:500;margin-bottom:4px}
-.gs-n{font:400 10.5px/1.55 var(--mono);color:var(--ink-4);margin-top:12px}
-.gs-n a{color:var(--ink-3)}
-.gs-two{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}
-.gs-three{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-/* map */
-.gs-mapwrap{position:relative;border:1px solid var(--border);border-radius:10px;overflow:hidden;background:var(--bg)}
-.gs-map{display:block;width:100%;height:min(66vh,560px);min-height:360px}
-.gs-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
-.gs-tab{font:500 11px var(--mono);letter-spacing:.05em;color:var(--ink-3);background:transparent;border:1px solid var(--border);border-radius:99px;padding:8px 15px;cursor:pointer}
-.gs-tab.on{color:#0a0d12;background:var(--ink);border-color:var(--ink)}
-.gs-tab:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
-.gs-mapcap{position:absolute;left:14px;bottom:12px;right:14px;display:flex;flex-wrap:wrap;gap:6px 16px;font:400 10.5px var(--mono);color:var(--ink-3);pointer-events:none}
-.gs-mapcap span{display:inline-flex;align-items:center;gap:6px}.gs-mapcap i{width:10px;height:10px;border-radius:2px;display:inline-block}
-.gs-tip{position:absolute;pointer-events:none;background:rgba(10,13,18,.95);border:1px solid var(--border);border-radius:6px;padding:8px 11px;font:400 11.5px/1.45 var(--mono);color:var(--ink);opacity:0;transition:opacity .12s;max-width:240px;z-index:3}
-.gs-mapnote{font:400 11px/1.55 var(--mono);color:var(--ink-3);margin-top:10px;max-width:60em}
-/* bars */
-.gs-bar{display:grid;grid-template-columns:128px 1fr 64px;gap:10px;align-items:center;margin:7px 0;font-size:13px;color:var(--ink-2)}
-.gs-bar .tr{height:18px;background:var(--card-alt);border-radius:3px;overflow:hidden}
-.gs-bar .tr i{display:block;height:100%;border-radius:3px;transform-origin:left;transform:scaleX(0);transition:transform 1s cubic-bezier(.2,.7,.2,1)}
-.in .gs-bar .tr i{transform:scaleX(1)}
-.gs-bar .v{font:400 11px var(--mono);color:var(--ink-3);text-align:right}
-.gs-leg{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:12px;font:400 10.5px var(--mono);color:var(--ink-3)}
-.gs-leg span{display:inline-flex;align-items:center;gap:6px}.gs-leg i{width:10px;height:10px;border-radius:2px;display:inline-block}
-.gs-dn{display:grid;grid-template-columns:230px 1fr;gap:26px;align-items:center}
-.gs-big{font-family:var(--cg);font-weight:500;font-size:64px;line-height:1}
-.gs-big small{display:block;font:400 11px/1.5 var(--mono);color:var(--ink-3);margin-top:8px}
-.gs-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin-top:22px}
-.gs-fact{border-top:1px solid var(--border);padding-top:10px}
-.gs-fact b{display:block;font-family:var(--cg);font-weight:500;font-size:30px;line-height:1.05}
-.gs-fact b small{font:400 11px var(--mono);color:var(--ink-3);margin-left:6px}
-.gs-fact span{display:block;font-size:13px;color:var(--ink-2);margin-top:3px}
-.gs-fact em{display:block;font:400 10px var(--mono);font-style:normal;color:var(--ink-4);margin-top:4px}
-.gs-fact em a{color:var(--ink-3)}
-.gs-svg{width:100%;height:auto;display:block}
-.gs-svg text{font-family:var(--mono)}
-.gs-qt{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:center}
-.gs-gauge{display:flex;gap:26px;align-items:center;flex-wrap:wrap}
-.gs-price{border:1px solid var(--border);border-radius:8px;background:var(--card);padding:16px 18px}
-.gs-price b{font-family:var(--cg);font-weight:500;font-size:46px;line-height:1}
-.gs-price b small{font:400 12px var(--mono);color:var(--ink-3);margin-left:8px}
-.gs-price .l{font:500 10px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);margin-bottom:6px}
-.gs-price .s{height:54px;margin:10px 0 8px;overflow:hidden}.gs-price .s svg{width:100%;height:54px;display:block}
-.gs-hz{border:1px dashed var(--ink-4);border-radius:8px;padding:16px 18px;color:var(--ink-2);font-size:14px;line-height:1.55}
-.gs-hz b{color:var(--ink)}
-@media(max-width:900px){.gs-two,.gs-three,.gs-qt,.gs-dn{grid-template-columns:1fr}.gs-bar{grid-template-columns:104px 1fr 56px}.gs-hero{padding-top:72px}}
-@media(prefers-reduced-motion:reduce){.gs-bar .tr i{transition:none}}
-
-.gs-mx{overflow-x:auto}.gs-mx table{border-collapse:separate;border-spacing:3px;font-size:12px;width:100%;min-width:640px}
-.gs-mx th{font-weight:400;color:#8896ab;text-align:center;padding:2px 4px;font-family:'IBM Plex Mono',monospace;font-size:10px;line-height:1.25;vertical-align:bottom}
-.gs-mx th.r{text-align:left;color:#b6c2d4;font-family:'Source Serif 4',serif;font-size:13px;white-space:nowrap}
-.gs-mx td{height:30px;text-align:center;border-radius:4px;font-family:'IBM Plex Mono',monospace;font-size:11px;color:#e8eef6;min-width:46px}
-.gs-mx td.e{background:rgba(136,150,171,.07);color:transparent}
-.gs-mx .yr{font-size:10px;color:#667389;margin-left:6px}
 </style>
 <link href="https://api.mapbox.com/mapbox-gl-js/v3.9.0/mapbox-gl.css" rel="stylesheet">
-<style>.gm{position:relative;height:calc(100vh - 50px);min-height:560px;background:#0a0d12}#gm{position:absolute;inset:0}.gg-p{position:absolute;z-index:3;left:14px;top:14px;bottom:60px;width:270px;background:rgba(10,13,18,.92);border:1px solid rgba(232,238,246,.25);border-radius:8px;padding:14px 12px;color:#e8eef6;overflow:auto}.gg-t{font:500 13px IBM Plex Mono,monospace;margin:0 0 4px}.gg-s{font:12px/1.4 Source Serif 4,serif;color:#8896ab;margin:0 0 10px}.gg-it{display:grid;grid-template-columns:12px 1fr;gap:2px 8px;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid #1e2735;color:#e8eef6;padding:7px 2px;cursor:pointer;font:13px Source Serif 4,serif}.gg-it:hover,.gg-it:focus-visible{background:rgba(91,141,239,.14)}.gg-it i{width:9px;height:9px;border-radius:50%;margin-top:5px}.gg-it em{grid-column:2;font:11px IBM Plex Mono,monospace;color:#667389;font-style:normal}.gg-bar{position:absolute;z-index:3;left:310px;bottom:14px;display:flex;gap:6px;flex-wrap:wrap}.gg-bar button{background:rgba(10,13,18,.92);color:#8896ab;border:1px solid rgba(232,238,246,.25);border-radius:999px;padding:6px 12px;font:11px IBM Plex Mono,monospace;cursor:pointer}.gg-bar button.on{color:#e8eef6;border-color:#5b8def}.gg-d{display:none;position:absolute;z-index:4;right:14px;top:14px;width:290px;background:rgba(10,13,18,.94);border:1px solid rgba(232,238,246,.3);border-radius:8px;padding:14px 16px;color:#e8eef6}.gg-d h4{margin:0 0 6px;font:500 20px Cormorant Garamond,serif}.gg-d p{margin:0 0 6px;font:13px/1.45 Source Serif 4,serif;color:#b6c2d4}.gg-x{position:absolute;right:8px;top:4px;background:none;border:0;color:#8896ab;font-size:20px;cursor:pointer}.gm-msg{display:none;position:absolute;z-index:5;left:50%;top:40%;transform:translateX(-50%);background:#0a0d12;color:#e8eef6;padding:16px 20px;border-radius:8px;border:1px solid rgba(232,238,246,.3);max-width:420px}.gm-msg a{color:#6fa8e6}.mapboxgl-popup-content{background:rgba(10,13,18,.95);color:#e8eef6;font-family:IBM Plex Mono,monospace;font-size:11px;padding:6px 10px}.mapboxgl-popup-tip{display:none}.gg-note{max-width:760px;margin:0 auto;padding:36px 20px 60px;color:var(--ink-2)}.gg-note h2{font:500 28px Cormorant Garamond,serif;margin:0 0 8px}.gg-note p{font:15px/1.6 Source Serif 4,serif}@media(max-width:900px){.gm{height:auto}#gm{position:relative;height:55vh}.gg-p{position:relative;left:auto;top:auto;bottom:auto;width:auto;margin:10px 12px 0;max-height:260px}.gg-bar{position:relative;left:auto;bottom:auto;margin:10px 12px}.gg-d{position:relative;right:auto;top:auto;width:auto;margin:10px 12px 0}}</style>
+<style>.ga{position:relative;height:calc(100vh - 50px);min-height:620px;background:#0a0d12;overflow:hidden}#gm{position:absolute;inset:0}
+.ga-l{position:absolute;z-index:3;left:12px;top:12px;bottom:12px;width:292px;background:rgba(10,13,18,.9);backdrop-filter:blur(8px);border:1px solid rgba(232,238,246,.16);border-radius:10px;padding:14px 14px 10px;color:#e8eef6;overflow:auto}
+.ga-q{width:100%;box-sizing:border-box;background:#0a0d12;border:1px solid #1e2735;border-radius:8px;color:#e8eef6;padding:9px 11px;font:13px 'Source Serif 4',serif}.ga-q:focus{outline:2px solid #5b8def;outline-offset:1px}
+.ga-res{display:none;border:1px solid #1e2735;border-radius:8px;margin-top:6px;max-height:190px;overflow:auto}.ga-res button{display:block;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid #1e2735;color:#e8eef6;padding:7px 10px;font:13px 'Source Serif 4',serif;cursor:pointer}.ga-res button:hover,.ga-res button:focus-visible{background:rgba(91,141,239,.18)}
+.ga-h{margin:16px 0 7px;font:500 10px 'IBM Plex Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:#667389}
+.ga-s{margin:6px 0 0;font:12px/1.45 'Source Serif 4',serif;color:#8896ab}
+.ga-prod{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.ga-prod button,.ga-lay button,.ga-style button{background:#10151d;border:1px solid #1e2735;border-radius:8px;color:#8896ab;padding:8px 9px;font:12px 'IBM Plex Mono',monospace;cursor:pointer;text-align:left;display:flex;gap:7px;align-items:center}
+.ga-prod button i,.ga-lay button i{width:10px;height:10px;border-radius:3px;flex:none}
+.ga-prod button.on,.ga-lay button.on,.ga-style button.on{color:#e8eef6;border-color:#5b8def;background:#162033}
+.ga-lay{display:grid;grid-template-columns:1fr 1fr;gap:6px}.ga-lay button:not(.on){opacity:.55}
+.ga-list button{display:grid;grid-template-columns:12px 1fr;gap:1px 8px;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid #1a2230;color:#e8eef6;padding:7px 2px;cursor:pointer;font:13px 'Source Serif 4',serif}
+.ga-list button:hover,.ga-list button:focus-visible{background:rgba(91,141,239,.14)}.ga-list i{width:8px;height:8px;border-radius:50%;margin-top:6px}.ga-list em{grid-column:2;font:10px 'IBM Plex Mono',monospace;color:#667389;font-style:normal}
+.ga-style{position:absolute;z-index:3;right:12px;top:12px;display:flex;gap:4px;background:rgba(10,13,18,.9);border:1px solid rgba(232,238,246,.16);border-radius:10px;padding:4px}.ga-style button{border:0;background:none;padding:7px 12px}.ga-style button.on{background:#162033}
+.ga-tip{position:absolute;z-index:6;pointer-events:none;display:none;max-width:260px;background:rgba(10,13,18,.96);border:1px solid rgba(232,238,246,.28);border-left:3px solid #5b8def;border-radius:6px;padding:9px 11px;color:#e8eef6;font:12px/1.4 'Source Serif 4',serif;box-shadow:0 8px 24px rgba(0,0,0,.45)}
+.ga-tip b{display:block;font:500 17px 'Cormorant Garamond',serif;margin-bottom:2px}.ga-tip span{display:block;color:#b6c2d4}.ga-tip small{display:block;margin-top:3px;font:10px 'IBM Plex Mono',monospace;color:#667389}
+.ga-d{position:absolute;z-index:4;right:12px;top:62px;bottom:12px;width:318px;background:rgba(10,13,18,.94);backdrop-filter:blur(8px);border:1px solid rgba(232,238,246,.2);border-radius:10px;padding:16px 16px 12px;color:#e8eef6;overflow:auto;display:none}
+.ga-d h3{margin:0 0 2px;font:500 26px 'Cormorant Garamond',serif}.ga-d .k{font:10px 'IBM Plex Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#667389;margin:0 0 10px}
+.ga-d p{margin:0 0 8px;font:13px/1.5 'Source Serif 4',serif;color:#b6c2d4}.ga-d h5{margin:14px 0 6px;font:500 10px 'IBM Plex Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#8896ab}
+.ga-x{position:absolute;right:10px;top:6px;background:none;border:0;color:#8896ab;font-size:22px;cursor:pointer}
+.ga-b{display:grid;grid-template-columns:96px 1fr 44px;gap:8px;align-items:center;margin:5px 0;font:12px 'Source Serif 4',serif;color:#b6c2d4}.ga-b div{height:9px;background:#161e2b;border-radius:5px;overflow:hidden}.ga-b div i{display:block;height:100%;border-radius:5px;transition:width .6s ease}.ga-b em{font:11px 'IBM Plex Mono',monospace;color:#8896ab;font-style:normal;text-align:right}
+.ga-big{font:500 40px 'Cormorant Garamond',serif;line-height:1}.ga-d small{display:block;margin-top:10px;font:10px/1.5 'IBM Plex Mono',monospace;color:#667389}
+.ga-key{position:absolute;z-index:3;left:316px;bottom:14px;display:flex;gap:14px;flex-wrap:wrap;background:rgba(10,13,18,.9);border:1px solid rgba(232,238,246,.16);border-radius:8px;padding:8px 12px;font:11px 'IBM Plex Mono',monospace;color:#8896ab}.ga-key span{display:flex;gap:6px;align-items:center}.ga-key i{width:10px;height:10px;border-radius:3px}
+.gm-msg{display:none;position:absolute;z-index:7;left:50%;top:40%;transform:translateX(-50%);background:#0a0d12;color:#e8eef6;padding:16px 20px;border-radius:8px;border:1px solid rgba(232,238,246,.3);max-width:420px}.gm-msg a{color:#6fa8e6}
+.gg-note{max-width:760px;margin:0 auto;padding:36px 20px 60px;color:var(--ink-2)}.gg-note h2{font:500 28px 'Cormorant Garamond',serif;margin:0 0 8px}.gg-note p{font:15px/1.6 'Source Serif 4',serif}
+body.embed .sn,body.embed .sf,body.embed .gg-note{display:none}body.embed .ga{height:100vh}
+@media(max-width:900px){.ga{height:auto;min-height:0}#gm{position:relative;height:62vh}.ga-l,.ga-d,.ga-key,.ga-style{position:relative;left:auto;right:auto;top:auto;bottom:auto;width:auto;margin:10px 12px 0}.ga-l{max-height:340px}.ga-d{max-height:none}.ga-style{width:max-content}}
+@media(prefers-reduced-motion:reduce){.ga-b div i{transition:none}}
+</style>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/site.css"><link rel="stylesheet" href="assets/cine.css">
 <body>
 <nav class="sn" aria-label="Main"><div class="sn-in"><a class="sn-brand" href="index.html"><i></i>Contango</a><div class="sn-menu" id="sn-menu"><a class="sn-link" href="index.html">Today</a><details class="sn-dd"><summary>Countries</summary><div class="sn-panel"><a href="saudi-arabia.html">Saudi Arabia<small>Output, exports and the Yanbu reroute</small></a><a href="iraq.html">Iraq<small>Basra exports and the shut-in</small></a><a href="iran.html">Iran<small>Under the US blockade</small></a><a href="uae.html">UAE<small>The Fujairah bypass</small></a><a href="kuwait.html">Kuwait<small>No way around Hormuz</small></a><a href="qatar.html">Qatar<small>LNG and Ras Laffan</small></a><a href="oman.html">Oman<small>The Gulf's overflow</small></a><a href="bahrain.html">Bahrain<small>Sitra refinery</small></a></div></details><details class="sn-dd"><summary>Markets</summary><div class="sn-panel"><a href="terminal.html">Prices<small>Futures, history and daily moves</small></a><a href="buyer-exposure.html">Buyer exposure<small>Who depends on Gulf crude</small></a><a href="spare-capacity.html">Spare capacity<small>What can be switched on</small></a><a href="opec-compliance.html">OPEC+ compliance<small>Quotas against output</small></a><a href="osp-decoder.html">OSP decoder<small>Official selling prices</small></a><a href="grades.html">Crude grades<small>Quality and pricing</small></a></div></details><details class="sn-dd"><summary>Critical minerals</summary><div class="sn-panel"><a href="critical-minerals.html">Overview<small>The hub: all minerals, news, analysis</small></a><a href="critical-minerals.html#atlas">Periodic table<small>Every critical element, five lenses</small></a><a href="critical-chemicals.html">Chemicals<small>What sits between the ore and the product</small></a><a href="tracker.html">Global tracker<small>Supply routes and sea lanes on one map</small></a><a href="tracker-satellite.html">Satellite tracker<small>Source countries on a satellite globe</small></a><a href="critical-minerals.html#reliance">Import reliance chart<small>USGS Figure 2, sources by row</small></a><a href="critical-minerals.html#beyond">Beyond the elements<small>Ores, alloys, compounds</small></a><a href="critical-minerals.html#news">Latest news<small>Updated through the day</small></a><a href="critical-minerals.html#controls">Export controls and policy<small>China, Congo, Indonesia, Washington</small></a><a href="critical-minerals.html#minerals">Mineral by mineral<small>Supply, demand, price, risk</small></a><a href="critical-minerals.html#outlook">Supply and demand outlook<small>IEA, World Bank, USGS</small></a><a href="critical-minerals.html#companies">Companies<small>Producers, processors, magnet makers</small></a><a href="critical-minerals.html#trade">US import dependence<small>UN Comtrade, China share</small></a><a href="critical-minerals.html#reading">Think-tank reading list<small>CSIS, CFR, Atlantic Council, RFF</small></a></div></details><details class="sn-dd"><summary>Commodities</summary><div class="sn-panel"><a href="commodities.html">Beyond crude<small>LNG, helium, naphtha, fertiliser</small></a><a href="natural-gas.html">Gas<small>Natural gas, LNG and LPG</small></a><a href="gas-satellite.html">Gas satellite<small>LNG terminals on a satellite globe</small></a></div></details><details class="sn-dd"><summary>AI compute</summary><div class="sn-panel"><a href="ai-compute.html">Chokepoints<small>Where AI capacity is constrained</small></a><a href="compute-atlas.html">Compute Atlas<small>33 assets on a map</small></a></div></details><details class="sn-dd"><summary>About</summary><div class="sn-panel"><a href="methodology.html">Methodology<small>How figures are sourced</small></a><a href="sources.html">Sources<small>Every data source</small></a><a href="roadmap.html">Roadmap<small>What is next</small></a><a href="about.html">About<small>Who runs this</small></a></div></details></div><div class="sn-right"><span class="sn-brent" id="sn-brent"></span><button class="sn-btn" id="theme-btn" onclick="toggleTheme()">Dark</button><button class="sn-burger" aria-label="Menu" aria-expanded="false" aria-controls="sn-menu"><span></span></button></div></div></nav>
-<main class="gm" id="gg-sat" aria-label="Satellite map of the world's LNG export terminals">
-  <div id="gm" role="application" aria-label="Satellite map"></div>
-  <aside class="gg-p" aria-label="LNG terminals"><p class="gg-t">LNG export terminals</p><p class="gg-s">Click one to fly there. Countries are shaded by share of 2025 LNG exports.</p><div id="gg-list"></div></aside>
-  <div class="gg-bar" id="gg-bar" role="group" aria-label="Layers"></div>
-  <div class="gg-d" id="gg-d" aria-live="polite"></div>
+<main class="ga" id="ga" aria-label="Interactive atlas of the gas trade">
+  <div id="gm" role="application" aria-label="Satellite map of the gas trade"></div>
+  <aside class="ga-l" aria-label="Controls">
+    <input class="ga-q" id="ga-q" type="search" placeholder="Search a terminal or country" aria-label="Search a terminal or country" autocomplete="off">
+    <div class="ga-res" id="ga-res"></div>
+    <p class="ga-h">Trade flows</p>
+    <div class="ga-prod" id="ga-prod" role="group" aria-label="Product"></div>
+    <p class="ga-s" id="ga-psub"></p>
+    <p class="ga-h">Layers</p>
+    <div class="ga-lay" id="ga-lay" role="group" aria-label="Layers"></div>
+    <p class="ga-h">Terminals</p>
+    <div class="ga-list" id="ga-list"></div>
+  </aside>
+  <div class="ga-style" id="ga-style" role="group" aria-label="Map style"></div>
+  <div class="ga-tip" id="ga-tip" role="status"></div>
+  <aside class="ga-d" id="ga-d" aria-live="polite"></aside>
+  <div class="ga-key" id="ga-key"></div>
   <div class="gm-msg" id="gm-msg" role="status"></div>
 </main>
-<section class="gg-note"><h2>Satellite view of the gas trade</h2><p>Country shading is each exporter's share of global LNG exports in 2025 (ACER, based on ICIS); red marks the two exporters whose cargoes ACER flags as passing the Strait of Hormuz. Terminal and chokepoint positions are approximate, placed by hand, and the sea lane is schematic. Basemap: Mapbox and its imagery providers. <a href="natural-gas.html">Back to the Gas page</a>.</p></section>
+<section class="gg-note"><h2>About this map</h2><p>Arcs are UN Comtrade customs values reported by each importing country, so the buyer is the reporter and the origin is as the buyer recorded it; arcs join country centres and are not shipping routes. Columns are each exporter's share of 2025 LNG exports (ACER, based on ICIS); red marks exporters whose cargoes ACER flags as passing the Strait of Hormuz. Terminal and chokepoint positions are approximate, placed by hand. Basemap: Mapbox, OpenStreetMap and Natural Earth. <a href="natural-gas.html">Back to the Gas page</a>.</p></section>
 
 <footer class="sf"><div class="sf-in"><div><h4>Contango Energy</h4><p>Gulf oil, shipping and critical-mineral trade, tracked from named sources with the date on every figure.</p></div><div><h4>Countries and markets</h4><a href="saudi-arabia.html">Saudi Arabia</a><a href="iraq.html">Iraq</a><a href="iran.html">Iran</a><a href="uae.html">UAE</a><a href="kuwait.html">Kuwait</a><a href="qatar.html">Qatar</a><a href="oman.html">Oman</a><a href="bahrain.html">Bahrain</a><a href="terminal.html">Prices</a><a href="buyer-exposure.html">Buyer exposure</a><a href="spare-capacity.html">Spare capacity</a><a href="opec-compliance.html">OPEC+ compliance</a><a href="osp-decoder.html">OSP decoder</a><a href="grades.html">Crude grades</a></div><div><h4>Minerals, commodities, compute</h4><a href="critical-minerals.html">Overview</a><a href="commodities.html">Beyond crude</a><a href="natural-gas.html">Gas</a><a href="gas-satellite.html">Gas satellite</a><a href="ai-compute.html">Chokepoints</a><a href="compute-atlas.html">Compute Atlas</a></div><div><h4>About</h4><a href="methodology.html">Methodology</a><a href="sources.html">Sources</a><a href="roadmap.html">Roadmap</a><a href="about.html">About</a></div></div><div class="sf-base"><span>Not financial advice. Headlines are shown as published, with links to the original.</span><span id="data-updated" style="display:none">Live data refreshed: <span id="data-updated-date"></span></span></div></footer>
 <script>(function(){var dark=false;try{dark=localStorage.getItem('theme')==='dark';}catch(e){}function apply(){document.documentElement.setAttribute('data-theme',dark?'dark':'');var b=document.getElementById('theme-btn');if(b)b.textContent=dark?'Light':'Dark';}window.toggleTheme=function(){dark=!dark;try{localStorage.setItem('theme',dark?'dark':'light');}catch(e){}apply();};apply();})();</script>
@@ -389,50 +352,190 @@ html{scroll-behavior:smooth}
 (function () {
   "use strict";
   var TOKEN = "pk.eyJ1IjoicGFydGg3MyIsImEiOiJjbXhuZnJjcGQwMXpzMzBvazhlcnUzM2t5In0.A9xmxi3d1BucxJ1IlONhrQ"; // public token (pk.), URL-restrict it in the Mapbox account
+  if (/[?&]embed=1/.test(location.search)) document.body.classList.add("embed");
   function $(i) { return document.getElementById(i); }
   function h(t, c, x) { var e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; }
   function fail(m) { var b = $("gm-msg"); b.textContent = m + " "; var a = h("a", null, "Open the Gas page"); a.href = "natural-gas.html"; b.appendChild(a); b.style.display = "block"; }
-  var ISO = { "United States": "US", "Qatar": "QA", "Australia": "AU", "Russia": "RU", "Malaysia": "MY", "Indonesia": "ID", "Nigeria": "NG", "Oman": "OM", "Algeria": "DZ", "Papua New Guinea": "PG", "Trinidad and Tobago": "TT", "UAE": "AE", "Norway": "NO", "Canada": "CA" };
+  var RED = "#e4513f", BLUE = "#5b8def", TEAL = "#3fb8af", AMBER = "#d4a24a", PURPLE = "#9b8cf0", INK = "#e8eef6";
+  var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  // Comtrade country code -> [ISO2, lon, lat, display name]; centres are hand-placed near the main gas coast or population centre
+  var C = { 8: ["AL", 20, 41.1, "Albania"], 12: ["DZ", 4, 34, "Algeria"], 24: ["AO", 13.2, -8.8, "Angola"], 32: ["AR", -64, -34, "Argentina"], 36: ["AU", 133, -25, "Australia"], 31: ["AZ", 47.5, 40.3, "Azerbaijan"], 56: ["BE", 4.5, 50.6, "Belgium"], 68: ["BO", -64.7, -16.7, "Bolivia"], 96: ["BN", 114.7, 4.5, "Brunei"], 120: ["CM", 12.4, 5.7, "Cameroon"], 124: ["CA", -105, 56, "Canada"], 152: ["CL", -71, -33, "Chile"], 156: ["CN", 104, 35, "China"], 170: ["CO", -73, 4, "Colombia"], 178: ["CG", 15.2, -0.7, "Congo"], 191: ["HR", 15.5, 45.1, "Croatia"], 203: ["CZ", 15.5, 49.8, "Czechia"], 208: ["DK", 10, 56, "Denmark"], 818: ["EG", 30, 27, "Egypt"], 226: ["GQ", 10.3, 1.7, "Equatorial Guinea"], 251: ["FR", 2.5, 46.6, "France"], 276: ["DE", 10.4, 51.1, "Germany"], 300: ["GR", 22, 39, "Greece"], 360: ["ID", 113, -2, "Indonesia"], 372: ["IE", -8, 53, "Ireland"], 380: ["IT", 12.5, 42.5, "Italy"], 388: ["JM", -77.3, 18.1, "Jamaica"], 392: ["JP", 138, 36, "Japan"], 398: ["KZ", 67, 48, "Kazakhstan"], 414: ["KW", 47.6, 29.3, "Kuwait"], 434: ["LY", 17, 27, "Libya"], 440: ["LT", 24, 55.3, "Lithuania"], 442: ["LU", 6.1, 49.8, "Luxembourg"], 458: ["MY", 102, 4, "Malaysia"], 478: ["MR", -10.9, 20.3, "Mauritania"], 484: ["MX", -102, 23.6, "Mexico"], 508: ["MZ", 35, -18, "Mozambique"], 104: ["MM", 96, 21, "Myanmar"], 528: ["NL", 5.3, 52.2, "Netherlands"], 566: ["NG", 8, 9.6, "Nigeria"], 579: ["NO", 9, 61, "Norway"], 512: ["OM", 56, 21, "Oman"], 598: ["PG", 144, -6.3, "Papua New Guinea"], 604: ["PE", -75, -9.2, "Peru"], 616: ["PL", 19.4, 52, "Poland"], 620: ["PT", -8, 39.6, "Portugal"], 634: ["QA", 51.2, 25.3, "Qatar"], 410: ["KR", 127.8, 36.4, "South Korea"], 643: ["RU", 70, 64, "Russia"], 682: ["SA", 45, 24, "Saudi Arabia"], 686: ["SN", -14.5, 14.5, "Senegal"], 710: ["ZA", 25, -29, "South Africa"], 724: ["ES", -3.7, 40.2, "Spain"], 752: ["SE", 15, 62, "Sweden"], 757: ["CH", 8.2, 46.8, "Switzerland"], 764: ["TH", 101, 15, "Thailand"], 626: ["TL", 125.7, -8.8, "Timor-Leste"], 780: ["TT", -61.2, 10.5, "Trinidad and Tobago"], 795: ["TM", 59.5, 39, "Turkmenistan"], 842: ["US", -92, 31, "United States"], 784: ["AE", 54.3, 24.2, "UAE"], 826: ["GB", -2, 54, "United Kingdom"], 858: ["UY", -56, -33, "Uruguay"], 860: ["UZ", 64.5, 41.4, "Uzbekistan"], 704: ["VN", 106, 16, "Vietnam"], 490: ["TW", 121, 23.7, "Taiwan"], 356: ["IN", 78, 22, "India"], 50: ["BD", 90.3, 23.7, "Bangladesh"], 586: ["PK", 69.3, 30, "Pakistan"], 792: ["TR", 35, 39, "Türkiye"], 702: ["SG", 103.8, 1.35, "Singapore"], 76: ["BR", -52, -10, "Brazil"] };
+  var BYISO = {}, NAME2C = { "Qatar": 634, "Australia": 36, "United States": 842, "Russia": 643, "Malaysia": 458, "Indonesia": 360, "Nigeria": 566, "Oman": 512, "Algeria": 12, "Papua New Guinea": 598, "Trinidad and Tobago": 780, "UAE": 784, "Norway": 579, "Canada": 124 };
+  Object.keys(C).forEach(function (k) { BYISO[C[k][0]] = +k; });
+  var PCOL = [BLUE, TEAL, AMBER, PURPLE];
+  var STYLES = [["dark", "Dark", "mapbox://styles/mapbox/dark-v11"], ["sat", "Satellite", "mapbox://styles/mapbox/satellite-streets-v12"], ["ter", "Terrain", "mapbox://styles/mapbox/outdoors-v12"]];
   if (!window.mapboxgl) { fail("The satellite map library did not load."); return; }
-  fetch("data/gas-world.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).then(start).catch(function (e) { fail("Data did not load (" + e.message + ")."); });
-  function start(W) {
-    var ROWS = W.lng_exports.rows.filter(function (r) { return ISO[r.c] && r.pct != null; }), T = W.terminals, byC = {};
-    ROWS.forEach(function (r) { byC[ISO[r.c]] = r; });
-    var map; try { mapboxgl.accessToken = TOKEN; map = new mapboxgl.Map({ container: "gm", style: "mapbox://styles/mapbox/satellite-v9", projection: "globe", center: [45, 20], zoom: innerWidth < 900 ? 0.9 : 1.5, attributionControl: true }); } catch (e) { fail("The satellite map could not start."); return; }
-    map.addControl(new mapboxgl.NavigationControl({ showCompass: false }), "bottom-right"); map.addControl(new mapboxgl.FullscreenControl(), "bottom-right");
+  Promise.all([fetch("data/gas-world.json", { cache: "no-cache" }).then(function (r) { return r.json(); }), fetch("data/gas-trade.json", { cache: "no-cache" }).then(function (r) { return r.json(); })]).then(function (a) { start(a[0], a[1]); }).catch(function (e) { fail("Data did not load (" + e.message + ")."); });
+
+  function arcPts(a, b) {
+    var r = Math.PI / 180, la1 = a[1] * r, lo1 = a[0] * r, la2 = b[1] * r, lo2 = b[0] * r;
+    var d = 2 * Math.asin(Math.sqrt(Math.pow(Math.sin((la2 - la1) / 2), 2) + Math.cos(la1) * Math.cos(la2) * Math.pow(Math.sin((lo2 - lo1) / 2), 2)));
+    var n = Math.max(24, Math.min(90, Math.round(d * 40))), out = [], prev = null;
+    if (d < 1e-6) return [a, b];
+    for (var i = 0; i <= n; i++) {
+      var f = i / n, A = Math.sin((1 - f) * d) / Math.sin(d), B = Math.sin(f * d) / Math.sin(d);
+      var x = A * Math.cos(la1) * Math.cos(lo1) + B * Math.cos(la2) * Math.cos(lo2), y = A * Math.cos(la1) * Math.sin(lo1) + B * Math.cos(la2) * Math.sin(lo2), z = A * Math.sin(la1) + B * Math.sin(la2);
+      var lon = Math.atan2(y, x) / r, lat = Math.atan2(z, Math.sqrt(x * x + y * y)) / r;
+      if (prev !== null) { while (lon - prev > 180) lon -= 360; while (lon - prev < -180) lon += 360; }
+      prev = lon; out.push([lon, lat]);
+    }
+    return out;
+  }
+  function usd(v) { return v >= 1e9 ? "US$" + (v / 1e9).toFixed(v >= 1e10 ? 0 : 1) + " billion" : "US$" + Math.round(v / 1e6) + " million"; }
+  function f1(v) { return (Math.round(v * 10) / 10).toFixed(1); }
+
+  function start(W, T) {
+    var TERM = W.terminals, EX = W.lng_exports, EXROWS = EX.rows.filter(function (r) { return NAME2C[r.c]; });
+    var exByC = {}; EXROWS.forEach(function (r) { exByC[NAME2C[r.c]] = r; });
+    var st = { prod: 0, style: "dark", vis: { fill: true, col: true, arc: true, term: true, choke: true }, sel: null, hov: null }, map, arcs = [], parts = [], hoverId = null, frame = 0;
+    try { mapboxgl.accessToken = TOKEN; map = new mapboxgl.Map({ container: "gm", style: STYLES[0][2], projection: "globe", center: [58, 22], zoom: innerWidth < 900 ? 0.9 : 1.7, pitch: 18, attributionControl: true }); } catch (e) { fail("The satellite map could not start."); return; }
+    map.addControl(new mapboxgl.NavigationControl({ showCompass: true, visualizePitch: true }), "bottom-right"); map.addControl(new mapboxgl.FullscreenControl(), "bottom-right");
     map.on("error", function (ev) { if (ev && ev.error && /401|403|token|access/i.test(ev.error.message || "")) fail("Mapbox refused the token. Check its URL restrictions in the Mapbox account."); });
-    map.on("style.load", function () { try { map.setFog({ color: "rgb(10,13,18)", "high-color": "rgb(30,50,90)", "horizon-blend": 0.04, "space-color": "rgb(6,8,12)", "star-intensity": 0.5 }); } catch (e) {} });
-    map.on("load", function () {
-      var col = ["match", ["get", "iso_3166_1"]], op = ["match", ["get", "iso_3166_1"]];
-      ROWS.forEach(function (r) { col.push(ISO[r.c], r.hormuz ? "#e4513f" : "#5b8def"); op.push(ISO[r.c], r.pct >= 15 ? 0.6 : r.pct >= 5 ? 0.45 : r.pct >= 2 ? 0.34 : 0.24); });
-      col.push("rgba(0,0,0,0)"); op.push(0);
-      var codes = ROWS.map(function (r) { return ISO[r.c]; });
-      map.addSource("cb", { type: "vector", url: "mapbox://mapbox.country-boundaries-v1" });
-      map.addLayer({ id: "exp-fill", type: "fill", source: "cb", "source-layer": "country_boundaries", filter: ["in", ["get", "iso_3166_1"], ["literal", codes]], paint: { "fill-color": col, "fill-opacity": op } });
-      map.addLayer({ id: "exp-line", type: "line", source: "cb", "source-layer": "country_boundaries", filter: ["in", ["get", "iso_3166_1"], ["literal", codes]], paint: { "line-color": "#e8eef6", "line-opacity": 0.5, "line-width": 0.8 } });
+
+    function prodData() { return T.products[st.prod]; }
+    function cname(code, fb) { return C[code] ? C[code][3] : (fb || "Code " + code); }
+    function importerSet() { var s = {}; prodData().importers.forEach(function (r) { s[r.importer_code] = r; }); return s; }
+
+    function buildArcs() {
+      arcs = []; var P = prodData(), id = 0;
+      P.importers.forEach(function (r) {
+        var to = C[r.importer_code]; if (!to) return;
+        r.top_origins.forEach(function (o) {
+          var fr = C[o.origin_code]; if (!fr || o.origin_code === r.importer_code) return;
+          var gulf = [634, 784, 512, 414, 682, 364, 48, 368].indexOf(o.origin_code) >= 0;
+          arcs.push({ id: id++, from: o.origin_code, to: r.importer_code, usd: o.usd, tonnes: o.tonnes, share: o.share_pct_computed, year: r.year, gulf: gulf, pts: arcPts([fr[1], fr[2]], [to[1], to[2]]) });
+        });
+      });
+    }
+    function arcFC() { return { type: "FeatureCollection", features: arcs.map(function (a) { return { type: "Feature", id: a.id, properties: { id: a.id, w: Math.max(1, Math.min(7, 0.8 + Math.sqrt(a.usd / 1e9) * 1.15)), c: a.gulf ? RED : PCOL[st.prod] }, geometry: { type: "LineString", coordinates: a.pts } }; }) }; }
+
+    function addAll() {
+      if (map.getSource("cb")) return;
+      var sat = st.style !== "dark";
+      try { map.setFog({ color: "rgb(10,13,18)", "high-color": "rgb(30,50,90)", "horizon-blend": 0.04, "space-color": "rgb(6,8,12)", "star-intensity": 0.55 }); } catch (e) {}
+      if (sat) { try { map.addSource("dem", { type: "raster-dem", url: "mapbox://mapbox.mapbox-terrain-dem-v1", tileSize: 512, maxzoom: 14 }); map.setTerrain({ source: "dem", exaggeration: 1.6 }); } catch (e) {} }
+      buildArcs(); var I = importerSet(), ccol = ["match", ["get", "iso_3166_1"]], cop = ["match", ["get", "iso_3166_1"]], iso = [];
+      Object.keys(I).forEach(function (k) { var i = C[k]; if (i) { ccol.push(i[0], TEAL); cop.push(i[0], 0.2); iso.push(i[0]); } });
+      EXROWS.forEach(function (r) { var i = C[NAME2C[r.c]]; ccol.push(i[0], r.hormuz ? RED : BLUE); cop.push(i[0], r.pct >= 15 ? 0.55 : r.pct >= 5 ? 0.42 : r.pct >= 2 ? 0.32 : 0.24); iso.push(i[0]); });
+      ccol.push("rgba(0,0,0,0)"); cop.push(0);
+      var op2 = ["case", ["boolean", ["feature-state", "hover"], false], 0.78, cop];
+      map.addSource("cb", { type: "vector", url: "mapbox://mapbox.country-boundaries-v1", promoteId: { country_boundaries: "iso_3166_1" } });
+      var flt = ["in", ["get", "iso_3166_1"], ["literal", iso]];
+      map.addLayer({ id: "ga-fill", type: "fill", source: "cb", "source-layer": "country_boundaries", filter: flt, paint: { "fill-color": ccol, "fill-opacity": op2 } });
+      map.addLayer({ id: "ga-line", type: "line", source: "cb", "source-layer": "country_boundaries", filter: flt, paint: { "line-color": INK, "line-opacity": 0.4, "line-width": 0.7 } });
+      var sq = EXROWS.map(function (r) { var i = C[NAME2C[r.c]], d = 0.8; return { type: "Feature", properties: { h: r.pct * 32000, c: r.hormuz ? RED : BLUE, name: r.c }, geometry: { type: "Polygon", coordinates: [[[i[1] - d, i[2] - d], [i[1] + d, i[2] - d], [i[1] + d, i[2] + d], [i[1] - d, i[2] + d], [i[1] - d, i[2] - d]]] } }; });
+      map.addSource("cols", { type: "geojson", data: { type: "FeatureCollection", features: sq } });
+      map.addLayer({ id: "ga-col", type: "fill-extrusion", source: "cols", maxzoom: 5.5, paint: { "fill-extrusion-height": ["get", "h"], "fill-extrusion-color": ["get", "c"], "fill-extrusion-opacity": 0.9, "fill-extrusion-vertical-gradient": true } });
       var lane = [[51.5, 25.9], [56.3, 26.5], [59, 23], [55, 14], [45, 12.2], [43.4, 12.6], [41, 15], [37, 21], [34, 27], [32.5, 30.2], [30, 33], [20, 34.6], [8, 37.5]];
-      map.addSource("lane", { type: "geojson", data: { type: "Feature", properties: { name: "Qatar to the Mediterranean (schematic)" }, geometry: { type: "LineString", coordinates: lane } } });
-      map.addLayer({ id: "lane", type: "line", source: "lane", paint: { "line-color": "#6fa8e6", "line-width": 2, "line-dasharray": [2, 2] } });
+      map.addSource("lane", { type: "geojson", data: { type: "Feature", properties: {}, geometry: { type: "LineString", coordinates: lane } } });
+      map.addLayer({ id: "ga-lane", type: "line", source: "lane", paint: { "line-color": "#6fa8e6", "line-width": 1.6, "line-dasharray": [2, 2], "line-opacity": 0.8 } });
+      map.addSource("arcs", { type: "geojson", data: arcFC() });
+      map.addLayer({ id: "ga-arc", type: "line", source: "arcs", layout: { "line-cap": "round" }, paint: { "line-color": ["get", "c"], "line-width": ["get", "w"], "line-opacity": 0.5 } });
+      map.addLayer({ id: "ga-arc-hi", type: "line", source: "arcs", filter: ["==", ["get", "id"], -1], layout: { "line-cap": "round" }, paint: { "line-color": "#ffffff", "line-width": ["+", ["get", "w"], 2], "line-opacity": 0.95 } });
+      map.addLayer({ id: "ga-arc-hit", type: "line", source: "arcs", paint: { "line-color": "#000", "line-width": 14, "line-opacity": 0.004 } });
+      map.addSource("pts", { type: "geojson", data: { type: "FeatureCollection", features: [] } });
+      map.addLayer({ id: "ga-pts", type: "circle", source: "pts", paint: { "circle-radius": 2.6, "circle-color": "#ffffff", "circle-opacity": 0.9, "circle-blur": 0.3 } });
+      map.addSource("term", { type: "geojson", data: { type: "FeatureCollection", features: TERM.map(function (t, i) { return { type: "Feature", properties: { i: i, name: t.n, c: t.c, hz: !!t.hormuz }, geometry: { type: "Point", coordinates: [t.lon, t.lat] } }; }) } });
+      map.addLayer({ id: "ga-term", type: "circle", source: "term", paint: { "circle-radius": ["interpolate", ["linear"], ["zoom"], 1, 3.2, 8, 8], "circle-color": ["case", ["get", "hz"], RED, INK], "circle-stroke-color": "#0a0d12", "circle-stroke-width": 1.4 } });
+      map.addLayer({ id: "ga-term-l", type: "symbol", source: "term", minzoom: 4, layout: { "text-field": ["get", "name"], "text-size": 12, "text-offset": [0, 1.1], "text-anchor": "top", "text-font": ["DIN Pro Medium", "Arial Unicode MS Regular"] }, paint: { "text-color": INK, "text-halo-color": "#0a0d12", "text-halo-width": 1.4 } });
       var CP = [["Strait of Hormuz", 56.3, 26.5], ["Bab el-Mandeb", 43.4, 12.6], ["Suez Canal", 32.5, 30.2], ["Strait of Malacca", 101.2, 2.6], ["Panama Canal", -79.7, 9.1]];
-      map.addSource("choke", { type: "geojson", data: { type: "FeatureCollection", features: CP.map(function (p) { return { type: "Feature", properties: { name: p[0] + " (chokepoint, approximate)" }, geometry: { type: "Point", coordinates: [p[1], p[2]] } }; }) } });
-      map.addLayer({ id: "choke", type: "circle", source: "choke", paint: { "circle-radius": 7, "circle-color": "rgba(228,81,63,.25)", "circle-stroke-color": "#e4513f", "circle-stroke-width": 2 } });
-      map.addSource("term", { type: "geojson", data: { type: "FeatureCollection", features: T.map(function (t, i) { return { type: "Feature", properties: { i: i, name: t.n + ", " + t.c + " (LNG export terminal, approximate)", hz: !!t.hormuz }, geometry: { type: "Point", coordinates: [t.lon, t.lat] } }; }) } });
-      map.addLayer({ id: "term", type: "circle", source: "term", paint: { "circle-radius": ["interpolate", ["linear"], ["zoom"], 1, 3, 8, 7], "circle-color": ["case", ["get", "hz"], "#e4513f", "#e8eef6"], "circle-stroke-color": "#0a0d12", "circle-stroke-width": 1.2 } });
-      var pop = new mapboxgl.Popup({ closeButton: false, closeOnClick: false, offset: 8 });
-      ["term", "choke", "lane"].forEach(function (id) { map.on("mousemove", id, function (e) { map.getCanvas().style.cursor = "pointer"; pop.setLngLat(e.lngLat).setText(e.features[0].properties.name).addTo(map); }); map.on("mouseleave", id, function () { map.getCanvas().style.cursor = ""; pop.remove(); }); });
-      var box = $("gg-d");
-      function card(title, lines) { box.textContent = ""; box.style.display = "block"; var x = h("button", "gg-x", "×"); x.type = "button"; x.setAttribute("aria-label", "Close"); x.onclick = function () { box.style.display = "none"; }; box.appendChild(x); box.appendChild(h("h4", null, title)); lines.forEach(function (l) { box.appendChild(h("p", null, l)); }); }
-      function fly(i) { var t = T[i]; spin = false; map.flyTo({ center: [t.lon, t.lat], zoom: 11.5, pitch: 55, bearing: 20, duration: 3200, essential: true }); var r = byC[ISO[t.c]]; card(t.n, [t.c + (r ? ": " + r.pct + "% of global LNG exports in 2025 (" + W.lng_exports.source + ")." : "."), t.hormuz ? "ACER marks this country's cargoes as transiting the Strait of Hormuz." : "Position approximate, placed by hand."]); }
-      map.on("click", "term", function (e) { fly(e.features[0].properties.i); });
-      map.on("click", "exp-fill", function (e) { var r = byC[e.features[0].properties.iso_3166_1]; if (r) card(r.c, [r.pct + "% of global LNG exports, 2025.", W.lng_exports.source + ", updated " + W.lng_exports.source_updated + "."]); });
-      var L = $("gg-list"), order = T.map(function (t, i) { return i; }).sort(function (a, b) { var ra = byC[ISO[T[a].c]], rb = byC[ISO[T[b].c]]; return (rb ? rb.pct : 0) - (ra ? ra.pct : 0); });
-      order.forEach(function (i) { var t = T[i], b = h("button", "gg-it"); b.type = "button"; var d = h("i"); d.style.background = t.hormuz ? "#e4513f" : "#e8eef6"; b.appendChild(d); b.appendChild(h("span", null, t.n)); b.appendChild(h("em", null, t.c)); b.onclick = function () { fly(i); }; L.appendChild(b); });
-      var spin = true;
-      function rot() { if (!spin || map.getZoom() > 3) return; var c = map.getCenter(); c.lng -= 0.12; map.easeTo({ center: c, duration: 1000, easing: function (t) { return t; } }); }
-      map.on("moveend", function () { if (spin) rot(); }); ["mousedown", "touchstart", "wheel"].forEach(function (ev) { map.getCanvas().addEventListener(ev, function () { spin = false; }, { passive: true }); }); rot();
-      var bar = $("gg-bar");
-      [["exp-fill", "Exporter shading"], ["lane", "Sea lane"], ["term", "Terminals"], ["choke", "Chokepoints"]].forEach(function (l) { var b = h("button", "on", l[1]); b.type = "button"; b.onclick = function () { var on = !b.classList.contains("on"); b.classList.toggle("on", on); (l[0] === "exp-fill" ? ["exp-fill", "exp-line"] : [l[0]]).forEach(function (id) { map.setLayoutProperty(id, "visibility", on ? "visible" : "none"); }); }; bar.appendChild(b); });
+      map.addSource("choke", { type: "geojson", data: { type: "FeatureCollection", features: CP.map(function (p) { return { type: "Feature", properties: { name: p[0] }, geometry: { type: "Point", coordinates: [p[1], p[2]] } }; }) } });
+      map.addLayer({ id: "ga-choke", type: "circle", source: "choke", paint: { "circle-radius": 8, "circle-color": "rgba(228,81,63,.22)", "circle-stroke-color": RED, "circle-stroke-width": 2 } });
+      map.addLayer({ id: "ga-choke-l", type: "symbol", source: "choke", minzoom: 3, layout: { "text-field": ["get", "name"], "text-size": 11, "text-offset": [0, 1.4], "text-anchor": "top", "text-font": ["DIN Pro Medium", "Arial Unicode MS Regular"] }, paint: { "text-color": "#ffb4a8", "text-halo-color": "#0a0d12", "text-halo-width": 1.4 } });
+      applyVis();
+    }
+    var GROUPS = { fill: ["ga-fill", "ga-line"], col: ["ga-col"], arc: ["ga-arc", "ga-arc-hi", "ga-arc-hit", "ga-pts"], term: ["ga-term", "ga-term-l"], choke: ["ga-choke", "ga-choke-l", "ga-lane"] };
+    function applyVis() { Object.keys(GROUPS).forEach(function (k) { GROUPS[k].forEach(function (id) { if (map.getLayer(id)) map.setLayoutProperty(id, "visibility", st.vis[k] ? "visible" : "none"); }); }); }
+    function rebuildTrade() { if (!map.getSource("arcs")) return; buildArcs(); map.getSource("arcs").setData(arcFC()); var P = ["ga-fill", "ga-line"]; P.forEach(function (id) { if (map.getLayer(id)) map.removeLayer(id); }); fillLayers(); }
+    function fillLayers() {
+      var I = importerSet(), ccol = ["match", ["get", "iso_3166_1"]], cop = ["match", ["get", "iso_3166_1"]], iso = [];
+      Object.keys(I).forEach(function (k) { var i = C[k]; if (i) { ccol.push(i[0], TEAL); cop.push(i[0], 0.2); iso.push(i[0]); } });
+      EXROWS.forEach(function (r) { var i = C[NAME2C[r.c]]; ccol.push(i[0], r.hormuz ? RED : BLUE); cop.push(i[0], r.pct >= 15 ? 0.55 : r.pct >= 5 ? 0.42 : r.pct >= 2 ? 0.32 : 0.24); iso.push(i[0]); });
+      ccol.push("rgba(0,0,0,0)"); cop.push(0);
+      var flt = ["in", ["get", "iso_3166_1"], ["literal", iso]], op2 = ["case", ["boolean", ["feature-state", "hover"], false], 0.78, cop], before = map.getLayer("ga-col") ? "ga-col" : undefined;
+      map.addLayer({ id: "ga-fill", type: "fill", source: "cb", "source-layer": "country_boundaries", filter: flt, paint: { "fill-color": ccol, "fill-opacity": op2 } }, "ga-lane");
+      map.addLayer({ id: "ga-line", type: "line", source: "cb", "source-layer": "country_boundaries", filter: flt, paint: { "line-color": INK, "line-opacity": 0.4, "line-width": 0.7 } }, "ga-lane");
+      applyVis();
+    }
+    map.on("style.load", addAll);
+
+    // particles along arcs
+    function tick(ts) {
+      if (map.getSource("pts") && st.vis.arc && arcs.length && !reduce) {
+        var f = []; arcs.forEach(function (a) { var t = ((ts / (5200 + (a.id % 5) * 600)) + a.id * 0.173) % 1, p = a.pts[Math.min(a.pts.length - 1, Math.floor(t * (a.pts.length - 1)))]; f.push({ type: "Feature", properties: {}, geometry: { type: "Point", coordinates: p } }); });
+        map.getSource("pts").setData({ type: "FeatureCollection", features: f });
+      }
+      frame = requestAnimationFrame(tick);
+    }
+    frame = requestAnimationFrame(tick);
+
+    // tooltip + hover
+    var tip = $("ga-tip"), box = $("ga-d");
+    function showTip(e, color, title, lines, small) {
+      tip.textContent = ""; tip.style.borderLeftColor = color; tip.appendChild(h("b", null, title)); lines.forEach(function (l) { tip.appendChild(h("span", null, l)); }); if (small) tip.appendChild(h("small", null, small));
+      tip.style.display = "block"; var w = tip.offsetWidth, hh = tip.offsetHeight, x = e.point.x + 16, y = e.point.y + 16, cw = map.getContainer().clientWidth, ch = map.getContainer().clientHeight; if (x + w > cw - 8) x = e.point.x - w - 16; if (y + hh > ch - 8) y = e.point.y - hh - 16; tip.style.left = x + "px"; tip.style.top = y + "px";
+    }
+    function hideTip() { tip.style.display = "none"; }
+    function setHover(id) { if (hoverId === id) return; if (hoverId) try { map.setFeatureState({ source: "cb", sourceLayer: "country_boundaries", id: hoverId }, { hover: false }); } catch (e) {} hoverId = id; if (id) try { map.setFeatureState({ source: "cb", sourceLayer: "country_boundaries", id: id }, { hover: true }); } catch (e) {} }
+    function setArcHi(id) { if (map.getLayer("ga-arc-hi")) map.setFilter("ga-arc-hi", ["==", ["get", "id"], id]); }
+    function importTip(code) { var r = importerSet()[code]; return r; }
+    map.on("mousemove", function (e) {
+      var want = ["ga-term", "ga-choke", "ga-arc-hit", "ga-fill"].filter(function (id) { return map.getLayer(id) && map.getLayoutProperty(id, "visibility") !== "none"; });
+      var fs = want.length ? map.queryRenderedFeatures(e.point, { layers: want }) : [], f = null, order = ["ga-term", "ga-choke", "ga-arc-hit", "ga-fill"];
+      for (var k = 0; k < order.length && !f; k++) f = fs.filter(function (x) { return x.layer.id === order[k]; })[0];
+      map.getCanvas().style.cursor = f ? "pointer" : ""; setArcHi(-1);
+      if (!f) { setHover(null); hideTip(); return; }
+      var id = f.layer.id, p = f.properties;
+      if (id !== "ga-fill") setHover(null);
+      if (id === "ga-term") { var t = TERM[p.i], r = exByC[NAME2C[t.c]]; showTip(e, t.hormuz ? RED : INK, t.n, [t.c + (r ? ": " + r.pct + "% of 2025 global LNG exports" : ""), t.hormuz ? "Cargoes pass the Strait of Hormuz" : "Outside the Gulf"], "LNG export terminal · position approximate · click to fly in"); }
+      else if (id === "ga-choke") showTip(e, RED, p.name, ["Chokepoint"], "position approximate");
+      else if (id === "ga-arc-hit") { var a = arcs[+p.id]; setArcHi(a.id); showTip(e, a.gulf ? RED : PCOL[st.prod], cname(a.from) + " to " + cname(a.to), [usd(a.usd) + " of " + prodData().short + " in " + a.year, f1(a.share) + "% of " + cname(a.to) + "'s imports (computed)" + (a.tonnes ? "; " + (a.tonnes / 1e6).toFixed(2) + " million tonnes" : "")], "UN Comtrade, reported by " + cname(a.to) + " · click for detail"); }
+      else {
+        var code = BYISO[p.iso_3166_1]; setHover(p.iso_3166_1); if (!code) { hideTip(); return; } var ex = exByC[code], im = importTip(code), ls = [];
+        if (ex) ls.push(ex.pct + "% of global LNG exports, 2025" + (ex.hormuz ? " (via Hormuz)" : ""));
+        if (im) ls.push("Imports " + usd(im.total_usd) + " of " + prodData().short + " (" + im.year + "); top origin " + cname(im.top_origins[0].origin_code, im.top_origins[0].origin) + " " + f1(im.top_origins[0].share_pct_computed) + "%");
+        showTip(e, ex && ex.hormuz ? RED : ex ? BLUE : TEAL, cname(code), ls, "Click for the full breakdown");
+      }
     });
+    map.getCanvas().addEventListener("mouseleave", function () { setHover(null); hideTip(); setArcHi(-1); });
+
+    // detail panel
+    function bars(parent, rows, color) { var mx = rows.length ? rows[0][1] : 1; rows.forEach(function (r) { var b = h("div", "ga-b"); b.appendChild(h("span", null, r[0])); var tr = h("div"), i = h("i"); i.style.background = r[3] || color; i.style.width = "0%"; tr.appendChild(i); b.appendChild(tr); b.appendChild(h("em", null, r[2])); parent.appendChild(b); setTimeout(function () { i.style.width = (r[1] / mx * 100) + "%"; }, 30); }); }
+    function panel(title, kicker) { box.textContent = ""; box.style.display = "block"; var x = h("button", "ga-x", "×"); x.type = "button"; x.setAttribute("aria-label", "Close"); x.onclick = function () { box.style.display = "none"; st.sel = null; }; box.appendChild(x); box.appendChild(h("h3", null, title)); box.appendChild(h("p", "k", kicker)); }
+    function selectCountry(code) {
+      st.sel = code; var P = prodData(), ex = exByC[code], im = importTip(code); panel(cname(code), (ex ? "LNG exporter" : "") + (ex && im ? " and " : "") + (im ? "importer" : "") || "Trading country");
+      if (ex) { box.appendChild(h("div", "ga-big", ex.pct + "%")); box.appendChild(h("p", null, "of global LNG exports in 2025." + (ex.hormuz ? " ACER marks these cargoes as transiting the Strait of Hormuz." : ""))); }
+      var buyers = []; P.importers.forEach(function (r) { r.top_origins.forEach(function (o) { if (o.origin_code === code) buyers.push([cname(r.importer_code, r.importer), o.usd, f1(o.share_pct_computed) + "%"]); }); });
+      buyers.sort(function (a, b) { return b[1] - a[1]; });
+      if (buyers.length) { box.appendChild(h("h5", null, "Buyers of its " + P.short + " (share of each buyer's imports)")); bars(box, buyers.slice(0, 8), ex && ex.hormuz ? RED : PCOL[st.prod]); }
+      if (im) { box.appendChild(h("h5", null, "Where its " + P.short + " comes from, " + im.year)); box.appendChild(h("p", null, usd(im.total_usd) + " imported" + (im.total_tonnes ? ", " + (im.total_tonnes / 1e6).toFixed(1) + " million tonnes" : "") + ".")); bars(box, im.top_origins.filter(function (o) { return !/nes$/.test(o.origin); }).map(function (o) { return [cname(o.origin_code, o.origin), o.usd, f1(o.share_pct_computed) + "%", [634, 784, 512, 414, 682, 364].indexOf(o.origin_code) >= 0 ? RED : PCOL[st.prod]]; }), PCOL[st.prod]); }
+      if (!buyers.length && !im && !ex) box.appendChild(h("p", null, "Not among the origins or reporting buyers in this product."));
+      box.appendChild(h("small", null, "Trade: UN Comtrade importer reports (mirror data; non-reporting countries absent). Export share: " + EX.source + "."));
+    }
+    function flyTerm(i) { var t = TERM[i]; st.sel = null; map.flyTo({ center: [t.lon, t.lat], zoom: 11.2, pitch: 58, bearing: 25, duration: reduce ? 0 : 3400, essential: true }); var r = exByC[NAME2C[t.c]]; panel(t.n, "LNG export terminal · " + t.c); if (r) { box.appendChild(h("div", "ga-big", r.pct + "%")); box.appendChild(h("p", null, t.c + "'s share of global LNG exports, 2025." + (t.hormuz ? " Cargoes pass the Strait of Hormuz." : ""))); } box.appendChild(h("small", null, "Terminal position approximate. " + EX.source + ".")); }
+    function flyCountry(code) { var c = C[code]; map.flyTo({ center: [c[1], c[2]], zoom: 3.4, pitch: 38, bearing: 0, duration: reduce ? 0 : 2200, essential: true }); selectCountry(code); }
+    map.on("click", function (e) {
+      var want = ["ga-term", "ga-arc-hit", "ga-fill"].filter(function (id) { return map.getLayer(id); }), fs = map.queryRenderedFeatures(e.point, { layers: want }), f = null, order = ["ga-term", "ga-arc-hit", "ga-fill"];
+      for (var k = 0; k < order.length && !f; k++) f = fs.filter(function (x) { return x.layer.id === order[k]; })[0];
+      if (!f) return; var p = f.properties;
+      if (f.layer.id === "ga-term") flyTerm(+p.i); else if (f.layer.id === "ga-arc-hit") { var a = arcs[+p.id]; flyCountry(a.from); } else { var code = BYISO[p.iso_3166_1]; if (code) flyCountry(code); }
+    });
+
+    // left panel
+    var prodBox = $("ga-prod");
+    function drawProd() { prodBox.textContent = ""; T.products.forEach(function (P, i) { var b = h("button", i === st.prod ? "on" : ""); b.type = "button"; var s = h("i"); s.style.background = PCOL[i]; b.appendChild(s); b.appendChild(document.createTextNode(P.short)); b.onclick = function () { st.prod = i; drawProd(); rebuildTrade(); if (st.sel) selectCountry(st.sel); hideTip(); }; prodBox.appendChild(b); });
+      $("ga-psub").textContent = "HS " + prodData().hs + ", " + prodData().importers.length + " reporting buyers, " + (arcs.length || "") + " flows drawn. Line width is customs value; red lines start in the Gulf."; }
+    var LAY = [["fill", "Countries", BLUE], ["col", "3D columns", RED], ["arc", "Trade arcs", TEAL], ["term", "Terminals", INK], ["choke", "Chokepoints", RED]];
+    var layBox = $("ga-lay"); LAY.forEach(function (l) { var b = h("button", "on"); b.type = "button"; var s = h("i"); s.style.background = l[2]; b.appendChild(s); b.appendChild(document.createTextNode(l[1])); b.onclick = function () { st.vis[l[0]] = !st.vis[l[0]]; b.classList.toggle("on", st.vis[l[0]]); applyVis(); }; layBox.appendChild(b); });
+    var list = $("ga-list"), order = TERM.map(function (t, i) { return i; }).sort(function (a, b) { var ra = exByC[NAME2C[TERM[a].c]], rb = exByC[NAME2C[TERM[b].c]]; return (rb ? rb.pct : 0) - (ra ? ra.pct : 0); });
+    order.forEach(function (i) { var t = TERM[i], b = h("button"); b.type = "button"; var d = h("i"); d.style.background = t.hormuz ? RED : INK; b.appendChild(d); b.appendChild(h("span", null, t.n)); b.appendChild(h("em", null, t.c)); b.onclick = function () { flyTerm(i); }; list.appendChild(b); });
+    var sb = $("ga-style"); STYLES.forEach(function (s) { var b = h("button", s[0] === st.style ? "on" : "", s[1]); b.type = "button"; b.onclick = function () { if (st.style === s[0]) return; st.style = s[0]; [].forEach.call(sb.children, function (c) { c.classList.toggle("on", c === b); }); map.setStyle(s[2]); }; sb.appendChild(b); });
+    var key = $("ga-key"); [[RED, "Gulf origin, cargoes through Hormuz"], [BLUE, "Other exporter"], [TEAL, "Reporting buyer"], ["#ffffff", "Moving dots: flow direction"]].forEach(function (k) { var s = h("span"); var i = h("i"); i.style.background = k[0]; s.appendChild(i); s.appendChild(document.createTextNode(k[1])); key.appendChild(s); });
+    // search
+    var q = $("ga-q"), res = $("ga-res"), idx = []; TERM.forEach(function (t, i) { idx.push({ l: t.n + ", " + t.c, go: function () { flyTerm(i); } }); }); Object.keys(C).forEach(function (k) { idx.push({ l: C[k][3], go: function () { flyCountry(+k); } }); });
+    q.addEventListener("input", function () { var v = q.value.trim().toLowerCase(); res.textContent = ""; if (v.length < 2) { res.style.display = "none"; return; } var m = idx.filter(function (x) { return x.l.toLowerCase().indexOf(v) >= 0; }).slice(0, 8); res.style.display = m.length ? "block" : "none"; m.forEach(function (x) { var b = h("button", null, x.l); b.type = "button"; b.onclick = function () { x.go(); res.style.display = "none"; q.value = ""; }; res.appendChild(b); }); });
+    q.addEventListener("keydown", function (e) { if (e.key === "Enter" && res.firstChild) res.firstChild.click(); });
+    map.on("load", function () { buildArcs(); drawProd(); if (!reduce) { var spin = true; function rot() { if (!spin || map.getZoom() > 3) return; var c = map.getCenter(); c.lng -= 0.1; map.easeTo({ center: c, duration: 1000, easing: function (t) { return t; } }); } map.on("moveend", function () { if (spin) rot(); }); ["mousedown", "touchstart", "wheel"].forEach(function (ev) { map.getCanvas().addEventListener(ev, function () { spin = false; }, { passive: true }); }); rot(); } });
   }
 })();
 
