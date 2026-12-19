@@ -16,6 +16,7 @@ FILES=[
  ("countries.json","Country briefs",["_updated"],24*35,"By hand, monthly"),
  ("minerals-analysis.json","Critical-minerals analysis",["as_of"],24*60,"By hand"),
  ("cm-atlas.json","Critical-minerals atlas",["built"],24*60,"Built by script"),
+ ("gas-world.json","Gas reference tables (LNG, producers, LPG)",["_updated"],24*120,"By hand, when EI, GIIGNL or Argus publish"),
  ("chemicals.json","Critical chemicals screen (UN Comtrade 2024)",["built"],24*400,"By hand, yearly when new Comtrade data is complete"),
 ]
 def parse(s):

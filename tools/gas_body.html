@@ -1,0 +1,69 @@
+<main class="gs">
+<header class="gs-hero" id="top">
+  <div class="gs-in">
+    <p class="gs-kick">Gas · natural gas, LNG and LPG</p>
+    <h1 class="gs-title">Who has the gas, and who can still ship it.</h1>
+    <p class="gs-sub">One page for the gas system: the biggest producers, the LNG export terminals, the Gulf's share of both LNG and LPG, Europe's storage and the prices that result. Every figure carries its source and the period it describes.</p>
+    <div class="gs-nums" id="gs-nums"></div>
+  </div>
+</header>
+<nav class="gs-sub2" aria-label="On this page"><div><a href="#map">Map</a><a href="#lng">LNG exporters</a><a href="#qatar">Qatar</a><a href="#producers">Producers</a><a href="#storage">EU storage</a><a href="#prices">Prices</a><a href="#lpg">LPG</a><a href="#gaps">Not yet covered</a></div></nav>
+
+<section class="gs-sec" id="map">
+  <h2 class="gs-h">Where the gas leaves the ground, and the ship.</h2>
+  <p class="gs-lede" id="gs-map-lede"></p>
+  <div class="gs-tabs" id="gs-tabs" role="tablist"></div>
+  <div class="gs-mapwrap"><canvas class="gs-map" id="gs-cv" aria-label="Dotted world map of gas exporters"></canvas><div class="gs-tip" id="gs-tip"></div><div class="gs-mapcap" id="gs-cap"></div></div>
+  <p class="gs-mapnote" id="gs-mapnote"></p>
+</section>
+
+<section class="gs-sec" id="lng">
+  <h2 class="gs-h">Three countries ship 62% of the world's LNG.</h2>
+  <p class="gs-lede" id="gs-lng-lede"></p>
+  <div class="gs-two">
+    <div class="gs-card"><h3>Share of global LNG exports, 2025</h3><div id="gs-lng-bars"></div><div class="gs-leg"><span><i style="background:#5b8def"></i>Outside the Gulf</span><span><i style="background:#e4513f"></i>Ships through Hormuz</span><span><i style="background:#566277"></i>Other exporters</span></div><div class="gs-n" id="gs-lng-src"></div></div>
+    <div class="gs-card"><h3>The Hormuz slice</h3><div class="gs-dn"><div id="gs-donut"></div><div><div class="gs-big" id="gs-hz-big"></div><div class="gs-n" id="gs-hz-note"></div></div></div></div>
+  </div>
+  <div class="gs-facts" id="gs-lng-facts"></div>
+</section>
+
+<section class="gs-sec" id="qatar">
+  <h2 class="gs-h">Qatar is the test case.</h2>
+  <p class="gs-lede" id="gs-q-lede"></p>
+  <div class="gs-card"><div class="gs-qt"><div id="gs-q-chart"></div><div><div id="gs-q-facts"></div><div class="gs-n" id="gs-q-note"></div></div></div></div>
+</section>
+
+<section class="gs-sec" id="producers">
+  <h2 class="gs-h">Producing gas is not the same as selling it abroad.</h2>
+  <p class="gs-lede" id="gs-p-lede"></p>
+  <div class="gs-two"><div class="gs-card"><h3>Production by country, 2024</h3><div id="gs-tree"></div><div class="gs-n" id="gs-p-src"></div></div>
+  <div class="gs-card"><h3>The 2025 update</h3><div id="gs-p25"></div><div class="gs-n" id="gs-p25-src"></div></div></div>
+</section>
+
+<section class="gs-sec" id="storage">
+  <h2 class="gs-h">Europe goes into winter 12 points behind last year.</h2>
+  <p class="gs-lede" id="gs-s-lede"></p>
+  <div class="gs-card"><h3>EU gas storage, last 12 months</h3><div id="gs-s-chart"></div><div class="gs-leg"><span><i style="background:#e8eef6"></i>This year</span><span><i style="background:#6fa8e6"></i>A year earlier</span><span><i style="background:rgba(136,150,171,.35)"></i>Five-year range</span></div><div class="gs-n" id="gs-s-src"></div></div>
+  <div class="gs-card" style="margin-top:18px"><h3>Each day against the five-year average</h3><div class="gs-n" style="margin:0 0 10px">Columns are weeks, rows are weekdays. Red means storage was below the five-year average for that day; blue means above. Computed from the series above.</div><div id="gs-heat"></div><div class="gs-leg" id="gs-heat-leg"></div></div>
+</section>
+
+<section class="gs-sec" id="prices">
+  <h2 class="gs-h">What gas costs in Europe and the US.</h2>
+  <p class="gs-lede" id="gs-pr-lede"></p>
+  <div class="gs-two" id="gs-prices"></div>
+</section>
+
+<section class="gs-sec" id="lpg">
+  <h2 class="gs-h">LPG: the Gulf is a quarter of what goes to sea.</h2>
+  <p class="gs-lede" id="gs-l-lede"></p>
+  <div class="gs-two">
+    <div class="gs-card"><h3>Seaborne LPG loadings, January to June 2025</h3><div id="gs-lpg-bars"></div><div class="gs-leg"><span><i style="background:#5b8def"></i>Outside the Gulf</span><span><i style="background:#e4513f"></i>Gulf producers</span></div><div class="gs-n" id="gs-lpg-src"></div></div>
+    <div class="gs-card"><h3>The 2025 balance</h3><div id="gs-lpg-bal"></div><div class="gs-n" id="gs-lpg-bsrc"></div></div>
+  </div>
+</section>
+
+<section class="gs-sec" id="gaps" style="padding-bottom:70px">
+  <h2 class="gs-h">What this page does not cover yet.</h2>
+  <div class="gs-hz"><b>Refiners and gas processors.</b> We have no verified country table for refining or gas-processing capacity yet, so none is shown. <b>Who sells to whom.</b> A producer-by-buyer matrix needs UN Comtrade trade lines for LNG and LPG, which are the next data job. <b>Pipeline gas.</b> Russia, Norway, Algeria and Central Asia move most of their gas by pipe, and flows by route are not yet on the page. Positions of terminals on the map are approximate.</div>
+</section>
+</main>
