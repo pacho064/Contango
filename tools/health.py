@@ -17,7 +17,6 @@ FILES=[
  ("minerals-analysis.json","Critical-minerals analysis",["as_of"],24*60,"By hand"),
  ("cm-atlas.json","Critical-minerals atlas",["built"],24*60,"Built by script"),
  ("chemicals.json","Critical chemicals screen (UN Comtrade 2024)",["built"],24*400,"By hand, yearly when new Comtrade data is complete"),
- ("events.json","Older OPEC+ and country statistics",["_updated"],24*60,"By hand. Stale since July"),
 ]
 def parse(s):
     s=str(s).replace('Z','+00:00')

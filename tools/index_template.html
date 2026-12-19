@@ -638,7 +638,6 @@ body{overflow-x:clip}
   <details class="arch">
     <summary>Reference snapshots <span>dated records, not live</span></summary>
     <div class="arch-g">
-      <div><h4>Earlier developments</h4><div class="note" id="tl-label"></div><div id="tl-wrap"></div></div>
       <div><h4>OPEC+ actual output against quota</h4><div class="note" id="opec-label"></div><div id="opec-rows"></div></div>
     </div>
   </details>
@@ -1098,8 +1097,7 @@ function renderPrices(){
 
 /* ---------- reference snapshots ---------- */
 function renderArchive(){
-  var ev=STATE.events,p=STATE.prices,tl=((ev&&ev.timeline)||[]).slice(0,6),w=$('tl-wrap');w.textContent='';
-  if(tl.length){$('tl-label').textContent='Newest entry '+tl[0].date+'. Collected automatically from news; not updated since.';tl.forEach(function(t){var i=el('div','tl-i');i.appendChild(el('div','tl-d',t.date||''));i.appendChild(el('div','tl-h',t.hl||''));i.appendChild(el('div','tl-s',t.src||''));w.appendChild(i);});}
+  var p=STATE.prices;
   var opec=(p&&p.opec)||[],h=$('opec-rows');h.textContent='';
   if(opec.length){$('opec-label').textContent=(p.opec_updated||'')+' · million barrels a day.';ContangoCharts.hbars(h,{items:opec.map(function(o){return{label:o.n,value:o.a};}),max:Math.max.apply(null,opec.map(function(o){return o.q||o.a||0;}).concat([10])),format:function(v){return v+'M';}});}
 }
@@ -1208,7 +1206,7 @@ document.addEventListener('DOMContentLoaded',function(){
   $('news-chips').addEventListener('click',function(e){var b=e.target.closest('button[data-tag]');if(!b)return;newsTag=b.dataset.tag;newsShown=15;renderNews();});
   $('news-more').addEventListener('click',function(){newsShown+=15;renderNews();});
   $('oil-rng').addEventListener('click',function(e){var b=e.target.closest('button[data-n]');if(!b)return;oilRange=parseInt(b.dataset.n,10);[].forEach.call($('oil-rng').children,function(x){x.classList.toggle('on',x===b);});renderOil();});
-  Promise.all([getJson('data/prices.json'),getJson('data/live.json'),getJson('data/chokepoints-live.json'),getJson('data/news-feed.json'),getJson('data/gas-storage.json'),getJson('data/events.json'),getJson('data/history/oil-daily.json'),getJson('data/critical-minerals.json'),getJson('data/osp.json'),getJson('data/free-prices.json'),getJson('data/minerals-news.json'),getJson('data/minerals-analysis.json'),getJson('data/compute-assets.json')]).then(function(r){STATE.compute=r[12];
+  Promise.all([getJson('data/prices.json'),getJson('data/live.json'),getJson('data/chokepoints-live.json'),getJson('data/news-feed.json'),getJson('data/gas-storage.json'),Promise.resolve(null),getJson('data/history/oil-daily.json'),getJson('data/critical-minerals.json'),getJson('data/osp.json'),getJson('data/free-prices.json'),getJson('data/minerals-news.json'),getJson('data/minerals-analysis.json'),getJson('data/compute-assets.json')]).then(function(r){STATE.compute=r[12];
     STATE.mxn=r[10];STATE.mxa=r[11];STATE.free=r[9];STATE.osp=r[8];STATE.prices=r[0];STATE.live=r[1];STATE.ck=r[2];STATE.news=r[3];STATE.gas=r[4];STATE.events=r[5];STATE.oil=r[6];STATE.cm=r[7];renderAll();
   });
   setInterval(function(){if(document.hidden)return;Promise.all([getJson('data/live.json'),getJson('data/free-prices.json')]).then(function(r){if(r[0])STATE.live=r[0];if(r[1])STATE.free=r[1];renderPrices();renderStrip();renderTape();renderGulf();renderFresh();});},60000);
