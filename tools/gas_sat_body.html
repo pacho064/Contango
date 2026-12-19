@@ -1,8 +1,20 @@
-<main class="gm" id="gg-sat" aria-label="Satellite map of the world's LNG export terminals">
-  <div id="gm" role="application" aria-label="Satellite map"></div>
-  <aside class="gg-p" aria-label="LNG terminals"><p class="gg-t">LNG export terminals</p><p class="gg-s">Click one to fly there. Countries are shaded by share of 2025 LNG exports.</p><div id="gg-list"></div></aside>
-  <div class="gg-bar" id="gg-bar" role="group" aria-label="Layers"></div>
-  <div class="gg-d" id="gg-d" aria-live="polite"></div>
+<main class="ga" id="ga" aria-label="Interactive atlas of the gas trade">
+  <div id="gm" role="application" aria-label="Satellite map of the gas trade"></div>
+  <aside class="ga-l" aria-label="Controls">
+    <input class="ga-q" id="ga-q" type="search" placeholder="Search a terminal or country" aria-label="Search a terminal or country" autocomplete="off">
+    <div class="ga-res" id="ga-res"></div>
+    <p class="ga-h">Trade flows</p>
+    <div class="ga-prod" id="ga-prod" role="group" aria-label="Product"></div>
+    <p class="ga-s" id="ga-psub"></p>
+    <p class="ga-h">Layers</p>
+    <div class="ga-lay" id="ga-lay" role="group" aria-label="Layers"></div>
+    <p class="ga-h">Terminals</p>
+    <div class="ga-list" id="ga-list"></div>
+  </aside>
+  <div class="ga-style" id="ga-style" role="group" aria-label="Map style"></div>
+  <div class="ga-tip" id="ga-tip" role="status"></div>
+  <aside class="ga-d" id="ga-d" aria-live="polite"></aside>
+  <div class="ga-key" id="ga-key"></div>
   <div class="gm-msg" id="gm-msg" role="status"></div>
 </main>
-<section class="gg-note"><h2>Satellite view of the gas trade</h2><p>Country shading is each exporter's share of global LNG exports in 2025 (ACER, based on ICIS); red marks the two exporters whose cargoes ACER flags as passing the Strait of Hormuz. Terminal and chokepoint positions are approximate, placed by hand, and the sea lane is schematic. Basemap: Mapbox and its imagery providers. <a href="natural-gas.html">Back to the Gas page</a>.</p></section>
+<section class="gg-note"><h2>About this map</h2><p>Arcs are UN Comtrade customs values reported by each importing country, so the buyer is the reporter and the origin is as the buyer recorded it; arcs join country centres and are not shipping routes. Columns are each exporter's share of 2025 LNG exports (ACER, based on ICIS); red marks exporters whose cargoes ACER flags as passing the Strait of Hormuz. Terminal and chokepoint positions are approximate, placed by hand. Basemap: Mapbox, OpenStreetMap and Natural Earth. <a href="natural-gas.html">Back to the Gas page</a>.</p></section>
