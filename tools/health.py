@@ -11,6 +11,7 @@ FILES=[
  ("news-feed.json","Latest headlines",["_updated"],12,"Automatic, every 2 hours"),
  ("minerals-news.json","Critical-minerals headlines",["generated_utc"],12,"Automatic, every 3 hours"),
  ("critical-minerals.json","US import dependence (UN Comtrade)",["generated_utc"],24*45,"Automatic, monthly"),
+ ("gas-trade.json","Gas buyer matrix (UN Comtrade)",["generated_utc"],24*45,"Automatic, monthly"),
  ("osp.json","Official selling prices ledger",["_updated"],24*40,"By hand, monthly (Aramco publishes about the 5th)"),
  ("analysis.json","Current figures on the four analysis pages",["_updated"],24*35,"By hand, after each IEA report"),
  ("countries.json","Country briefs",["_updated"],24*35,"By hand, monthly"),
