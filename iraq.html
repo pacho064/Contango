@@ -453,33 +453,7 @@ body{animation:fadeIn .25s ease-in}
       </div>
     </div>
 
-    <div class="sc sc-navy">
-      <div class="sc-head"><div class="sc-title">Latest signals</div></div>
-      <div class="sc-body" style="padding:4px 14px" id="signals-list">
-        <div class="sig-item">
-          <div class="sig-meta"><div class="sig-pip hot"></div><span class="sig-src">CNBC · Reuters</span></div>
-          <div class="sig-hl">Iran seizes two container ships in Hormuz "without authorisation." Brent ~$102. Vance cancels Islamabad trip. Ceasefire extended by Trump citing "fractured" Tehran leadership.</div>
-          <div class="sig-date">April 22 2026</div>
-        </div>
-        <div class="sig-item">
-          <div class="sig-meta"><div class="sig-pip hot"></div><span class="sig-src">OilPrice.com</span></div>
-          <div class="sig-hl">Iraq opens Rabia-Yarubiyah border crossing with Syria for overland oil exports after 13 years. Emergency measure — trucking volumes negligible vs marine exports.</div>
-          <div class="sig-date">April 2026</div>
-        </div>
-        <div class="sig-item">
-          <div class="sig-meta"><div class="sig-pip warm"></div><span class="sig-src">Kpler</span></div>
-          <div class="sig-hl">First Iraqi crude tanker (Ocean Thunder, ~1M bbl Basrah Heavy) transits Hormuz April 5. SOMO requests lifting schedules from buyers. ~20M bbl floating storage in Gulf ready to move.</div>
-          <div class="sig-date">April 7 2026</div>
-        </div>
-        <div class="sig-item">
-          <div class="sig-meta"><div class="sig-pip hot"></div><span class="sig-src">Reuters · Iraq Oil Ministry</span></div>
-          <div class="sig-hl">Force majeure declared on all foreign-operated oilfields. Production cut from 4.25M to ~875K bbl/d. Largest single-country shut-in of the crisis.</div>
-          <div class="sig-date">March 17–20 2026</div>
-        </div>
       </div>
-    </div>
-
-  </div>
 </div>
 
 <footer class="sf"><div class="sf-in"><div><h4>Contango Energy</h4><p>Gulf oil, shipping and critical-mineral trade, tracked from named sources with the date on every figure.</p></div><div><h4>Countries and markets</h4><a href="saudi-arabia.html">Saudi Arabia</a><a href="iraq.html">Iraq</a><a href="iran.html">Iran</a><a href="uae.html">UAE</a><a href="kuwait.html">Kuwait</a><a href="qatar.html">Qatar</a><a href="oman.html">Oman</a><a href="bahrain.html">Bahrain</a><a href="terminal.html">Prices</a><a href="buyer-exposure.html">Buyer exposure</a><a href="spare-capacity.html">Spare capacity</a><a href="opec-compliance.html">OPEC+ compliance</a><a href="osp-decoder.html">OSP decoder</a><a href="grades.html">Crude grades</a></div><div><h4>Minerals, commodities, compute</h4><a href="critical-minerals.html">Overview</a><a href="commodities.html">Beyond crude</a><a href="natural-gas.html">Natural gas</a><a href="ai-compute.html">Chokepoints</a><a href="compute-atlas.html">Compute Atlas</a></div><div><h4>About</h4><a href="methodology.html">Methodology</a><a href="sources.html">Sources</a><a href="roadmap.html">Roadmap</a><a href="about.html">About</a></div></div><div class="sf-base"><span>Not financial advice. Headlines are shown as published, with links to the original.</span><span id="data-updated" style="display:none">Updated: <span id="data-updated-date"></span></span></div></footer>
@@ -494,18 +468,6 @@ function toggleTheme(){
   document.documentElement.setAttribute('data-theme',dark?'dark':'');
   document.getElementById('theme-btn').textContent=dark?'Light':'Dark';
   localStorage.setItem('theme',dark?'dark':'light');
-}
-
-async function loadEvents(){
-  try{
-    const r=await fetch('./data/events.json?_='+Date.now(),{cache:'no-store'});
-    if(!r.ok) throw new Error('HTTP '+r.status);
-    const e=await r.json();
-    renderSignals(e.signals?.iraq||[]);
-    renderStats(e.country_stats?.iraq||null);
-  }catch(err){
-    console.warn('events.json failed:',err.message);
-  }
 }
 
 function fmtMonth(p){
@@ -533,39 +495,7 @@ async function loadPrices(){
   }
 }
 
-function renderSignals(signals){
-  const el=document.getElementById('signals-list');
-  if(!el||!signals.length) return;
-  el.innerHTML=signals.map(s=>`
-    <div class="sig-item">
-      <div class="sig-meta">
-        <div class="sig-pip ${s.hot?'hot':s.warm?'warm':''}"></div>
-        <span class="sig-src">${s.src}</span>
-      </div>
-      <div class="sig-hl">${s.hl}</div>
-      <div class="sig-date">${s.date}</div>
-    </div>`).join('');
-}
-
-function renderStats(stats){
-  if(!stats) return;
-  const fields={
-    'stat-prod-current-val':  [stats.production_current,      stats.production_current_red],
-    'stat-prod-current-note': [stats.production_current_note, false],
-    'stat-shutin-val':        [stats.shutin,                  stats.shutin_red],
-    'stat-shutin-note':       [stats.shutin_note,             false],
-    'stat-budget-val':        [stats.budget_share,            false],
-    'stat-budget-note':       [stats.budget_share_note,       false],
-  };
-  Object.entries(fields).forEach(([id,[val,red]])=>{
-    const el=document.getElementById(id);
-    if(el&&val){el.textContent=val;if(red) el.style.color='var(--red)';}
-  });
-  const metaEl=document.getElementById('ch-updated');
-  if(metaEl&&stats.updated) metaEl.textContent='Updated '+stats.updated;
-}
-
-document.addEventListener('DOMContentLoaded',()=>{initTheme();loadEvents();loadPrices();});
+document.addEventListener('DOMContentLoaded',()=>{initTheme();loadPrices();});
 </script>
 <script>
 (function(){
