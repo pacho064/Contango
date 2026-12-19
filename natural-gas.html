@@ -376,7 +376,7 @@ html{scroll-behavior:smooth}
 
 .gs-story{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;margin-top:30px;align-items:start}
 .gs-stage{position:sticky;top:78px;height:calc(100vh - 110px);min-height:420px;max-height:640px;border:1px solid var(--border);border-radius:10px;background:radial-gradient(520px 320px at 50% 38%,rgba(91,141,239,.10),transparent 70%),var(--card);overflow:hidden}
-.gs-scenes{position:absolute;inset:0 0 64px 0}.gs-scene{position:absolute;inset:0;opacity:0;transition:opacity .6s ease}.gs-scene.on{opacity:1}.gs-scene svg{width:100%;height:100%;display:block}
+.gs-scenes{position:absolute;inset:0 0 64px 0}.gs-scene{position:absolute;inset:0;opacity:0;transition:opacity .6s ease}.gs-scene.on{opacity:1}.gs-scene svg{width:100%;height:100%;display:block}.gs-scene path[data-tip]{cursor:pointer;transition:filter .2s}.gs-scene path[data-tip]:hover{filter:brightness(1.4)}
 .gs-scene .dr{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.6s cubic-bezier(.3,.7,.2,1)}.gs-scene.on .dr{stroke-dashoffset:0}
 .gs-scene .fd{opacity:0;transition:opacity .8s ease .9s}.gs-scene.on .fd{opacity:1}
 .gs-rail{position:absolute;left:22px;right:22px;bottom:18px;height:34px;display:flex;align-items:center}
@@ -631,7 +631,7 @@ Promise.all([get('data/gas-world.json'),get('data/gas-storage.json'),get('data/f
       P.importers.forEach(function(r){var tr=h('tr');var th=h('th','r',r.importer);th.appendChild(h('span','yr',r.year));tr.appendChild(th);
         cols.forEach(function(c){var o=r.top_origins.filter(function(x){return x.origin===c;})[0];var td=h('td',o?null:'e');
           if(o){var p=o.share_pct_computed||0;var gulf=GULF.test(c);td.textContent=p>=1?Math.round(p):'<1';td.style.background=(gulf?'rgba(228,81,63,':'rgba(91,141,239,')+(0.12+Math.min(p,70)/70*0.85).toFixed(2)+')';
-            td.title=r.importer+' from '+c+': '+f1(p)+'% of its '+P.short+' imports, US$'+(o.usd/1e9).toFixed(2)+' billion'+(o.tonnes?', '+(o.tonnes/1e6).toFixed(2)+' million tonnes':'');}
+            td.title=r.importer+' from '+c+': '+f1(p)+'% of its '+P.short+' imports, US$'+(o.usd/1e9).toFixed(2)+' billion'+(o.tonnes?', '+(o.tonnes/1e9).toFixed(2)+' million tonnes':'');}
           else td.textContent='.';tr.appendChild(td);});tb.appendChild(tr);});
       var m=$('gs-mx');m.textContent='';m.appendChild(tb);
       srcLine($('gs-b-src'),'Source:','UN Comtrade','https://comtradeplus.un.org/','. HS '+P.hs+', importer reports, customs value; cells are each origin\'s share of that buyer\'s imports, computed. Only each buyer\'s top '+8+' origins are kept; a blank means outside that list. '+(P.not_reporting.length?'Not reporting in the data: '+P.not_reporting.join(', ')+'.':''));
@@ -650,48 +650,61 @@ Promise.all([get('data/gas-world.json'),get('data/gas-storage.json'),get('data/f
   function conv(){[].forEach.call(document.querySelectorAll('svg title'),function(t){var p=t.parentNode;if(p&&!p.getAttribute('data-tip')){p.setAttribute('data-tip',t.textContent.replace(/: /,'|'));}t.parentNode.removeChild(t);});[].forEach.call(document.querySelectorAll('.viz-tile[title]'),function(t){t.setAttribute('data-tip',t.title.replace(/: /,'|'));t.removeAttribute('title');});}
 
   // supply-chain story
-  (function(){
-    var S=W.story,P=W.producers.y2025,hz=Math.round(hzShare*10)/10;if(!S||!$('gs-steps'))return;
-    var NS='http://www.w3.org/2000/svg';
+  Promise.all([get('data/world-paths.json'),get('data/gas-trade.json')]).then(function(z){
+    var M=z[0],T=z[1],S=W.story,P=W.producers.y2025,hz=Math.round(hzShare*10)/10;if(!M||!T||!S||!$('gs-steps'))return;
+    var NS='http://www.w3.org/2000/svg',BL='#5b8def',RD='#e4513f',TL='#3fb8af',AM='#d4a24a',PU='#9b8cf0',K=183.533,CY=297.2205;
     function e(t,a,par){var n=document.createElementNS(NS,t);for(var k in a)n.setAttribute(k,a[k]);if(par)par.appendChild(n);return n;}
-    function tx(par,x,y,t,sz,fill,anc){var n=e('text',{x:x,y:y,'font-size':sz||11,fill:fill||'#8896ab','font-family':'IBM Plex Mono,monospace','text-anchor':anc||'start'},par);n.textContent=t;return n;}
-    function scene(){var d=h('div','gs-scene'),sv=e('svg',{viewBox:'0 0 400 300',preserveAspectRatio:'xMidYMid meet'},d);$('gs-scenes').appendChild(d);return sv;}
-    var BL='#5b8def',RD='#e4513f',TL='#3fb8af',AM='#d4a24a';
-    var steps=[];
-    // 1 wells
-    var s1=scene();tx(s1,24,34,'Dry gas production, 2025, bcm',11);
-    var mxp=P.rows[0].v;P.rows.forEach(function(r,i){var y=60+i*52,w=r.v/mxp*300;tx(s1,24,y,r.c,12,'#b6c2d4');var b=e('rect',{x:24,y:y+8,width:w,height:14,rx:2,fill:i===0?BL:i===2?RD:'#6f7f99',class:'dr'},s1);b.style.opacity='.9';tx(s1,24+w+8,y+20,String(Math.round(r.v)),12,'#e8eef6');});
-    tx(s1,24,250,'World total '+Math.round(P.world_total).toLocaleString('en-US')+' bcm',12,'#e8eef6');
-    steps.push({k:'1  Wells',t:'Gas starts as a wellhead stream.',big:Math.round(P.world_total).toLocaleString('en-US'),bl:'bcm produced worldwide in 2025',p:'Three producers (the United States, Russia and Iran) supply about '+Math.round((P.rows[0].v+P.rows[1].v+P.rows[2].v)/P.world_total*100)+'% of it. Wet gas also carries propane, butane and condensate, which are stripped out before sale.',chips:['Pipeline gas','Associated gas','Shale gas'],src:[P.source,P.url]});
-    // 2 liquefaction
-    var s2=scene();tx(s2,24,34,'Share of 2025 LNG exports',11);var rows=W.lng_exports.rows.slice(0,6),mx=rows[0].pct;
-    rows.forEach(function(r,i){var y=62+i*34;tx(s2,24,y+10,r.c,11,'#b6c2d4');var b=e('rect',{x:120,y:y,width:r.pct/mx*230,height:12,rx:2,fill:r.hormuz?RD:BL,class:'dr'},s2);b.style.opacity='.9';tx(s2,126+r.pct/mx*230,y+10,f1(r.pct)+'%',11,'#e8eef6');});
-    steps.push({k:'2  Liquefaction',t:'Cooled until it can sail.',big:S.lng_trade.mt+' Mt',bl:'LNG traded in 2025, '+S.lng_trade.exporters+' exporting and '+S.lng_trade.importers+' importing markets',p:'Chilling gas to about −162 °C shrinks it roughly 600 times, so ships can carry it where no pipeline reaches. US exports were '+S.lng_record.us_share_pct+'% of world trade in 2025, and the IEA expects the US share to rise from about '+S.us_share_outlook.from_pct+'% to '+S.us_share_outlook.to_pct+'% by the end of the decade.',chips:['LNG','Pipeline gas','LPG: propane, butane','NGL and condensate'],src:[S.lng_trade.source,S.lng_trade.url]});
-    // 3 transit
-    var s3=scene();tx(s3,24,34,'The chokepoint',11);e('path',{d:'M60 190 C 120 120, 160 150, 210 110 S 320 80, 370 60',fill:'none',stroke:'#26334a','stroke-width':2},s3);
-    e('path',{d:'M60 190 C 120 120, 160 150, 210 110 S 320 80, 370 60',fill:'none',stroke:RD,'stroke-width':3,pathLength:1,class:'dr'},s3);
-    var c1=e('circle',{cx:60,cy:190,r:6,fill:RD,class:'fd'},s3);tx(s3,60,214,'Gulf terminals',11,'#b6c2d4','middle');
-    e('circle',{cx:128,cy:140,r:9,fill:'none',stroke:'#e8eef6','stroke-width':2,class:'fd'},s3);tx(s3,128,120,'Hormuz',11,'#e8eef6','middle');
-    e('circle',{cx:370,cy:60,r:6,fill:TL,class:'fd'},s3);tx(s3,360,84,'Buyers',11,'#b6c2d4','end');
-    tx(s3,24,260,hz+'% of 2025 LNG exports start inside the Gulf',12,'#e8eef6');
-    steps.push({k:'3  Transit',t:'Most routes have one narrow exit.',big:hz+'%',bl:'of 2025 LNG exports load inside the Gulf (computed from export shares)',p:'IEA expects LNG supply to fall about '+Math.abs(S.lng_supply_2026.pct)+'% in 2026, the steepest yearly drop on record. Spot-linked pricing, '+S.gog_share.pct+'% of LNG trade, passes every disruption straight to buyers.',chips:['Strait of Hormuz','Bab el-Mandeb','Suez','Malacca'],src:[S.lng_supply_2026.source,S.lng_supply_2026.url]});
-    // 4 storage
-    var full=G&&G.full_pct!=null?G.full_pct:null,s4=scene();tx(s4,24,34,'Receiving end: regasification and storage',11);
-    e('rect',{x:140,y:56,width:120,height:190,rx:6,fill:'none',stroke:'#3a4a63','stroke-width':2},s4);
-    if(full!=null){var fh=190*full/100;e('rect',{x:142,y:246-fh,width:116,height:fh-2,rx:4,fill:TL,opacity:.8,class:'fd'},s4);tx(s4,200,150,f1(full)+'%',26,'#e8eef6','middle');tx(s4,200,172,'EU storage full',11,'#e8eef6','middle');}
-    steps.push({k:'4  Regas and storage',t:'Back to gas, then held for winter.',big:full!=null?f1(full)+'%':'—',bl:full!=null?'EU gas storage full, gas day '+G.gas_day:'EU storage data did not load',p:'Terminals warm LNG back to gas and feed grids and caverns. LPG goes to fractionators and bottle plants instead: supply was about '+W.lpg.supply_mt_2025+' Mt against demand of about '+W.lpg.demand_mt_2025+' Mt in 2025. A refinery and processing-plant capacity table is not yet on this page because no verified, open dataset has been added.',chips:['Regas terminals','Storage','Fractionation'],src:['Live: GIE AGSI storage; LPG: '+W.lpg.balance_src,W.lpg.balance_url]});
-    // 5 end users
-    var s5=scene();tx(s5,24,34,'Where 2025 demand growth came from',11);var by=S.buildings_growth.pct;
-    e('rect',{x:24,y:70,width:352,height:34,rx:3,fill:'#1e2735'},s5);e('rect',{x:24,y:70,width:352*by/100,height:34,rx:3,fill:AM,class:'dr'},s5);tx(s5,32,92,'Buildings  ~'+by+'%',12,'#0a0d12');tx(s5,24,140,'Industry: flat. Power: under 1% growth.',12,'#b6c2d4');tx(s5,24,250,'Global demand 2026: about '+f1(Math.abs(S.demand_2026.pct))+'% lower (IEA)',12,'#e8eef6');
-    steps.push({k:'5  End users',t:'Heating, factories and power stations.',big:'~'+by+'%',bl:'of 2025 gas-demand growth came from buildings',p:'Industry was flat and power grew under 1%. The IEA expects global demand to slip about '+f1(Math.abs(S.demand_2026.pct))+'% (about '+Math.abs(S.demand_2026.bcm)+' bcm) in 2026.',chips:['Buildings','Industry','Power','Petrochemicals'],src:[S.buildings_growth.source,S.buildings_growth.url]});
-    $('gs-ch-lede').textContent='Scroll through one molecule\u2019s journey. Every figure carries its source.';
+    function tx(par,x,y,t,sz,fill,anc){var n=e('text',{x:x,y:y,'font-size':sz||18,fill:fill||'#8896ab','font-family':'IBM Plex Mono,monospace','text-anchor':anc||'start'},par);n.textContent=t;return n;}
+    function xy(lon,lat){var l=lon*Math.PI/180,p=lat*Math.PI/180,p2=p*p,p4=p2*p2;return [500+K*l*(0.8707-0.131979*p2+p4*(-0.013791+p4*(0.003971*p2-0.001529*p4))),CY-K*p*(1.007226+p2*(0.015085+p4*(-0.044475+0.028874*p2-0.005916*p4)))];}
+    var NAME2={'Qatar':634,'Australia':36,'United States':842,'Russia':643,'Malaysia':458,'Indonesia':360,'Nigeria':566,'Oman':512,'Algeria':12,'Papua New Guinea':598,'Trinidad and Tobago':780,'UAE':784,'Norway':579,'Canada':124,'Angola':24,'Egypt':818,'Mozambique':508,'Brunei':96,'Peru':604,'Cameroon':120,'Equatorial Guinea':226,'Gabon':266};
+    var GULF=[634,784,512,414,682,364,48,368];
+    // returns {svg, shade(code,color,opacity,tip)}
+    function scene(){var d=h('div','gs-scene'),sv=e('svg',{viewBox:'0 0 1000 800',preserveAspectRatio:'xMidYMid meet'},d);$('gs-scenes').appendChild(d);
+      var g=e('g',{},sv),pa={};Object.keys(M.paths).forEach(function(c){pa[c]=e('path',{d:M.paths[c],fill:'#141c29',stroke:'#0a0d12','stroke-width':.6},g);});
+      return {sv:sv,pa:pa,shade:function(c,col,o,tip){var n=pa[c];if(!n)return;n.setAttribute('fill',col);n.setAttribute('fill-opacity',o==null?1:o);if(tip)n.setAttribute('data-tip',tip);},
+        ctr:function(c){var n=pa[c];if(!n)return null;var b=n.getBBox();return [b.x+b.width/2,b.y+b.height/2];}};}
+    function bars(sv,rows,x0,y0,w,mx,fmt){rows.forEach(function(r,i){var y=y0+i*34;tx(sv,x0,y+16,r.l,17,'#b6c2d4');var bw=Math.max(2,r.v/mx*w),b=e('rect',{x:x0+190,y:y,width:bw,height:20,rx:2,fill:r.c||BL,class:'dr'},sv);b.style.opacity='.92';tx(sv,x0+198+bw,y+16,fmt(r.v),17,'#e8eef6');if(r.tip){b.setAttribute('data-tip',r.tip);}});}
+    function arcs(sc,flows,col,maxv){flows.forEach(function(f){var a=sc.ctr(f.f),b=sc.ctr(f.t);if(!a||!b)return;var mx=(a[0]+b[0])/2,my=(a[1]+b[1])/2-Math.hypot(a[0]-b[0],a[1]-b[1])*0.22;var p=e('path',{d:'M'+a[0]+' '+a[1]+' Q'+mx+' '+my+' '+b[0]+' '+b[1],fill:'none',stroke:f.red?RD:col,'stroke-width':Math.max(1,10*Math.pow(f.v/maxv,.6)),'stroke-opacity':.75,'stroke-linecap':'round',pathLength:1,class:'dr'},sc.sv);p.setAttribute('data-tip',f.tip);});}
+    function ctitle(sv,y,t,sub){tx(sv,24,y,t,20,'#e8eef6');if(sub)tx(sv,24,y+22,sub,14,'#667389');}
+    var LNG=T.products[0],PRO=T.products[2],steps=[];
+    // 1 wells: LNG exporters + terminals; production vs consumption bars
+    var s1=scene();W.lng_exports.rows.forEach(function(r){var c=NAME2[r.c];s1.shade(c,r.hormuz?RD:BL,Math.min(.9,.3+r.pct/30),r.c+'|'+f1(r.pct)+'% of 2025 LNG exports');});
+    W.terminals.forEach(function(t){var q=xy(t.lon,t.lat);e('circle',{cx:q[0],cy:q[1],r:4,fill:'#fff',stroke:'#0a0d12','stroke-width':1,'data-tip':t.n+'|'+t.c+(t.hormuz?', cargoes pass Hormuz':'')},s1.sv);});
+    ctitle(s1.sv,560,'Producers and consumers, 2025 (bcm)',P.source);
+    var pc=P.consumption||[];bars(s1.sv,P.rows.map(function(r){return {l:r.c+' output',v:r.v,c:BL,tip:r.c+'|'+Math.round(r.v)+' bcm produced, '+(r.yoy>0?'+':'')+r.yoy+'% on 2024'};}).concat(pc.map(function(r){return {l:r.c+' use',v:r.v,c:AM};})),24,610,600,1100,function(v){return Math.round(v);});
+    steps.push({k:'1  Wells',t:'Gas starts as a wellhead stream.',big:Math.round(P.world_total).toLocaleString('en-US'),bl:'bcm produced worldwide in 2025',p:'Three producers (the United States, Russia and Iran) supply about '+Math.round((P.rows[0].v+P.rows[1].v+P.rows[2].v)/P.world_total*100)+'% of it. Wet gas also carries propane, butane and condensate, which are stripped out before sale. On the map, shaded countries export LNG; white dots are terminals.',chips:['Pipeline gas','Associated gas','Shale gas'],src:[P.source,P.url]});
+    // 2 liquefaction: share bars
+    var s2=scene();W.lng_exports.rows.forEach(function(r){s2.shade(NAME2[r.c],r.hormuz?RD:BL,Math.min(.95,.25+r.pct/22),r.c+'|'+f1(r.pct)+'% of 2025 LNG exports');});
+    ctitle(s2.sv,560,'Share of 2025 LNG exports (%)',W.lng_exports.source);var rows=W.lng_exports.rows.slice(0,6);bars(s2.sv,rows.map(function(r){return {l:r.c,v:r.pct,c:r.hormuz?RD:BL,tip:r.c+'|'+f1(r.pct)+'% of world LNG exports'};}),24,610,600,rows[0].pct,function(v){return f1(v)+'%';});
+    steps.push({k:'2  Liquefaction',t:'Cooled until it can sail.',big:S.lng_trade.mt+' Mt',bl:'LNG traded in 2025, '+S.lng_trade.exporters+' exporting and '+S.lng_trade.importers+' importing markets',p:'Chilling gas to about \u2212162 \u00b0C shrinks it roughly 600 times, so ships can carry it where no pipeline reaches. US exports were '+S.lng_record.us_share_pct+'% of world trade in 2025, and the IEA expects the US share to rise from about '+S.us_share_outlook.from_pct+'% to '+S.us_share_outlook.to_pct+'% by the end of the decade. Red marks Gulf exporters.',chips:['LNG','Pipeline gas','LPG: propane, butane','NGL and condensate'],src:[S.lng_trade.source,S.lng_trade.url]});
+    // 3 transit: LNG flows into buyers, Gulf share
+    var s3=scene(),gs=[];LNG.importers.forEach(function(r){var g=0;r.top_origins.forEach(function(o){if(GULF.indexOf(o.origin_code)>=0)g+=o.share_pct_computed;});gs.push({l:r.importer,c:r.importer_code,g:g});s3.shade(r.importer_code,g>0?RD:TL,g>0?Math.min(.9,.25+g/60):.35,r.importer+'|'+f1(g)+'% of LNG imports from Gulf origins (computed, top 8 origins)');});
+    var fl=[];LNG.importers.forEach(function(r){r.top_origins.forEach(function(o){if(o.origin_code!==r.importer_code)fl.push({f:o.origin_code,t:r.importer_code,v:o.usd,red:GULF.indexOf(o.origin_code)>=0,tip:o.origin+' to '+r.importer+'|US$'+(o.usd/1e9).toFixed(1)+' billion, '+f1(o.share_pct_computed)+'% of its LNG imports ('+r.year+')'});});});
+    fl.sort(function(a,b){return b.v-a.v;});arcs(s3,fl.slice(0,26),BL,fl[0].v);
+    ctitle(s3.sv,560,'Buyers most exposed to Gulf LNG (% of imports)','UN Comtrade importer reports, top 8 origins; computed');gs.sort(function(a,b){return b.g-a.g;});bars(s3.sv,gs.slice(0,6).map(function(r){return {l:r.l,v:r.g,c:RD,tip:r.l+'|'+f1(r.g)+'% from Gulf origins'};}),24,610,600,gs[0].g,function(v){return f1(v)+'%';});
+    steps.push({k:'3  Transit',t:'Most routes have one narrow exit.',big:hz+'%',bl:'of 2025 LNG exports load inside the Gulf (computed from export shares)',p:'IEA expects LNG supply to fall about '+Math.abs(S.lng_supply_2026.pct)+'% in 2026, the steepest yearly drop on record. Spot-linked pricing, '+S.gog_share.pct+'% of LNG trade, passes every disruption straight to buyers. Line width is customs value; red lines start in the Gulf.',chips:['Strait of Hormuz','Bab el-Mandeb','Suez','Malacca'],src:[S.lng_supply_2026.source,S.lng_supply_2026.url]});
+    // 4 storage: buyers by value + storage line
+    var s4=scene(),im=LNG.importers.slice().sort(function(a,b){return b.total_usd-a.total_usd;});im.forEach(function(r){s4.shade(r.importer_code,TL,Math.min(.9,.2+r.total_usd/45e9*.7),r.importer+'|US$'+(r.total_usd/1e9).toFixed(1)+' billion LNG imports, '+r.year);});
+    ctitle(s4.sv,560,G&&G.seasonal?'EU gas storage, % full':'EU storage',G?'Last 12 months against the 5-year mean (GIE AGSI, gas day '+G.gas_day+')':'did not load');
+    if(G&&G.seasonal&&G.seasonal.length){var SS=G.seasonal,X0=70,X1=970,Y0=610,Y1=770;function px(i){return X0+(X1-X0)*i/(SS.length-1);}function py(v){return Y1-(Y1-Y0)*v/100;}
+      [0,50,100].forEach(function(v){e('line',{x1:X0,x2:X1,y1:py(v),y2:py(v),stroke:'#1e2735'},s4.sv);tx(s4.sv,X0-8,py(v)+5,v,13,'#667389','end');});
+      var up=SS.map(function(r,i){return px(i)+','+py(r.range_5y_max);}),dn=SS.map(function(r,i){return px(i)+','+py(r.range_5y_min);}).reverse();e('polygon',{points:up.concat(dn).join(' '),fill:'#26334a','fill-opacity':.55},s4.sv);
+      e('polyline',{points:SS.map(function(r,i){return px(i)+','+py(r.range_5y_mean_computed);}).join(' '),fill:'none',stroke:'#8896ab','stroke-dasharray':'4 4'},s4.sv);
+      var ln=e('polyline',{points:SS.map(function(r,i){return px(i)+','+py(r.full_pct);}).join(' '),fill:'none',stroke:TL,'stroke-width':3,pathLength:1,class:'dr'},s4.sv);tx(s4.sv,X1,py(SS[SS.length-1].full_pct)-10,f1(G.full_pct)+'%',18,'#e8eef6','end');tx(s4.sv,X0+4,Y1+18,'Grey band: 5-year min to max. Dashed: 5-year mean.',13,'#667389');}
+    steps.push({k:'4  Regas and storage',t:'Back to gas, then held for winter.',big:G&&G.full_pct!=null?f1(G.full_pct)+'%':'\u2014',bl:G?'EU gas storage full, gas day '+G.gas_day:'EU storage data did not load',p:'Terminals warm LNG back to gas and feed grids and caverns; the map shades each reporting buyer by the value of its 2025 LNG imports. LPG goes to fractionators and bottle plants instead: supply was about '+W.lpg.supply_mt_2025+' Mt against demand of about '+W.lpg.demand_mt_2025+' Mt in 2025. A refinery and processing-plant capacity table is not on this page because no verified open dataset has been added.',chips:['Regas terminals','Storage','Fractionation'],src:['Live: GIE AGSI storage; LPG: '+W.lpg.balance_src,W.lpg.balance_url]});
+    // 5 end users: propane flows + demand mix
+    var s5=scene(),pf=[];PRO.importers.forEach(function(r){s5.shade(r.importer_code,AM,.35,r.importer+'|Propane importer, US$'+(r.total_usd/1e9).toFixed(1)+' billion ('+r.year+')');r.top_origins.forEach(function(o){if(o.origin_code!==r.importer_code)pf.push({f:o.origin_code,t:r.importer_code,v:o.usd,red:GULF.indexOf(o.origin_code)>=0,tip:o.origin+' to '+r.importer+'|US$'+(o.usd/1e9).toFixed(1)+' billion propane, '+f1(o.share_pct_computed)+'% of its imports ('+r.year+')'});});});
+    pf.sort(function(a,b){return b.v-a.v;});arcs(s5,pf.slice(0,26),AM,pf[0].v);
+    ctitle(s5.sv,560,'Where 2025 gas-demand growth came from','IEA Global Energy Review 2026');var by=S.buildings_growth.pct;e('rect',{x:24,y:610,width:950,height:30,rx:3,fill:'#1e2735'},s5.sv);e('rect',{x:24,y:610,width:950*by/100,height:30,rx:3,fill:AM,class:'dr'},s5.sv).setAttribute('data-tip','Buildings|about '+by+'% of 2025 demand growth (IEA)');tx(s5.sv,34,632,'Buildings ~'+by+'%',17,'#0a0d12');tx(s5.sv,24,676,'Industry: flat.  Power: under 1% growth.',17,'#b6c2d4');tx(s5.sv,24,716,'2026 outlook: global demand about '+f1(Math.abs(S.demand_2026.pct))+'% lower (IEA Gas Market Report Q3-2026).',15,'#e8eef6');
+    steps.push({k:'5  End users',t:'Heating, factories and power stations.',big:'~'+by+'%',bl:'of 2025 gas-demand growth came from buildings',p:'Industry was flat and power grew under 1%. The IEA expects global demand to slip about '+f1(Math.abs(S.demand_2026.pct))+'% (about '+Math.abs(S.demand_2026.bcm)+' bcm) in 2026. The amber lines show the LPG variant: propane flows between reporting buyers.',chips:['Buildings','Industry','Power','Petrochemicals'],src:[S.buildings_growth.source,S.buildings_growth.url]});
+    $('gs-ch-lede').textContent='Scroll through one molecule\u2019s journey. Every figure carries its source; hover the map and charts for detail.';
     var rail=$('gs-rail'),fill=h('i');rail.appendChild(fill);var scn=$('gs-scenes').children,dots=[],els=[];
-    steps.forEach(function(st,i){var d=h('div','gs-st');d.appendChild(h('p','k',st.k));d.appendChild(h('h3',null,st.t));d.appendChild(h('div','big',st.big));d.appendChild(h('p','bl',st.bl));d.appendChild(h('p','t',st.p));var c=h('div','gs-chips');st.chips.forEach(function(x){c.appendChild(h('span',null,x));});d.appendChild(c);var sr=h('p','src','Source: ');var a=h('a',null,st.src[0]);a.href=st.src[1];a.target='_blank';a.rel='noopener';sr.appendChild(a);d.appendChild(sr);$('gs-steps').appendChild(d);els.push(d);
+    steps.forEach(function(st){var d=h('div','gs-st');d.appendChild(h('p','k',st.k));d.appendChild(h('h3',null,st.t));d.appendChild(h('div','big',st.big));d.appendChild(h('p','bl',st.bl));d.appendChild(h('p','t',st.p));var c=h('div','gs-chips');st.chips.forEach(function(x){c.appendChild(h('span',null,x));});d.appendChild(c);var sr=h('p','src','Source: ');var a=h('a',null,st.src[0]);a.href=st.src[1];a.target='_blank';a.rel='noopener';sr.appendChild(a);d.appendChild(sr);$('gs-steps').appendChild(d);els.push(d);
       var sp=h('span',null,st.k.replace(/^\d+\s+/,''));sp.insertBefore(h('b'),sp.firstChild);rail.appendChild(sp);dots.push(sp);});
     function show(n){[].forEach.call(scn,function(x,i){x.classList.toggle('on',i===n);});dots.forEach(function(x,i){x.classList.toggle('on',i===n);x.classList.toggle('done',i<n);});fill.style.width=(n/(steps.length-1)*100)*0.9+'%';els.forEach(function(x,i){x.classList.toggle('on',i===n);});}
     show(0);
     if('IntersectionObserver' in window){var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting)show(els.indexOf(x.target));});},{rootMargin:'-45% 0px -45% 0px'});els.forEach(function(x){io.observe(x);});}
-  })();
+  });
   conv();setTimeout(conv,800);
 });
 })();
