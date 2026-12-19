@@ -1,0 +1,25 @@
+"""Build gas-satellite.html (satellite gas globe) from critical-minerals.html's shared head/shell plus tools/tracker_*.
+Run:  python3 tools/build_gas_sat.py && python3 tools/sync_shell.py
+Reads at runtime: data/cm-atlas.json, data/critical-minerals.json, data/chokepoints-live.json."""
+import re,os
+os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'))
+src=open('critical-minerals.html',encoding='utf-8').read()
+css=open('tools/gas.css',encoding='utf-8').read()
+body=open('tools/gas_sat_body.html',encoding='utf-8').read()
+js=open('tools/gas_sat.js',encoding='utf-8').read()
+head,rest=src.split('</style>',1)
+title='Satellite view: LNG terminals worldwide — Contango Energy'
+desc='A satellite globe of LNG export terminals and exporter shares, with the route through the Strait of Hormuz. ACER, each figure dated.'
+head=re.sub(r'<title>.*?</title>','<title>%s</title>'%title,head,flags=re.S)
+head=re.sub(r'(<meta name="description" content=")[^"]*','\\g<1>'+desc,head)
+head=re.sub(r'(<meta property="og:title" content=")[^"]*','\\g<1>'+title,head)
+head=re.sub(r'(<meta property="og:description" content=")[^"]*','\\g<1>'+desc,head)
+head=head.replace('critical-minerals.html','gas-satellite.html')
+head=re.sub(r'<!--.*?-->','<!-- Contango Energy · Gas satellite · built by tools/build_gas_sat.py -->',head,count=1,flags=re.S)
+fonts=re.search(r'<link rel="preconnect" href="https://fonts.googleapis.com">.*?\n',rest).group(0)
+nav=re.search(r'<nav class="sn".*?</nav>',rest,flags=re.S).group(0)
+foot=re.search(r'<footer class="sf">.*?</footer>',rest,flags=re.S).group(0)
+theme="<script>(function(){var dark=false;try{dark=localStorage.getItem('theme')==='dark';}catch(e){}function apply(){document.documentElement.setAttribute('data-theme',dark?'dark':'');var b=document.getElementById('theme-btn');if(b)b.textContent=dark?'Light':'Dark';}window.toggleTheme=function(){dark=!dark;try{localStorage.setItem('theme',dark?'dark':'light');}catch(e){}apply();};apply();})();</script>"
+out=head+css+'</style>\n<link href="https://api.mapbox.com/mapbox-gl-js/v3.9.0/mapbox-gl.css" rel="stylesheet">\n<style>.gm{position:relative;height:calc(100vh - 50px);min-height:560px;background:#0a0d12}#gm{position:absolute;inset:0}.gg-p{position:absolute;z-index:3;left:14px;top:14px;bottom:60px;width:270px;background:rgba(10,13,18,.92);border:1px solid rgba(232,238,246,.25);border-radius:8px;padding:14px 12px;color:#e8eef6;overflow:auto}.gg-t{font:500 13px IBM Plex Mono,monospace;margin:0 0 4px}.gg-s{font:12px/1.4 Source Serif 4,serif;color:#8896ab;margin:0 0 10px}.gg-it{display:grid;grid-template-columns:12px 1fr;gap:2px 8px;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid #1e2735;color:#e8eef6;padding:7px 2px;cursor:pointer;font:13px Source Serif 4,serif}.gg-it:hover,.gg-it:focus-visible{background:rgba(91,141,239,.14)}.gg-it i{width:9px;height:9px;border-radius:50%;margin-top:5px}.gg-it em{grid-column:2;font:11px IBM Plex Mono,monospace;color:#667389;font-style:normal}.gg-bar{position:absolute;z-index:3;left:310px;bottom:14px;display:flex;gap:6px;flex-wrap:wrap}.gg-bar button{background:rgba(10,13,18,.92);color:#8896ab;border:1px solid rgba(232,238,246,.25);border-radius:999px;padding:6px 12px;font:11px IBM Plex Mono,monospace;cursor:pointer}.gg-bar button.on{color:#e8eef6;border-color:#5b8def}.gg-d{display:none;position:absolute;z-index:4;right:14px;top:14px;width:290px;background:rgba(10,13,18,.94);border:1px solid rgba(232,238,246,.3);border-radius:8px;padding:14px 16px;color:#e8eef6}.gg-d h4{margin:0 0 6px;font:500 20px Cormorant Garamond,serif}.gg-d p{margin:0 0 6px;font:13px/1.45 Source Serif 4,serif;color:#b6c2d4}.gg-x{position:absolute;right:8px;top:4px;background:none;border:0;color:#8896ab;font-size:20px;cursor:pointer}.gm-msg{display:none;position:absolute;z-index:5;left:50%;top:40%;transform:translateX(-50%);background:#0a0d12;color:#e8eef6;padding:16px 20px;border-radius:8px;border:1px solid rgba(232,238,246,.3);max-width:420px}.gm-msg a{color:#6fa8e6}.mapboxgl-popup-content{background:rgba(10,13,18,.95);color:#e8eef6;font-family:IBM Plex Mono,monospace;font-size:11px;padding:6px 10px}.mapboxgl-popup-tip{display:none}.gg-note{max-width:760px;margin:0 auto;padding:36px 20px 60px;color:var(--ink-2)}.gg-note h2{font:500 28px Cormorant Garamond,serif;margin:0 0 8px}.gg-note p{font:15px/1.6 Source Serif 4,serif}@media(max-width:900px){.gm{height:auto}#gm{position:relative;height:55vh}.gg-p{position:relative;left:auto;top:auto;bottom:auto;width:auto;margin:10px 12px 0;max-height:260px}.gg-bar{position:relative;left:auto;bottom:auto;margin:10px 12px}.gg-d{position:relative;right:auto;top:auto;width:auto;margin:10px 12px 0}}</style>\n'+fonts+'<body>\n'+nav+'\n'+body+'\n'+foot+'\n'+theme+'\n<script src="https://api.mapbox.com/mapbox-gl-js/v3.9.0/mapbox-gl.js"></script>\n<script>\n'+js+'\n</script>\n<script src="assets/site.js" defer></script></body>\n</html>\n'
+open('gas-satellite.html','w',encoding='utf-8').write(out)
+print('wrote gas-satellite.html',len(out))
