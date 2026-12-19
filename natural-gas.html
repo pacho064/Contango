@@ -360,6 +360,13 @@ html{scroll-behavior:smooth}
 .gs-hz b{color:var(--ink)}
 @media(max-width:900px){.gs-two,.gs-three,.gs-qt,.gs-dn{grid-template-columns:1fr}.gs-bar{grid-template-columns:104px 1fr 56px}.gs-hero{padding-top:72px}}
 @media(prefers-reduced-motion:reduce){.gs-bar .tr i{transition:none}}
+
+.gs-mx{overflow-x:auto}.gs-mx table{border-collapse:separate;border-spacing:3px;font-size:12px;width:100%;min-width:640px}
+.gs-mx th{font-weight:400;color:#8896ab;text-align:center;padding:2px 4px;font-family:'IBM Plex Mono',monospace;font-size:10px;line-height:1.25;vertical-align:bottom}
+.gs-mx th.r{text-align:left;color:#b6c2d4;font-family:'Source Serif 4',serif;font-size:13px;white-space:nowrap}
+.gs-mx td{height:30px;text-align:center;border-radius:4px;font-family:'IBM Plex Mono',monospace;font-size:11px;color:#e8eef6;min-width:46px}
+.gs-mx td.e{background:rgba(136,150,171,.07);color:transparent}
+.gs-mx .yr{font-size:10px;color:#667389;margin-left:6px}
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/site.css"><link rel="stylesheet" href="assets/cine.css">
 <body>
@@ -373,7 +380,7 @@ html{scroll-behavior:smooth}
     <div class="gs-nums" id="gs-nums"></div>
   </div>
 </header>
-<nav class="gs-sub2" aria-label="On this page"><div><a href="#map">Map</a><a href="#lng">LNG exporters</a><a href="#qatar">Qatar</a><a href="#producers">Producers</a><a href="#storage">EU storage</a><a href="#prices">Prices</a><a href="#lpg">LPG</a><a href="#gaps">Not yet covered</a></div></nav>
+<nav class="gs-sub2" aria-label="On this page"><div><a href="#map">Map</a><a href="#lng">LNG exporters</a><a href="#qatar">Qatar</a><a href="#producers">Producers</a><a href="#storage">EU storage</a><a href="#prices">Prices</a><a href="#lpg">LPG</a><a href="#buyers">Buyers</a><a href="#gaps">Not yet covered</a></div></nav>
 
 <section class="gs-sec" id="map">
   <h2 class="gs-h">Where the gas leaves the ground, and the ship.</h2>
@@ -428,9 +435,17 @@ html{scroll-behavior:smooth}
   </div>
 </section>
 
+<section class="gs-sec" id="buyers">
+  <h2 class="gs-h">Who buys from whom.</h2>
+  <p class="gs-lede" id="gs-b-lede"></p>
+  <div class="gs-tabs" id="gs-b-tabs" role="tablist"></div>
+  <div class="gs-card"><div class="gs-mx" id="gs-mx"></div><div class="gs-leg"><span><i style="background:#5b8def"></i>Origin outside the Gulf</span><span><i style="background:#e4513f"></i>Gulf origin</span><span>Darker means a bigger share of that buyer's imports</span></div><div class="gs-n" id="gs-b-src"></div></div>
+  <div class="gs-card" style="margin-top:18px"><h3>Where the reporting buyers' imports come from</h3><div id="gs-b-tot"></div><div class="gs-n" id="gs-b-tsrc"></div></div>
+</section>
+
 <section class="gs-sec" id="gaps" style="padding-bottom:70px">
   <h2 class="gs-h">What this page does not cover yet.</h2>
-  <div class="gs-hz"><b>Refiners and gas processors.</b> We have no verified country table for refining or gas-processing capacity yet, so none is shown. <b>Who sells to whom.</b> A producer-by-buyer matrix needs UN Comtrade trade lines for LNG and LPG, which are the next data job. <b>Pipeline gas.</b> Russia, Norway, Algeria and Central Asia move most of their gas by pipe, and flows by route are not yet on the page. Positions of terminals on the map are approximate.</div>
+  <div class="gs-hz"><b>Refiners and gas processors.</b> We have no verified country table for refining or gas-processing capacity yet, so none is shown. <b>Who sells to whom.</b> The buyer matrix covers the importers that report to UN Comtrade; India, Bangladesh and, for LNG, Türkiye and Poland do not appear in the data, and Qatar's sales show only through its buyers. <b>Pipeline gas.</b> Russia, Norway, Algeria and Central Asia move most of their gas by pipe, and flows by route are not yet on the page. Positions of terminals on the map are approximate.</div>
 </section>
 </main>
 
@@ -598,6 +613,33 @@ Promise.all([get('data/gas-world.json'),get('data/gas-storage.json'),get('data/f
   reveal(lb2.parentNode.parentNode);
   var bl=$('gs-lpg-bal');[[L2.supply_mt_2025+' Mt','Global LPG supply, 2025 (+2.7%)'],[L2.demand_mt_2025+' Mt','Global LPG demand, 2025 (+1.2%)'],[L2.us_production_mt_2025+' Mt','US LPG production, 2025 (+6.5%), '+Math.round(L2.us_production_mt_2025/L2.supply_mt_2025*100)+'% of world supply (computed)']].forEach(function(x){var d=h('div','gs-fact');d.appendChild(h('b',null,x[0]));d.appendChild(h('span',null,x[1]));bl.appendChild(d);});
   srcLine($('gs-lpg-bsrc'),'Source:','Argus for the World Liquid Gas Association',L2.balance_url,'· '+L2.balance_d+'. The article headline concerns EIA forecasts; the figures are from the Argus Q&A on the same page.');
+
+  // buyers matrix (UN Comtrade importer reports)
+  get('data/gas-trade.json').then(function(T){
+    if(!T||!T.products){$('gs-b-lede').textContent='Trade data did not load.';return;}
+    var GULF=/^(Qatar|United Arab|Oman|Kuwait|Saudi|Iran|Bahrain|Iraq)/;
+    var tabs=$('gs-b-tabs'),cur=0;
+    function show(i){
+      cur=i;Array.prototype.forEach.call(tabs.children,function(b,k){b.classList.toggle('on',k===i);});
+      var P=T.products[i],tot={};
+      P.importers.forEach(function(r){r.top_origins.forEach(function(o){tot[o.origin]=(tot[o.origin]||0)+o.usd;});});
+      var cols=Object.keys(tot).filter(function(k){return !/nes$/.test(k);}).sort(function(a,b){return tot[b]-tot[a];}).slice(0,10);
+      var tb=h('table');var hd=h('tr');hd.appendChild(h('th','r','Buyer'));cols.forEach(function(c){hd.appendChild(h('th',null,c.replace('Russian Federation','Russia').replace('United Arab Emirates','UAE').replace('USA','US')));});tb.appendChild(hd);
+      P.importers.forEach(function(r){var tr=h('tr');var th=h('th','r',r.importer);th.appendChild(h('span','yr',r.year));tr.appendChild(th);
+        cols.forEach(function(c){var o=r.top_origins.filter(function(x){return x.origin===c;})[0];var td=h('td',o?null:'e');
+          if(o){var p=o.share_pct_computed||0;var gulf=GULF.test(c);td.textContent=p>=1?Math.round(p):'<1';td.style.background=(gulf?'rgba(228,81,63,':'rgba(91,141,239,')+(0.12+Math.min(p,70)/70*0.85).toFixed(2)+')';
+            td.title=r.importer+' from '+c+': '+f1(p)+'% of its '+P.short+' imports, US$'+(o.usd/1e9).toFixed(2)+' billion'+(o.tonnes?', '+(o.tonnes/1e6).toFixed(2)+' million tonnes':'');}
+          else td.textContent='.';tr.appendChild(td);});tb.appendChild(tr);});
+      var m=$('gs-mx');m.textContent='';m.appendChild(tb);
+      srcLine($('gs-b-src'),'Source:','UN Comtrade','https://comtradeplus.un.org/','. HS '+P.hs+', importer reports, customs value; cells are each origin\'s share of that buyer\'s imports, computed. Only each buyer\'s top '+8+' origins are kept; a blank means outside that list. '+(P.not_reporting.length?'Not reporting in the data: '+P.not_reporting.join(', ')+'.':''));
+      var tl=$('gs-b-tot');tl.textContent='';var ks=Object.keys(P.origin_totals_usd_computed).filter(function(k){return !/nes$/.test(k);}).slice(0,8),mx=P.origin_totals_usd_computed[ks[0]];
+      ks.forEach(function(k){var v=P.origin_totals_usd_computed[k];var row=h('div','gs-bar');row.appendChild(h('span',null,k.replace('Russian Federation','Russia').replace('USA','United States')));var trk=h('div','tr'),b=h('i');b.style.width=(v/mx*100)+'%';b.style.background=GULF.test(k)?RED:BLUE;trk.appendChild(b);row.appendChild(trk);row.appendChild(h('em',null,'$'+(v/1e9).toFixed(1)+'bn'));tl.appendChild(row);});
+      srcLine($('gs-b-tsrc'),'Source:','UN Comtrade','https://comtradeplus.un.org/','. Sum of the top origins named by the '+P.importers.length+' reporting buyers, US$ billion (computed). Pipeline gas includes re-exports between European countries, so the same molecule can appear twice.');
+    }
+    T.products.forEach(function(P,i){var b=h('button','gs-tab',P.short);b.type='button';b.setAttribute('role','tab');b.onclick=function(){show(i);};tabs.appendChild(b);});
+    $('gs-b-lede').textContent='Exporters such as Qatar, the UAE and Oman publish little trade detail, so this page reads the buyers\' customs reports instead. It shows, for each major importer, where its gas or LPG came from in the latest year reported ('+T.products[0].importers[0].year+' for most). Data generated '+T.generated_utc.slice(0,10)+'.';
+    show(0);
+  });
 });
 })();
 

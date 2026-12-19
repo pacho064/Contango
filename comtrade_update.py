@@ -275,7 +275,8 @@ def exporter_rows(hs, year):
         for r in rows:
             if year_of(r) != year or value(r) is None:
                 continue
-            if r.get("isAggregate") is True or int(r["reporterCode"]) in EXCLUDE_CODES:
+            # The World-partner row is itself flagged isAggregate; only exclude aggregate reporters by code.
+            if int(r["reporterCode"]) in EXCLUDE_CODES:
                 continue
             if value(r) > 0:
                 rs.append(r)

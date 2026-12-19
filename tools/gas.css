@@ -68,3 +68,10 @@
 .gs-hz b{color:var(--ink)}
 @media(max-width:900px){.gs-two,.gs-three,.gs-qt,.gs-dn{grid-template-columns:1fr}.gs-bar{grid-template-columns:104px 1fr 56px}.gs-hero{padding-top:72px}}
 @media(prefers-reduced-motion:reduce){.gs-bar .tr i{transition:none}}
+
+.gs-mx{overflow-x:auto}.gs-mx table{border-collapse:separate;border-spacing:3px;font-size:12px;width:100%;min-width:640px}
+.gs-mx th{font-weight:400;color:#8896ab;text-align:center;padding:2px 4px;font-family:'IBM Plex Mono',monospace;font-size:10px;line-height:1.25;vertical-align:bottom}
+.gs-mx th.r{text-align:left;color:#b6c2d4;font-family:'Source Serif 4',serif;font-size:13px;white-space:nowrap}
+.gs-mx td{height:30px;text-align:center;border-radius:4px;font-family:'IBM Plex Mono',monospace;font-size:11px;color:#e8eef6;min-width:46px}
+.gs-mx td.e{background:rgba(136,150,171,.07);color:transparent}
+.gs-mx .yr{font-size:10px;color:#667389;margin-left:6px}
