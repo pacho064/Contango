@@ -26,3 +26,11 @@
 body.embed .sn,body.embed .sf,body.embed .gg-note{display:none}body.embed .ga{height:100vh}
 @media(max-width:900px){.ga{height:auto;min-height:0}#gm{position:relative;height:62vh}.ga-l,.ga-d,.ga-key,.ga-style{position:relative;left:auto;right:auto;top:auto;bottom:auto;width:auto;margin:10px 12px 0}.ga-l{max-height:340px}.ga-d{max-height:none}.ga-style{width:max-content}}
 @media(prefers-reduced-motion:reduce){.ga-b div i{transition:none}}
+
+.ga-kick{margin:0 0 4px;font:500 10px 'IBM Plex Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:#6fa8e6}
+.ga-ti{margin:0 0 14px;font:500 24px/1.1 'Cormorant Garamond',serif;color:#e8eef6}
+.ga-l{background:rgba(9,12,18,.86);border-color:rgba(232,238,246,.12);border-radius:6px}
+.ga-q,.ga-prod button,.ga-lay button,.ga-style button{border-radius:5px}
+.ga-prod button.on,.ga-lay button.on,.ga-style button.on{border-color:#3a5a8c;background:#121c2e}
+.ga-key{background:rgba(9,12,18,.86);border-color:rgba(232,238,246,.12);border-radius:6px}.ga-keyn{color:#667389}
+.ga-tip,.ga-d{border-radius:6px}

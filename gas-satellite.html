@@ -320,6 +320,14 @@ html{scroll-behavior:smooth}
 body.embed .sn,body.embed .sf,body.embed .gg-note{display:none}body.embed .ga{height:100vh}
 @media(max-width:900px){.ga{height:auto;min-height:0}#gm{position:relative;height:62vh}.ga-l,.ga-d,.ga-key,.ga-style{position:relative;left:auto;right:auto;top:auto;bottom:auto;width:auto;margin:10px 12px 0}.ga-l{max-height:340px}.ga-d{max-height:none}.ga-style{width:max-content}}
 @media(prefers-reduced-motion:reduce){.ga-b div i{transition:none}}
+
+.ga-kick{margin:0 0 4px;font:500 10px 'IBM Plex Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:#6fa8e6}
+.ga-ti{margin:0 0 14px;font:500 24px/1.1 'Cormorant Garamond',serif;color:#e8eef6}
+.ga-l{background:rgba(9,12,18,.86);border-color:rgba(232,238,246,.12);border-radius:6px}
+.ga-q,.ga-prod button,.ga-lay button,.ga-style button{border-radius:5px}
+.ga-prod button.on,.ga-lay button.on,.ga-style button.on{border-color:#3a5a8c;background:#121c2e}
+.ga-key{background:rgba(9,12,18,.86);border-color:rgba(232,238,246,.12);border-radius:6px}.ga-keyn{color:#667389}
+.ga-tip,.ga-d{border-radius:6px}
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/site.css"><link rel="stylesheet" href="assets/cine.css">
 <body>
@@ -327,6 +335,7 @@ body.embed .sn,body.embed .sf,body.embed .gg-note{display:none}body.embed .ga{he
 <main class="ga" id="ga" aria-label="Interactive atlas of the gas trade">
   <div id="gm" role="application" aria-label="Satellite map of the gas trade"></div>
   <aside class="ga-l" aria-label="Controls">
+    <p class="ga-kick">Gas atlas</p><h2 class="ga-ti">Who ships to whom, and through where</h2>
     <input class="ga-q" id="ga-q" type="search" placeholder="Search a terminal or country" aria-label="Search a terminal or country" autocomplete="off">
     <div class="ga-res" id="ga-res"></div>
     <p class="ga-h">Trade flows</p>
@@ -387,7 +396,7 @@ body.embed .sn,body.embed .sf,body.embed .gg-note{display:none}body.embed .ga{he
   function start(W, T) {
     var TERM = W.terminals, EX = W.lng_exports, EXROWS = EX.rows.filter(function (r) { return NAME2C[r.c]; });
     var exByC = {}; EXROWS.forEach(function (r) { exByC[NAME2C[r.c]] = r; });
-    var st = { prod: 0, style: "dark", vis: { fill: true, col: true, arc: true, term: true, choke: true }, sel: null, hov: null }, map, arcs = [], parts = [], hoverId = null, frame = 0;
+    var maxUsd = 1, st = { prod: 0, style: "dark", vis: { fill: true, col: true, arc: true, term: true, choke: true }, sel: null, hov: null }, map, arcs = [], hoverId = null;
     try { mapboxgl.accessToken = TOKEN; map = new mapboxgl.Map({ container: "gm", style: STYLES[0][2], projection: "globe", center: [58, 22], zoom: innerWidth < 900 ? 0.9 : 1.7, pitch: 18, attributionControl: true }); } catch (e) { fail("The satellite map could not start."); return; }
     map.addControl(new mapboxgl.NavigationControl({ showCompass: true, visualizePitch: true }), "bottom-right"); map.addControl(new mapboxgl.FullscreenControl(), "bottom-right");
     map.on("error", function (ev) { if (ev && ev.error && /401|403|token|access/i.test(ev.error.message || "")) fail("Mapbox refused the token. Check its URL restrictions in the Mapbox account."); });
@@ -403,38 +412,37 @@ body.embed .sn,body.embed .sf,body.embed .gg-note{display:none}body.embed .ga{he
         r.top_origins.forEach(function (o) {
           var fr = C[o.origin_code]; if (!fr || o.origin_code === r.importer_code) return;
           var gulf = [634, 784, 512, 414, 682, 364, 48, 368].indexOf(o.origin_code) >= 0;
-          arcs.push({ id: id++, from: o.origin_code, to: r.importer_code, usd: o.usd, tonnes: o.tonnes, share: o.share_pct_computed, year: r.year, gulf: gulf, pts: arcPts([fr[1], fr[2]], [to[1], to[2]]) });
+          arcs.push({ id: 0, from: o.origin_code, to: r.importer_code, usd: o.usd, tonnes: o.tonnes, share: o.share_pct_computed, year: r.year, gulf: gulf, pts: arcPts([fr[1], fr[2]], [to[1], to[2]]) });
         });
       });
+      arcs.sort(function (a, b) { return b.usd - a.usd; }); arcs = arcs.slice(0, 48); arcs.forEach(function (a, i) { a.id = i; });
+      maxUsd = arcs.length ? arcs[0].usd : 1;
     }
-    function arcFC() { return { type: "FeatureCollection", features: arcs.map(function (a) { return { type: "Feature", id: a.id, properties: { id: a.id, w: Math.max(1, Math.min(7, 0.8 + Math.sqrt(a.usd / 1e9) * 1.15)), c: a.gulf ? RED : PCOL[st.prod] }, geometry: { type: "LineString", coordinates: a.pts } }; }) }; }
+    function arcW(a) { return 0.7 + 10.5 * Math.pow(a.usd / maxUsd, 0.62); }
+    function arcFC() { return { type: "FeatureCollection", features: arcs.map(function (a) { return { type: "Feature", id: a.id, properties: { id: a.id, w: arcW(a), gulf: a.gulf ? 1 : 0 }, geometry: { type: "LineString", coordinates: a.pts } }; }) }; }
 
     function addAll() {
       if (map.getSource("cb")) return;
       var sat = st.style !== "dark";
-      try { map.setFog({ color: "rgb(10,13,18)", "high-color": "rgb(30,50,90)", "horizon-blend": 0.04, "space-color": "rgb(6,8,12)", "star-intensity": 0.55 }); } catch (e) {}
+      try { map.setFog({ color: "rgb(14,20,32)", "high-color": "rgb(36,64,112)", "horizon-blend": 0.06, "space-color": "rgb(5,7,11)", "star-intensity": 0.35 }); } catch (e) {}
       if (sat) { try { map.addSource("dem", { type: "raster-dem", url: "mapbox://mapbox.mapbox-terrain-dem-v1", tileSize: 512, maxzoom: 14 }); map.setTerrain({ source: "dem", exaggeration: 1.6 }); } catch (e) {} }
-      buildArcs(); var I = importerSet(), ccol = ["match", ["get", "iso_3166_1"]], cop = ["match", ["get", "iso_3166_1"]], iso = [];
-      Object.keys(I).forEach(function (k) { var i = C[k]; if (i) { ccol.push(i[0], TEAL); cop.push(i[0], 0.2); iso.push(i[0]); } });
-      EXROWS.forEach(function (r) { var i = C[NAME2C[r.c]]; ccol.push(i[0], r.hormuz ? RED : BLUE); cop.push(i[0], r.pct >= 15 ? 0.55 : r.pct >= 5 ? 0.42 : r.pct >= 2 ? 0.32 : 0.24); iso.push(i[0]); });
-      ccol.push("rgba(0,0,0,0)"); cop.push(0);
-      var op2 = ["case", ["boolean", ["feature-state", "hover"], false], 0.78, cop];
+      buildArcs(); addCoast();
       map.addSource("cb", { type: "vector", url: "mapbox://mapbox.country-boundaries-v1", promoteId: { country_boundaries: "iso_3166_1" } });
-      var flt = ["in", ["get", "iso_3166_1"], ["literal", iso]];
-      map.addLayer({ id: "ga-fill", type: "fill", source: "cb", "source-layer": "country_boundaries", filter: flt, paint: { "fill-color": ccol, "fill-opacity": op2 } });
-      map.addLayer({ id: "ga-line", type: "line", source: "cb", "source-layer": "country_boundaries", filter: flt, paint: { "line-color": INK, "line-opacity": 0.4, "line-width": 0.7 } });
-      var sq = EXROWS.map(function (r) { var i = C[NAME2C[r.c]], d = 0.8; return { type: "Feature", properties: { h: r.pct * 32000, c: r.hormuz ? RED : BLUE, name: r.c }, geometry: { type: "Polygon", coordinates: [[[i[1] - d, i[2] - d], [i[1] + d, i[2] - d], [i[1] + d, i[2] + d], [i[1] - d, i[2] + d], [i[1] - d, i[2] - d]]] } }; });
+      fillLayers();
+      var sq = EXROWS.map(function (r) { var i = C[NAME2C[r.c]], d = 0.5 + Math.sqrt(r.pct) * 0.2; return { type: "Feature", properties: { h: Math.pow(r.pct, 1.15) * 70000, c: ramp(r.pct, r.hormuz), name: r.c, lab: f1(r.pct) + "%" }, geometry: { type: "Polygon", coordinates: [[[i[1] - d, i[2] - d], [i[1] + d, i[2] - d], [i[1] + d, i[2] + d], [i[1] - d, i[2] + d], [i[1] - d, i[2] - d]]] } }; });
       map.addSource("cols", { type: "geojson", data: { type: "FeatureCollection", features: sq } });
-      map.addLayer({ id: "ga-col", type: "fill-extrusion", source: "cols", maxzoom: 5.5, paint: { "fill-extrusion-height": ["get", "h"], "fill-extrusion-color": ["get", "c"], "fill-extrusion-opacity": 0.9, "fill-extrusion-vertical-gradient": true } });
+      map.addLayer({ id: "ga-col", type: "fill-extrusion", source: "cols", maxzoom: 5.5, paint: { "fill-extrusion-height": ["get", "h"], "fill-extrusion-color": ["get", "c"], "fill-extrusion-opacity": 0.92, "fill-extrusion-vertical-gradient": true } });
+      map.addSource("collab", { type: "geojson", data: { type: "FeatureCollection", features: EXROWS.filter(function (r) { return r.pct >= 3; }).map(function (r) { var i = C[NAME2C[r.c]]; return { type: "Feature", properties: { t: r.c + "  " + f1(r.pct) + "%" }, geometry: { type: "Point", coordinates: [i[1], i[2]] } }; }) } });
+      map.addLayer({ id: "ga-col-l", type: "symbol", source: "collab", maxzoom: 4.5, layout: { "text-field": ["get", "t"], "text-size": 11, "text-offset": [0, -1.6], "text-anchor": "bottom", "text-font": ["DIN Pro Medium", "Arial Unicode MS Regular"], "text-allow-overlap": false }, paint: { "text-color": "#e8eef6", "text-halo-color": "rgba(8,11,17,.9)", "text-halo-width": 1.6 } });
       var lane = [[51.5, 25.9], [56.3, 26.5], [59, 23], [55, 14], [45, 12.2], [43.4, 12.6], [41, 15], [37, 21], [34, 27], [32.5, 30.2], [30, 33], [20, 34.6], [8, 37.5]];
       map.addSource("lane", { type: "geojson", data: { type: "Feature", properties: {}, geometry: { type: "LineString", coordinates: lane } } });
       map.addLayer({ id: "ga-lane", type: "line", source: "lane", paint: { "line-color": "#6fa8e6", "line-width": 1.6, "line-dasharray": [2, 2], "line-opacity": 0.8 } });
-      map.addSource("arcs", { type: "geojson", data: arcFC() });
-      map.addLayer({ id: "ga-arc", type: "line", source: "arcs", layout: { "line-cap": "round" }, paint: { "line-color": ["get", "c"], "line-width": ["get", "w"], "line-opacity": 0.5 } });
-      map.addLayer({ id: "ga-arc-hi", type: "line", source: "arcs", filter: ["==", ["get", "id"], -1], layout: { "line-cap": "round" }, paint: { "line-color": "#ffffff", "line-width": ["+", ["get", "w"], 2], "line-opacity": 0.95 } });
-      map.addLayer({ id: "ga-arc-hit", type: "line", source: "arcs", paint: { "line-color": "#000", "line-width": 14, "line-opacity": 0.004 } });
-      map.addSource("pts", { type: "geojson", data: { type: "FeatureCollection", features: [] } });
-      map.addLayer({ id: "ga-pts", type: "circle", source: "pts", paint: { "circle-radius": 2.6, "circle-color": "#ffffff", "circle-opacity": 0.9, "circle-blur": 0.3 } });
+      map.addSource("arcs", { type: "geojson", lineMetrics: true, data: arcFC() });
+      function grad(c0, c1) { return ["interpolate", ["linear"], ["line-progress"], 0, c0, 0.55, c1, 1, c1]; }
+      map.addLayer({ id: "ga-arc-o", type: "line", source: "arcs", filter: ["==", ["get", "gulf"], 0], layout: { "line-cap": "round" }, paint: { "line-gradient": grad("rgba(111,168,230,0.04)", st.prod === 1 ? "rgba(63,184,175,0.85)" : st.prod === 2 ? "rgba(212,162,74,0.85)" : st.prod === 3 ? "rgba(155,140,240,0.85)" : "rgba(111,168,230,0.85)"), "line-width": ["get", "w"] } });
+      map.addLayer({ id: "ga-arc-g", type: "line", source: "arcs", filter: ["==", ["get", "gulf"], 1], layout: { "line-cap": "round" }, paint: { "line-gradient": grad("rgba(228,81,63,0.04)", "rgba(244,128,106,0.92)"), "line-width": ["get", "w"] } });
+      map.addLayer({ id: "ga-arc-hi", type: "line", source: "arcs", filter: ["==", ["get", "id"], -1], layout: { "line-cap": "round" }, paint: { "line-color": "#ffffff", "line-width": ["+", ["get", "w"], 1.5], "line-opacity": 0.9 } });
+      map.addLayer({ id: "ga-arc-hit", type: "line", source: "arcs", paint: { "line-color": "#000", "line-width": 16, "line-opacity": 0.004 } });
       map.addSource("term", { type: "geojson", data: { type: "FeatureCollection", features: TERM.map(function (t, i) { return { type: "Feature", properties: { i: i, name: t.n, c: t.c, hz: !!t.hormuz }, geometry: { type: "Point", coordinates: [t.lon, t.lat] } }; }) } });
       map.addLayer({ id: "ga-term", type: "circle", source: "term", paint: { "circle-radius": ["interpolate", ["linear"], ["zoom"], 1, 3.2, 8, 8], "circle-color": ["case", ["get", "hz"], RED, INK], "circle-stroke-color": "#0a0d12", "circle-stroke-width": 1.4 } });
       map.addLayer({ id: "ga-term-l", type: "symbol", source: "term", minzoom: 4, layout: { "text-field": ["get", "name"], "text-size": 12, "text-offset": [0, 1.1], "text-anchor": "top", "text-font": ["DIN Pro Medium", "Arial Unicode MS Regular"] }, paint: { "text-color": INK, "text-halo-color": "#0a0d12", "text-halo-width": 1.4 } });
@@ -444,30 +452,27 @@ body.embed .sn,body.embed .sf,body.embed .gg-note{display:none}body.embed .ga{he
       map.addLayer({ id: "ga-choke-l", type: "symbol", source: "choke", minzoom: 3, layout: { "text-field": ["get", "name"], "text-size": 11, "text-offset": [0, 1.4], "text-anchor": "top", "text-font": ["DIN Pro Medium", "Arial Unicode MS Regular"] }, paint: { "text-color": "#ffb4a8", "text-halo-color": "#0a0d12", "text-halo-width": 1.4 } });
       applyVis();
     }
-    var GROUPS = { fill: ["ga-fill", "ga-line"], col: ["ga-col"], arc: ["ga-arc", "ga-arc-hi", "ga-arc-hit", "ga-pts"], term: ["ga-term", "ga-term-l"], choke: ["ga-choke", "ga-choke-l", "ga-lane"] };
+    var GROUPS = { fill: ["ga-fill", "ga-line"], col: ["ga-col", "ga-col-l"], arc: ["ga-arc-o", "ga-arc-g", "ga-arc-hi", "ga-arc-hit"], term: ["ga-term", "ga-term-l"], choke: ["ga-choke", "ga-choke-l", "ga-lane"] };
     function applyVis() { Object.keys(GROUPS).forEach(function (k) { GROUPS[k].forEach(function (id) { if (map.getLayer(id)) map.setLayoutProperty(id, "visibility", st.vis[k] ? "visible" : "none"); }); }); }
-    function rebuildTrade() { if (!map.getSource("arcs")) return; buildArcs(); map.getSource("arcs").setData(arcFC()); var P = ["ga-fill", "ga-line"]; P.forEach(function (id) { if (map.getLayer(id)) map.removeLayer(id); }); fillLayers(); }
-    function fillLayers() {
+    function rebuildTrade() { if (!map.getSource("arcs")) return; buildArcs(); map.getSource("arcs").setData(arcFC()); var c = st.prod === 1 ? "rgba(63,184,175,0.85)" : st.prod === 2 ? "rgba(212,162,74,0.85)" : st.prod === 3 ? "rgba(155,140,240,0.85)" : "rgba(111,168,230,0.85)"; map.setPaintProperty("ga-arc-o", "line-gradient", ["interpolate", ["linear"], ["line-progress"], 0, c.replace("0.85", "0.04"), 0.55, c, 1, c]); ["ga-fill", "ga-line"].forEach(function (id) { if (map.getLayer(id)) map.removeLayer(id); }); fillLayers("ga-col"); }
+    function lerp(a, b, t) { return Math.round(a + (b - a) * t); }
+    function ramp(p, hz) { var t = Math.pow(Math.min(1, p / 26), 0.55), A = hz ? [122, 47, 39] : [45, 74, 122], B = hz ? [244, 128, 106] : [143, 180, 242]; return "rgb(" + lerp(A[0], B[0], t) + "," + lerp(A[1], B[1], t) + "," + lerp(A[2], B[2], t) + ")"; }
+    function addCoast() {
+      map.addSource("streets", { type: "vector", url: "mapbox://mapbox.mapbox-streets-v8" });
+      map.addLayer({ id: "ga-coast-glow", type: "line", source: "streets", "source-layer": "water", paint: { "line-color": "#7fc4ff", "line-width": ["interpolate", ["linear"], ["zoom"], 1, 2.5, 8, 6], "line-blur": 3, "line-opacity": 0.22 } });
+      map.addLayer({ id: "ga-coast", type: "line", source: "streets", "source-layer": "water", paint: { "line-color": "#cdeaff", "line-width": ["interpolate", ["linear"], ["zoom"], 1, 0.6, 8, 1.3], "line-opacity": 0.75 } });
+    }
+    function fillLayers(before) {
       var I = importerSet(), ccol = ["match", ["get", "iso_3166_1"]], cop = ["match", ["get", "iso_3166_1"]], iso = [];
-      Object.keys(I).forEach(function (k) { var i = C[k]; if (i) { ccol.push(i[0], TEAL); cop.push(i[0], 0.2); iso.push(i[0]); } });
-      EXROWS.forEach(function (r) { var i = C[NAME2C[r.c]]; ccol.push(i[0], r.hormuz ? RED : BLUE); cop.push(i[0], r.pct >= 15 ? 0.55 : r.pct >= 5 ? 0.42 : r.pct >= 2 ? 0.32 : 0.24); iso.push(i[0]); });
+      Object.keys(I).forEach(function (k) { var i = C[k]; if (i) { ccol.push(i[0], TEAL); cop.push(i[0], 0.16); iso.push(i[0]); } });
+      EXROWS.forEach(function (r) { var i = C[NAME2C[r.c]]; ccol.push(i[0], ramp(r.pct, r.hormuz)); cop.push(i[0], 0.5); iso.push(i[0]); });
       ccol.push("rgba(0,0,0,0)"); cop.push(0);
-      var flt = ["in", ["get", "iso_3166_1"], ["literal", iso]], op2 = ["case", ["boolean", ["feature-state", "hover"], false], 0.78, cop], before = map.getLayer("ga-col") ? "ga-col" : undefined;
-      map.addLayer({ id: "ga-fill", type: "fill", source: "cb", "source-layer": "country_boundaries", filter: flt, paint: { "fill-color": ccol, "fill-opacity": op2 } }, "ga-lane");
-      map.addLayer({ id: "ga-line", type: "line", source: "cb", "source-layer": "country_boundaries", filter: flt, paint: { "line-color": INK, "line-opacity": 0.4, "line-width": 0.7 } }, "ga-lane");
+      var flt = ["in", ["get", "iso_3166_1"], ["literal", iso]], op2 = ["case", ["boolean", ["feature-state", "hover"], false], 0.82, cop];
+      map.addLayer({ id: "ga-fill", type: "fill", source: "cb", "source-layer": "country_boundaries", filter: flt, paint: { "fill-color": ccol, "fill-opacity": op2 } }, before);
+      map.addLayer({ id: "ga-line", type: "line", source: "cb", "source-layer": "country_boundaries", filter: flt, paint: { "line-color": INK, "line-opacity": 0.35, "line-width": 0.6 } }, before);
       applyVis();
     }
     map.on("style.load", addAll);
-
-    // particles along arcs
-    function tick(ts) {
-      if (map.getSource("pts") && st.vis.arc && arcs.length && !reduce) {
-        var f = []; arcs.forEach(function (a) { var t = ((ts / (5200 + (a.id % 5) * 600)) + a.id * 0.173) % 1, p = a.pts[Math.min(a.pts.length - 1, Math.floor(t * (a.pts.length - 1)))]; f.push({ type: "Feature", properties: {}, geometry: { type: "Point", coordinates: p } }); });
-        map.getSource("pts").setData({ type: "FeatureCollection", features: f });
-      }
-      frame = requestAnimationFrame(tick);
-    }
-    frame = requestAnimationFrame(tick);
 
     // tooltip + hover
     var tip = $("ga-tip"), box = $("ga-d");
@@ -530,7 +535,7 @@ body.embed .sn,body.embed .sf,body.embed .gg-note{display:none}body.embed .ga{he
     var list = $("ga-list"), order = TERM.map(function (t, i) { return i; }).sort(function (a, b) { var ra = exByC[NAME2C[TERM[a].c]], rb = exByC[NAME2C[TERM[b].c]]; return (rb ? rb.pct : 0) - (ra ? ra.pct : 0); });
     order.forEach(function (i) { var t = TERM[i], b = h("button"); b.type = "button"; var d = h("i"); d.style.background = t.hormuz ? RED : INK; b.appendChild(d); b.appendChild(h("span", null, t.n)); b.appendChild(h("em", null, t.c)); b.onclick = function () { flyTerm(i); }; list.appendChild(b); });
     var sb = $("ga-style"); STYLES.forEach(function (s) { var b = h("button", s[0] === st.style ? "on" : "", s[1]); b.type = "button"; b.onclick = function () { if (st.style === s[0]) return; st.style = s[0]; [].forEach.call(sb.children, function (c) { c.classList.toggle("on", c === b); }); map.setStyle(s[2]); }; sb.appendChild(b); });
-    var key = $("ga-key"); [[RED, "Gulf origin, cargoes through Hormuz"], [BLUE, "Other exporter"], [TEAL, "Reporting buyer"], ["#ffffff", "Moving dots: flow direction"]].forEach(function (k) { var s = h("span"); var i = h("i"); i.style.background = k[0]; s.appendChild(i); s.appendChild(document.createTextNode(k[1])); key.appendChild(s); });
+    var key = $("ga-key"); [[ramp(20, true), "Gulf origin, via Hormuz"], [ramp(20, false), "Other exporter"], [TEAL, "Reporting buyer"]].forEach(function (k) { var s = h("span"); var i = h("i"); i.style.background = k[0]; s.appendChild(i); s.appendChild(document.createTextNode(k[1])); key.appendChild(s); }); key.appendChild(h("span", "ga-keyn", "Column height and line width scale with volume"));
     // search
     var q = $("ga-q"), res = $("ga-res"), idx = []; TERM.forEach(function (t, i) { idx.push({ l: t.n + ", " + t.c, go: function () { flyTerm(i); } }); }); Object.keys(C).forEach(function (k) { idx.push({ l: C[k][3], go: function () { flyCountry(+k); } }); });
     q.addEventListener("input", function () { var v = q.value.trim().toLowerCase(); res.textContent = ""; if (v.length < 2) { res.style.display = "none"; return; } var m = idx.filter(function (x) { return x.l.toLowerCase().indexOf(v) >= 0; }).slice(0, 8); res.style.display = m.length ? "block" : "none"; m.forEach(function (x) { var b = h("button", null, x.l); b.type = "button"; b.onclick = function () { x.go(); res.style.display = "none"; q.value = ""; }; res.appendChild(b); }); });
