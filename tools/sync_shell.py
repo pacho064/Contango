@@ -28,7 +28,7 @@ def footer_html():
     f.append(col('Countries and markets',GROUPS[0][1]+GROUPS[1][1]))
     f.append(col('Minerals, commodities, compute',GROUPS[2][1][:1]+GROUPS[3][1]+GROUPS[4][1]))
     f.append(col('About',GROUPS[5][1]))
-    f.append('</div><div class="sf-base"><span>Not financial advice. Headlines are shown as published, with links to the original.</span><span id="data-updated" style="display:none">Updated: <span id="data-updated-date"></span></span></div></footer>')
+    f.append('</div><div class="sf-base"><span>Not financial advice. Headlines are shown as published, with links to the original.</span><span id="data-updated" style="display:none">Live data refreshed: <span id="data-updated-date"></span></span></div></footer>')
     return ''.join(f)
 FONT='<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">'
 
