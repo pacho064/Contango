@@ -1,0 +1,401 @@
+{
+  "_note": "Hand-curated reference tables for the gas page. Every block carries its source, link and the period it describes. Live figures (EU storage, TTF, Henry Hub) come from gas-storage.json and free-prices.json. Terminal positions are approximate and drawn for orientation only.",
+  "_updated": "2026-12-19",
+  "lng_exports": {
+    "title": "Share of global LNG exports by country, 2025",
+    "period": "2025",
+    "source": "ACER (CHEST), based on ICIS",
+    "url": "https://aegis.acer.europa.eu/chest/dataitems/1084/view",
+    "source_updated": "2026-04-21",
+    "note": "ACER marks UAE and Qatar cargoes as transiting the Strait of Hormuz.",
+    "rows": [
+      {
+        "c": "United States",
+        "map": "United States of America",
+        "pct": 25.57
+      },
+      {
+        "c": "Qatar",
+        "map": "Qatar",
+        "pct": 18.87,
+        "hormuz": true
+      },
+      {
+        "c": "Australia",
+        "map": "Australia",
+        "pct": 17.52
+      },
+      {
+        "c": "Russia",
+        "map": "Russia",
+        "pct": 7.37
+      },
+      {
+        "c": "Malaysia",
+        "map": "Malaysia",
+        "pct": 6.26
+      },
+      {
+        "c": "Indonesia",
+        "map": "Indonesia",
+        "pct": 3.93
+      },
+      {
+        "c": "Nigeria",
+        "map": "Nigeria",
+        "pct": 3.37
+      },
+      {
+        "c": "Oman",
+        "map": "Oman",
+        "pct": 2.58
+      },
+      {
+        "c": "Algeria",
+        "map": "Algeria",
+        "pct": 2.16
+      },
+      {
+        "c": "Papua New Guinea",
+        "map": "Papua New Guinea",
+        "pct": 1.94
+      },
+      {
+        "c": "Trinidad and Tobago",
+        "map": "Trinidad and Tobago",
+        "pct": 1.85
+      },
+      {
+        "c": "UAE",
+        "map": "United Arab Emirates",
+        "pct": 1.16,
+        "hormuz": true
+      },
+      {
+        "c": "Other",
+        "map": null,
+        "pct": 7.42
+      }
+    ]
+  },
+  "lng_facts": [
+    {
+      "l": "Global LNG trade, 2025",
+      "v": "56.3",
+      "u": "Bcf/d, a record, +5.4%",
+      "src": "EIA, citing GIIGNL",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=67864",
+      "d": "14 Jul 2026"
+    },
+    {
+      "l": "US LNG exports, 2025",
+      "v": "15.1",
+      "u": "Bcf/d, +26%, 26% of world trade",
+      "src": "EIA, citing GIIGNL",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=67864",
+      "d": "14 Jul 2026"
+    },
+    {
+      "l": "US LNG exports, EIA forecast",
+      "v": "17.4 then 18.6",
+      "u": "Bcf/d in 2026 then 2027",
+      "src": "EIA Short-Term Energy Outlook, via EIA",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=67864",
+      "d": "14 Jul 2026"
+    },
+    {
+      "l": "Qatar LNG exports, 2025",
+      "v": "81.5",
+      "u": "million tonnes, 18.7% of world trade",
+      "src": "IGU World LNG Report 2026, via The Peninsula",
+      "url": "https://www.thepeninsulaqatar.com/article/30/07/2026/qatar-strengthens-lng-leadership-as-exports-reach-record-high-in-2025",
+      "d": "30 Jul 2026"
+    },
+    {
+      "l": "Asia's share of Qatar's 2025 volumes",
+      "v": "over 80%",
+      "u": "",
+      "src": "EIA, via PortNews",
+      "url": "https://en.portnews.ru/news/394227/",
+      "d": "15 Jul 2026"
+    },
+    {
+      "l": "Russian LNG exports, 2025",
+      "v": "−8%",
+      "u": "−0.4 Bcf/d, the largest fall of any exporter",
+      "src": "EIA, via Hydrocarbon Processing",
+      "url": "https://hydrocarbonprocessing.com/news/2026/07/eia-global-lng-trade-volumes-reached-record-high-in-2025/",
+      "d": "Jul 2026"
+    }
+  ],
+  "qatar_test": {
+    "annual_2025_mt": 81.5,
+    "annual_src": "IGU World LNG Report 2026, via The Peninsula",
+    "annual_url": "https://www.thepeninsulaqatar.com/article/30/07/2026/qatar-strengthens-lng-leadership-as-exports-reach-record-high-in-2025",
+    "nov_projected_mt": 3.3,
+    "nov_src": "The National, via Contango's Qatar brief",
+    "nov_url": "countries.json",
+    "note": "The monthly average is our arithmetic: 81.5 million tonnes divided by 12. November is a projection as of the Qatar brief's date."
+  },
+  "producers": {
+    "title": "Natural gas production by country, 2024",
+    "period": "2024",
+    "unit": "bcm",
+    "source": "Energy Institute Statistical Review 2025, as tabulated by Planète Énergies; world total from Industrial Info",
+    "url": "https://prd-back-office.planete-energies.com/sites/default/files/documents/Global%20natural%20gas%20production_0.pdf",
+    "world_total": 4124,
+    "world_src": "Energy Institute, via Industrial Info",
+    "world_url": "https://www.industrialinfo.com/news/article/energy-institute-global-gas-use-and-production-set-records-in-2024--343506",
+    "rows": [
+      {
+        "c": "United States",
+        "v": 1033.0
+      },
+      {
+        "c": "Russia",
+        "v": 629.9
+      },
+      {
+        "c": "Iran",
+        "v": 262.9
+      },
+      {
+        "c": "China",
+        "v": 248.4
+      },
+      {
+        "c": "Canada",
+        "v": 194.2
+      },
+      {
+        "c": "Qatar",
+        "v": 179.5
+      }
+    ],
+    "y2025": {
+      "world_total": 4196.5,
+      "rows": [
+        {
+          "c": "United States",
+          "v": 1073.7,
+          "yoy": 4.3
+        },
+        {
+          "c": "Russia",
+          "v": 609.4,
+          "yoy": -3.0
+        },
+        {
+          "c": "Iran",
+          "v": 264.8,
+          "yoy": 1.3
+        }
+      ],
+      "source": "Energy Institute Statistical Review 2026, via Rigzone",
+      "url": "https://www.rigzone.com/news/which_countries_produce_and_consume_the_most_natural_gas-02-jul-2026-184041-article/",
+      "consumption": [
+        {
+          "c": "United States",
+          "v": 913.4
+        },
+        {
+          "c": "Russia",
+          "v": 480.0
+        },
+        {
+          "c": "China",
+          "v": 441.9
+        }
+      ]
+    }
+  },
+  "lpg": {
+    "supply_mt_2025": 380,
+    "demand_mt_2025": 374,
+    "us_production_mt_2025": 118,
+    "balance_src": "Argus, Statistical Review of Global LPG for the World Liquid Gas Association",
+    "balance_url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2811682-eia-raises-us-ngl-production-demand-forecasts",
+    "balance_d": "3 Nov 2026",
+    "loadings_h1_2025_mt": 77.3,
+    "loadings_src": "Hellenic Shipping News, LPG shipping report, first half of 2025",
+    "loadings_url": "https://www.hellenicshippingnews.com/lpg-shipping-chinas-imports-steady-through-the-year/",
+    "rows": [
+      {
+        "c": "United States",
+        "map": "United States of America",
+        "mt": 34.9
+      },
+      {
+        "c": "UAE",
+        "map": "United Arab Emirates",
+        "mt": 6.8,
+        "gulf": true
+      },
+      {
+        "c": "Qatar",
+        "map": "Qatar",
+        "mt": 4.9,
+        "gulf": true
+      },
+      {
+        "c": "Iran",
+        "map": "Iran",
+        "mt": 4.7,
+        "gulf": true
+      },
+      {
+        "c": "Saudi Arabia",
+        "map": "Saudi Arabia",
+        "mt": 3.1,
+        "gulf": true
+      },
+      {
+        "c": "Kuwait",
+        "map": "Kuwait",
+        "mt": 2.9,
+        "gulf": true
+      },
+      {
+        "c": "Algeria",
+        "map": "Algeria",
+        "mt": 2.9
+      },
+      {
+        "c": "Oman",
+        "map": "Oman",
+        "mt": 0.5,
+        "gulf": true
+      }
+    ]
+  },
+  "terminals": [
+    {
+      "n": "Sabine Pass",
+      "c": "United States",
+      "lon": -93.87,
+      "lat": 29.74
+    },
+    {
+      "n": "Cameron",
+      "c": "United States",
+      "lon": -93.33,
+      "lat": 29.77
+    },
+    {
+      "n": "Freeport",
+      "c": "United States",
+      "lon": -95.31,
+      "lat": 28.95
+    },
+    {
+      "n": "Corpus Christi",
+      "c": "United States",
+      "lon": -97.21,
+      "lat": 27.84
+    },
+    {
+      "n": "Cove Point",
+      "c": "United States",
+      "lon": -76.39,
+      "lat": 38.4
+    },
+    {
+      "n": "LNG Canada, Kitimat",
+      "c": "Canada",
+      "lon": -128.7,
+      "lat": 54.0
+    },
+    {
+      "n": "Ras Laffan",
+      "c": "Qatar",
+      "lon": 51.55,
+      "lat": 25.92,
+      "hormuz": true
+    },
+    {
+      "n": "Das Island",
+      "c": "UAE",
+      "lon": 52.87,
+      "lat": 25.15,
+      "hormuz": true
+    },
+    {
+      "n": "Qalhat",
+      "c": "Oman",
+      "lon": 59.38,
+      "lat": 22.72
+    },
+    {
+      "n": "Barrow Island (Gorgon)",
+      "c": "Australia",
+      "lon": 115.45,
+      "lat": -20.78
+    },
+    {
+      "n": "Darwin (Ichthys)",
+      "c": "Australia",
+      "lon": 130.88,
+      "lat": -12.48
+    },
+    {
+      "n": "Gladstone",
+      "c": "Australia",
+      "lon": 151.2,
+      "lat": -23.8
+    },
+    {
+      "n": "Bintulu",
+      "c": "Malaysia",
+      "lon": 113.05,
+      "lat": 3.27
+    },
+    {
+      "n": "Bontang",
+      "c": "Indonesia",
+      "lon": 117.48,
+      "lat": 0.13
+    },
+    {
+      "n": "Caution Bay",
+      "c": "Papua New Guinea",
+      "lon": 146.8,
+      "lat": -9.4
+    },
+    {
+      "n": "Sabetta (Yamal)",
+      "c": "Russia",
+      "lon": 72.05,
+      "lat": 71.27
+    },
+    {
+      "n": "Hammerfest",
+      "c": "Norway",
+      "lon": 23.6,
+      "lat": 70.67
+    },
+    {
+      "n": "Bonny Island",
+      "c": "Nigeria",
+      "lon": 7.16,
+      "lat": 4.43
+    },
+    {
+      "n": "Arzew",
+      "c": "Algeria",
+      "lon": -0.31,
+      "lat": 35.85
+    },
+    {
+      "n": "Skikda",
+      "c": "Algeria",
+      "lon": 6.9,
+      "lat": 36.88
+    },
+    {
+      "n": "Point Fortin",
+      "c": "Trinidad and Tobago",
+      "lon": -61.68,
+      "lat": 10.18
+    }
+  ]
+}
