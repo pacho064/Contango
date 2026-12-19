@@ -34,3 +34,10 @@ body.embed .sn,body.embed .sf,body.embed .gg-note{display:none}body.embed .ga{he
 .ga-prod button.on,.ga-lay button.on,.ga-style button.on{border-color:#3a5a8c;background:#121c2e}
 .ga-key{background:rgba(9,12,18,.86);border-color:rgba(232,238,246,.12);border-radius:6px}.ga-keyn{color:#667389}
 .ga-tip,.ga-d{border-radius:6px}
+
+.ga-d{overflow:auto}.ga-d h6{margin:12px 0 4px;font:500 11px 'IBM Plex Mono',monospace;color:#8896ab}
+.ga-hd{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0}.ga-hd div{border:1px solid #1e2735;border-radius:5px;padding:8px;background:#0d121a}.ga-hd b{display:block;font:500 24px/1 'Cormorant Garamond',serif;color:#e8eef6}.ga-hd span{font:10px/1.35 'IBM Plex Mono',monospace;color:#8896ab}
+.ga-chips{display:flex;flex-wrap:wrap;gap:6px}.ga-chip{border:1px solid #26334a;background:#0d121a;color:#cfd8e6;border-radius:999px;padding:4px 10px;font:11px 'IBM Plex Mono',monospace;cursor:pointer}.ga-chip:hover{background:#16213a}
+.ga-tabs{display:flex;gap:4px;margin:4px 0 6px}.ga-tabs button{flex:1;border:1px solid #1e2735;background:transparent;color:#8896ab;border-radius:5px;padding:5px 0;font:11px 'IBM Plex Mono',monospace;cursor:pointer}.ga-tabs button.on{background:#121c2e;color:#e8eef6;border-color:#3a5a8c}
+.ga-b.go{cursor:pointer}.ga-b.go:hover span{color:#fff;text-decoration:underline}.ga-n{font:11px/1.5 'IBM Plex Mono',monospace!important;color:#8896ab!important}
+.ga-back{border:0;background:none;color:#6fa8e6;font:11px 'IBM Plex Mono',monospace;cursor:pointer;padding:0 0 6px}
