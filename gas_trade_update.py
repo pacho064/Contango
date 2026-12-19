@@ -11,7 +11,7 @@ Qatar, UAE and Oman publish little to Comtrade, so buyer-side reports are used.
 
 Only reported figures and plain arithmetic (shares, sums). Derived fields end in
 _computed. Importers that do not report are listed, not estimated. Quantities are
-net weight in tonnes (LNG and LPG are not given in energy units).
+net weight, reported in kg (LNG and LPG are not given in energy units).
 
 Env: COMTRADE_API_KEY optional (public preview works), COMTRADE_SLEEP between calls.
 """
@@ -89,7 +89,7 @@ def main():
     out = {"generated_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
            "source": "UN Comtrade (comtradeapi.un.org), HS 6-digit, importer reports (mirror data), all modes of transport",
            "mode": "authenticated" if ct.KEY else "preview",
-           "note": "Origins are as reported by each importer. Exporters that do not report to Comtrade (e.g. Qatar, UAE, Oman) appear only through their buyers. Values are customs values in USD; tonnes are net weight.",
+           "note": "Origins are as reported by each importer. Exporters that do not report to Comtrade (e.g. Qatar, UAE, Oman) appear only through their buyers. Values are customs values in USD; the "tonnes" fields hold net weight in kilograms (divide by 1e9 for million tonnes).",
            "products": out_products, "errors": errors}
     os.makedirs("data", exist_ok=True)
     json.dump(out, open(OUT + ".tmp", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
