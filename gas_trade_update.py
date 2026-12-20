@@ -80,6 +80,7 @@ def main():
     except Exception:
         pass
     out_products, errors, ok = [], [], 0
+    prev_rows = {(pp.get("hs"), r.get("importer_code")): r for pp in prev.get("products", []) for r in pp.get("importers", [])}
     for hs, short, desc in PRODUCTS:
         rows_out, silent = [], []
         xs = exporter_side_all(hs)
@@ -88,6 +89,9 @@ def main():
                 y, world, parts = importer_rows(hs, code)
             except ct.ApiError as e:
                 errors.append("%s %s: %s" % (hs, name, str(e)[:200]))
+                old = prev_rows.get((hs, code))
+                if old:
+                    rows_out.append(old)  # keep the last good row (it carries its own year) rather than dropping the buyer
                 continue
             if not parts:
                 best = {ec: (v[0], v[1]) for ec, v in xs.get(code, {}).items()}
