@@ -1,7 +1,7 @@
 {
- "generated_utc": "2026-12-20T01:13:22Z",
+ "generated_utc": "2026-12-20T02:24:02Z",
  "source": "UN Comtrade (comtradeapi.un.org), HS 6-digit, importer reports (mirror data), all modes of transport",
- "mode": "preview",
+ "mode": "authenticated",
  "note": "Origins are as reported by each importer. Exporters that do not report to Comtrade (e.g. Qatar, UAE, Oman) appear only through their buyers. Values are customs values in USD; the tonnes fields hold net weight in kilograms (divide by 1e9 for million tonnes).",
  "products": [
   {
