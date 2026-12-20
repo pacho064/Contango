@@ -444,5 +444,65 @@
    "source": "International Gas Union, Wholesale Gas Price Survey 2026",
    "url": "https://igu.org/igu-reports/2026-wholesale-gas-price-survey"
   }
+ },
+ "context": {
+  "silent_importers": {
+   "India": {
+    "lng": {
+     "qatar_pct": 46,
+     "west_asia_pct": 67,
+     "total_mt": 25,
+     "year": 2025,
+     "countries": 10,
+     "basis": "Kpler shipment tracking as reported by Business Standard; press-reported, not customs data",
+     "source": "Essar, quoting Business Standard",
+     "url": "https://www.essar.com/inthenews/the-charm-of-a-neglected-fuel-lng-emerged-as-a-reliable-source-of-energy-security-amid-the-west-asia-war/"
+    },
+    "cross_check": {
+     "west_asia_pct": 69,
+     "west_asia_mt": 17.5,
+     "dahej_mt": 14.8,
+     "year": 2025,
+     "source": "IANS, 6 Mar 2026",
+     "url": "https://www.lokmattimes.com/business/nearly-69-pc-of-indias-lng-imports-linked-to-strait-of-hormuz-report-1/amp"
+    },
+    "terminals": "Eight regasification terminals, about 52.7 Mt/y combined capacity (LNG Prime, citing PPAC)",
+    "terminals_url": "https://lngprime.com/?p=187360"
+   }
+  },
+  "refining": {
+   "title": "Crude oil refining capacity, share of world",
+   "note": "Crude refining, not gas processing. It matters here because refineries are a major source of LPG.",
+   "rows": [
+    {
+     "c": "China",
+     "pct": 18.1
+    },
+    {
+     "c": "United States",
+     "pct": 17.5
+    },
+    {
+     "c": "Russia",
+     "pct": 6.5
+    },
+    {
+     "c": "India",
+     "pct": 4.7
+    },
+    {
+     "c": "South Korea",
+     "pct": 3.4
+    },
+    {
+     "c": "Saudi Arabia",
+     "pct": 3.2
+    }
+   ],
+   "source": "BNEF, via Business Today (5 Oct 2026)",
+   "url": "https://www.businesstoday.in/world/story/global-refining-capacity-is-becoming-a-key-factor-in-fuel-market-security-559351-2026-10-05",
+   "cross_check": "Energy Institute Statistical Review 2026, via BOFIT: China and the US each hold about 18% of world capacity",
+   "cross_url": "https://www.bofit.fi/en/monitoring/weekly/2026/vw202628_2/"
+  }
  }
 }
