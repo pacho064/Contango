@@ -105,3 +105,5 @@
 .gs-st .src{font:11px/1.5 'IBM Plex Mono',monospace;color:#667389}
 @media(max-width:900px){.gs-story{grid-template-columns:1fr}.gs-stage{display:none}.gs-st{min-height:0;opacity:1;transform:none;padding:26px 0;border-bottom:1px solid var(--border)}}
 @media(prefers-reduced-motion:reduce){.gs-st,.gs-scene,.gs-scene .dr,.gs-scene .fd,.gs-rail i{transition:none}.gs-scene .dr{stroke-dashoffset:0}.gs-scene .fd{opacity:1}}
+.gs-waffle{max-width:230px}.gs-waffle .wf{transition:filter .15s}.gs-waffle .wf:hover{filter:brightness(1.35);stroke:#e8eef6;stroke-width:1.2}
+.gs-wfl{margin-top:10px;font:11px/1.45 var(--mono);color:#667389;max-width:230px}
