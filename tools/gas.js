@@ -110,11 +110,11 @@ Promise.all([get('data/gas-world.json'),get('data/gas-storage.json'),get('data/f
     var start=new Date(S[0].gas_day+'T00:00:00Z'),off=(start.getUTCDay()+6)%7;
     ['Mon','Wed','Fri'].forEach(function(d,i){var t=sv('text',{x:0,y:20+i*2*(cell+gap)+11,fill:'#667389','font-size':9});t.textContent=d;hm.appendChild(t);});
     function colr(v){var m=Math.max(-20,Math.min(20,v))/20;if(m<0){return 'rgba(228,81,63,'+(0.18+(-m)*0.82).toFixed(2)+')';}return 'rgba(91,141,239,'+(0.18+m*0.82).toFixed(2)+')';}
-    var mnLast=-1;S.forEach(function(s,i){var idx=i+off,c=Math.floor(idx/7),r=idx%7,diff=s.full_pct-s.range_5y_mean_computed;var rc=sv('rect',{x:30+c*(cell+gap),y:20+r*(cell+gap),width:cell,height:cell,rx:3,fill:colr(diff)});var tt=sv('title',{});tt.textContent=s.gas_day+': '+f1(s.full_pct)+'% full, '+(diff>0?'+':'')+f1(diff)+' points vs five-year average (computed)';rc.appendChild(tt);hm.appendChild(rc);
+    var mnLast=-1;S.forEach(function(s,i){var idx=i+off,c=Math.floor(idx/7),r=idx%7,diff=s.full_pct-s.range_5y_mean_computed;var rc=sv('rect',{x:30+c*(cell+gap),y:20+r*(cell+gap),width:cell,height:cell,rx:3,fill:window.gsThermal(s.full_pct/100)});var tt=sv('title',{});tt.textContent=s.gas_day+': '+f1(s.full_pct)+'% full, '+(diff>0?'+':'')+f1(diff)+' points vs five-year average (computed)';rc.appendChild(tt);hm.appendChild(rc);
       var mo=+s.gas_day.slice(5,7);if(mo!==mnLast&&r<=3){mnLast=mo;var t=sv('text',{x:30+c*(cell+gap),y:12,fill:'#667389','font-size':10});t.textContent=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][mo-1];hm.appendChild(t);}});
-    [].forEach.call(hm.querySelectorAll('rect'),function(r,i){var s=S[i];if(!s)return;var d=s.full_pct-s.range_5y_mean_computed;r.setAttribute('data-tip',s.gas_day+'|'+f1(s.full_pct)+'% full|'+(d>=0?'+':'')+f1(d)+' points against the five-year average (computed)');r.setAttribute('data-c',d<0?'#e4513f':'#5b8def');});
+    [].forEach.call(hm.querySelectorAll('rect'),function(r,i){var s=S[i];if(!s)return;var d=s.full_pct-s.range_5y_mean_computed;r.setAttribute('data-tip',s.gas_day+'|'+f1(s.full_pct)+'% full|'+(d>=0?'+':'')+f1(d)+' points against the five-year average (computed)');r.setAttribute('data-c',window.gsThermal(s.full_pct/100));});
     $('gs-heat').appendChild(hm);
-    var hl=$('gs-heat-leg');[['rgba(228,81,63,1)','20 points below average or more'],['rgba(228,81,63,.4)','a little below'],['rgba(91,141,239,.4)','a little above'],['rgba(91,141,239,1)','20 points above or more']].forEach(function(x){var s=h('span');var i=h('i');i.style.background=x[0];s.appendChild(i);s.appendChild(document.createTextNode(x[1]));hl.appendChild(s);});
+    var hl=$('gs-heat-leg');var gs=h('span','gf-grad');gs.appendChild(h('span',null,'empty'));var gi=h('i');gi.style.background=window.gsThermalCSS;gs.appendChild(gi);gs.appendChild(h('span',null,'full'));hl.appendChild(gs);
     reveal($('gs-s-chart').parentNode);
   }else{$('gs-s-lede').textContent='EU storage data did not load.';}
 
@@ -142,10 +142,10 @@ Promise.all([get('data/gas-world.json'),get('data/gas-storage.json'),get('data/f
       var P=T.products[i],tot={};
       P.importers.forEach(function(r){r.top_origins.forEach(function(o){tot[o.origin]=(tot[o.origin]||0)+o.usd;});});
       var cols=Object.keys(tot).filter(function(k){return !/nes$/.test(k);}).sort(function(a,b){return tot[b]-tot[a];}).slice(0,10);
-      var tb=h('table');var hd=h('tr');hd.appendChild(h('th','r','Buyer'));cols.forEach(function(c){hd.appendChild(h('th',null,c.replace('Russian Federation','Russia').replace('United Arab Emirates','UAE').replace('USA','US')));});tb.appendChild(hd);
+      var tb=h('table');var hd=h('tr');hd.appendChild(h('th','r','Buyer'));cols.forEach(function(c){hd.appendChild(h('th',null,(GULF.test(c)?'\u25c6 ':'')+c.replace('Russian Federation','Russia').replace('United Arab Emirates','UAE').replace('USA','US')));});tb.appendChild(hd);
       P.importers.forEach(function(r){var tr=h('tr');var th=h('th','r',r.importer+(r.basis?' †':''));th.appendChild(h('span','yr',r.year));tr.appendChild(th);
         cols.forEach(function(c){var o=r.top_origins.filter(function(x){return x.origin===c;})[0];var td=h('td',o?null:'e');
-          if(o){var p=o.share_pct_computed||0;var gulf=GULF.test(c);td.textContent=p>=1?Math.round(p):'<1';td.style.background=(gulf?'rgba(228,81,63,':'rgba(91,141,239,')+(0.12+Math.min(p,70)/70*0.85).toFixed(2)+')';
+          if(o){var p=o.share_pct_computed||0;var gulf=GULF.test(c);td.textContent=p>=1?Math.round(p):'<1';var tt=Math.min(p,70)/70;td.style.background=window.gsThermal(tt);td.style.color=tt>.55?'#111':'#fff';
             td.title=r.importer+' from '+c+': '+f1(p)+'% of its '+P.short+' imports, US$'+(o.usd/1e9).toFixed(2)+' billion'+(o.tonnes?', '+(o.tonnes/1e9).toFixed(2)+' million tonnes':'');}
           else td.textContent='.';tr.appendChild(td);});tb.appendChild(tr);});
       var m=$('gs-mx');m.textContent='';m.appendChild(tb);
