@@ -7,7 +7,7 @@
     <div class="gs-nums" id="gs-nums"></div>
   </div>
 </header>
-<nav class="gs-sub2" aria-label="On this page"><div><a href="#chain">Supply chain</a><a href="#map">Map</a><a href="#lng">LNG exporters</a><a href="#qatar">Qatar</a><a href="#producers">Producers</a><a href="#storage">EU storage</a><a href="#prices">Prices</a><a href="#lpg">LPG</a><a href="#buyers">Buyers</a><a href="#gaps">Not yet covered</a></div></nav>
+<nav class="gs-sub2" aria-label="On this page"><div><a href="#chain">Supply chain</a><a href="#map">Map</a><a href="#lng">LNG exporters</a><a href="#qatar">Qatar</a><a href="#producers">Producers</a><a href="#storage">EU storage</a><a href="#prices">Prices</a><a href="#lpg">LPG</a><a href="#buyers">Buyers</a><a href="#flows">Flows</a><a href="#gaps">Not yet covered</a></div></nav>
 
 <section class="gs-sec gs-story-sec" id="chain">
   <h2 class="gs-h">From wellhead to burner, in five steps.</h2>
@@ -51,13 +51,14 @@
   <h2 class="gs-h">Europe goes into winter 12 points behind last year.</h2>
   <p class="gs-lede" id="gs-s-lede"></p>
   <div class="gs-card"><h3>EU gas storage, last 12 months</h3><div id="gs-s-chart"></div><div class="gs-leg"><span><i style="background:#e8eef6"></i>This year</span><span><i style="background:#6fa8e6"></i>A year earlier</span><span><i style="background:rgba(136,150,171,.35)"></i>Five-year range</span></div><div class="gs-n" id="gs-s-src"></div></div>
-  <div class="gs-card" style="margin-top:18px"><h3>Each day against the five-year average</h3><div class="gs-n" style="margin:0 0 10px">Columns are weeks, rows are weekdays. Red means storage was below the five-year average for that day; blue means above. Computed from the series above.</div><div id="gs-heat"></div><div class="gs-leg" id="gs-heat-leg"></div></div>
+  <div class="gs-card" style="margin-top:18px"><h3>How full storage was, day by day</h3><div class="gs-n" style="margin:0 0 10px">Columns are weeks, rows are weekdays. Hotter squares are fuller tanks; hover a square for the gap to the five-year average (computed from the series above).</div><div id="gs-heat"></div><div class="gs-leg" id="gs-heat-leg"></div></div>
 </section>
 
 <section class="gs-sec" id="prices">
   <h2 class="gs-h">What gas costs in Europe and the US.</h2>
   <p class="gs-lede" id="gs-pr-lede"></p>
   <div class="gs-two" id="gs-prices"></div>
+  <div class="gs-card" style="margin-top:18px"><h3>Crude oil, for scale</h3><div class="gf-sub">WTI and Brent spot, US$ per barrel. Hover for the day's prices and the gap between them.</div><div class="gs-tabs" id="gf-oil-tabs" style="margin-top:10px"></div><div id="gf-oil"><div id="gf-oil-chart"></div></div><p class="gs-n" id="gf-oil-note"></p><p class="gs-n" id="gf-oil-src"></p></div>
 </section>
 
 <section class="gs-sec" id="lpg">
@@ -73,8 +74,16 @@
   <h2 class="gs-h">Who buys from whom.</h2>
   <p class="gs-lede" id="gs-b-lede"></p>
   <div class="gs-tabs" id="gs-b-tabs" role="tablist"></div>
-  <div class="gs-card"><div class="gs-mx" id="gs-mx"></div><div class="gs-leg"><span><i style="background:#5b8def"></i>Origin outside the Gulf</span><span><i style="background:#e4513f"></i>Gulf origin</span><span>Darker means a bigger share of that buyer's imports</span></div><div class="gs-n" id="gs-b-src"></div></div>
+  <div class="gs-card"><div class="gs-mx" id="gs-mx"></div><div class="gs-leg"><span>Share of that buyer's imports</span><span class="gf-grad"><span>0%</span><i style="background:linear-gradient(90deg,rgb(10,8,24),rgb(59,15,111),rgb(165,28,80),rgb(232,84,26),rgb(249,178,28),rgb(255,243,166))"></i><span>70% or more</span></span><span>◆ marks a Gulf origin</span></div><div class="gs-n" id="gs-b-src"></div></div>
   <div class="gs-card" style="margin-top:18px"><h3>Where the reporting buyers' imports come from</h3><div id="gs-b-tot"></div><div class="gs-n" id="gs-b-tsrc"></div></div>
+</section>
+
+<section class="gs-sec" id="flows">
+  <h2 class="gs-h">Follow the gas, buyer by buyer.</h2>
+  <p class="gs-lede">Pick a product, then click any buyer or origin to zoom in on it: what it imports, from whom, how much of it is Gulf supply, and the numbers behind it. The charts redraw from the trade file each time it is refreshed.</p>
+  <div class="gs-tabs" id="gf-tabs" role="tablist"></div>
+  <div id="gf-root"><div id="gf-stage" class="gf-stage"></div></div>
+  <p class="gs-n" id="gf-src"></p>
 </section>
 
 <section class="gs-sec" id="gaps" style="padding-bottom:70px">
