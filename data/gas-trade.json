@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-19T19:27:32Z",
+ "generated_utc": "2026-12-20T01:13:22Z",
  "source": "UN Comtrade (comtradeapi.un.org), HS 6-digit, importer reports (mirror data), all modes of transport",
  "mode": "preview",
- "note": "Origins are as reported by each importer. Exporters that do not report to Comtrade (e.g. Qatar, UAE, Oman) appear only through their buyers. Values are customs values in USD; the \"tonnes\" fields hold net weight in kilograms (divide by 1e9 for million tonnes).",
+ "note": "Origins are as reported by each importer. Exporters that do not report to Comtrade (e.g. Qatar, UAE, Oman) appear only through their buyers. Values are customs values in USD; the tonnes fields hold net weight in kilograms (divide by 1e9 for million tonnes).",
  "products": [
   {
    "hs": "271111",
@@ -595,6 +595,81 @@
      ]
     },
     {
+     "importer": "Türkiye",
+     "importer_code": 792,
+     "year": 2025,
+     "total_usd": 5834156659,
+     "total_tonnes": null,
+     "basis": "exporter_reports",
+     "basis_note": "Built from exporters' own reports; Qatar, UAE, Oman and others that do not report are missing, so this is a floor and shares are of the reported sum.",
+     "top_origins": [
+      {
+       "origin": "USA",
+       "origin_code": 842,
+       "usd": 3270711452,
+       "tonnes": 4528583364,
+       "share_pct_computed": 56.1,
+       "year": 2025
+      },
+      {
+       "origin": "Algeria",
+       "origin_code": 12,
+       "usd": 2085787010,
+       "tonnes": 3240279450,
+       "share_pct_computed": 35.8,
+       "year": 2024
+      },
+      {
+       "origin": "Nigeria",
+       "origin_code": 566,
+       "usd": 158937144,
+       "tonnes": 21907515,
+       "share_pct_computed": 2.7,
+       "year": 2025
+      },
+      {
+       "origin": "Norway",
+       "origin_code": 579,
+       "usd": 82029464,
+       "tonnes": 128094913,
+       "share_pct_computed": 1.4,
+       "year": 2025
+      },
+      {
+       "origin": "Trinidad and Tobago",
+       "origin_code": 780,
+       "usd": 74027675,
+       "tonnes": 137459140,
+       "share_pct_computed": 1.3,
+       "year": 2025
+      },
+      {
+       "origin": "Angola",
+       "origin_code": 24,
+       "usd": 67541563,
+       "tonnes": 144086250,
+       "share_pct_computed": 1.2,
+       "year": 2025
+      },
+      {
+       "origin": "Egypt",
+       "origin_code": 818,
+       "usd": 52754000,
+       "tonnes": 73042483,
+       "share_pct_computed": 0.9,
+       "year": 2025
+      },
+      {
+       "origin": "Mozambique",
+       "origin_code": 508,
+       "usd": 42368348,
+       "tonnes": 5067954,
+       "share_pct_computed": 0.7,
+       "year": 2025
+      }
+     ]
+    },
+    {
      "importer": "United Kingdom",
      "importer_code": 826,
      "year": 2025,
@@ -836,6 +911,116 @@
      ]
     },
     {
+     "importer": "Poland",
+     "importer_code": 616,
+     "year": 2025,
+     "total_usd": 2706213039,
+     "total_tonnes": null,
+     "basis": "exporter_reports",
+     "basis_note": "Built from exporters' own reports; Qatar, UAE, Oman and others that do not report are missing, so this is a floor and shares are of the reported sum.",
+     "top_origins": [
+      {
+       "origin": "USA",
+       "origin_code": 842,
+       "usd": 1629802020,
+       "tonnes": 2256602095,
+       "share_pct_computed": 60.2,
+       "year": 2025
+      },
+      {
+       "origin": "Qatar",
+       "origin_code": 634,
+       "usd": 1052613626,
+       "tonnes": 1747705976,
+       "share_pct_computed": 38.9,
+       "year": 2024
+      },
+      {
+       "origin": "Trinidad and Tobago",
+       "origin_code": 780,
+       "usd": 23797392,
+       "tonnes": 57413470,
+       "share_pct_computed": 0.9,
+       "year": 2025
+      }
+     ]
+    },
+    {
+     "importer": "Bangladesh",
+     "importer_code": 50,
+     "year": 2025,
+     "total_usd": 2601049219,
+     "total_tonnes": null,
+     "basis": "exporter_reports",
+     "basis_note": "Built from exporters' own reports; Qatar, UAE, Oman and others that do not report are missing, so this is a floor and shares are of the reported sum.",
+     "top_origins": [
+      {
+       "origin": "Qatar",
+       "origin_code": 634,
+       "usd": 1949648653,
+       "tonnes": 3758062320,
+       "share_pct_computed": 75.0,
+       "year": 2024
+      },
+      {
+       "origin": "USA",
+       "origin_code": 842,
+       "usd": 262579480,
+       "tonnes": 363564038,
+       "share_pct_computed": 10.1,
+       "year": 2025
+      },
+      {
+       "origin": "Nigeria",
+       "origin_code": 566,
+       "usd": 102897512,
+       "tonnes": 14119064,
+       "share_pct_computed": 4.0,
+       "year": 2025
+      },
+      {
+       "origin": "Indonesia",
+       "origin_code": 360,
+       "usd": 85689575,
+       "tonnes": 132468000,
+       "share_pct_computed": 3.3,
+       "year": 2025
+      },
+      {
+       "origin": "Mozambique",
+       "origin_code": 508,
+       "usd": 54024885,
+       "tonnes": 12684625,
+       "share_pct_computed": 2.1,
+       "year": 2025
+      },
+      {
+       "origin": "Malaysia",
+       "origin_code": 458,
+       "usd": 51484373,
+       "tonnes": 129178000,
+       "share_pct_computed": 2.0,
+       "year": 2025
+      },
+      {
+       "origin": "Angola",
+       "origin_code": 24,
+       "usd": 36360402,
+       "tonnes": 66736862,
+       "share_pct_computed": 1.4,
+       "year": 2025
+      },
+      {
+       "origin": "Egypt",
+       "origin_code": 818,
+       "usd": 29674000,
+       "tonnes": 41086223,
+       "share_pct_computed": 1.1,
+       "year": 2025
+      }
+     ]
+    },
+    {
      "importer": "Brazil",
      "importer_code": 76,
      "year": 2025,
@@ -952,18 +1137,18 @@
     "Bangladesh"
    ],
    "origin_totals_usd_computed": {
+    "USA": 41435781406,
     "Australia": 41087429093,
-    "USA": 36272688454,
-    "Qatar": 28693550768,
+    "Qatar": 31695813047,
     "Russian Federation": 17662869692,
-    "Malaysia": 14434431073,
-    "Indonesia": 6083415316,
+    "Malaysia": 14485915446,
+    "Indonesia": 6169104891,
+    "Algeria": 6152053830,
     "Papua New Guinea": 4474192729,
     "Areas, nes": 4260669285,
-    "Algeria": 4066266820,
     "Oman": 3932920824,
-    "Nigeria": 3437201781,
-    "Angola": 1666131735
+    "Nigeria": 3699036437,
+    "Angola": 1770033700
    }
   },
   {
@@ -1324,6 +1509,33 @@
      ]
     },
     {
+     "importer": "Türkiye",
+     "importer_code": 792,
+     "year": 2025,
+     "total_usd": 2610302669,
+     "total_tonnes": null,
+     "basis": "exporter_reports",
+     "basis_note": "Built from exporters' own reports; Qatar, UAE, Oman and others that do not report are missing, so this is a floor and shares are of the reported sum.",
+     "top_origins": [
+      {
+       "origin": "Azerbaijan",
+       "origin_code": 31,
+       "usd": 2606699929,
+       "tonnes": 7072151586,
+       "share_pct_computed": 99.9,
+       "year": 2025
+      },
+      {
+       "origin": "Mozambique",
+       "origin_code": 508,
+       "usd": 3602739,
+       "tonnes": 5403099,
+       "share_pct_computed": 0.1,
+       "year": 2025
+      }
+     ]
+    },
+    {
      "importer": "Singapore",
      "importer_code": 702,
      "year": 2025,
@@ -1445,6 +1657,25 @@
        "usd": 2132,
        "tonnes": null,
        "share_pct_computed": 0.0
+      }
+     ]
+    },
+    {
+     "importer": "Bangladesh",
+     "importer_code": 50,
+     "year": 2025,
+     "total_usd": 30634094,
+     "total_tonnes": null,
+     "basis": "exporter_reports",
+     "basis_note": "Built from exporters' own reports; Qatar, UAE, Oman and others that do not report are missing, so this is a floor and shares are of the reported sum.",
+     "top_origins": [
+      {
+       "origin": "Mozambique",
+       "origin_code": 508,
+       "usd": 30634094,
+       "tonnes": 45942556,
+       "share_pct_computed": 100.0,
+       "year": 2025
       }
      ]
     },
@@ -1599,7 +1830,7 @@
     "Canada": 9576360607,
     "Turkmenistan": 8404239705,
     "Belgium": 7546646274,
-    "Azerbaijan": 4439951379,
+    "Azerbaijan": 7046651308,
     "France": 3348457311,
     "Myanmar": 3090376068,
     "United Kingdom": 2200829082,

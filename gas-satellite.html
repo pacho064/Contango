@@ -335,6 +335,8 @@ body.embed .sn,body.embed .sf,body.embed .gg-note{display:none}body.embed .ga{he
 .ga-tabs{display:flex;gap:4px;margin:4px 0 6px}.ga-tabs button{flex:1;border:1px solid #1e2735;background:transparent;color:#8896ab;border-radius:5px;padding:5px 0;font:11px 'IBM Plex Mono',monospace;cursor:pointer}.ga-tabs button.on{background:#121c2e;color:#e8eef6;border-color:#3a5a8c}
 .ga-b.go{cursor:pointer}.ga-b.go:hover span{color:#fff;text-decoration:underline}.ga-n{font:11px/1.5 'IBM Plex Mono',monospace!important;color:#8896ab!important}
 .ga-back{border:0;background:none;color:#6fa8e6;font:11px 'IBM Plex Mono',monospace;cursor:pointer;padding:0 0 6px}
+
+.ga-l .ga-tabs{display:flex;gap:4px;margin:4px 0 6px}.ga-l .ga-tabs button{flex:1;border:1px solid #1e2735;background:transparent;color:#8896ab;border-radius:5px;padding:5px 0;font:11px 'IBM Plex Mono',monospace;cursor:pointer}.ga-l .ga-tabs button.on{background:#121c2e;color:#e8eef6;border-color:#3a5a8c}
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/site.css"><link rel="stylesheet" href="assets/cine.css">
 <body>
@@ -350,7 +352,8 @@ body.embed .sn,body.embed .sf,body.embed .gg-note{display:none}body.embed .ga{he
     <p class="ga-s" id="ga-psub"></p>
     <p class="ga-h">Layers</p>
     <div class="ga-lay" id="ga-lay" role="group" aria-label="Layers"></div>
-    <p class="ga-h">Terminals</p>
+    <p class="ga-h">Browse</p>
+    <div class="ga-tabs" id="ga-lt" role="group" aria-label="List"></div>
     <div class="ga-list" id="ga-list"></div>
   </aside>
   <div class="ga-style" id="ga-style" role="group" aria-label="Map style"></div>
@@ -552,6 +555,7 @@ body.embed .sn,body.embed .sf,body.embed .gg-note{display:none}body.embed .ga{he
         buyers.sort(function (a, b) { return b.usd - a.usd; });
         var inner = h("div"); body.appendChild(inner);
         inner.appendChild(h("h6", null, "Incoming: where " + c + "'s " + P.short + " comes from" + (im ? ", " + im.year : "")));
+        if (im && im.basis_note) inner.appendChild(h("p", "ga-n", "Built from exporters\u2019 own reports. " + im.basis_note));
         if (im) { inner.appendChild(h("p", null, usd(im.total_usd) + " imported" + (im.total_tonnes ? ", " + (im.total_tonnes / 1e9).toFixed(1) + " Mt" : "") + "."));
           var rows = im.top_origins.filter(function (o) { return !/nes$/.test(o.origin) && C[o.origin_code]; }).map(function (o) { return [cname(o.origin_code, o.origin), o.usd, f1(o.share_pct_computed) + "%", gulfCode(o.origin_code) ? RED : null, function () { push(c, self); selectCountry(o.origin_code, true, true); }]; });
           bars(inner, rows, PCOL[tabProd]);
@@ -563,7 +567,11 @@ body.embed .sn,body.embed .sf,body.embed .gg-note{display:none}body.embed .ga{he
         else if (exByC[code] || im === undefined && false) inner.appendChild(h("p", "ga-n", "No reporting buyer lists it among its top 8 origins (mirror data)."));
       }
       fill();
-      sec("Refining and gas processing"); note("Refinery and processing-plant capacity is not in the atlas yet: no verified open dataset has been added. Nothing is shown rather than an estimate.");
+      var CX = W.context || {}, rf = CX.refining && CX.refining.rows.filter(function (r) { return nm(r, code); })[0];
+      sec("Refining and gas processing");
+      if (rf) note(f1(rf.pct) + "% of world crude refining capacity (" + CX.refining.source + "). " + CX.refining.note + " Gas-processing plant capacity is not in the atlas: no verified open dataset has been added."); else note("No verified refining or gas-processing capacity is in the atlas for this country. Only the six largest crude refiners are covered, and nothing is estimated.");
+      var sil = CX.silent_importers && CX.silent_importers[c];
+      if (sil) { sec("Press-reported LNG origins, 2025"); var sd = h("div", "ga-hd"); [[sil.lng.qatar_pct + "%", "from Qatar"], [sil.lng.west_asia_pct + "%", "from West Asia (Qatar, UAE, Oman)"]].forEach(function (z) { var dd = h("div"); dd.appendChild(h("b", null, z[0])); dd.appendChild(h("span", null, z[1])); sd.appendChild(dd); }); box.appendChild(sd); note("About " + sil.lng.total_mt + " Mt from " + sil.lng.countries + " countries. " + sil.lng.basis + ". A second report puts the West Asia share at " + sil.cross_check.west_asia_pct + "% (" + sil.cross_check.west_asia_mt + " Mt). " + sil.terminals + "."); src("Press: " + sil.lng.source + "; " + sil.cross_check.source + ". Not customs data."); }
       src("Trade: UN Comtrade importer reports, mirror data; non-reporting countries absent. LNG share: " + EX.source + ". LPG: " + W.lpg.balance_src + ". Production: " + W.producers.y2025.source + ".");
     }
     // ---- relation (country pair) ----------------------------------------
@@ -594,7 +602,7 @@ body.embed .sn,body.embed .sf,body.embed .gg-note{display:none}body.embed .ga{he
       var tot = 0, rows = []; EXROWS.forEach(function (r) { if (r.hormuz) { tot += r.pct; rows.push([r.c, r.pct, r.pct + "%", RED, function () { push(name, self); selectCountry(NAME2C[r.c], true, true); }]); } });
       rows.sort(function (a, b) { return b[1] - a[1]; }); box.appendChild(h("div", "ga-big", f1(tot) + "%")); box.appendChild(h("p", null, "of 2025 global LNG exports load inside the Gulf (computed from the ACER shares)."));
       sec("Exporters behind it"); bars(box, rows, RED);
-      sec("Buyers most exposed, " + P.short); var ex = P.importers.map(function (r) { var g = r.top_origins.reduce(function (s, o) { return s + (gulfCode(o.origin_code) ? o.share_pct_computed : 0); }, 0); return [cname(r.importer_code, r.importer), g, f1(g) + "%", RED, function () { push(name, self); selectCountry(r.importer_code, true, true); }]; }).filter(function (r) { return r[1] > 0; }).sort(function (a, b) { return b[1] - a[1]; }).slice(0, 8);
+      sec("Buyers most exposed, " + P.short); var ex = P.importers.filter(function (r) { return !r.basis; }).map(function (r) { var g = r.top_origins.reduce(function (s, o) { return s + (gulfCode(o.origin_code) ? o.share_pct_computed : 0); }, 0); return [cname(r.importer_code, r.importer), g, f1(g) + "%", RED, function () { push(name, self); selectCountry(r.importer_code, true, true); }]; }).filter(function (r) { return r[1] > 0; }).sort(function (a, b) { return b[1] - a[1]; }).slice(0, 8);
       if (ex.length) bars(box, ex, RED); else note("No reporting buyer lists a Gulf origin among its top 8 for " + P.short + ".");
       sec("Terminals"); var cw = h("div", "ga-chips"); TERM.forEach(function (t, i) { if (t.hormuz) chip(cw, t.n, function () { push(name, self); flyTerm(i, true); }, RED); }); box.appendChild(cw);
       src("Share of buyer's imports from Gulf origins is computed from UN Comtrade top 8 origins. Exporter shares: " + EX.source + ".");
@@ -609,12 +617,26 @@ body.embed .sn,body.embed .sf,body.embed .gg-note{display:none}body.embed .ga{he
 
     // left panel
     var prodBox = $("ga-prod");
-    function drawProd() { prodBox.textContent = ""; T.products.forEach(function (P, i) { var b = h("button", i === st.prod ? "on" : ""); b.type = "button"; var s = h("i"); s.style.background = PCOL[i]; b.appendChild(s); b.appendChild(document.createTextNode(P.short)); b.onclick = function () { st.prod = i; drawProd(); rebuildTrade(); if (st.sel) selectCountry(st.sel); hideTip(); }; prodBox.appendChild(b); });
+    function drawProd() { prodBox.textContent = ""; T.products.forEach(function (P, i) { var b = h("button", i === st.prod ? "on" : ""); b.type = "button"; var s = h("i"); s.style.background = PCOL[i]; b.appendChild(s); b.appendChild(document.createTextNode(P.short)); b.onclick = function () { st.prod = i; drawProd(); rebuildTrade(); if (typeof drawList === "function") drawList(); if (st.sel) selectCountry(st.sel); hideTip(); }; prodBox.appendChild(b); });
       $("ga-psub").textContent = "HS " + prodData().hs + ", " + prodData().importers.length + " reporting buyers, " + (arcs.length || "") + " flows drawn. Line width is customs value; red lines start in the Gulf."; }
     var LAY = [["fill", "Countries", BLUE], ["col", "3D columns", RED], ["arc", "Trade arcs", TEAL], ["term", "Terminals", INK], ["choke", "Chokepoints", RED]];
     var layBox = $("ga-lay"); LAY.forEach(function (l) { var b = h("button", "on"); b.type = "button"; var s = h("i"); s.style.background = l[2]; b.appendChild(s); b.appendChild(document.createTextNode(l[1])); b.onclick = function () { st.vis[l[0]] = !st.vis[l[0]]; b.classList.toggle("on", st.vis[l[0]]); applyVis(); }; layBox.appendChild(b); });
-    var list = $("ga-list"), order = TERM.map(function (t, i) { return i; }).sort(function (a, b) { var ra = exByC[NAME2C[TERM[a].c]], rb = exByC[NAME2C[TERM[b].c]]; return (rb ? rb.pct : 0) - (ra ? ra.pct : 0); });
-    order.forEach(function (i) { var t = TERM[i], b = h("button"); b.type = "button"; var d = h("i"); d.style.background = t.hormuz ? RED : INK; b.appendChild(d); b.appendChild(h("span", null, t.n)); b.appendChild(h("em", null, t.c)); b.onclick = function () { flyTerm(i); }; list.appendChild(b); });
+    var list = $("ga-list"), lt = $("ga-lt"), lmode = 0;
+    function drawList() {
+      list.textContent = ""; [].forEach.call(lt.children, function (x, i) { x.classList.toggle("on", i === lmode); });
+      function row(col, name, sub, f) { var b = h("button"); b.type = "button"; var d = h("i"); d.style.background = col; b.appendChild(d); b.appendChild(h("span", null, name)); b.appendChild(h("em", null, sub)); b.onclick = f; list.appendChild(b); }
+      if (lmode === 0) { TERM.map(function (t, i) { return i; }).sort(function (a, b) { var ra = exByC[NAME2C[TERM[a].c]], rb = exByC[NAME2C[TERM[b].c]]; return (rb ? rb.pct : 0) - (ra ? ra.pct : 0); }).forEach(function (i) { var t = TERM[i]; row(t.hormuz ? RED : INK, t.n, t.c, function () { flyTerm(i, false); }); }); }
+      else if (lmode === 1) {
+        var seen = {}, rows = []; EXROWS.forEach(function (r) { var c = NAME2C[r.c]; seen[c] = 1; rows.push([c, r.pct, "exporter \u00b7 " + r.pct + "% of LNG", r.hormuz ? RED : BLUE]); });
+        var imp = {}; T.products.forEach(function (P) { P.importers.forEach(function (r) { imp[r.importer_code] = (imp[r.importer_code] || 0) + r.total_usd; }); });
+        Object.keys(imp).map(Number).filter(function (c) { return !seen[c]; }).sort(function (a, b) { return imp[b] - imp[a]; }).forEach(function (c) { rows.push([c, 0, "importer \u00b7 " + usd(imp[c]), TEAL]); });
+        rows.forEach(function (r) { row(r[3], cname(r[0]), r[2], function () { flyCountry(r[0]); }); });
+      } else {
+        arcs.forEach(function (a) { row(a.gulf ? RED : PCOL[st.prod], cname(a.from) + " \u2192 " + cname(a.to), usd(a.usd), function () { map.flyTo({ center: a.pts[Math.floor(a.pts.length / 2)], zoom: 2.6, pitch: 30, duration: reduce ? 0 : 1800, essential: true }); relation(a.from, a.to); setArcHi(a.id); }); });
+      }
+    }
+    ["Terminals", "Countries", "Routes"].forEach(function (n, i) { var b = h("button", i === 0 ? "on" : "", n); b.type = "button"; b.onclick = function () { lmode = i; drawList(); }; lt.appendChild(b); });
+    drawList();
     var sb = $("ga-style"); STYLES.forEach(function (s) { var b = h("button", s[0] === st.style ? "on" : "", s[1]); b.type = "button"; b.onclick = function () { if (st.style === s[0]) return; st.style = s[0]; [].forEach.call(sb.children, function (c) { c.classList.toggle("on", c === b); }); map.setStyle(s[2]); }; sb.appendChild(b); });
     var key = $("ga-key"); [[ramp(20, true), "Gulf origin, via Hormuz"], [ramp(20, false), "Other exporter"], [TEAL, "Reporting buyer"]].forEach(function (k) { var s = h("span"); var i = h("i"); i.style.background = k[0]; s.appendChild(i); s.appendChild(document.createTextNode(k[1])); key.appendChild(s); }); key.appendChild(h("span", "ga-keyn", "Column height and line width scale with volume"));
     // search

@@ -1,5 +1,5 @@
 {
- "_updated": "2026-12-19T19:28:17Z",
+ "_updated": "2026-12-20T01:14:29Z",
  "files": [
   {
    "file": "data/free-prices.json",
@@ -7,7 +7,7 @@
    "how": "Automatic, weekdays every 15 minutes",
    "max_age_hours": 72,
    "stamp": "2026-12-19T00:10:15Z",
-   "age_hours": 19.3,
+   "age_hours": 25.1,
    "status": "fresh"
   },
   {
@@ -16,7 +16,7 @@
    "how": "Automatic, weekdays. Some fields inside are hand-typed",
    "max_age_hours": 96,
    "stamp": "2026-12-18T21:41:24.392387Z",
-   "age_hours": 21.8,
+   "age_hours": 27.6,
    "status": "fresh"
   },
   {
@@ -25,7 +25,7 @@
    "how": "Automatic, daily",
    "max_age_hours": 72,
    "stamp": "2026-12-16T03:50:19Z",
-   "age_hours": 87.6,
+   "age_hours": 93.4,
    "status": "stale"
   },
   {
@@ -34,7 +34,7 @@
    "how": "Automatic, daily",
    "max_age_hours": 72,
    "stamp": "2026-12-19T13:33:28Z",
-   "age_hours": 5.9,
+   "age_hours": 11.7,
    "status": "fresh"
   },
   {
@@ -42,8 +42,8 @@
    "label": "Latest headlines",
    "how": "Automatic, every 2 hours",
    "max_age_hours": 12,
-   "stamp": "2026-12-19T16:55:42Z",
-   "age_hours": 2.5,
+   "stamp": "2026-12-19T21:10:56Z",
+   "age_hours": 4.1,
    "status": "fresh"
   },
   {
@@ -51,8 +51,8 @@
    "label": "Critical-minerals headlines",
    "how": "Automatic, every 3 hours",
    "max_age_hours": 12,
-   "stamp": "2026-12-19T17:13:38Z",
-   "age_hours": 2.2,
+   "stamp": "2026-12-19T21:34:05Z",
+   "age_hours": 3.7,
    "status": "fresh"
   },
   {
@@ -61,7 +61,7 @@
    "how": "Automatic, monthly",
    "max_age_hours": 1080,
    "stamp": "2026-12-19T17:40:01Z",
-   "age_hours": 1.8,
+   "age_hours": 7.6,
    "status": "fresh"
   },
   {
@@ -69,7 +69,7 @@
    "label": "Gas buyer matrix (UN Comtrade)",
    "how": "Automatic, monthly",
    "max_age_hours": 1080,
-   "stamp": "2026-12-19T19:27:32Z",
+   "stamp": "2026-12-20T01:13:22Z",
    "age_hours": 0.0,
    "status": "fresh"
   },
@@ -79,7 +79,7 @@
    "how": "By hand, monthly (Aramco publishes about the 5th)",
    "max_age_hours": 960,
    "stamp": "2026-12-19",
-   "age_hours": 19.5,
+   "age_hours": 25.2,
    "status": "fresh"
   },
   {
@@ -88,7 +88,7 @@
    "how": "By hand, after each IEA report",
    "max_age_hours": 840,
    "stamp": "2026-12-19",
-   "age_hours": 19.5,
+   "age_hours": 25.2,
    "status": "fresh"
   },
   {
@@ -97,7 +97,7 @@
    "how": "By hand, monthly",
    "max_age_hours": 840,
    "stamp": "2026-12-19",
-   "age_hours": 19.5,
+   "age_hours": 25.2,
    "status": "fresh"
   },
   {
@@ -106,7 +106,7 @@
    "how": "By hand",
    "max_age_hours": 1440,
    "stamp": "2026-12-07",
-   "age_hours": 307.5,
+   "age_hours": 313.2,
    "status": "fresh"
   },
   {
@@ -115,7 +115,7 @@
    "how": "Built by script",
    "max_age_hours": 1440,
    "stamp": "2026-12-07",
-   "age_hours": 307.5,
+   "age_hours": 313.2,
    "status": "fresh"
   },
   {
@@ -124,7 +124,7 @@
    "how": "By hand, when EI, GIIGNL or Argus publish",
    "max_age_hours": 2880,
    "stamp": "2026-12-19",
-   "age_hours": 19.5,
+   "age_hours": 25.2,
    "status": "fresh"
   },
   {
@@ -133,7 +133,7 @@
    "how": "By hand, yearly when new Comtrade data is complete",
    "max_age_hours": 9600,
    "stamp": "2026-12-14",
-   "age_hours": 139.5,
+   "age_hours": 145.2,
    "status": "fresh"
   }
  ]

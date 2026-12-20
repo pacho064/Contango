@@ -41,3 +41,5 @@ body.embed .sn,body.embed .sf,body.embed .gg-note{display:none}body.embed .ga{he
 .ga-tabs{display:flex;gap:4px;margin:4px 0 6px}.ga-tabs button{flex:1;border:1px solid #1e2735;background:transparent;color:#8896ab;border-radius:5px;padding:5px 0;font:11px 'IBM Plex Mono',monospace;cursor:pointer}.ga-tabs button.on{background:#121c2e;color:#e8eef6;border-color:#3a5a8c}
 .ga-b.go{cursor:pointer}.ga-b.go:hover span{color:#fff;text-decoration:underline}.ga-n{font:11px/1.5 'IBM Plex Mono',monospace!important;color:#8896ab!important}
 .ga-back{border:0;background:none;color:#6fa8e6;font:11px 'IBM Plex Mono',monospace;cursor:pointer;padding:0 0 6px}
+
+.ga-l .ga-tabs{display:flex;gap:4px;margin:4px 0 6px}.ga-l .ga-tabs button{flex:1;border:1px solid #1e2735;background:transparent;color:#8896ab;border-radius:5px;padding:5px 0;font:11px 'IBM Plex Mono',monospace;cursor:pointer}.ga-l .ga-tabs button.on{background:#121c2e;color:#e8eef6;border-color:#3a5a8c}
