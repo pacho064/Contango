@@ -1,6 +1,6 @@
 {
   "_note": "Written by news_feed.py. Headlines, links and times belong to the named outlets; Contango adds no analysis. Inclusion is not endorsement or verification.",
-  "_updated": "2026-12-20T00:49:40Z",
+  "_updated": "2026-12-20T07:57:07Z",
   "sources": [
     {
       "id": "aljazeera",
@@ -18,7 +18,7 @@
       "origin": "US",
       "status": "ok",
       "feed_used": "https://rss.nytimes.com/services/xml/rss/nyt/MiddleEast.xml",
-      "items_seen": 25,
+      "items_seen": 24,
       "items_kept": 7,
       "error": null
     },
@@ -29,7 +29,7 @@
       "status": "ok",
       "feed_used": "https://news.google.com/rss/search?q=site%3Areuters.com+%28Hormuz+OR+Iran+OR+%22Red+Sea%22+OR+Houthi+OR+%22Persian+Gulf%22+OR+%22Bab+el-Mandeb%22+OR+OPEC+OR+Saudi+OR+Iraq%29+when%3A2d&hl=en-US&gl=US&ceid=US:en",
       "items_seen": 100,
-      "items_kept": 10,
+      "items_kept": 11,
       "error": null
     },
     {
@@ -38,8 +38,8 @@
       "origin": "Iran",
       "status": "ok",
       "feed_used": "https://news.google.com/rss/search?q=site%3Atasnimnews.ir+%28Hormuz+OR+Gulf+OR+oil+OR+sanctions+OR+navy%29+when%3A2d&hl=en-US&gl=US&ceid=US:en",
-      "items_seen": 13,
-      "items_kept": 7,
+      "items_seen": 11,
+      "items_kept": 5,
       "error": null
     },
     {
@@ -48,7 +48,7 @@
       "origin": "Lebanon",
       "status": "ok",
       "feed_used": "https://news.google.com/rss/search?q=site%3Aalmayadeen.net+%28Hormuz+OR+Iran+OR+%22Red+Sea%22+OR+Houthi+OR+%22Persian+Gulf%22+OR+%22Bab+el-Mandeb%22+OR+OPEC+OR+Saudi+OR+Iraq%29+when%3A2d&hl=en-US&gl=US&ceid=US:en",
-      "items_seen": 98,
+      "items_seen": 100,
       "items_kept": 15,
       "error": null
     },
@@ -58,7 +58,7 @@
       "origin": "US",
       "status": "ok",
       "feed_used": "https://news.google.com/rss/search?q=site%3Acriticalthreats.org+%22Iran+Update%22+when%3A7d&hl=en-US&gl=US&ceid=US:en",
-      "items_seen": 9,
+      "items_seen": 10,
       "items_kept": 8,
       "error": null
     }
@@ -100,13 +100,47 @@
   ],
   "items": [
     {
+      "t": "2026-12-20T07:39:13Z",
+      "source": "tasnim",
+      "source_name": "Tasnim News Agency",
+      "origin": "Iran",
+      "title": "Two More Tankers Catch Fire in Strait of Hormuz",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOajZHdlRMNzZubm9UZU5uMUp3ZDJBTHozaHVRb2FTcU92Um9KLWtLNmhZRW1OZUc3R19nelJSWm02blRsWTNsNjZPWDhtckNMb3NQS2lreWxQc0xXSDBWNU9BM3F1b3hkbDZENDNtUE1kZXNyRGNicE43YUU0ZzY5ZGJlWWNUTi05M1g5V3BuM2lNel9DaVRYc1JoS2xmcWxnNXfSAacBQVVfeXFMTXlIRVRscHVSS1pRN0FGT0lrdFBvT3Z2MldtcHpBSU9KV2llWE5nUjBGUGxGUTJ2aUN3TU5sbHQtaHMySmg5OUplTUtRc09qU1FnTVhpVjFfYmJRYWV3OGtzN1ZFd1ZEenM5dUI0UTBmVTI0VVVlWmZ0ZDRhNVN6SGdWZEloTmZqR0U1ZEVjWGFzdHBpdWxISktRMHhwZGpoMFN1cGtyZkk?oc=5",
+      "tags": [
+        "hormuz"
+      ]
+    },
+    {
+      "t": "2026-12-20T01:41:09Z",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "origin": "Qatar",
+      "title": "13 year old Iranian girl invades pitch to hug favourite player",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/13-year-old-iranian-girl-invades-pitch-to-hug-favourite-player?traffic_source=rss",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2026-12-20T01:00:05Z",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "origin": "Qatar",
+      "title": "Iraqi militias protest government disarmament order",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order?traffic_source=rss",
+      "tags": [
+        "gulf"
+      ]
+    },
+    {
       "t": "2026-12-20T00:00:26Z",
       "source": "aljazeera",
       "source_name": "Al Jazeera",
       "origin": "Qatar",
-      "title": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
+      "title": "Iran war live: Rubio says no closer to ending conflict, Hormuz flows at 80%",
       "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
       "tags": [
+        "hormuz",
         "iran"
       ]
     },
@@ -156,14 +190,13 @@
       ]
     },
     {
-      "t": "2026-12-19T20:02:06Z",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "origin": "Qatar",
-      "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
-      "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
+      "t": "2026-12-19T20:49:25Z",
+      "source": "reuters",
+      "source_name": "Reuters",
+      "origin": "UK",
+      "title": "UAE president, Israeli PM discuss bilateral ties in phone call",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNG5QTzhEOFpYazNaX2ZGU1dxY2ZOX1QxcnJFcWY4Q1FvOVNDZ3ZlS1BfdG5aMUhpYVE3Qlk0aWk5U19iMFlPckVQaUM0N2VMTk5NS01JQ19FR2RYWWNINlRJVUZyc3ZSNG42cnNGbXpwTlZwajY1UVBIWmN3OVlJX3F2UjJqUzY1bW4yTXFjV1RTOUJDbHlMZlFqUnY1ZmoxRTB3M3VJWHVwMkhsUktSYkFn?oc=5",
       "tags": [
-        "red_sea",
         "gulf"
       ]
     },
@@ -188,18 +221,6 @@
       "tags": [
         "hormuz",
         "iran"
-      ]
-    },
-    {
-      "t": "2026-12-19T17:19:35Z",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "origin": "Qatar",
-      "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
-      "tags": [
-        "red_sea",
-        "gulf"
       ]
     },
     {
@@ -326,6 +347,17 @@
       ]
     },
     {
+      "t": "2026-12-19T05:36:01Z",
+      "source": "reuters",
+      "source_name": "Reuters",
+      "origin": "UK",
+      "title": "Iran's economy is under siege, but resisting collapse",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaHJCZkhaOTl3eGE0YVoyX0ZwLXhqd1UzaTcyblJnaFdiRFpuZVNkbEczRGtoWlNkaW1hS1JWMlk5aS1heDBpR3NtdHNPMEZSMllWZkt6MGg2UThrZkRWUk9zOGgxNDNncVJUVEFDUFk5YWoxXzZDcE5FdV9xaHlWdGU2YnQyMmt0a0lIT1VTMVlmMHRwRXBLU0UzRkRKY1NGRmpv?oc=5",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
       "t": "2026-12-18T23:07:24Z",
       "source": "almayadeen",
       "source_name": "Al Mayadeen",
@@ -380,17 +412,6 @@
       "tags": [
         "iran",
         "gulf"
-      ]
-    },
-    {
-      "t": "2026-12-18T18:22:31Z",
-      "source": "reuters",
-      "source_name": "Reuters",
-      "origin": "UK",
-      "title": "Iran's economy is under siege, but resisting collapse",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaHJCZkhaOTl3eGE0YVoyX0ZwLXhqd1UzaTcyblJnaFdiRFpuZVNkbEczRGtoWlNkaW1hS1JWMlk5aS1heDBpR3NtdHNPMEZSMllWZkt6MGg2UThrZkRWUk9zOGgxNDNncVJUVEFDUFk5YWoxXzZDcE5FdV9xaHlWdGU2YnQyMmt0a0lIT1VTMVlmMHRwRXBLU0UzRkRKY1NGRmpv?oc=5",
-      "tags": [
-        "iran"
       ]
     },
     {
@@ -478,39 +499,6 @@
       "origin": "Iran",
       "title": "Tasnim Analysis: IRGC to Adopt Tougher, Broader Response to Violating Vessels",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSUR2Y2kzQnVYRTYtMkZlQy1ZdU55a213T2FYWldLc2FLN1ZLS3U5WkU3THZsa3BCTnZ4UjAyQjl2Ym9FWklzS3ZTWkk1a2ctSTBkemk4YzE0VTdqZWRMRXVvWHNmbl9uNW52LWxObHM3djZyb0Q3UlZrb05ObTUxR2NTeW5KRkpHazNjeG4zWnlHZUxHLUtiemZNbGJtVmUzU05Uem1MdERLWjFjV2JjdjBwLW5OR0pmMXVBbzZZSHRDRk85eWhz0gHMAUFVX3lxTE84R1V6UXM1bVItM1RNX3R1RkFEWmo5Q2luZE10V2hHS3JKWExUTVhfTzR0MWhQaXRIZEpKOUhWRGFhQXJXcFA0bHQtaDRUWGpBTmRmM2FoQmM1Njg5WFo4eWI5X3V5N3N5QVpwNG5FM0prU3dNZ3lwM2NNby1jOG9ZeXAwaEF6dnZ2NkZGUXpNOWZOZkpIdGVxUU52Rng0ODk3OVhaUnlwaTgtS0FMblhpZmh4S3B2RFBCS2xFQmhlSDAzem9kd3ZrXzRWSQ?oc=5",
-      "tags": [
-        "iran"
-      ]
-    },
-    {
-      "t": "2026-12-18T06:38:05Z",
-      "source": "tasnim",
-      "source_name": "Tasnim News Agency",
-      "origin": "Iran",
-      "title": "Three More Vessels Hit by Sea Mines in Strait of Hormuz",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOUFZUmkyaXBBRDB2VnpsM1A1NjgtbnctYlRqTnVxZFl2clpicGZ0YjlxRUdqenNQVmVhemt3cjcwVXpxUEJXamVQcjQ3X1NjbWc1MU05bi0za0VsZWtzVDNwQ1U1SlEyeXpNakNScW05bUNnNktlUDBXR3QyOTAxdEFKc0kwN2NlLUtwWVpMb3Ffa3A0NlhwQ3hxSnFBTkRGR1MtWEthWDBGS0Y00gGyAUFVX3lxTFBSNDNPN2NaYzhUckpZeEYtMEVoVWZWUWdPdWFWbk5fa3VpU2Q0VHZDb01pZG41a3N5aWRndWhoZ3ktSjlKX0lBbVR4WTRrdjNzWHNNWWFnUWJEM05nREJ1QnJTRlZvRnlzdkNackh4eXg1QmJoRVdvenUyN185VGQxd3JXNENUN3IyZlJhNGFtVnhxWXU2eWs4ZGhTMUt3WTlzQTdSUlZFeGxiWFdlQ2t3ZHc?oc=5",
-      "tags": [
-        "hormuz"
-      ]
-    },
-    {
-      "t": "2026-12-18T05:45:41Z",
-      "source": "tasnim",
-      "source_name": "Tasnim News Agency",
-      "origin": "Iran",
-      "title": "Araqchi: Iran to Resist US Pressure Until It Accepts Dignified Deal to End War",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaC1vaGQ1eXhsUzJMNERUbEM2VG9NQzg3aEpVZHRhWTZaZ3Y0WXRkQzJPZERMdXNSMUo2Rk9ic0lLNHN2S29FSHZ4dk5zYWdIZ25mNE9qZDVMaVJjc0RwblV3bWNSV0w0WURUT01ENTZEX0hMX1NJdEkyYjBSUzZGUFJlcUpKWnIyM2lyWGQxQ0VHeGhEYlhMc3BMY3VUZFdmWG9FN2VaLUE3M2h4R0xWZVV1em5PdkIwYmRPSXVHTTNnQ0tBWVQwRzd30gHPAUFVX3lxTE9mM3djU0YyT0wtbDhBdjlLYWRYQ1UtdUdmM0hwRGpycTlRMVRTZk5DcEdqd3VZSUhlamFMWExNQVZuSXVseXVwNGpuYmNoSkhmclI5YVZFemFUVEVIS1dHWUs5d01rOGN5ejU0SU1zZGFyVklTMFVRUkJrTjQ0OFI5TWtLdkRIaG9xQkhmUVRuOE81Z2tXQmpfMnFLSzlSQjRWVE1XWm5RVmdYNjh3U1YtWmw3M3VyaXRtZlgxTUt2VHh5dVZjdi1tWURkUFJ5Zw?oc=5",
-      "tags": [
-        "iran"
-      ]
-    },
-    {
-      "t": "2026-12-18T04:55:36Z",
-      "source": "tasnim",
-      "source_name": "Tasnim News Agency",
-      "origin": "Iran",
-      "title": "Iranian Spokesman Condemns US Use of Civilian Areas to Shield Troops",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNU0IyZkNTdmFKRkpkakhlR0oyWUpfT1U4T2h5UHFXSWFhTEJnZ3FhMVg0QWxucXJFZE1Fc21fY3FyczR0a1NtQUVNZ29nUmdJcDRPVFhoamZFV3BaaGlTUm9vRE1VQjEyN3V1UzZxa0JJNTl1WVVDTUxsX0JsaDl5Q0VwdzZzUjRwdjJJbHJuaHR6V1l1aXNnVFJ1ODFzeGVQTEZYdFY5MFRfUU92dUZBUllualFPLTVaNEU1YUdR0gHDAUFVX3lxTE9rUVpLcGttazhkRm80b0RVSWg4THVqNEJ6X0FwOHdEY1FoUlM2bDd2MVpuRFRVZkEycG96OXUxTWtMVlpYaDVzMEpwd1pYWjJJZjhTdkVMbHI5ZS1aRmlhaHJUNFRIbnNpaGlnYzJLNVk2V3VwOVl6WTAyUHdjZzVxcGpmTmJxemQyR0UwRXk4SE05dGMtT09ucjFid0xQQzQ1ODRDV2lBQXAyWGFCLWJubHItYmlCaV8xOXZfVkJqc3UzYw?oc=5",
       "tags": [
         "iran"
       ]
