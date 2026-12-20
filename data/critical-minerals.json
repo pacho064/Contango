@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-19T17:40:01Z",
+ "generated_utc": "2026-12-20T02:07:01Z",
  "source": "UN Comtrade (comtradeapi.un.org), HS 6-digit, all modes of transport, world as second partner",
  "mode": "authenticated",
  "commodities": [
@@ -86,6 +86,53 @@
       "total_from_world_row": true
      }
     ]
+   },
+   "world_exports": {
+    "year": 2025,
+    "reporters_count": 33,
+    "coverage": "all reporters",
+    "total_reported_usd_computed": 281394877,
+    "top_exporters": [
+     {
+      "reporter": "China",
+      "reporter_code": 156,
+      "usd": 140540513,
+      "share_pct_computed": 49.9
+     },
+     {
+      "reporter": "Thailand",
+      "reporter_code": 764,
+      "usd": 79782886,
+      "share_pct_computed": 28.4
+     },
+     {
+      "reporter": "Netherlands",
+      "reporter_code": 528,
+      "usd": 20486746,
+      "share_pct_computed": 7.3
+     },
+     {
+      "reporter": "Japan",
+      "reporter_code": 392,
+      "usd": 12962226,
+      "share_pct_computed": 4.6
+     },
+     {
+      "reporter": "Rep. of Korea",
+      "reporter_code": 410,
+      "usd": 8637403,
+      "share_pct_computed": 3.1
+     },
+     {
+      "reporter": "Singapore",
+      "reporter_code": 702,
+      "usd": 7636559,
+      "share_pct_computed": 2.7
+     }
+    ],
+    "china_share_pct_computed": 49.9,
+    "top3_share_pct_computed": 85.6,
+    "hhi_computed": 3394
    },
    "china_monthly": {
     "latest_period": "202412",
@@ -245,6 +292,53 @@
      }
     ]
    },
+   "world_exports": {
+    "year": 2025,
+    "reporters_count": 43,
+    "coverage": "all reporters",
+    "total_reported_usd_computed": 1534076607,
+    "top_exporters": [
+     {
+      "reporter": "Malaysia",
+      "reporter_code": 458,
+      "usd": 484533526,
+      "share_pct_computed": 31.6
+     },
+     {
+      "reporter": "China",
+      "reporter_code": 156,
+      "usd": 347669859,
+      "share_pct_computed": 22.7
+     },
+     {
+      "reporter": "USA",
+      "reporter_code": 842,
+      "usd": 218158320,
+      "share_pct_computed": 14.2
+     },
+     {
+      "reporter": "Japan",
+      "reporter_code": 392,
+      "usd": 165168150,
+      "share_pct_computed": 10.8
+     },
+     {
+      "reporter": "France",
+      "reporter_code": 251,
+      "usd": 60209942,
+      "share_pct_computed": 3.9
+     },
+     {
+      "reporter": "Germany",
+      "reporter_code": 276,
+      "usd": 51131229,
+      "share_pct_computed": 3.3
+     }
+    ],
+    "china_share_pct_computed": 22.7,
+    "top3_share_pct_computed": 68.5,
+    "hhi_computed": 1877
+   },
    "china_monthly": {
     "latest_period": "202412",
     "last12_usd_computed": 377003232,
@@ -402,6 +496,53 @@
       "total_from_world_row": true
      }
     ]
+   },
+   "world_exports": {
+    "year": 2025,
+    "reporters_count": 99,
+    "coverage": "all reporters",
+    "total_reported_usd_computed": 4568550379,
+    "top_exporters": [
+     {
+      "reporter": "China",
+      "reporter_code": 156,
+      "usd": 2989676244,
+      "share_pct_computed": 65.4
+     },
+     {
+      "reporter": "Japan",
+      "reporter_code": 392,
+      "usd": 431248497,
+      "share_pct_computed": 9.4
+     },
+     {
+      "reporter": "Germany",
+      "reporter_code": 276,
+      "usd": 247418759,
+      "share_pct_computed": 5.4
+     },
+     {
+      "reporter": "USA",
+      "reporter_code": 842,
+      "usd": 140924044,
+      "share_pct_computed": 3.1
+     },
+     {
+      "reporter": "Philippines",
+      "reporter_code": 608,
+      "usd": 89612190,
+      "share_pct_computed": 2.0
+     },
+     {
+      "reporter": "Switzerland",
+      "reporter_code": 757,
+      "usd": 86424585,
+      "share_pct_computed": 1.9
+     }
+    ],
+    "china_share_pct_computed": 65.4,
+    "top3_share_pct_computed": 80.3,
+    "hhi_computed": 4428
    },
    "china_monthly": {
     "latest_period": "202412",
@@ -561,6 +702,53 @@
      }
     ]
    },
+   "world_exports": {
+    "year": 2025,
+    "reporters_count": 57,
+    "coverage": "all reporters",
+    "total_reported_usd_computed": 410018875,
+    "top_exporters": [
+     {
+      "reporter": "China",
+      "reporter_code": 156,
+      "usd": 177730979,
+      "share_pct_computed": 43.3
+     },
+     {
+      "reporter": "Madagascar",
+      "reporter_code": 450,
+      "usd": 29799346,
+      "share_pct_computed": 7.3
+     },
+     {
+      "reporter": "United Rep. of Tanzania",
+      "reporter_code": 834,
+      "usd": 28873305,
+      "share_pct_computed": 7.0
+     },
+     {
+      "reporter": "Germany",
+      "reporter_code": 276,
+      "usd": 25855042,
+      "share_pct_computed": 6.3
+     },
+     {
+      "reporter": "Brazil",
+      "reporter_code": 76,
+      "usd": 23933237,
+      "share_pct_computed": 5.8
+     },
+     {
+      "reporter": "Netherlands",
+      "reporter_code": 528,
+      "usd": 21629198,
+      "share_pct_computed": 5.3
+     }
+    ],
+    "china_share_pct_computed": 43.3,
+    "top3_share_pct_computed": 57.7,
+    "hhi_computed": 2149
+   },
    "china_monthly": {
     "latest_period": "202412",
     "last12_usd_computed": 179320779,
@@ -718,6 +906,53 @@
       "total_from_world_row": true
      }
     ]
+   },
+   "world_exports": {
+    "year": 2025,
+    "reporters_count": 45,
+    "coverage": "all reporters",
+    "total_reported_usd_computed": 2965661877,
+    "top_exporters": [
+     {
+      "reporter": "Chile",
+      "reporter_code": 152,
+      "usd": 1917382187,
+      "share_pct_computed": 64.7
+     },
+     {
+      "reporter": "Argentina",
+      "reporter_code": 32,
+      "usd": 649889032,
+      "share_pct_computed": 21.9
+     },
+     {
+      "reporter": "Rep. of Korea",
+      "reporter_code": 410,
+      "usd": 115809032,
+      "share_pct_computed": 3.9
+     },
+     {
+      "reporter": "Indonesia",
+      "reporter_code": 360,
+      "usd": 76430722,
+      "share_pct_computed": 2.6
+     },
+     {
+      "reporter": "China",
+      "reporter_code": 156,
+      "usd": 58161446,
+      "share_pct_computed": 2.0
+     },
+     {
+      "reporter": "Netherlands",
+      "reporter_code": 528,
+      "usd": 32398242,
+      "share_pct_computed": 1.1
+     }
+    ],
+    "china_share_pct_computed": 2.0,
+    "top3_share_pct_computed": 90.5,
+    "hhi_computed": 4689
    },
    "china_monthly": {
     "latest_period": "202412",
@@ -877,6 +1112,53 @@
      }
     ]
    },
+   "world_exports": {
+    "year": 2025,
+    "reporters_count": 44,
+    "coverage": "all reporters",
+    "total_reported_usd_computed": 2108683372,
+    "top_exporters": [
+     {
+      "reporter": "China",
+      "reporter_code": 156,
+      "usd": 498960392,
+      "share_pct_computed": 23.7
+     },
+     {
+      "reporter": "Canada",
+      "reporter_code": 124,
+      "usd": 332810503,
+      "share_pct_computed": 15.8
+     },
+     {
+      "reporter": "Indonesia",
+      "reporter_code": 360,
+      "usd": 158008053,
+      "share_pct_computed": 7.5
+     },
+     {
+      "reporter": "Malaysia",
+      "reporter_code": 458,
+      "usd": 147156184,
+      "share_pct_computed": 7.0
+     },
+     {
+      "reporter": "USA",
+      "reporter_code": 842,
+      "usd": 140860301,
+      "share_pct_computed": 6.7
+     },
+     {
+      "reporter": "Belgium",
+      "reporter_code": 56,
+      "usd": 131178493,
+      "share_pct_computed": 6.2
+     }
+    ],
+    "china_share_pct_computed": 23.7,
+    "top3_share_pct_computed": 46.9,
+    "hhi_computed": 1096
+   },
    "china_monthly": {
     "latest_period": "202412",
     "last12_usd_computed": 252167780,
@@ -1034,6 +1316,53 @@
       "total_from_world_row": true
      }
     ]
+   },
+   "world_exports": {
+    "year": 2025,
+    "reporters_count": 46,
+    "coverage": "all reporters",
+    "total_reported_usd_computed": 1299216374,
+    "top_exporters": [
+     {
+      "reporter": "Dem. Rep. of the Congo",
+      "reporter_code": 180,
+      "usd": 1012688136,
+      "share_pct_computed": 77.9
+     },
+     {
+      "reporter": "Belgium",
+      "reporter_code": 56,
+      "usd": 104707546,
+      "share_pct_computed": 8.1
+     },
+     {
+      "reporter": "China",
+      "reporter_code": 156,
+      "usd": 95917633,
+      "share_pct_computed": 7.4
+     },
+     {
+      "reporter": "Namibia",
+      "reporter_code": 516,
+      "usd": 30055205,
+      "share_pct_computed": 2.3
+     },
+     {
+      "reporter": "United Kingdom",
+      "reporter_code": 826,
+      "usd": 19774091,
+      "share_pct_computed": 1.5
+     },
+     {
+      "reporter": "Netherlands",
+      "reporter_code": 528,
+      "usd": 10559631,
+      "share_pct_computed": 0.8
+     }
+    ],
+    "china_share_pct_computed": 7.4,
+    "top3_share_pct_computed": 93.4,
+    "hhi_computed": 6204
    },
    "china_monthly": {
     "latest_period": "202412",
@@ -1193,6 +1522,53 @@
      }
     ]
    },
+   "world_exports": {
+    "year": 2025,
+    "reporters_count": 35,
+    "coverage": "all reporters",
+    "total_reported_usd_computed": 520992063,
+    "top_exporters": [
+     {
+      "reporter": "China",
+      "reporter_code": 156,
+      "usd": 189656205,
+      "share_pct_computed": 36.4
+     },
+     {
+      "reporter": "Germany",
+      "reporter_code": 276,
+      "usd": 72186458,
+      "share_pct_computed": 13.9
+     },
+     {
+      "reporter": "Rep. of Korea",
+      "reporter_code": 410,
+      "usd": 56163192,
+      "share_pct_computed": 10.8
+     },
+     {
+      "reporter": "USA",
+      "reporter_code": 842,
+      "usd": 37193378,
+      "share_pct_computed": 7.1
+     },
+     {
+      "reporter": "Canada",
+      "reporter_code": 124,
+      "usd": 31970891,
+      "share_pct_computed": 6.1
+     },
+     {
+      "reporter": "Japan",
+      "reporter_code": 392,
+      "usd": 26752081,
+      "share_pct_computed": 5.1
+     }
+    ],
+    "china_share_pct_computed": 36.4,
+    "top3_share_pct_computed": 61.0,
+    "hhi_computed": 1808
+   },
    "china_monthly": {
     "latest_period": "202412",
     "last12_usd_computed": 392720858,
@@ -1351,6 +1727,53 @@
      }
     ]
    },
+   "world_exports": {
+    "year": 2025,
+    "reporters_count": 34,
+    "coverage": "all reporters",
+    "total_reported_usd_computed": 637604353,
+    "top_exporters": [
+     {
+      "reporter": "Thailand",
+      "reporter_code": 764,
+      "usd": 269144099,
+      "share_pct_computed": 42.2
+     },
+     {
+      "reporter": "Rep. of Korea",
+      "reporter_code": 410,
+      "usd": 106117308,
+      "share_pct_computed": 16.6
+     },
+     {
+      "reporter": "Malaysia",
+      "reporter_code": 458,
+      "usd": 73432587,
+      "share_pct_computed": 11.5
+     },
+     {
+      "reporter": "India",
+      "reporter_code": 699,
+      "usd": 66854854,
+      "share_pct_computed": 10.5
+     },
+     {
+      "reporter": "Singapore",
+      "reporter_code": 702,
+      "usd": 31499704,
+      "share_pct_computed": 4.9
+     },
+     {
+      "reporter": "Türkiye",
+      "reporter_code": 792,
+      "usd": 19825635,
+      "share_pct_computed": 3.1
+     }
+    ],
+    "china_share_pct_computed": 2.1,
+    "top3_share_pct_computed": 70.4,
+    "hhi_computed": 2353
+   },
    "china_monthly": {
     "latest_period": "202409",
     "last12_usd_computed": null,
@@ -1482,6 +1905,53 @@
      }
     ]
    },
+   "world_exports": {
+    "year": 2025,
+    "reporters_count": 26,
+    "coverage": "all reporters",
+    "total_reported_usd_computed": 415268080,
+    "top_exporters": [
+     {
+      "reporter": "Thailand",
+      "reporter_code": 764,
+      "usd": 162702662,
+      "share_pct_computed": 39.2
+     },
+     {
+      "reporter": "Bolivia (Plurinational State of)",
+      "reporter_code": 68,
+      "usd": 103997652,
+      "share_pct_computed": 25.0
+     },
+     {
+      "reporter": "Türkiye",
+      "reporter_code": 792,
+      "usd": 72353081,
+      "share_pct_computed": 17.4
+     },
+     {
+      "reporter": "Australia",
+      "reporter_code": 36,
+      "usd": 37060508,
+      "share_pct_computed": 8.9
+     },
+     {
+      "reporter": "Kazakhstan",
+      "reporter_code": 398,
+      "usd": 5194675,
+      "share_pct_computed": 1.3
+     },
+     {
+      "reporter": "Oman",
+      "reporter_code": 512,
+      "usd": 5000122,
+      "share_pct_computed": 1.2
+     }
+    ],
+    "china_share_pct_computed": 0.0,
+    "top3_share_pct_computed": 81.6,
+    "hhi_computed": 2554
+   },
    "china_monthly": {
     "latest_period": "202407",
     "last12_usd_computed": null,
@@ -1590,6 +2060,53 @@
      }
     ]
    },
+   "world_exports": {
+    "year": 2025,
+    "reporters_count": 42,
+    "coverage": "all reporters",
+    "total_reported_usd_computed": 329592142,
+    "top_exporters": [
+     {
+      "reporter": "Rwanda",
+      "reporter_code": 646,
+      "usd": 65144226,
+      "share_pct_computed": 19.8
+     },
+     {
+      "reporter": "Kazakhstan",
+      "reporter_code": 398,
+      "usd": 62254946,
+      "share_pct_computed": 18.9
+     },
+     {
+      "reporter": "Bolivia (Plurinational State of)",
+      "reporter_code": 68,
+      "usd": 58048176,
+      "share_pct_computed": 17.6
+     },
+     {
+      "reporter": "Australia",
+      "reporter_code": 36,
+      "usd": 35969510,
+      "share_pct_computed": 10.9
+     },
+     {
+      "reporter": "Spain",
+      "reporter_code": 724,
+      "usd": 27477376,
+      "share_pct_computed": 8.3
+     },
+     {
+      "reporter": "Portugal",
+      "reporter_code": 620,
+      "usd": 22199794,
+      "share_pct_computed": 6.7
+     }
+    ],
+    "china_share_pct_computed": 0.0,
+    "top3_share_pct_computed": 56.3,
+    "hhi_computed": 1319
+   },
    "china_monthly": {
     "latest_period": "202404",
     "last12_usd_computed": null,
@@ -1688,6 +2205,53 @@
      }
     ]
    },
+   "world_exports": {
+    "year": 2025,
+    "reporters_count": 36,
+    "coverage": "all reporters",
+    "total_reported_usd_computed": 155120114,
+    "top_exporters": [
+     {
+      "reporter": "China",
+      "reporter_code": 156,
+      "usd": 117335725,
+      "share_pct_computed": 75.6
+     },
+     {
+      "reporter": "United Kingdom",
+      "reporter_code": 826,
+      "usd": 11392263,
+      "share_pct_computed": 7.3
+     },
+     {
+      "reporter": "USA",
+      "reporter_code": 842,
+      "usd": 5419689,
+      "share_pct_computed": 3.5
+     },
+     {
+      "reporter": "Israel",
+      "reporter_code": 376,
+      "usd": 3958000,
+      "share_pct_computed": 2.6
+     },
+     {
+      "reporter": "Canada",
+      "reporter_code": 124,
+      "usd": 3073101,
+      "share_pct_computed": 2.0
+     },
+     {
+      "reporter": "France",
+      "reporter_code": 251,
+      "usd": 2943824,
+      "share_pct_computed": 1.9
+     }
+    ],
+    "china_share_pct_computed": 75.6,
+    "top3_share_pct_computed": 86.5,
+    "hhi_computed": 5809
+   },
    "china_monthly": {
     "latest_period": "202412",
     "last12_usd_computed": 50711518,
@@ -1763,18 +2327,5 @@
    }
   }
  ],
- "errors": [
-  "280530 world_exports: no exporter rows; 2025 -> all reporters: 33 raw rows, none usable | major reporters: 27 raw rows, none usable | major reporters in chunks: 27 raw rows, none usable ; 2024 -> all reporters: 32 raw rows, none usable | major reporters: 26 raw rows, none usable | major reporters in chunks: 26 raw rows, none usable",
-  "284690 world_exports: no exporter rows; 2025 -> all reporters: 43 raw rows, none usable | major reporters: 33 raw rows, none usable | major reporters in chunks: 33 raw rows, none usable ; 2024 -> all reporters: 49 raw rows, none usable | major reporters: 34 raw rows, none usable | major reporters in chunks: 34 raw rows, none usable",
-  "850511 world_exports: no exporter rows; 2025 -> all reporters: 99 raw rows, none usable | major reporters: 49 raw rows, none usable | major reporters in chunks: 49 raw rows, none usable ; 2024 -> all reporters: 103 raw rows, none usable | major reporters: 48 raw rows, none usable | major reporters in chunks: 48 raw rows, none usable",
-  "250410 world_exports: no exporter rows; 2025 -> all reporters: 57 raw rows, none usable | major reporters: 41 raw rows, none usable | major reporters in chunks: 41 raw rows, none usable ; 2024 -> all reporters: 69 raw rows, none usable | major reporters: 44 raw rows, none usable | major reporters in chunks: 44 raw rows, none usable",
-  "283691 world_exports: no exporter rows; 2025 -> all reporters: 45 raw rows, none usable | major reporters: 37 raw rows, none usable | major reporters in chunks: 37 raw rows, none usable ; 2024 -> all reporters: 47 raw rows, none usable | major reporters: 37 raw rows, none usable | major reporters in chunks: 37 raw rows, none usable",
-  "810520 world_exports: no exporter rows; 2025 -> all reporters: 44 raw rows, none usable | major reporters: 35 raw rows, none usable | major reporters in chunks: 35 raw rows, none usable ; 2024 -> all reporters: 46 raw rows, none usable | major reporters: 34 raw rows, none usable | major reporters in chunks: 34 raw rows, none usable",
-  "282200 world_exports: no exporter rows; 2025 -> all reporters: 46 raw rows, none usable | major reporters: 36 raw rows, none usable | major reporters in chunks: 36 raw rows, none usable ; 2024 -> all reporters: 47 raw rows, none usable | major reporters: 35 raw rows, none usable | major reporters in chunks: 35 raw rows, none usable",
-  "811292 world_exports: no exporter rows; 2025 -> all reporters: 35 raw rows, none usable | major reporters: 29 raw rows, none usable | major reporters in chunks: 29 raw rows, none usable ; 2024 -> all reporters: 42 raw rows, none usable | major reporters: 31 raw rows, none usable | major reporters in chunks: 31 raw rows, none usable",
-  "811010 world_exports: no exporter rows; 2025 -> all reporters: 34 raw rows, none usable | major reporters: 30 raw rows, none usable | major reporters in chunks: 30 raw rows, none usable ; 2024 -> all reporters: 41 raw rows, none usable | major reporters: 34 raw rows, none usable | major reporters in chunks: 34 raw rows, none usable",
-  "261710 world_exports: no exporter rows; 2025 -> all reporters: 26 raw rows, none usable | major reporters: 18 raw rows, none usable | major reporters in chunks: 18 raw rows, none usable ; 2024 -> all reporters: 29 raw rows, none usable | major reporters: 22 raw rows, none usable | major reporters in chunks: 22 raw rows, none usable",
-  "261100 world_exports: no exporter rows; 2025 -> all reporters: 42 raw rows, none usable | major reporters: 31 raw rows, none usable | major reporters in chunks: 31 raw rows, none usable ; 2024 -> all reporters: 37 raw rows, none usable | major reporters: 29 raw rows, none usable | major reporters in chunks: 29 raw rows, none usable",
-  "810194 world_exports: no exporter rows; 2025 -> all reporters: 36 raw rows, none usable | major reporters: 30 raw rows, none usable | major reporters in chunks: 30 raw rows, none usable ; 2024 -> all reporters: 34 raw rows, none usable | major reporters: 28 raw rows, none usable | major reporters in chunks: 28 raw rows, none usable"
- ]
+ "errors": []
 }
