@@ -1,6 +1,6 @@
 {
   "_note": "Written by news_feed.py. Headlines, links and times belong to the named outlets; Contango adds no analysis. Inclusion is not endorsement or verification.",
-  "_updated": "2026-12-20T19:57:39Z",
+  "_updated": "2026-12-20T23:25:32Z",
   "sources": [
     {
       "id": "aljazeera",
@@ -29,7 +29,7 @@
       "status": "ok",
       "feed_used": "https://news.google.com/rss/search?q=site%3Areuters.com+%28Hormuz+OR+Iran+OR+%22Red+Sea%22+OR+Houthi+OR+%22Persian+Gulf%22+OR+%22Bab+el-Mandeb%22+OR+OPEC+OR+Saudi+OR+Iraq%29+when%3A2d&hl=en-US&gl=US&ceid=US:en",
       "items_seen": 100,
-      "items_kept": 12,
+      "items_kept": 10,
       "error": null
     },
     {
@@ -49,7 +49,7 @@
       "status": "ok",
       "feed_used": "https://news.google.com/rss/search?q=site%3Aalmayadeen.net+%28Hormuz+OR+Iran+OR+%22Red+Sea%22+OR+Houthi+OR+%22Persian+Gulf%22+OR+%22Bab+el-Mandeb%22+OR+OPEC+OR+Saudi+OR+Iraq%29+when%3A2d&hl=en-US&gl=US&ceid=US:en",
       "items_seen": 100,
-      "items_kept": 16,
+      "items_kept": 12,
       "error": null
     },
     {
@@ -99,6 +99,17 @@
     }
   ],
   "items": [
+    {
+      "t": "2026-12-20T20:19:08Z",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "origin": "Qatar",
+      "title": "Who is Iran’s new oil minister, Hamid Bovard?",
+      "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
+      "tags": [
+        "iran"
+      ]
+    },
     {
       "t": "2026-12-20T18:20:37Z",
       "source": "reuters",
@@ -175,17 +186,6 @@
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVlhmNk1pa1ZxNzlUQXlJaXNCQTNJZmJFODlkZ2twVFhQYzdSWG0xX3c3UkJHOWZ3cHhSWEJNU0M4TjZ6dFlhM056dVhKNlRvelZBMC05WVhVYkNSOVZWVkp0TmVrWEtCRFF5VS1RZUpWdW1BUWE0RUc2ZmhRX3RCZG5td0diWXdoWnpyOEhvV24xUm1lVnVwTWdyckR4cXVib3lmQ1Z0OC1oYnhKTk5JenU0Q01WZw?oc=5",
       "tags": [
         "gulf"
-      ]
-    },
-    {
-      "t": "2026-12-20T14:58:40Z",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "origin": "Qatar",
-      "title": "Explosion near Tehran kills two in suspected assassination",
-      "url": "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination?traffic_source=rss",
-      "tags": [
-        "iran"
       ]
     },
     {
@@ -300,17 +300,6 @@
       ]
     },
     {
-      "t": "2026-12-19T17:31:24Z",
-      "source": "almayadeen",
-      "source_name": "Al Mayadeen",
-      "origin": "Lebanon",
-      "title": "In Flux with Trita Parsi: War on Iran, deterrence and the future of West Asia",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeno1MTdfZUNqU1pYRVphcjJMN2xFQktXdEhEbS00bUhyZXFEY1dvbkRXamp0UUZUYWx0NGY1Vlo1OUZGT2pMNmdxSC01eFBTVGxVcUZzSUNfU3hBMjNvR19USnlIUDZxOGx6aXFwaXlGUjVfTXMwU3Z1eHhWOTlJdmZDc3ZueGtoT0JTWmxpNmFqQWNNWFdvUnNVUC0zVVk?oc=5",
-      "tags": [
-        "iran"
-      ]
-    },
-    {
       "t": "2026-12-19T17:23:25Z",
       "source": "almayadeen",
       "source_name": "Al Mayadeen",
@@ -374,17 +363,6 @@
       "origin": "Lebanon",
       "title": "Congress 'opposing' war on Iran amid Israeli lobby influence | Excl.",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQajd5aDRrejk0ZXkzRFBnN0VmQWZPSU90QllKSDI3cFBFSS00YTRZNGtSYXN2d1YyaU13ZXhWZExzMEM2QURxZ0ZpWFdyNTVOMEJncjlTZlVVYVJnX1hFVUd0SnFlaFFUbTlSRGxNLVdVYVhxR1FGcmVPWXk0WXhNcS10d09JazdadVBjSWlWUWZtUUpvV1Q5NlNfZEg4RTh0blg4UmkwQi0?oc=5",
-      "tags": [
-        "iran"
-      ]
-    },
-    {
-      "t": "2026-12-19T13:12:53Z",
-      "source": "almayadeen",
-      "source_name": "Al Mayadeen",
-      "origin": "Lebanon",
-      "title": "Democrats plan first 100 days in Congress, target war on Iran",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOM0VzQy1rQ1VIRnh5NlJ6VkJSYksxUzdwdTFGcG44cER0SzdJZ2hGTTBsUUdleVhHU2ZIcWxzZ0dVTFRWelgyeUVaWE5meTQ1U2UtbnRMYkVDcjVIUWZsTXlqa2wxWWVwQkFyMnZHWjZRWmwxRDhkcG1RT1BfSTAtRDdDaFBfbEh6dWI3QWhlMklITnpJdy1ETnZLelVSUXd3UWFMbEhPQVQ?oc=5",
       "tags": [
         "iran"
       ]
@@ -454,51 +432,6 @@
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaHJCZkhaOTl3eGE0YVoyX0ZwLXhqd1UzaTcyblJnaFdiRFpuZVNkbEczRGtoWlNkaW1hS1JWMlk5aS1heDBpR3NtdHNPMEZSMllWZkt6MGg2UThrZkRWUk9zOGgxNDNncVJUVEFDUFk5YWoxXzZDcE5FdV9xaHlWdGU2YnQyMmt0a0lIT1VTMVlmMHRwRXBLU0UzRkRKY1NGRmpv?oc=5",
       "tags": [
         "iran"
-      ]
-    },
-    {
-      "t": "2026-12-18T23:07:24Z",
-      "source": "almayadeen",
-      "source_name": "Al Mayadeen",
-      "origin": "Lebanon",
-      "title": "US-Israeli aggression, EU complicity fuel Gulf insecurity: Baghaei",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbWZ6cUFyaEZLbTlnMk5jbDh6UWl0YnlGOFpwNlM5Y1FRRW92VHlrYW1ScGNUSG9DX09wb0dXQlRwLTJXRjRwZFBqYy1vdXlma2sxR0dRYmlBbDlQYnlsU2tnS0kxMVBFYWxEVnlBRF8tQkgyUEYwUDZ0OXY5TjZaYXhDckxOVHB3dHBlNUJjc2tUOXV5UFJSaE9KVkptR2RkbnNoOE5SYTg?oc=5",
-      "tags": [
-        "gulf"
-      ]
-    },
-    {
-      "t": "2026-12-18T21:33:27Z",
-      "source": "reuters",
-      "source_name": "Reuters",
-      "origin": "UK",
-      "title": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUW5wRElJS0ZhZ2RVMjVEdThDZVhKY2JybUxoTjBnRUZXcVFYYWRsSlB2YTZCay10TW0zaVZHN08zUlZxcDYzRVdoYnpRNGRzR3RxT2dFaFJnRlpKc1A5ZjdjLU9xZWRBNXo0alUxNll1MjRmZVRkaVVDV1lkTjlkcjVIcjFwcVdzcWtpb1hvcVZjZGJJSWJmOHZhNDlhSkxqRndfVXZ6Y2pPSlJ1aE43OS1WT0xnbVVxVUswOUc4c0Nudw?oc=5",
-      "tags": [
-        "red_sea",
-        "gulf"
-      ]
-    },
-    {
-      "t": "2026-12-18T20:30:52Z",
-      "source": "almayadeen",
-      "source_name": "Al Mayadeen",
-      "origin": "Lebanon",
-      "title": "'We are killing kids': US airman dead by suicide amid US war on Iran",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWXVKam1SVGgtWk5TOVdpLWt4UjNpTTRMbGxWZHRfd0h5MTZ3U0FwYVNlZHM4RU1nalF2R0FQSHdoQ1lzMGE5S0ZycUl3cFdHdzVzWXdpNTgxMm94Nk9hQTZ6NDd6Q3BZcFRHZ1cxVXVocWdnRlFvSXdYMTFwd0lGUlFpdzh0RkIxR0NwMUUzSmNiZXgzT2dLQ2dsX29jd2hmWE9yQ1dXM20?oc=5",
-      "tags": [
-        "iran"
-      ]
-    },
-    {
-      "t": "2026-12-18T20:04:18Z",
-      "source": "reuters",
-      "source_name": "Reuters",
-      "origin": "UK",
-      "title": "Iraq militia rejects weapons confiscations, defying prime minister",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQc0NPMmlhXzN1blpDMVBvQmtaN0k1RTRrX3VNQzBsazd6b045X0VzcGxNalB4UjcyeWJ6TzNSbS11cWJaRkI1cDNOZXJRcUwwNEsxY2VTUURieG1oVmZnX2tZODVPejVJNjdVOEZmM1lCM1FsNEJ0WjVPM01Yd3VUV1U5c0c4Sm9jM3kwblJTN2NvNGhpX3lWc3Z6emlMcG4xZU1XeVNmRFlPdmpnUFhaallLV1Mwc0ptTWNBS1dvQjRwYk92SHM0SA?oc=5",
-      "tags": [
-        "gulf"
       ]
     },
     {
