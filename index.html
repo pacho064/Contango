@@ -546,68 +546,6 @@ body{overflow-x:clip}
     </div>
     <div class="mx-links" id="mx-links"></div>
   </section>
-
-  
-
-  
-
-  <section class="sec two" aria-label="Price and traffic charts">
-    <div class="box">
-      <div class="bh"><h3>Brent and WTI, daily spot</h3><span class="meta" id="oil-meta"></span></div>
-      <div class="bb">
-        <div class="rng" id="oil-rng"><button data-n="30">1M</button><button data-n="90">3M</button><button data-n="250" class="on">1Y</button><button data-n="0">All</button></div>
-        <div id="oil-chart"></div>
-        <div class="legendrow"><span><i style="border-color:var(--navy)"></i>Brent</span><span><i style="border-color:var(--teal)"></i>WTI</span></div>
-        <p class="note" id="oil-note"></p>
-      </div>
-    </div>
-    <div class="box">
-      <div class="bh"><h3>Vessels per day, last 60 days</h3><span class="meta" id="vs-meta"></span></div>
-      <div class="bb">
-        <div id="vs-chart"></div>
-        <div class="legendrow" id="vs-leg"></div>
-        <p class="note">Daily vessel counts by passage (IMF PortWatch, AIS-derived). Counts are vessels, not barrels.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="sec two" aria-label="Gas storage and critical minerals">
-    <div class="box">
-      <div class="bh"><h3>EU gas storage against last year and the five-year range</h3><span class="meta" id="gas-meta"></span></div>
-      <div class="bb">
-        <div id="gas-chart"></div>
-        <div class="legendrow"><span><i style="border-color:var(--navy)"></i>This year</span><span><i class="dash" style="border-color:var(--ink-3)"></i>Same day last year</span><span><i class="band"></i>Five-year range</span></div>
-        <p class="note" id="gas-note"></p>
-      </div>
-    </div>
-    <div class="box">
-      <div class="bh"><h3>China's share of US imports, critical minerals</h3><span class="meta" id="cm-meta"></span></div>
-      <div class="bb">
-        <div id="cm-chart"></div>
-        <p class="note">Share of the dollar value of US imports declared as coming from China, latest year per commodity, from UN Comtrade (computed). <a href="critical-minerals.html" style="color:var(--navy);text-decoration:underline">Full trade data</a></p>
-      </div>
-    </div>
-  </section>
-
-  
-
-  <section class="sec cols">
-    <div class="box" aria-labelledby="news-h">
-      <div class="bh"><h3 id="news-h">Headlines</h3><span class="meta" id="news-when"></span></div>
-      <div class="bb">
-        <div class="daily" id="news-daily" style="display:none"></div>
-        <div class="chips" id="news-chips"></div>
-        <div id="news-list"></div>
-        <button class="more" id="news-more" type="button" style="display:none">Show more headlines</button>
-        <p class="note" id="news-note"></p>
-      </div>
-    </div>
-    <div class="box" aria-labelledby="px-h">
-      <div class="bh"><h3 id="px-h">Benchmarks and output</h3><span class="meta">each row dated</span></div>
-      <div class="bb" id="px-body"></div>
-    </div>
-  </section>
-
   <section class="sec" id="explore" aria-labelledby="ex-h">
     <div class="sh"><h2 id="ex-h">Explore the tracker</h2></div>
     <div class="ex">
@@ -775,7 +713,7 @@ function renderGulf(){
   if(!rows.length){dv.appendChild(el('div','empty','Official prices have not loaded.'));$('dv-meta').textContent='';return;}
   var max=Math.max.apply(null,rows.map(function(e){return Math.abs(e.diff);}).concat([12]));
   rows.sort(function(a,b){return a.diff-b.diff;});
-  rows.forEach(function(e){var r=el('div','dv-row');r.appendChild(el('span',null,e.grade));var t=el('div','dv-t'),b=el('div','dv-b'),w=Math.abs(e.diff)/max*50;b.style.width=w+'%';b.style.background=e.diff<0?'#b33000':'#4a7c6f';if(e.diff<0)b.style.right='50%';else b.style.left='50%';t.appendChild(b);r.appendChild(t);r.appendChild(el('span','dv-v',(e.diff>0?'+':'\u2212')+Math.abs(e.diff).toFixed(2)));dv.appendChild(r);});
+  rows.forEach(function(e){var r=el('div','dv-row');r.appendChild(el('span',null,e.grade));var t=el('div','dv-t'),b=el('div','dv-b'),w=Math.abs(e.diff)/max*50;b.style.width=w+'%';b.style.background=ContangoCharts.thermal(.2+.65*Math.abs(e.diff)/max);if(e.diff<0)b.style.right='50%';else b.style.left='50%';t.appendChild(b);r.appendChild(t);r.appendChild(el('span','dv-v',(e.diff>0?'+':'\u2212')+Math.abs(e.diff).toFixed(2)));dv.appendChild(r);});
   dv.appendChild(el('p','note','$ per barrel against Oman/Dubai (Murban against Dubai). A discount means the producer is cutting its price to hold buyers.'));
   $('dv-meta').textContent=(o.cycle_label||'')+' · as reported';
 }
@@ -1001,7 +939,7 @@ function renderOil(){
   var s=[{name:'Brent',color:'#1d4480',points:pts(o.brent),area:true,endLabel:null}];
   if(Array.isArray(o.wti)&&o.wti.length>1)s.push({name:'WTI',color:'#4a7c6f',points:pts(o.wti)});
   s.forEach(function(x){var l=x.points[x.points.length-1];if(l)x.endLabel='$'+l.y.toFixed(2);});
-  charts.oil=ContangoCharts.line(host,{series:s,height:250,yFormat:function(v){return'$'+(Math.round(v*100)/100);},label:'Brent and WTI daily spot prices',matchWithin:4*86400000});
+  charts.oil=ContangoCharts.line(host,{series:s,height:250,yFormat:function(v){return'$'+(Math.round(v*100)/100);},label:'Brent and WTI daily spot prices',matchWithin:4*86400000,delta:true});
   var last=o.brent[o.brent.length-1];
   $('oil-meta').textContent='EIA · to '+day(last[0]);
   $('oil-note').textContent='EIA spot prices (Europe Brent, Cushing WTI) at their observation dates; the EIA publishes with a lag of several days. Live quotes, when available, appear in the ticker and the price list.';
@@ -1042,12 +980,12 @@ function renderMinerals(){
   var rows=[];
   if(cm&&Array.isArray(cm.commodities))cm.commodities.forEach(function(c){
     var u=c.us_imports;if(!u||!u.series||!u.series.length)return;var s=u.series[u.series.length-1];
-    if(ok(s.china_share_pct_computed))rows.push({label:c.name,sub:'HS '+c.hs+' · '+u.latest_year,value:s.china_share_pct_computed,color:s.china_share_pct_computed>=50?'#b33000':null});
+    if(ok(s.china_share_pct_computed))rows.push({label:c.name,sub:'HS '+c.hs+' · '+u.latest_year,value:s.china_share_pct_computed,color:null});
   });
   if(!rows.length){host.appendChild(el('div','empty','Mineral trade data has not loaded yet. It refreshes monthly from UN Comtrade.'));$('cm-meta').textContent='';return;}
   rows.sort(function(a,b){return b.value-a.value;});
   rows=rows.slice(0,8);
-  ContangoCharts.hbars(host,{items:rows,max:100,format:function(v){return v.toFixed(0)+'%';}});
+  ContangoCharts.hbars(host,{items:rows,max:100,heat:true,heatMax:100,format:function(v){return v.toFixed(0)+'%';}});
   $('cm-meta').textContent='UN Comtrade · refreshed '+day(cm.generated_utc);
 }
 
