@@ -1,6 +1,6 @@
 {
   "_note": "Written by news_feed.py. Headlines, links and times belong to the named outlets; Contango adds no analysis. Inclusion is not endorsement or verification.",
-  "_updated": "2026-12-20T23:25:32Z",
+  "_updated": "2026-12-21T05:20:39Z",
   "sources": [
     {
       "id": "aljazeera",
@@ -9,7 +9,7 @@
       "status": "ok",
       "feed_used": "https://www.aljazeera.com/xml/rss/all.xml",
       "items_seen": 25,
-      "items_kept": 3,
+      "items_kept": 5,
       "error": null
     },
     {
@@ -18,8 +18,8 @@
       "origin": "US",
       "status": "ok",
       "feed_used": "https://rss.nytimes.com/services/xml/rss/nyt/MiddleEast.xml",
-      "items_seen": 25,
-      "items_kept": 7,
+      "items_seen": 26,
+      "items_kept": 8,
       "error": null
     },
     {
@@ -29,7 +29,7 @@
       "status": "ok",
       "feed_used": "https://news.google.com/rss/search?q=site%3Areuters.com+%28Hormuz+OR+Iran+OR+%22Red+Sea%22+OR+Houthi+OR+%22Persian+Gulf%22+OR+%22Bab+el-Mandeb%22+OR+OPEC+OR+Saudi+OR+Iraq%29+when%3A2d&hl=en-US&gl=US&ceid=US:en",
       "items_seen": 100,
-      "items_kept": 10,
+      "items_kept": 12,
       "error": null
     },
     {
@@ -38,7 +38,7 @@
       "origin": "Iran",
       "status": "ok",
       "feed_used": "https://news.google.com/rss/search?q=site%3Atasnimnews.ir+%28Hormuz+OR+Gulf+OR+oil+OR+sanctions+OR+navy%29+when%3A2d&hl=en-US&gl=US&ceid=US:en",
-      "items_seen": 12,
+      "items_seen": 14,
       "items_kept": 5,
       "error": null
     },
@@ -58,8 +58,8 @@
       "origin": "US",
       "status": "ok",
       "feed_used": "https://news.google.com/rss/search?q=site%3Acriticalthreats.org+%22Iran+Update%22+when%3A7d&hl=en-US&gl=US&ceid=US:en",
-      "items_seen": 10,
-      "items_kept": 8,
+      "items_seen": 9,
+      "items_kept": 7,
       "error": null
     }
   ],
@@ -100,6 +100,85 @@
   ],
   "items": [
     {
+      "t": "2026-12-21T04:47:03Z",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "origin": "Qatar",
+      "title": "Israel suspected in Iranian scientist assassination",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/israel-suspected-in-iranian-scientist-assassination?traffic_source=rss",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2026-12-21T03:41:30Z",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "origin": "Qatar",
+      "title": "Iraq, Kurdish authorities reach border deal amid tensions",
+      "url": "https://www.aljazeera.com/news/2026/12/21/iraq-kurdish-authorities-reach-border-deal-amid-tensions?traffic_source=rss",
+      "tags": [
+        "gulf"
+      ]
+    },
+    {
+      "t": "2026-12-21T02:25:07Z",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "origin": "Qatar",
+      "title": "Saudi-led coalition releases video of Houthi missile interceptions",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions?traffic_source=rss",
+      "tags": [
+        "red_sea",
+        "gulf"
+      ]
+    },
+    {
+      "t": "2026-12-21T01:06:03Z",
+      "source": "reuters",
+      "source_name": "Reuters",
+      "origin": "UK",
+      "title": "Two vessels struck by projectiles in Strait of Hormuz, UKMTO says",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQnQxWFJGMHBCNjRrZm9Wc3pXMDZTaVRUX2tWMTdvSkZUVXdlSnpjRnZFU1pReHViamVweUh5RXdrbGpmWFZWMTNKejVVSjZwOTdqTE5zUENTamRxV2JTTE81Yy1UVFJJS2RrdVNkT1kwLU5OTk94NUJPOVNZbTV5RnhxYUIxTzhDZ3FDSDBYTzRmT0Q5QkI4M2xWOE1MdVdBZGdoZWx1RlFQdlMwYnV0a1RR?oc=5",
+      "tags": [
+        "hormuz"
+      ]
+    },
+    {
+      "t": "2026-12-21T00:00:00Z",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "origin": "Qatar",
+      "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2026-12-20T23:39:24Z",
+      "source": "nyt",
+      "source_name": "The New York Times",
+      "origin": "US",
+      "title": "Iran Bans Grand Theft Auto VI, Citing Violence and Criminal Themes",
+      "url": "https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2026-12-20T23:01:14Z",
+      "source": "reuters",
+      "source_name": "Reuters",
+      "origin": "UK",
+      "title": "Saudi-led coalition says Houthis attack pier at Jazan City industrial port",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYUlnRTQ5YXRuazZYOXZZbTJTMVlSTjBDc3Z3X1RsdE1GUEpLaGJfNWY5NlhmUkZ2VG5mbDF0d1JsSkszaXpRLXlSRVQxQnlVR0xUNFZ0c3FkY2FXbTFrVzBIUHY0d2k2Zm1jLXBoRzJ5RGpHVTFnLXpnaUxnYWlvTkZPUEM2aHhjMlhqbVU0SXM2bi1PMjhPd1FaXzM4ZjRONTd3N0hMSmlfMUdIVTFIR25QRkF3b1hJWDBKaE4zRWtjLXM?oc=5",
+      "tags": [
+        "red_sea",
+        "gulf"
+      ]
+    },
+    {
       "t": "2026-12-20T20:19:08Z",
       "source": "aljazeera",
       "source_name": "Al Jazeera",
@@ -108,6 +187,17 @@
       "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
       "tags": [
         "iran"
+      ]
+    },
+    {
+      "t": "2026-12-20T19:43:27Z",
+      "source": "almayadeen",
+      "source_name": "Al Mayadeen",
+      "origin": "Lebanon",
+      "title": "YAF respond to assaults, carry out 3 ops against Saudi infrastructure",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVHZJTWVLMGRLSlhiWEZ5ZWhRNXp5QXBNQjFKLVAwV3N3SzNkcUwwSC11T0JRVDNaVUs3cVJWS1pJNjFLb2lNb0tMeW1jZmo5M3kwY0tQZDFkYW1VOWYtcjdtYWRKUzR1UGF2TDFUaEk0VVEwdE9rMHUzVWoxM0J6bkNjV01DRWtabmVXWldOWFB6ZEhjLTJYUXA1Q1dtRFhEMUp6WjRkdG0?oc=5",
+      "tags": [
+        "gulf"
       ]
     },
     {
@@ -156,34 +246,23 @@
       ]
     },
     {
-      "t": "2026-12-20T15:40:39Z",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "origin": "Qatar",
-      "title": "US Senate scraps Trump’s Colombia ambassador pick, stalls Saudi nomination",
-      "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-scraps-trumps-colombia-ambassador-pick-stalls-saudi-nomination?traffic_source=rss",
-      "tags": [
-        "gulf"
-      ]
-    },
-    {
-      "t": "2026-12-20T15:16:10Z",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "origin": "Qatar",
-      "title": "Trump’s Iran dilemma: Is ‘no war, no peace’ working?",
-      "url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/20/trumps-iran-dilemma-is-no-war-no-peace-working?traffic_source=rss",
-      "tags": [
-        "iran"
-      ]
-    },
-    {
       "t": "2026-12-20T15:02:52Z",
       "source": "reuters",
       "source_name": "Reuters",
       "origin": "UK",
       "title": "Two oil tankers struck by drone at Iraq's Basra ports, say sources",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVlhmNk1pa1ZxNzlUQXlJaXNCQTNJZmJFODlkZ2twVFhQYzdSWG0xX3c3UkJHOWZ3cHhSWEJNU0M4TjZ6dFlhM056dVhKNlRvelZBMC05WVhVYkNSOVZWVkp0TmVrWEtCRFF5VS1RZUpWdW1BUWE0RUc2ZmhRX3RCZG5td0diWXdoWnpyOEhvV24xUm1lVnVwTWdyckR4cXVib3lmQ1Z0OC1oYnhKTk5JenU0Q01WZw?oc=5",
+      "tags": [
+        "gulf"
+      ]
+    },
+    {
+      "t": "2026-12-20T12:33:06Z",
+      "source": "almayadeen",
+      "source_name": "Al Mayadeen",
+      "origin": "Lebanon",
+      "title": "Iraq's Coordination Framework: Demonstrations postponed for dialogue",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSEVZalU2cmZ6dXNXR1JybGNQOHVaMnV2SkpFNHRVSG0xaU8waGw0SW1hTE1RTUFuZXJ2N2d4ZU5HeFAzLTh4UlBOalRpTzhoZ3Vtd3JvUUxvdU9MMjQ2VGtWdkl0M3Nvcmd3cTJqQ0U5c0lJb2VfNXAzOHFSdGJUU1llUEJfQk1Yb2lHOEFKR1RNZTJmWlZLeEhQc2Nvc09KUlluZFQ1bnA3WG8?oc=5",
       "tags": [
         "gulf"
       ]
@@ -300,18 +379,6 @@
       ]
     },
     {
-      "t": "2026-12-19T17:23:25Z",
-      "source": "almayadeen",
-      "source_name": "Al Mayadeen",
-      "origin": "Lebanon",
-      "title": "IRGC Navy: Two more tankers explode in eastern Hormuz, total four",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUF9nLWJiV1NEblkxaTNmN2c3OVg5RFFfT21MYnlQMXBPcWhlNEhkX2JpeE5TUlIzWUk1dkV5OVdxQ2Z4MmwtZGRxNVJZcllWUDJPVDdOVjlSam9rN1FqaUo1SXJ1Sy1TaHJ5b3RYMk9GQ2VwQTRROVIwb0U2bU02ZVd0Z3ZmTFBVeXpnRXc4azIxcDktdllqNnNqczJoLWU1OHNTWkYxTDU?oc=5",
-      "tags": [
-        "hormuz",
-        "iran"
-      ]
-    },
-    {
       "t": "2026-12-19T15:55:21Z",
       "source": "almayadeen",
       "source_name": "Al Mayadeen",
@@ -376,17 +443,6 @@
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaDk4RWJFNS10cDdlRUM3cHduZ3NNUVoxM3Fmdy1vYnM0RTUxX2tGYnNJNEJodnpJejlxbjVXMm8zbU0yaEN3d2VVcVhCeTEzTk81b3R4eVM1TklKczhzOHA3TF9HbEU4Y3E2aV94UWdiS1U2UG9LWUt5cUpLbVlZREhB?oc=5",
       "tags": [
         "iran"
-      ]
-    },
-    {
-      "t": "2026-12-19T09:22:00Z",
-      "source": "almayadeen",
-      "source_name": "Al Mayadeen",
-      "origin": "Lebanon",
-      "title": "Saudi airstrikes hit Sanaa and Taiz, injuring five in Yemen",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbHczb25IR3lkLVBmMURjTDJFdGhiWHVxdG5ZMnoyY1lWM05vSGdTV1pILWRxN055ZjBZQ1l2TXlidTB1WjFlcndOU0JTQWhPa0J3UFllLUxVdHV5UUwySzhjTTBYa3lQTGE4OXV5ZmNWODdZTjJiRGNZUmw0QndyblpwQnhRcG44eEQyYkZSa1N5VnU3YmtweEJCNC00cjJmWGdWanl3?oc=5",
-      "tags": [
-        "gulf"
       ]
     },
     {
