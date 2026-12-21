@@ -1,0 +1,273 @@
+{
+ "_note": "Current status of each crude grade. API gravity and sulphur (the assay) are static and stay in the page. Everything here is dated and sourced; the monthly review task updates it. OSP figures are read live from data/osp.json where an osp id is given.",
+ "_updated": "2026-12-21",
+ "header": {
+  "label": "Intelligence · Crude grades · Updated 21 Dec 2026",
+  "sub": "Hormuz flows are still about 11.8 million b/d, and the question is not only how much oil is disrupted but which oil. Arab Light and Urals are both crude. They are not interchangeable: the refinery built for one cannot simply run the other. This is the grade map, with each grade’s current status, dated and sourced.",
+  "src": "Sources: EIA crude assay database · Saudi Aramco and ADNOC specifications · IEA Oil Market Report, December 2026 · S&P Global Platts · Argus via Interfax · Reuters · as dated on each card · assays are indicative"
+ },
+ "grades": {
+  "Arab Light": {
+   "spec": {
+    "label": "Production",
+    "v": "9.25M",
+    "n": "Saudi crude, all grades · Nov"
+   },
+   "body": [
+    "The flagship grade, and the one Aramco’s monthly price is built around. It sets the pricing tone for Kuwait, Iraq, Iran and Qatar. **For January 2027 loadings Aramco cut the Asia price by $1, to $8 below the Oman/Dubai average, the third cut in a row and the deepest discount in Reuters data back to 2003.** Traders had expected a cut of about $5.",
+    "Saudi Arabia produced 9.25 million b/d of crude in November against an implied target of 10.48 and sustainable capacity of 12.11, so the discount reflects buyers who cannot be reached as much as barrels that do not exist. Arab Light needs a cracking or hydrocracking refinery, and the Asian refiners configured for it have few like-for-like substitutes."
+   ],
+   "status": {
+    "state": "constrained",
+    "text": "Saudi output fell to 9.25 million b/d in November from 9.99 in October. Hormuz flows were 11.8 million b/d across all producers and bypass shipments 6.0, down 0.88.",
+    "src": "IEA Oil Market Report, December 2026",
+    "url": "https://www.iea.org/reports/oil-market-report-december-2026",
+    "d": "11 Dec 2026"
+   },
+   "osp": "arab_light"
+  },
+  "Arab Heavy": {
+   "spec": {
+    "label": "OSP diff",
+    "v": "—",
+    "n": "level not found · see Arab Light"
+   },
+   "body": [
+    "The discount grade, only profitable for refineries built for it: the highest sulphur and lowest gravity of the Saudi range, suited to coking refineries. Its January 2027 price was not found in a source we can read. Aramco cut all five Asia grades by $1, so the gap to Arab Light did not change in the January cycle (inferred from that uniform cut).",
+    "Across the Gulf, heavy sour grades are priced at the widest discounts: Basrah Heavy was reported at $11.80 below Oman/Dubai in the November cycle, a $6 widening from the cycle before."
+   ],
+   "status": {
+    "state": "constrained",
+    "text": "Heavy sour grades from the Gulf are being sold at deep discounts to the Asian benchmark. The Arab Heavy level itself was not found for December or January.",
+    "src": "Reuters via GazeWire; Iraqi News (Basrah Heavy)",
+    "url": "https://gazewire.com/energy-climate/oil-gas-petrochemicals/saudi-aramco-cuts-asian-crude-prices-for-third-consecutive-month",
+    "d": "5 Dec 2026"
+   }
+  },
+  "Murban": {
+   "spec": {
+    "label": "OSP",
+    "v": "+$4.00",
+    "n": "vs Dubai quotes · Dec cycle"
+   },
+   "body": [
+    "ADNOC launched Murban as an ICE futures contract in 2021, the Gulf’s first exchange-traded benchmark grade. Light and low in sulphur, it suits a wider range of refineries than Arab Light. Its official price against Dubai quotes was set at +$4.00, down from +$11.00 the cycle before.",
+    "Murban matters in this crisis because it can leave through Fujairah, outside the Strait. **Over the seven days to 21 December, crude loaded at Fujairah averaged 2.49 million b/d, against 1.2 before the war**, per an independent ship tracker. Drones hit tankers at the Fujairah anchorage on 16 and 17 December, and the EIA expects new UAE pipeline capacity in 2027."
+   ],
+   "status": {
+    "state": "constrained",
+    "text": "Fujairah loadings are running at about double their pre-war rate, but the anchorage is now a target.",
+    "src": "hormuz.data-tracking.net (independent tracker, secondary)",
+    "url": "https://hormuz.data-tracking.net/",
+    "d": "21 Dec 2026"
+   },
+   "osp": "murban",
+   "tagline": "Light, low-sulphur, ICE-traded. The Gulf’s most flexible grade, and the one that can leave through Fujairah."
+  },
+  "Basra Medium": {
+   "spec": {
+    "label": "Iraq output",
+    "v": "4.71M",
+    "n": "bbl/d all grades · Nov"
+   },
+   "body": [
+    "Iraq’s main export grade, very sour and medium-heavy, which needs complex refineries. The January 2027 price was set $2 lower, at $10.80 below the Oman/Dubai average. Iraq produced 4.71 million b/d in November, 0.28 above its implied target and close to its 4.87 sustainable capacity.",
+    "Basra is exposed to the same shipping risk as the rest of the Gulf. Drones hit two tankers loading products near Basra and a third tanker carrying Iraqi crude was attacked more than 100 nautical miles away, according to reports on 16 and 17 December."
+   ],
+   "status": {
+    "state": "disrupted",
+    "text": "Output is high but export logistics are under attack: tankers were hit near Basra on 16 and 17 December.",
+    "src": "CTOL, Dec 2026 (citing Reuters)",
+    "url": "https://www.ctol.digital/news/strait-of-hormuz-tanker-attacks-gulf-oil-exports-freight-insurance-december-2026/",
+    "d": "17 Dec 2026"
+   },
+   "osp": "basrah_medium",
+   "tagline": "Iraq’s main export grade: very sour, almost entirely Hormuz-dependent, and increasingly exposed to attacks near the port."
+  },
+  "Kuwait Export": {
+   "spec": {
+    "label": "Kuwait output",
+    "v": "2.00M",
+    "n": "bbl/d · Nov"
+   },
+   "body": [
+    "Similar in character to Arab Light but slightly heavier and sourer. Kuwait has no alternative export route: its oil leaves through Mina al-Ahmadi into the Gulf, so it is entirely Hormuz-dependent. The IEA has Kuwait at 2.00 million b/d in November against an implied target of 2.68 (−0.68) and sustainable capacity of 2.88.",
+    "That 0.88 gap is the largest relative shortfall among the Gulf producers in the IEA table. Kuwait’s latest price was not found in a source we can read."
+   ],
+   "status": {
+    "state": "disrupted",
+    "text": "Output is a quarter below its target and below sustainable capacity; no bypass route exists.",
+    "src": "IEA Oil Market Report, December 2026",
+    "url": "https://www.iea.org/reports/oil-market-report-december-2026",
+    "d": "11 Dec 2026"
+   },
+   "tagline": "Medium sour and entirely Hormuz-dependent. Output is well below target."
+  },
+  "Oman / Dubai": {
+   "spec": {
+    "label": "Oman output",
+    "v": "0.92M",
+    "n": "bbl/d · Nov"
+   },
+   "body": [
+    "The Dubai Mercantile Exchange settlement price, the average of Oman and Dubai crudes, underpins the monthly price differentials for the Gulf producers selling to Asia. When Aramco says “Arab Light is $8 below Oman/Dubai”, this is the reference.",
+    "Platts changed how Murban enters the Dubai basket from 2 January 2026, allowing it to be assessed below Dubai. Traders say Dubai has recently been weaker than Brent, which matters because Middle East grades price off Dubai and Atlantic Basin grades off Dated Brent."
+   ],
+   "status": {
+    "state": "constrained",
+    "text": "The benchmark is working, but its basket now depends on how Murban and the other deliverable grades are assessed.",
+    "src": "S&P Global Platts subscriber note, Jan 2026",
+    "url": "https://www.spglobal.com/energy/en/pricing-benchmarks/our-methodology/subscriber-notes/010226-platts-amends-murban-crude-assessment-quality-premium-methodology-from-jan-2-2026",
+    "d": "2 Jan 2026"
+   }
+  },
+  "Urals": {
+   "spec": {
+    "label": "Discount",
+    "v": "−$29.15",
+    "n": "vs Dated Brent · 18 Dec"
+   },
+   "body": [
+    "Russia’s main export blend, medium sour and similar in specification to Arab Light, sold under Western sanctions. **Platts assessed Urals $29.15 below Dated Brent on 18 December, the widest discount since April 2023.** Argus put the Primorsk discount at $31.57 for the first half of December.",
+    "Delivered to India, the picture is narrower but weakening: the Urals discount on the west coast of India widened from $3.06 in November to $6.36 in December, per Argus. Russian crude imports at the three biggest buyers fell to the lowest since 2022 in the week to 16 December, with India taking about 5.9 million barrels. The IEA has Russian output at 8.06 million b/d in November, 1.89 below its implied target."
+   ],
+   "status": {
+    "state": "sanctioned",
+    "text": "Discounts are at multi-year wides and flows to the top buyers are falling.",
+    "src": "S&P Global Platts, 19 Dec 2026; Argus via Interfax, 16 Dec 2026",
+    "url": "https://www.spglobal.com/energy/en/news-research/latest-news/crude-oil/121925-russian-oil-exports-to-top-three-buyers-hit-lowest-since-2022",
+    "d": "19 Dec 2026"
+   },
+   "tagline": "Russia’s main export blend. Sanctioned in most Western markets, and now at its widest discount since 2023."
+  },
+  "ESPO Blend": {
+   "spec": {
+    "label": "Premium",
+    "v": "+$3",
+    "n": "vs Dubai · Dec · Argus"
+   },
+   "body": [
+    "ESPO Blend loads at Kozmino on Russia’s Pacific coast and goes mostly by tanker to China, where Shandong refiners are the main buyers: about 35 of 42 cargoes in July were discharged in China. Light and low in sulphur, it suits simpler refineries.",
+    "Its premium has fallen from the highs of the autumn, when November delivery topped $20 a barrel in September. Argus has the ESPO premium to Dubai down $3.6 in December to $3 a barrel, and traders told Reuters that China-delivered premiums for January loadings halved on weaker buying interest."
+   ],
+   "status": {
+    "state": "active",
+    "text": "Cargoes are flowing, but Chinese demand has cooled and premiums are well below September’s.",
+    "src": "Argus via Interfax, 16 Dec 2026",
+    "url": "https://www.interfax.com/newsroom/top-stories/120385/",
+    "d": "16 Dec 2026"
+   },
+   "tagline": "Light, low-sulphur Pacific-coast blend loaded at Kozmino. No Hormuz exposure, but sanctioned.",
+   "origin": "Russia (Kozmino)"
+  },
+  "CPC Blend": {
+   "spec": {
+    "label": "Exports",
+    "v": "~1.2M",
+    "n": "bbl/d · Nov (Reuters est.)"
+   },
+   "body": [
+    "Kazakhstan’s flagship blend, very light and low in sulphur, is shipped through the Caspian Pipeline Consortium terminal near Novorossiysk on the Black Sea. It has no Hormuz exposure, but it has a drone exposure: attacks on tankers loading at the terminal suspended loadings in July.",
+    "November shipments were expected to finish nearly 30% below the original schedule, at about 1.2 million b/d. Kazakh oil and condensate production averaged 2.07 million b/d in November. The IEA has Kazakhstan’s crude at 1.63 against a sustainable capacity of 1.94."
+   ],
+   "status": {
+    "state": "constrained",
+    "text": "Loadings are running below schedule after repeated drone attacks and weather disruption.",
+    "src": "Times of Central Asia, 2 Dec 2026 (citing Reuters)",
+    "url": "https://timesca.com/cpc-export-slowdown-highlights-kazakhstans-need-for-alternative-oil-routes/",
+    "d": "2 Dec 2026"
+   },
+   "tagline": "Light sweet Kazakh crude via the Black Sea. Exposed to drone attacks, not to Hormuz."
+  },
+  "Dated Brent": {
+   "spec": {
+    "label": "Nov average",
+    "v": "$95",
+    "n": "Dated · IEA"
+   },
+   "body": [
+    "The ICE Brent futures contract is a global price anchor, and Dated Brent is the physical North Sea price that sets Atlantic Basin trade. Physical production is modest, but the benchmark prices a very large volume of trade.",
+    "**Dated Brent averaged $95 a barrel in November, down $30 from October, and Brent futures fell $13.42 in the month.** The EIA expects Brent to average about $95 in December and $85 in 2027. The Brent price and the Gulf price are measuring different things: Brent is priced for North Sea delivery, while Gulf grades price off Dubai and trade at deep discounts."
+   ],
+   "status": {
+    "state": "active",
+    "text": "Production is unaffected. The price has fallen sharply from the October highs.",
+    "src": "IEA Oil Market Report, December 2026",
+    "url": "https://www.iea.org/reports/oil-market-report-december-2026",
+    "d": "11 Dec 2026"
+   }
+  },
+  "Johan Sverdrup": {
+   "spec": {
+    "label": "2026 output",
+    "v": "−10%+",
+    "n": "vs 2025 · capacity 755K"
+   },
+   "body": [
+    "Europe’s largest field by output, with an extremely low sulphur content (0.08%) that lets it run in simple refineries despite its medium-heavy gravity. It cannot replace Gulf sour crude in complex Asian refineries configured for medium-sour grades, because the processing units would be mismatched.",
+    "Equinor said the field is entering a natural decline: output is expected to fall by more than 10% in 2026, and the CFO said in the fourth quarter that it had fallen 11% so far, with a steeper decline expected next year. Its tested capacity of 755,000 b/d is now a ceiling it no longer reaches."
+   ],
+   "status": {
+    "state": "active",
+    "text": "No Middle East exposure, but output is in natural decline.",
+    "src": "Equinor via JPT, 2026; Newsquawk, Nov 2026",
+    "url": "https://jpt.spe.org/equinor-reports-johan-sverdrup-facing-more-than-10-decline-in-output-this-year",
+    "d": "2026"
+   }
+  },
+  "WTI": {
+   "spec": {
+    "label": "US output",
+    "v": "14.2M",
+    "n": "bbl/d · EIA weekly, Dec"
+   },
+   "body": [
+    "WTI at Cushing is the US benchmark, and WTI Midland is deliverable into Dated Brent. US exports left the Hormuz problem entirely: they load at Gulf Coast ports. The constraint for Asian buyers is quality, not access. WTI is too light and sweet for the sour-crude refineries configured for Arab Medium or Basra, so swapping it in loses yield.",
+    "The EIA’s weekly estimate had US crude production at 14.2 million b/d in mid-December and weekly exports at 4.28 million b/d, up from 3.72 the week before. In 2025 the US exported about 4 million b/d, down 3% on the year."
+   ],
+   "status": {
+    "state": "active",
+    "text": "Production is high and exports are rising from a low weekly print. No Hormuz exposure.",
+    "src": "EIA weekly data via Newsquawk, Dec 2026; EIA Today in Energy, 10 Mar 2026",
+    "url": "https://www.newsquawk.com/headlines/us-eia-weekly-crude-exports-4284k-bd-prev-3722k-bd",
+    "d": "Dec 2026"
+   }
+  },
+  "Bonny Light": {
+   "spec": {
+    "label": "Nigeria output",
+    "v": "1.58M",
+    "n": "bbl/d crude · Nov"
+   },
+   "body": [
+    "Nigeria’s flagship light sweet grade is processable in simple or cracking refineries, and is typically priced at a premium to Brent. The IEA has Nigerian crude at 1.58 million b/d in November, 0.08 above its 1.50 implied target. Kpler expects crude and condensate output of 1.75 million b/d in the second half of 2026.",
+    "Nigerian spot premiums rose by $3 to $4 between late July and late August as Asian buyers looked for light sweet substitutes, and Bonny Light loadings climbed from 290,000 b/d in February to April to 370,000 in June and July. Premiums have fallen with Brent since."
+   ],
+   "status": {
+    "state": "active",
+    "text": "Output is above quota. Reliability and Dangote’s demand for about 15 cargoes a month limit export volumes.",
+    "src": "IEA Oil Market Report, December 2026; Kpler, 2026",
+    "url": "https://www.iea.org/reports/oil-market-report-december-2026",
+    "d": "11 Dec 2026"
+   }
+  },
+  "Saharan Blend": {
+   "spec": {
+    "label": "Algeria output",
+    "v": "0.95M",
+    "n": "bbl/d crude · Nov"
+   },
+   "body": [
+    "One of the lightest crudes in trade, at 46° API and nearly free of sulphur, loaded in the Mediterranean with no Hormuz exposure. Its extreme lightness means it cannot substitute for medium-heavy Gulf grades in complex refineries.",
+    "The IEA has Algerian crude at 0.95 million b/d in November, 0.06 below its implied target of 1.01 and its sustainable capacity."
+   ],
+   "status": {
+    "state": "active",
+    "text": "Stable and slightly below target. No Middle East exposure.",
+    "src": "IEA Oil Market Report, December 2026",
+    "url": "https://www.iea.org/reports/oil-market-report-december-2026",
+    "d": "11 Dec 2026"
+   }
+  }
+ }
+}
