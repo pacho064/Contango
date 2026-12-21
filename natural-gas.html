@@ -470,7 +470,7 @@ html{scroll-behavior:smooth}
   <h2 class="gs-h">Producing gas is not the same as selling it abroad.</h2>
   <p class="gs-lede" id="gs-p-lede"></p>
   <div class="gs-two"><div class="gs-card"><h3>Production by country, 2024</h3><div id="gs-tree"></div><div class="gs-n" id="gs-p-src"></div></div>
-  <div class="gs-card"><h3>The 2025 update</h3><div id="gs-p25"></div><div class="gs-n" id="gs-p25-src"></div></div></div>
+  <div class="gs-card"><h3>Produced against used, 2025</h3><div id="gs-p25"></div><div class="gs-n" id="gs-p25-src"></div></div></div>
 </section>
 
 <section class="gs-sec" id="storage">
@@ -763,11 +763,25 @@ Promise.all([get('data/gas-world.json'),get('data/gas-storage.json'),get('data/f
   // producers
   var P=W.producers,rows=P.rows.slice(),sumTop=rows.reduce(function(s,x){return s+x.v;},0);
   $('gs-p-lede').textContent='The United States produced about '+Math.round(P.rows[0].v/P.world_total*100)+'% of the world\'s gas in 2024 (computed) and Russia 15%. Iran, China, Canada and Qatar follow. The US used 913 of its 1,074 bcm at home in 2025 (85%, computed from Energy Institute figures via Rigzone), and China, at 442 bcm of consumption, uses more than it produces.';
-  var items=rows.map(function(x,i){return {label:x.c,value:x.v,color:['#5b8def','#6fa8e6','#9b8cf0','#d4a24a','#3fb8af','#e4513f'][i],sub:'bcm'};});
-  items.push({label:'Rest of world (computed)',value:P.world_total-sumTop,color:'#566277',sub:'bcm'});
-  if(window.Viz){var tm=Viz.treemap(items,600,380,{label:'Gas production by country, 2024'});$('gs-tree').appendChild(tm.el);if(reduce)tm.reveal(1);else{var t1=null;(function st2(ts){if(!t1)t1=ts;var p=Math.min(1,(ts-t1)/1400);tm.reveal(p);if(p<1)requestAnimationFrame(st2);})(performance.now());}}
+  (function(){var PC=['#5b8def','#6fa8e6','#9b8cf0','#d4a24a','#3fb8af','#e4513f'],all=rows.map(function(x,k){return {c:x.c,v:x.v,col:PC[k]};});all.push({c:'Rest of world (computed)',v:P.world_total-sumTop,col:'#3a465a'});
+    var W0=600,x0=0,sv0=sv('svg',{viewBox:'0 0 600 330',class:'gs-svg',role:'img','aria-label':'Gas production by country, 2024, as a share of the world total'}),x=0;
+    var tt=sv('text',{x:0,y:12,fill:'#8896ab','font-size':10});tt.textContent='Share of 2024 world production ('+P.world_total.toLocaleString('en-US')+' bcm)';sv0.appendChild(tt);
+    all.forEach(function(a){var w=a.v/P.world_total*W0;var r=sv('rect',{x:x,y:20,width:w,height:30,fill:a.col,class:'gs-seg'});r.setAttribute('data-tip',a.c+'|'+f1(a.v/P.world_total*100)+'% of world production (computed), '+a.v.toLocaleString('en-US',{maximumFractionDigits:0})+' bcm');sv0.appendChild(r);x+=w;});
+    var mx=all[0].v,y=84;all.slice(0,6).forEach(function(a,k){var yy=y+k*38;var t=sv('text',{x:0,y:yy+5,fill:'#e8eef6','font-size':13,'font-family':"'Source Serif 4',Georgia,serif"});t.textContent=a.c;sv0.appendChild(t);
+      var ln=sv('line',{x1:118,x2:118+a.v/mx*300,y1:yy,y2:yy,stroke:a.col,'stroke-width':3,'stroke-linecap':'round'});sv0.appendChild(ln);var dt=sv('circle',{cx:118+a.v/mx*300,cy:yy,r:8,fill:a.col,class:'gs-seg'});dt.setAttribute('data-tip',a.c+'|'+a.v.toLocaleString('en-US',{maximumFractionDigits:1})+' bcm in 2024, '+f1(a.v/P.world_total*100)+'% of the world (computed)');sv0.appendChild(dt);
+      var v=sv('text',{x:118+a.v/mx*300+16,y:yy+4,fill:'#b6c2d4','font-size':12});v.textContent=a.v.toLocaleString('en-US',{maximumFractionDigits:0})+' bcm \u00b7 '+f1(a.v/P.world_total*100)+'%';sv0.appendChild(v);
+      if(!reduce){dt.style.opacity=0;ln.style.opacity=0;setTimeout(function(){dt.style.transition=ln.style.transition='opacity .5s';dt.style.opacity=ln.style.opacity=1;},200+k*120);}});
+    $('gs-tree').appendChild(sv0);})();
   srcLine($('gs-p-src'),'Source:',P.source.split(',')[0],P.url,'. World total '+P.world_total+' bcm from Energy Institute via Industrial Info. Values in billion cubic metres.');
-  var p25=$('gs-p25');P.y2025.rows.forEach(function(x){var d=h('div','gs-fact'),b=h('b',null,x.v.toLocaleString('en-US',{maximumFractionDigits:1}));b.appendChild(h('small',null,'bcm · '+(x.yoy>0?'+':'')+x.yoy+'% on 2024'));d.appendChild(b);d.appendChild(h('span',null,x.c+', 2025 production'));p25.appendChild(d);});
+  var p25=$('gs-p25');(function(){var Y=P.y2025,pr={},cs={};Y.rows.forEach(function(x){pr[x.c]=x;});Y.consumption.forEach(function(x){cs[x.c]=x.v;});var names=[];Y.rows.concat(Y.consumption).forEach(function(x){if(names.indexOf(x.c)<0)names.push(x.c);});
+    var mx=1200,x0=128,w=260,g=sv('svg',{viewBox:'0 0 540 '+(names.length*58+54),class:'gs-svg',role:'img','aria-label':'2025 gas production against consumption'});function X(v){return x0+v/mx*w;}
+    [0,400,800,1200].forEach(function(v){var l=sv('line',{x1:X(v),x2:X(v),y1:24,y2:names.length*58+10,stroke:'#223044'});g.appendChild(l);var t=sv('text',{x:X(v),y:names.length*58+26,'text-anchor':'middle',fill:'#667389','font-size':9});t.textContent=v;g.appendChild(t);});
+    var PCOL='#3fb8af',UCOL='#d4a24a';
+    names.forEach(function(n,k){var y=44+k*58,pv=pr[n]?pr[n].v:null,cv=cs[n]!=null?cs[n]:null;var t=sv('text',{x:x0-10,y:y+4,'text-anchor':'end',fill:'#e8eef6','font-size':13,'font-family':"'Source Serif 4',Georgia,serif"});t.textContent=n;g.appendChild(t);
+      if(pv!=null&&cv!=null){var gap=pv-cv;var ln=sv('line',{x1:X(Math.min(pv,cv)),x2:X(Math.max(pv,cv)),y1:y,y2:y,stroke:gap>0?'#3fb8af':'#e4513f','stroke-width':4,'stroke-opacity':.5});g.appendChild(ln);var gt=sv('text',{x:X(Math.max(pv,cv))+14,y:y+4,fill:gap>0?'#3fb8af':'#e4513f','font-size':12});gt.textContent=(gap>0?'+':'\u2212')+Math.abs(Math.round(gap))+' bcm '+(gap>0?'surplus':'deficit');g.appendChild(gt);}
+      [[pv,PCOL,'production'],[cv,UCOL,'consumption']].forEach(function(d){if(d[0]==null){return;}var c=sv('circle',{cx:X(d[0]),cy:y,r:8,fill:d[1],class:'gs-seg'});c.setAttribute('data-tip',n+'|'+d[0].toLocaleString('en-US',{maximumFractionDigits:1})+' bcm '+d[2]+', 2025'+(d[2]==='production'&&pr[n]?' ('+(pr[n].yoy>0?'+':'')+pr[n].yoy+'% on 2024)':''));g.appendChild(c);});
+      if(pv==null||cv==null){var nt=sv('text',{x:X(pv==null?cv:pv)+14,y:y+4,fill:'#667389','font-size':10,'font-style':'italic'});nt.textContent=pv==null?'production not in the source':'consumption not in the source';g.appendChild(nt);}});
+    p25.appendChild(g);var lg=h('div','gs-leg');[[PCOL,'Production, 2025'],[UCOL,'Consumption, 2025']].forEach(function(x){var s2=h('span'),i2=h('i');i2.style.background=x[0];s2.appendChild(i2);s2.appendChild(document.createTextNode(x[1]));lg.appendChild(s2);});p25.appendChild(lg);})();
   var d25=h('div','gs-fact');d25.appendChild(h('b',null,P.y2025.world_total.toLocaleString('en-US',{maximumFractionDigits:1})));d25.firstChild.appendChild(h('small',null,'bcm world total, 2025'));d25.appendChild(h('span',null,'Russia fell as US output rose.'));p25.appendChild(d25);
   srcLine($('gs-p25-src'),'Source:',P.y2025.source,P.y2025.url,'. Only the top three countries are given for 2025 in this report.');
   reveal($('gs-tree').parentNode);
