@@ -177,7 +177,8 @@ button{cursor:pointer;background:none;border:none;color:inherit}
 body{animation:fadeIn .25s ease-in}
 @keyframes fadeIn{from{opacity:0}to{opacity:1}}
 </style>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/site.css"></head>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/site.css"><script src="assets/charts.js"></script>
+</head>
 <body>
 
 <nav class="sn" aria-label="Main"><div class="sn-in"><a class="sn-brand" href="index.html"><i></i>Contango</a><div class="sn-menu" id="sn-menu"><a class="sn-link" href="index.html">Today</a><details class="sn-dd"><summary>Countries</summary><div class="sn-panel"><a href="saudi-arabia.html">Saudi Arabia<small>Output, exports and the Yanbu reroute</small></a><a href="iraq.html">Iraq<small>Basra exports and the shut-in</small></a><a href="iran.html">Iran<small>Under the US blockade</small></a><a href="uae.html">UAE<small>The Fujairah bypass</small></a><a href="kuwait.html">Kuwait<small>No way around Hormuz</small></a><a href="qatar.html">Qatar<small>LNG and Ras Laffan</small></a><a href="oman.html">Oman<small>The Gulf's overflow</small></a><a href="bahrain.html">Bahrain<small>Sitra refinery</small></a></div></details><details class="sn-dd"><summary>Markets</summary><div class="sn-panel"><a href="terminal.html">Prices<small>Futures, history and daily moves</small></a><a href="buyer-exposure.html">Buyer exposure<small>Who depends on Gulf crude</small></a><a href="spare-capacity.html">Spare capacity<small>What can be switched on</small></a><a href="opec-compliance.html">OPEC+ compliance<small>Quotas against output</small></a><a href="osp-decoder.html">OSP decoder<small>Official selling prices</small></a><a href="grades.html">Crude grades<small>Quality and pricing</small></a></div></details><details class="sn-dd"><summary>Critical minerals</summary><div class="sn-panel"><a href="critical-minerals.html">Overview<small>The hub: all minerals, news, analysis</small></a><a href="critical-minerals.html#atlas">Periodic table<small>Every critical element, five lenses</small></a><a href="critical-chemicals.html">Chemicals<small>What sits between the ore and the product</small></a><a href="tracker.html">Global tracker<small>Supply routes and sea lanes on one map</small></a><a href="tracker-satellite.html">Satellite tracker<small>Source countries on a satellite globe</small></a><a href="critical-minerals.html#reliance">Import reliance chart<small>USGS Figure 2, sources by row</small></a><a href="critical-minerals.html#beyond">Beyond the elements<small>Ores, alloys, compounds</small></a><a href="critical-minerals.html#news">Latest news<small>Updated through the day</small></a><a href="critical-minerals.html#controls">Export controls and policy<small>China, Congo, Indonesia, Washington</small></a><a href="critical-minerals.html#minerals">Mineral by mineral<small>Supply, demand, price, risk</small></a><a href="critical-minerals.html#outlook">Supply and demand outlook<small>IEA, World Bank, USGS</small></a><a href="critical-minerals.html#companies">Companies<small>Producers, processors, magnet makers</small></a><a href="critical-minerals.html#trade">US import dependence<small>UN Comtrade, China share</small></a><a href="critical-minerals.html#reading">Think-tank reading list<small>CSIS, CFR, Atlantic Council, RFF</small></a></div></details><details class="sn-dd"><summary>Commodities</summary><div class="sn-panel"><a href="commodities.html">Beyond crude<small>LNG, helium, naphtha, fertiliser</small></a><a href="natural-gas.html">Gas<small>Natural gas, LNG and LPG</small></a><a href="gas-satellite.html">Gas satellite<small>LNG terminals on a satellite globe</small></a></div></details><details class="sn-dd"><summary>AI compute</summary><div class="sn-panel"><a href="ai-compute.html">Chokepoints<small>Where AI capacity is constrained</small></a><a href="compute-atlas.html">Compute Atlas<small>33 assets on a map</small></a></div></details><details class="sn-dd"><summary>About</summary><div class="sn-panel"><a href="methodology.html">Methodology<small>How figures are sourced</small></a><a href="sources.html">Sources<small>Every data source</small></a><a href="roadmap.html">Roadmap<small>What is next</small></a><a href="about.html">About<small>Who runs this</small></a></div></details></div><div class="sn-right"><span class="sn-brent" id="sn-brent"></span><button class="sn-btn" id="theme-btn" onclick="toggleTheme()">Dark</button><button class="sn-burger" aria-label="Menu" aria-expanded="false" aria-controls="sn-menu"><span></span></button></div></div></nav>
@@ -223,17 +224,13 @@ body{animation:fadeIn .25s ease-in}
     <div class="sec-label">12-month compliance history · Jan 2025 – Jan 2026</div>
     <h2 class="sec-title">Who cheats, who complies, who underproduces</h2>
     <div class="body">
-      <p>Each square below represents one month. Red = overproduction above quota (darker = more excess). Teal = underproduction. Grey = broadly on quota. Hover for monthly detail.</p>
+      <p>Each square below represents one month, coloured on the thermal scale from dark (producing under quota) to hot yellow (the largest overproduction). Hover for monthly detail.</p>
     </div>
 
     <div class="compliance-wrap">
       <div class="cw-head">
         <span class="cw-title">Monthly compliance — Jan 2025 to Jan 2026 · K bbl/d vs quota</span>
-        <div class="cw-legend">
-          <div class="cw-leg"><div class="cw-leg-sq" style="background:#b33000"></div>Over &gt;200K</div>
-          <div class="cw-leg"><div class="cw-leg-sq" style="background:#d87050"></div>Over 50–200K</div>
-          <div class="cw-leg"><div class="cw-leg-sq" style="background:#9a9590"></div>On quota</div>
-          <div class="cw-leg"><div class="cw-leg-sq" style="background:#4a7c6f"></div>Under</div>
+        <div class="cw-legend" style="align-items:center;gap:8px"><span class="cw-leg">Under quota</span><span style="display:inline-block;width:150px;height:10px;border-radius:2px;background:linear-gradient(90deg,rgb(10,8,24),rgb(59,15,111),rgb(165,28,80),rgb(232,84,26),rgb(249,178,28),rgb(255,243,166))"></span><span class="cw-leg">Over quota</span><span class="cw-leg" style="font-style:italic">−300K to +450K bbl/d</span>
         </div>
       </div>
       <div class="cw-body" id="compliance-chart"></div>
@@ -565,7 +562,9 @@ function renderChart() {
       const cls = dotClass(dev);
       const sign = dev > 0 ? '+' : '';
       const tip = `title="${lbl}: ${sign}${dev}K bbl/d"`;
-      return `<div class="md ${cls}" ${tip}><span class="md-lbl">${lbl.slice(0,3)}</span><span class="md-val">${sign}${dev}</span></div>`;
+      const t = dev === null ? null : Math.max(0, Math.min(1, (dev + 300) / 750));
+      const bg = t === null ? '' : `background:${ContangoCharts.thermal(.04 + .92 * t)};` + (t > .62 ? 'color:#1a1208' : '');
+      return `<div class="md ${cls}" ${tip} style="${bg}"><span class="md-lbl" style="${t > .62 ? 'color:rgba(26,18,8,.65)' : ''}">${lbl.slice(0,3)}</span><span class="md-val" style="${t > .62 ? 'color:#1a1208' : ''}">${sign}${dev}</span></div>`;
     }).join('');
     html += `<div class="cr">
       <div class="cr-info">
