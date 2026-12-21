@@ -608,6 +608,14 @@ body{overflow-x:clip}
     </div>
   </section>
 
+  <section class="sec" id="loops" aria-labelledby="lp-h">
+    <div class="sec-h"><h2 id="lp-h">The year in two loops</h2><p class="sec-sub">Short silent clips drawn from the same data files as the charts. They are re-rendered from the latest data; each carries its source.</p></div>
+    <div class="vl-grid">
+      <figure class="vl"><video muted loop playsinline preload="metadata" poster="media/oil-poster.jpg" aria-label="Animated line chart of Brent and WTI spot prices through 2026"><source src="media/oil-2026.mp4" type="video/mp4"></video><figcaption>Brent and WTI spot prices, 2026. Source: <a href="https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm" rel="noopener">EIA</a>. <a href="media/oil-2026.gif" download>GIF</a></figcaption></figure>
+      <figure class="vl"><video muted loop playsinline preload="metadata" poster="media/hormuz-poster.jpg" aria-label="Animated bar chart of daily vessel transits through the Strait of Hormuz"><source src="media/hormuz-transits.mp4" type="video/mp4"></video><figcaption>Daily vessel transits, Strait of Hormuz. Source: <a href="https://portwatch.imf.org/" rel="noopener">IMF PortWatch</a>. <a href="media/hormuz-transits.gif" download>GIF</a></figcaption></figure>
+    </div>
+  </section>
+
   <section class="sec" id="explore" aria-labelledby="ex-h">
     <div class="sh"><h2 id="ex-h">Explore the tracker</h2></div>
     <div class="ex">
@@ -647,6 +655,7 @@ body{overflow-x:clip}
 <script src="assets/flowmap.js"></script>
 <script src="assets/viz.js"></script>
 <script src="assets/home-cine.js"></script>
+<script>(function(){var r=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;var vs=[].slice.call(document.querySelectorAll(".vl video"));vs.forEach(function(v){if(r){v.controls=true;return;}});if(r||!("IntersectionObserver"in window))return;var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(e.isIntersecting){var p=v.play();if(p&&p.catch)p.catch(function(){});}else v.pause();});},{threshold:.4});vs.forEach(function(v){io.observe(v);});})();</script>
 <script src="assets/charts.js"></script>
 <script src="assets/site.js" defer></script>
 <script>
