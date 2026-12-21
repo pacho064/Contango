@@ -1,35 +1,27 @@
 {
   "_note": "Written by gie_update.py from GIE AGSI. gas_day is the source's own day, not the date this file was written.",
-  "_updated": "2026-12-20T13:45:07Z",
+  "_updated": "2026-12-21T17:12:30Z",
   "source": {
     "name": "GIE AGSI",
     "url": "https://agsi.gie.eu/",
     "note": "EU aggregate of member-state storage operator data; revised by GIE after first publication."
   },
   "eu": {
-    "gas_day": "2026-12-18",
-    "full_pct": 55.82,
-    "gas_in_storage_twh": 632.0359,
+    "gas_day": "2026-12-19",
+    "full_pct": 55.73,
+    "gas_in_storage_twh": 631.0975,
     "working_gas_volume_twh": 1132.3616,
-    "injection_gwh": 680.8,
-    "withdrawal_gwh": 4540.5,
+    "injection_gwh": 1041.37,
+    "withdrawal_gwh": 2839.1,
     "status": "E",
     "year_earlier": {
-      "gas_day": "2025-12-18",
-      "full_pct": 67.86
+      "gas_day": "2025-12-19",
+      "full_pct": 67.51
     },
-    "vs_year_earlier_pts_computed": -12.04,
-    "avg_prior_5y_full_pct_computed": 74.98,
-    "vs_avg_prior_5y_pts_computed": -19.16,
+    "vs_year_earlier_pts_computed": -11.78,
+    "avg_prior_5y_full_pct_computed": 74.62,
+    "vs_avg_prior_5y_pts_computed": -18.89,
     "seasonal": [
-      {
-        "gas_day": "2025-12-18",
-        "full_pct": 67.86,
-        "prior_year_pct": 76.73,
-        "range_5y_min": 58.28,
-        "range_5y_max": 88.2,
-        "range_5y_mean_computed": 77.21
-      },
       {
         "gas_day": "2025-12-19",
         "full_pct": 67.51,
@@ -2944,18 +2936,22 @@
       },
       {
         "gas_day": "2026-12-18",
-        "full_pct": 55.82,
+        "full_pct": 55.87,
         "prior_year_pct": 67.86,
         "range_5y_min": 58.28,
         "range_5y_max": 88.2,
         "range_5y_mean_computed": 74.98
+      },
+      {
+        "gas_day": "2026-12-19",
+        "full_pct": 55.73,
+        "prior_year_pct": 67.51,
+        "range_5y_min": 57.85,
+        "range_5y_max": 87.82,
+        "range_5y_mean_computed": 74.62
       }
     ],
     "series": [
-      {
-        "gas_day": "2026-08-21",
-        "full_pct": 62.32
-      },
       {
         "gas_day": "2026-08-22",
         "full_pct": 62.65
@@ -3430,7 +3426,11 @@
       },
       {
         "gas_day": "2026-12-18",
-        "full_pct": 55.82
+        "full_pct": 55.87
+      },
+      {
+        "gas_day": "2026-12-19",
+        "full_pct": 55.73
       }
     ]
   }
