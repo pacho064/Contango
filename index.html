@@ -148,7 +148,7 @@ button{cursor:pointer;background:none;border:none;color:inherit;font:inherit}
 .legendrow{display:flex;gap:14px;flex-wrap:wrap;font-family:var(--mono);font-size:10px;color:var(--ink-3);margin-top:6px}
 .legendrow i{display:inline-block;width:14px;height:0;border-top:2.5px solid;vertical-align:middle;margin-right:5px}
 .legendrow i.dash{border-top-style:dashed;border-top-width:2px}
-.legendrow i.band{height:9px;border:none;background:var(--ink-4);opacity:.3;width:14px}
+.legendrow i.rng5{height:9px;border:none;background:var(--ink-4);opacity:.3;width:14px}
 
 /* headlines + prices */
 .cols{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:20px;align-items:start}
@@ -273,7 +273,7 @@ body{overflow-x:clip}
 .band .corr{border-color:var(--border);background:var(--card)}
 .band .mapbox,.band .ckt{background:var(--card)}
 .band .ckr.hl{background:var(--card-alt)}
-.band .ckr svg rect{fill:var(--navy);transform-box:fill-box;transform-origin:bottom;transform:scaleY(0);transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.band .ckr svg rect{transform-box:fill-box;transform-origin:bottom;transform:scaleY(0);transition:transform .9s cubic-bezier(.2,.7,.2,1)}
 .band .corr.in .ckr svg rect{transform:scaleY(1)}
 .band .note{color:var(--ink-4)}
 @media(max-width:900px){.notes2{columns:1}.band .corr{grid-template-columns:1fr}.box.lead .dv-row{grid-template-columns:100px 1fr 60px}}
@@ -515,7 +515,7 @@ body{overflow-x:clip}
       <div class="bh"><h3>EU gas storage against last year and the five-year range</h3><span class="meta" id="gas-meta"></span></div>
       <div class="bb">
         <div id="gas-chart"></div>
-        <div class="legendrow"><span><i style="border-color:var(--navy)"></i>This year</span><span><i class="dash" style="border-color:var(--ink-3)"></i>Same day last year</span><span><i class="band"></i>Five-year range</span></div>
+        <div class="legendrow"><span><i style="border-color:var(--navy)"></i>This year</span><span><i class="dash" style="border-color:var(--ink-3)"></i>Same day last year</span><span><i class="rng5"></i>Five-year range</span></div>
         <p class="note" id="gas-note"></p>
       </div>
     </div>
@@ -904,10 +904,11 @@ function renderMap(){
 
 /* ---------- chokepoint table ---------- */
 function miniBars(series){
-  var svg=svgEl('svg',{viewBox:'0 0 300 28',preserveAspectRatio:'none',role:'img','aria-label':'Daily vessel counts, last 60 days'});
+  var W=300,H=44;
+  var svg=svgEl('svg',{viewBox:'0 0 '+W+' '+H,preserveAspectRatio:'none',role:'img','aria-label':'Daily vessel counts, last 60 days, coloured by volume'});
   var ser=(Array.isArray(series)?series:[]).filter(function(r){return r&&ok(r.n_total);});
-  var max=Math.max.apply(null,[1].concat(ser.map(function(r){return r.n_total;}))),w=300/(ser.length||1);
-  ser.forEach(function(r,i){var bh=Math.max(1,r.n_total/max*26);var rc=svgEl('rect',{x:(i*w+.3).toFixed(1),y:(28-bh).toFixed(1),width:Math.max(.4,w-.6).toFixed(1),height:bh.toFixed(1)},svg);var t=svgEl('title',{},rc);t.textContent=day(r.date)+': '+r.n_total;});
+  var max=Math.max.apply(null,[1].concat(ser.map(function(r){return r.n_total;}))),w=W/(ser.length||1);
+  ser.forEach(function(r,i){var bh=Math.max(1.5,r.n_total/max*(H-3));var rc=svgEl('rect',{x:(i*w+.3).toFixed(1),y:(H-bh).toFixed(1),width:Math.max(.4,w-.6).toFixed(1),height:bh.toFixed(1),},svg);rc.style.fill=ContangoCharts.thermal(.15+.8*r.n_total/max);rc.style.opacity='1';var t=svgEl('title',{},rc);t.textContent=day(r.date)+': '+r.n_total+' vessels'+(ok(r.n_tanker)?' ('+r.n_tanker+' tankers)':'');});
   return svg;
 }
 function renderTable(){
@@ -927,7 +928,7 @@ function renderTable(){
     r.appendChild(sub);r.appendChild(miniBars(d.series));box.appendChild(r);
   });
   $('corr-meta').textContent=latest?'IMF PortWatch · latest data day '+day(latest):'IMF PortWatch';
-  $('corr-note').textContent='Counts are vessels, not barrels (AIS-derived). PortWatch runs several days behind, so each row shows its own data day. The 7-day average and the year-earlier comparison are computed from PortWatch’s daily totals. Marker colour compares the 7-day average with the same days a year earlier.';
+  $('corr-note').textContent='Counts are vessels, not barrels (AIS-derived). PortWatch runs several days behind, so each row shows its own data day. The 7-day average and the year-earlier comparison are computed from PortWatch’s daily totals. Bars run from the quietest to the busiest day shown, in the thermal scale; hover a bar for its date and count.';
 }
 
 /* ---------- charts ---------- */
