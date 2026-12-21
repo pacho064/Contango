@@ -529,57 +529,119 @@
   "foot": "Contango does not republish Platts assessments. The April 2026 +$11.84 and +$2.50 figures further down this page were true for that month and are kept as history."
  },
  "buyers": {
-  "kick": "Buyer exposure · what has changed since March",
-  "asof": "2026-12-19",
-  "headline": "The crude squeeze eased in October and came back in November. LNG and Kuwait never recovered.",
-  "lede": "The matrix below was built in March with the strait shut. The IEA said in November that supply had recovered. Its December report says world supply fell about 2.3 million b/d in November as attacks resumed, and that Gulf oil exports of 17.8 million b/d are 28% below pre-war. Kuwait and Qatar had not recovered even in November.",
+  "kick": "Buyer exposure · current figures",
+  "asof": "2026-12-21",
+  "headline": "Asian crude imports hit a record in November on cargoes loaded earlier. Gulf exports then fell, so the January arrivals are the test.",
+  "lede": "Asia’s seaborne crude imports reached 28.4 million b/d in November, with China taking about 11 million, according to Kpler data cited by Reuters. The Middle East shipped 15.94 million b/d in November, 16% below October, as Iranian attacks on tankers resumed. Kpler’s numbers differ between published reports, so treat the Gulf export level as a range. The importer matrix further down is the March record.",
   "figs": [
    {
-    "l": "World oil supply, November",
-    "v": "103.1",
+    "l": "Asia seaborne crude imports, November",
+    "v": "28.4",
     "u": "million b/d",
-    "n": "Down about 2.3 million b/d from October. The IEA now trims its 2027 surplus to 2.5 million b/d.",
-    "src": "IEA Oil Market Report, December 2026, via TalkMarkets and Energy Digital",
-    "url": "https://talkmarkets.com/article/oil-price-forecast-opec-and-the-iea-are-28-million-barrels-apart",
-    "d": "11 Dec 2026"
+    "n": "A record, as earlier Middle East cargoes arrived. Less oil was on the water for January delivery, so imports are likely to fall back.",
+    "src": "Kpler via Reuters (Clyde Russell)",
+    "url": "https://boereport.com/2026/12/01/asia-seaborne-crude-oil-imports-hit-record-high-but-fuel-remains-tight-russell/",
+    "d": "1 Dec 2026"
    },
    {
-    "l": "Gulf oil exports, November",
-    "v": "17.8",
+    "l": "Middle East crude exports, November",
+    "v": "15.94",
     "u": "million b/d",
-    "n": "28% below pre-war levels, per the IEA.",
-    "src": "IEA Oil Market Report, December 2026, via Energy Digital",
-    "url": "https://energydigital.com/news/iea-2027-global-oil-demand-to-remain-below-2025-levels",
-    "d": "14 Dec 2026"
+    "n": "Down 16%, just over 3 million b/d, from October. A second report citing Kpler has 17.03 against 19.15 in October. The two assessments differ; both show a fall of about 2 to 3 million.",
+    "src": "Kpler via Reuters; China Global South",
+    "url": "https://boereport.com/2026/12/01/asia-seaborne-crude-oil-imports-hit-record-high-but-fuel-remains-tight-russell/",
+    "d": "1 Dec 2026"
    },
    {
-    "l": "Exports above pre-war level, late November",
-    "v": "Saudi, UAE",
+    "l": "China crude imports, November",
+    "v": "12.2",
+    "u": "million b/d",
+    "n": "Up 24% on October, the highest in nine months. Kpler counts 11.5 on an arrival basis, with stocks rising only about 0.4 million b/d, so most of the extra oil was refined or lost to unidentified cargoes.",
+    "src": "China Global South; Kpler",
+    "url": "https://www.kpler.com/blog/chinas-crude-imports-rise-to-11-5-mbd-in-november-as-saudi-barrels-return-while-stocks-rebuild-only-slowly",
+    "d": "Dec 2026"
+   },
+   {
+    "l": "Japan: US share of crude imports, October",
+    "v": "17.6%",
     "u": "",
-    "n": "Kpler said both had passed their pre-war crude and condensate export volumes. Kuwait and Qatar were still below. The IEA's December figure for the Gulf as a whole is below (28% under pre-war).",
-    "src": "Iran International, citing Kpler",
-    "url": "https://www.iranintl.com/en/202611249881",
-    "d": "24 Nov 2026"
+    "n": "US shipments were 435,920 b/d, more than four times a year earlier, making the US Japan’s third-largest supplier. Total imports averaged 2.095 million b/d in January to October, 10.7% lower than a year earlier.",
+    "src": "S&P Global Platts, citing METI",
+    "url": "https://www.spglobal.com/energy/en/news-research/latest-news/crude-oil/120126-japans-us-crude-imports-top-120-million-barrels-in-jan-oct-on-diversification-drive",
+    "d": "1 Dec 2026"
    },
    {
-    "l": "Kuwait oil output",
-    "v": "2.0",
-    "u": "million b/d",
-    "n": "Just over 2 million b/d against about 2.6 before the war. It has no pipeline around Hormuz.",
-    "src": "OPIS",
-    "url": "https://www.opis.com/resources/energy-market-news-from-opis/kuwaits-kpc-says-oil-output-just-over-2-million-barrels-a-day-could-reach-3-million-if-hormuz-reopens/",
-    "d": "5 Oct 2026"
-   },
-   {
-    "l": "Qatar LNG, November",
-    "v": "3.3",
-    "u": "million tonnes",
-    "n": "Projected, against more than 6.5 million in a normal month. Most loadings are AIS-dark.",
-    "src": "The National, citing Kpler",
-    "url": "https://thenationalnews.com/business/energy/2026/11/27/qatar-lng-exports-hit-highest-level-since-war-began-despite-disruption-in-strait-of-hormuz",
-    "d": "27 Nov 2026"
+    "l": "China strategic and commercial oil stocks, Dec 2025",
+    "v": "~1.4",
+    "u": "billion bbl",
+    "n": "The EIA estimates China added about 1.1 million b/d to strategic inventories in 2025. These figures predate the March emergency release and have not been updated.",
+    "src": "EIA Today in Energy",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=67504",
+    "d": "20 Apr 2026"
    }
   ],
-  "foot": "We have not refreshed the importer table (dependency, reserve days, exposure score) since March. Those are structural numbers but they carry March dates, and the Zero Carbon Analytics exposure score has not been re-run."
+  "chart": {
+   "title": "Government oil stocks before the war, December 2025, million barrels",
+   "unit": "million bbl",
+   "bars": [
+    {
+     "l": "China",
+     "v": 1400
+    },
+    {
+     "l": "US",
+     "v": 413
+    },
+    {
+     "l": "Japan",
+     "v": 263
+    },
+    {
+     "l": "Europe",
+     "v": 179
+    },
+    {
+     "l": "S. Korea",
+     "v": 79
+    }
+   ],
+   "note": "China is an estimate that includes stocks the government does not publish. Japan adds a further 220 million barrels that industry must hold. The US began a 172 million barrel release in March, and the IEA agreed a 400 million barrel coordinated release.",
+   "src": "EIA Today in Energy, 20 Apr 2026",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=67504"
+  },
+  "sections": [
+   {
+    "h": "Buyers have diversified, but not out of the Gulf",
+    "p": [
+     "Japan’s refiners say continued access to North and South American crude is essential insurance against sudden disruption, and its US purchases have more than quadrupled. Asia still buys about 80% of the Middle East’s pre-war crude volumes, which is why a fall in Gulf exports shows up in Asian arrivals about a month later.",
+     "South Korea has leaned on two routes around the strait: Saudi crude loaded at Yanbu on the Red Sea, which Korean refiners plan to keep using even if Gulf flows normalise, with at least 6 million barrels a month, and UAE crude, which reached 13.15 million barrels in May."
+    ],
+    "src": "S&P Global Platts, 17 Sep 2026; Reuters (Russell), 1 Nov 2026",
+    "url": "https://www.spglobal.com/energy/en/news-research/blog/crude-oil/091726-asian-refiners-rewrite-energy-security-playbook"
+   },
+   {
+    "h": "What to watch in January",
+    "p": [
+     "November’s record was cargoes loaded before the attacks resumed. China’s own analysts expect its imports to fall back by January as Middle East exports pull back. The size of that fall, and whether Saudi Yanbu and UAE Fujairah loadings hold, tells you which importers are exposed. India’s figures were not refreshed in this review."
+    ],
+    "src": "China Global South, Dec 2026",
+    "url": "https://chinaglobalsouth.com/analysis/china-crude-oil-imports-november-2026/"
+   }
+  ],
+  "timeline": [
+   {
+    "d": "2026-12-17",
+    "t": "Up to eight tankers were reported hit in one day from Basra to the Fujairah anchorage and the Red Sea.",
+    "src": "HNGN, 17 Dec",
+    "url": "https://www.hngn.com/articles/274151/20261217/tanker-attacks-spread-across-gulf-iran-threatens-us-warships.htm"
+   },
+   {
+    "d": "2026-12-01",
+    "t": "Reuters column: Asia’s seaborne crude imports hit a record in November, but Middle East shipments fell 16%.",
+    "src": "Reuters via BOE Report",
+    "url": "https://boereport.com/2026/12/01/asia-seaborne-crude-oil-imports-hit-record-high-but-fuel-remains-tight-russell/"
+   }
+  ],
+  "foot": "The importer matrix (dependency, reserve days, exposure score) is the March 2026 record from Zero Carbon Analytics and has not been re-run. Kpler figures are as reported by Reuters and others, not read from Kpler directly except the China note. The Gulf export numbers are two different Kpler assessments."
  }
 }
