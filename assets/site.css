@@ -195,3 +195,4 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 .cc-reset{position:absolute;right:62px;top:-26px;font:500 10.5px var(--mono);color:var(--ink-2);background:var(--bg);border:1px solid var(--border);border-radius:99px;padding:4px 11px;cursor:pointer;z-index:4}.cc-reset:hover{color:var(--ink);border-color:var(--ink-3)}
 .cc-hint{font:italic 12px/1.4 var(--ss);color:var(--ink-4);margin:6px 0 0}
 .note,.meta{font-family:var(--ss);font-style:italic}.hb-bar i{transition:width .8s cubic-bezier(.2,.7,.2,1)}
+.cc-src{font:italic 12px/1.45 var(--ss);color:var(--ink-4,#8a867e);margin-top:8px}

@@ -156,7 +156,7 @@ button{cursor:pointer;background:none;border:none;color:inherit}
 body{animation:fadeIn .25s ease-in}
 @keyframes fadeIn{from{opacity:0}to{opacity:1}}
 </style>
-<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+<script src="assets/charts.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/site.css"></head>
 <body>
 
@@ -479,65 +479,21 @@ document.addEventListener('DOMContentLoaded', renderOSPChart);
 </script>
 <script>
 (function(){
-  const isDark=()=>document.documentElement.getAttribute('data-theme')==='dark';
-  const gc=()=>isDark()?'rgba(255,255,255,0.06)':'rgba(0,0,0,0.06)';
-  const lc=()=>isDark()?'#909090':'#6b6860';
-
-  const labels=['Jan 25','Feb 25','Mar 25','Apr 25','May 25','Jun 25','Jul 25','Aug 25','Sep 25','Oct 25','Nov 25','Dec 25','Jan 26','Feb 26','Mar 26','Apr 26'];
-  const data=[0.60,1.50,3.90,3.50,2.20,2.00,1.80,1.70,1.50,1.20,0.90,0.60,0.30,0.10,0.00,2.50];
-  const barColors=data.map((v,i)=>i===15?'#b33000':i===2?'#4a7c6f':v>=2?'#1d4480':v>=1?'#4a7c6f':'#b07800');
-
-  const lineCtx=document.getElementById('ospLineChart');
-  if(lineCtx){
-    const lineChart=new Chart(lineCtx.getContext('2d'),{
-      type:'line',
-      data:{
-        labels,
-        datasets:[{
-          label:'Arab Light OSP vs O/D ($/bbl)',
-          data,
-          borderColor:'#1d4480',
-          backgroundColor:'rgba(29,68,128,0.08)',
-          borderWidth:2,
-          pointRadius:4,
-          pointBackgroundColor:barColors,
-          pointBorderColor:barColors,
-          tension:0.3,
-          fill:true
-        }]
-      },
-      options:{
-        responsive:true,maintainAspectRatio:false,
-        plugins:{
-          legend:{display:false},
-          tooltip:{backgroundColor:isDark()?'#10151d':'#fff',titleColor:isDark()?'#f0ede6':'#0f0f0e',bodyColor:isDark()?'#b6c2d4':'#1e2735',borderColor:isDark()?'#1e2735':'#e8e5e0',borderWidth:1,callbacks:{label:c=>` OSP: ${c.parsed.y>=0?'+$':'−$'}${Math.abs(c.parsed.y).toFixed(2)} vs O/D`}},
-          annotation:{annotations:{warLine:{type:'line',xMin:'Mar 26',xMax:'Apr 26',borderColor:'rgba(179,48,0,0.4)',borderWidth:1,borderDash:[4,4],label:{content:'War',display:true,color:'#b33000',font:{size:9}}}}}
-        },
-        scales:{
-          x:{grid:{display:false},ticks:{color:lc(),font:{family:"'IBM Plex Mono'",size:9},maxRotation:45}},
-          y:{grid:{color:gc()},ticks:{color:lc(),font:{family:"'IBM Plex Mono'",size:10},callback:v=>(v>=0?'+$':'−$')+Math.abs(v).toFixed(2)},min:-1,max:5}
-        }
-      }
-    });
-    const btn=document.getElementById('theme-btn');
-    if(btn)btn.addEventListener('click',()=>setTimeout(()=>{lineChart.options.scales.x.ticks.color=lc();lineChart.options.scales.y.ticks.color=lc();lineChart.options.scales.y.grid.color=gc();lineChart.update();},50));
-  }
-
-  const barCtx=document.getElementById('ospBarChart');
-  if(barCtx){
-    new Chart(barCtx.getContext('2d'),{
-      type:'bar',
-      data:{labels,datasets:[{label:'OSP diff',data,backgroundColor:barColors,borderRadius:2,barPercentage:.75}]},
-      options:{
-        responsive:true,maintainAspectRatio:false,
-        plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>` ${c.parsed.y>=0?'+$':'−$'}${Math.abs(c.parsed.y).toFixed(2)}`}}},
-        scales:{
-          x:{grid:{display:false},ticks:{color:lc(),font:{family:"'IBM Plex Mono'",size:9},maxRotation:45}},
-          y:{grid:{color:gc()},ticks:{color:lc(),font:{family:"'IBM Plex Mono'",size:10},callback:v=>(v>=0?'+$':'-$')+Math.abs(v).toFixed(2)},min:-1,max:5}
-        }
-      }
-    });
-  }
+  var L=['Jan 25','Feb 25','Mar 25','Apr 25','May 25','Jun 25','Jul 25','Aug 25','Sep 25','Oct 25','Nov 25','Dec 25','Jan 26','Feb 26','Mar 26','Apr 26'];
+  var D=[0.60,1.50,3.90,3.50,2.20,2.00,1.80,1.70,1.50,1.20,0.90,0.60,0.30,0.10,0.00,2.50];
+  var MN=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  function money(v){return(v>=0?'+$':'\u2212$')+Math.abs(v).toFixed(2);}
+  function ts(i){var p=L[i].split(' ');return Date.UTC(2000+parseInt(p[1],10),MN.indexOf(p[0]),1);}
+  var lh=document.getElementById('ospLineChart');
+  if(lh){lh=lh.parentNode;lh.textContent='';
+    ContangoCharts.line(lh,{height:260,yMin:-1,yMax:5,yFormat:money,label:'Arab Light official selling price against Oman/Dubai, Asia, monthly',matchWithin:20*86400000,pills:false,
+      xFormat:function(t){var d=new Date(t);return MN[d.getUTCMonth()]+' '+String(d.getUTCFullYear()).slice(2);},
+      marks:[{x:ts(14),label:'War'}],
+      series:[{name:'Arab Light vs O/D',color:'#1d4480',area:true,dots:true,width:2,points:D.map(function(v,i){return{x:ts(i),y:v};})}]});}
+  var bh=document.getElementById('ospBarChart');
+  if(bh){bh=bh.parentNode;bh.textContent='';
+    ContangoCharts.columns(bh,{height:210,yMin:-1,yMax:5,heat:true,heatMax:4,rot:true,name:'Differential',yFormat:money,label:'Arab Light differential by month, coloured by size',
+      items:D.map(function(v,i){return{label:L[i],value:v};})});}
 })();
 </script>
 <script>/* live "data last updated" stamp from data/prices.json — stays hidden on any failure */
