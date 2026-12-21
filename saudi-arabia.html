@@ -12,7 +12,7 @@
 <meta property="og:description" content="Saudi Arabia oil output, exports, the East-West pipeline to Yanbu and Aramco OSPs, with sourced, dated figures and live prices. Updated December 2026.">
 <meta property="og:url" content="https://contango-energy.com/saudi-arabia.html">
 <meta name="theme-color" content="#0a0d12">
-<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+<script src="assets/charts.js"></script>
 <style>
 :root{--bg:#f7f7f5;--card:#ffffff;--card-alt:#f3f0eb;--border:#e8e5e0;--ink:#0f0f0e;--body:#1e2735;--row-label:#6b6860;--source-line:#7a7870;--navy:#1d4480;--red:#b33000;--teal:#4a7c6f;--amber:#b07800}
 [data-theme=dark]{--bg:#111110;--card:#10151d;--card-alt:#10151d;--border:#1e2735;--ink:#f0ede6;--body:#b6c2d4;--row-label:#8896ab;--source-line:#8896ab;--navy:#5b8def;--red:#e4513f;--teal:#3fb8af;--amber:#d09000}
@@ -505,32 +505,14 @@ function renderOSP(prices){
 
 // ── CHART ─────────────────────────────────────────────────────────────────────
 function buildChart(){
-  const isDark=()=>document.documentElement.getAttribute('data-theme')==='dark';
-  const gc=()=>isDark()?'rgba(255,255,255,0.06)':'rgba(0,0,0,0.06)';
-  const lc=()=>isDark()?'#909090':'#6b6860';
-  const ctx=document.getElementById('saudiProdChart');
-  if(!ctx)return null;
-  return new Chart(ctx.getContext('2d'),{
-    type:'bar',
-    data:{
-      labels:['Jan','Feb','Mar','Apr','May (est)','Jun (est)'],
-      datasets:[
-        {label:'Total production (M bbl/d)',data:[10.1,10.2,8.3,8.0,8.2,8.5],backgroundColor:['#4a7c6f','#4a7c6f','#b33000','#b07800','#b07800','#b07800'],borderRadius:2,barPercentage:.6},
-        {label:'Yanbu exports (M bbl/d)',data:[null,null,2.4,3.4,3.66,3.66],backgroundColor:'rgba(74,124,111,0.2)',borderColor:'#4a7c6f',borderWidth:1.5,borderRadius:2,barPercentage:.6}
-      ]
-    },
-    options:{
-      responsive:true,maintainAspectRatio:false,
-      plugins:{
-        legend:{display:true,labels:{color:lc(),font:{family:"'IBM Plex Mono'",size:10},boxWidth:12,padding:12}},
-        tooltip:{backgroundColor:isDark()?'#10151d':'#fff',titleColor:isDark()?'#f0ede6':'#0f0f0e',bodyColor:isDark()?'#b6c2d4':'#1e2735',borderColor:isDark()?'#1e2735':'#e8e5e0',borderWidth:1,callbacks:{label:c=>` ${c.dataset.label}: ${c.parsed.y??'—'}`}}
-      },
-      scales:{
-        x:{grid:{display:false},ticks:{color:lc(),font:{family:"'IBM Plex Mono'",size:10}}},
-        y:{grid:{color:gc()},ticks:{color:lc(),font:{family:"'IBM Plex Mono'",size:10},callback:v=>v+'M'},min:0,max:12}
-      }
-    }
-  });
+  var host=document.getElementById('saudiProdChart');if(!host)return null;host=host.parentNode;host.textContent='';
+  var G='#4a7c6f',R='#b33000',A='#b07800';
+  ContangoCharts.columns(host,{height:240,yMin:0,yMax:12,name:'Total production',name2:'Yanbu exports',label:'Saudi crude production and Yanbu exports by month, 2026, million barrels per day',
+    yFormat:function(v){return v+'M';},tipFormat:function(v){return v+'M bbl/d';},
+    items:[{label:'Jan',value:10.1,color:G},{label:'Feb',value:10.2,color:G},{label:'Mar',value:8.3,color:R},{label:'Apr',value:8.0,color:A},{label:'May',full:'May (estimate)',value:8.2,color:A,est:true},{label:'Jun',full:'June (estimate)',value:8.5,color:A,est:true}],
+    items2:[{},{},{label:'Mar',value:2.4,color:G},{value:3.4,color:G},{value:3.66,color:G,est:true},{value:3.66,color:G,est:true}]});
+  var n=document.createElement('div');n.className='cc-src';n.textContent='Solid bars: total crude production. Tinted bars beside them: exports from Yanbu on the Red Sea, shown from March. Dashed bars are estimates.';host.appendChild(n);
+  return null;
 }
 
 // ── BOOT ──────────────────────────────────────────────────────────────────────

@@ -150,8 +150,9 @@ button{cursor:pointer;background:none;border:none;color:inherit;font-family:var(
 body{animation:fadeIn .25s ease-in}
 @keyframes fadeIn{from{opacity:0}to{opacity:1}}
 </style>
-<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/site.css"></head>
+
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/site.css"><script src="assets/charts.js"></script>
+</head>
 <body>
 
 <nav class="sn" aria-label="Main"><div class="sn-in"><a class="sn-brand" href="index.html"><i></i>Contango</a><div class="sn-menu" id="sn-menu"><a class="sn-link" href="index.html">Today</a><details class="sn-dd"><summary>Countries</summary><div class="sn-panel"><a href="saudi-arabia.html">Saudi Arabia<small>Output, exports and the Yanbu reroute</small></a><a href="iraq.html">Iraq<small>Basra exports and the shut-in</small></a><a href="iran.html">Iran<small>Under the US blockade</small></a><a href="uae.html">UAE<small>The Fujairah bypass</small></a><a href="kuwait.html">Kuwait<small>No way around Hormuz</small></a><a href="qatar.html">Qatar<small>LNG and Ras Laffan</small></a><a href="oman.html">Oman<small>The Gulf's overflow</small></a><a href="bahrain.html">Bahrain<small>Sitra refinery</small></a></div></details><details class="sn-dd"><summary>Markets</summary><div class="sn-panel"><a href="terminal.html">Prices<small>Futures, history and daily moves</small></a><a href="buyer-exposure.html">Buyer exposure<small>Who depends on Gulf crude</small></a><a href="spare-capacity.html">Spare capacity<small>What can be switched on</small></a><a href="opec-compliance.html">OPEC+ compliance<small>Quotas against output</small></a><a href="osp-decoder.html">OSP decoder<small>Official selling prices</small></a><a href="grades.html">Crude grades<small>Quality and pricing</small></a></div></details><details class="sn-dd"><summary>Critical minerals</summary><div class="sn-panel"><a href="critical-minerals.html">Overview<small>The hub: all minerals, news, analysis</small></a><a href="critical-minerals.html#atlas">Periodic table<small>Every critical element, five lenses</small></a><a href="critical-chemicals.html">Chemicals<small>What sits between the ore and the product</small></a><a href="tracker.html">Global tracker<small>Supply routes and sea lanes on one map</small></a><a href="tracker-satellite.html">Satellite tracker<small>Source countries on a satellite globe</small></a><a href="critical-minerals.html#reliance">Import reliance chart<small>USGS Figure 2, sources by row</small></a><a href="critical-minerals.html#beyond">Beyond the elements<small>Ores, alloys, compounds</small></a><a href="critical-minerals.html#news">Latest news<small>Updated through the day</small></a><a href="critical-minerals.html#controls">Export controls and policy<small>China, Congo, Indonesia, Washington</small></a><a href="critical-minerals.html#minerals">Mineral by mineral<small>Supply, demand, price, risk</small></a><a href="critical-minerals.html#outlook">Supply and demand outlook<small>IEA, World Bank, USGS</small></a><a href="critical-minerals.html#companies">Companies<small>Producers, processors, magnet makers</small></a><a href="critical-minerals.html#trade">US import dependence<small>UN Comtrade, China share</small></a><a href="critical-minerals.html#reading">Think-tank reading list<small>CSIS, CFR, Atlantic Council, RFF</small></a></div></details><details class="sn-dd"><summary>Commodities</summary><div class="sn-panel"><a href="commodities.html">Beyond crude<small>LNG, helium, naphtha, fertiliser</small></a><a href="natural-gas.html">Gas<small>Natural gas, LNG and LPG</small></a><a href="gas-satellite.html">Gas satellite<small>LNG terminals on a satellite globe</small></a></div></details><details class="sn-dd"><summary>AI compute</summary><div class="sn-panel"><a href="ai-compute.html">Chokepoints<small>Where AI capacity is constrained</small></a><a href="compute-atlas.html">Compute Atlas<small>33 assets on a map</small></a></div></details><details class="sn-dd"><summary>About</summary><div class="sn-panel"><a href="methodology.html">Methodology<small>How figures are sourced</small></a><a href="sources.html">Sources<small>Every data source</small></a><a href="roadmap.html">Roadmap<small>What is next</small></a><a href="about.html">About<small>Who runs this</small></a></div></details></div><div class="sn-right"><span class="sn-brent" id="sn-brent"></span><button class="sn-btn" id="theme-btn" onclick="toggleTheme()">Dark</button><button class="sn-burger" aria-label="Menu" aria-expanded="false" aria-controls="sn-menu"><span></span></button></div></div></nav>
@@ -219,8 +220,8 @@ body{animation:fadeIn .25s ease-in}
     </div>
     <div style="background:var(--card);border:1px solid var(--border);padding:1.5rem;border-radius:2px">
       <div style="font-family:'IBM Plex Mono',monospace;font-size:.7rem;text-transform:uppercase;letter-spacing:.08em;color:var(--row-label);margin-bottom:1rem">Iraq crude production · M bbl/d · 2026</div>
-      <div style="position:relative;height:220px">
-        <canvas id="iraqProdChart"></canvas>
+      <div style="position:relative">
+        <canvas id="iraqProdChart" style="display:none"></canvas>
       </div>
     </div>
   </div>
@@ -499,41 +500,12 @@ document.addEventListener('DOMContentLoaded',()=>{initTheme();loadPrices();});
 </script>
 <script>
 (function(){
-  const isDark=()=>document.documentElement.getAttribute('data-theme')==='dark';
-  const gc=()=>isDark()?'rgba(255,255,255,0.06)':'rgba(0,0,0,0.06)';
-  const lc=()=>isDark()?'#909090':'#6b6860';
-  const ctx=document.getElementById('iraqProdChart');
-  if(!ctx)return;
-  const chart=new Chart(ctx.getContext('2d'),{
-    type:'bar',
-    data:{
-      labels:['Jan','Feb','Mar (war)','Apr','May (est)','Jun (est)'],
-      datasets:[{
-        label:'Production (M bbl/d)',
-        data:[4.2,4.25,0.875,1.1,2.0,3.2],
-        backgroundColor:['#4a7c6f','#4a7c6f','#b33000','#b07800','#b07800','#b07800'],
-        borderRadius:2,barPercentage:.65
-      }]
-    },
-    options:{
-      responsive:true,maintainAspectRatio:false,
-      plugins:{
-        legend:{display:false},
-        tooltip:{backgroundColor:isDark()?'#10151d':'#fff',titleColor:isDark()?'#f0ede6':'#0f0f0e',bodyColor:isDark()?'#b6c2d4':'#1e2735',borderColor:isDark()?'#1e2735':'#e8e5e0',borderWidth:1,callbacks:{label:c=>` ${c.parsed.y}M bbl/d`}}
-      },
-      scales:{
-        x:{grid:{display:false},ticks:{color:lc(),font:{family:"'IBM Plex Mono'",size:10}}},
-        y:{grid:{color:gc()},ticks:{color:lc(),font:{family:"'IBM Plex Mono'",size:10},callback:v=>v+'M'},min:0,max:5}
-      }
-    }
-  });
-  const btn=document.getElementById('themeBtn');
-  if(btn)btn.addEventListener('click',()=>setTimeout(()=>{
-    chart.options.scales.x.ticks.color=lc();
-    chart.options.scales.y.ticks.color=lc();
-    chart.options.scales.y.grid.color=gc();
-    chart.update();
-  },50));
+  var host=document.getElementById('iraqProdChart');if(!host)return;host=host.parentNode;host.textContent='';
+  var G='#4a7c6f',R='#b33000',A='#b07800';
+  ContangoCharts.columns(host,{height:220,yMin:0,yMax:5,name:'Production',label:'Iraq crude production by month, 2026, million barrels per day',
+    yFormat:function(v){return v+'M';},tipFormat:function(v){return v+'M bbl/d';},
+    items:[{label:'Jan',value:4.2,color:G},{label:'Feb',value:4.25,color:G},{label:'Mar',full:'March (war)',value:0.875,color:R},{label:'Apr',value:1.1,color:A},{label:'May',full:'May (estimate)',value:2.0,color:A,est:true},{label:'Jun',full:'June (estimate)',value:3.2,color:A,est:true}]});
+  var n=document.createElement('div');n.className='cc-src';n.textContent='Figures as given in this article’s analysis. Dashed bars are estimates. Colour: green before the war, red at the trough, amber in recovery.';host.appendChild(n);
 })();
 </script>
 <script>/* live "data last updated" stamp from data/prices.json — stays hidden on any failure */
