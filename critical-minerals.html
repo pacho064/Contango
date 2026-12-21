@@ -291,7 +291,7 @@ html{scroll-behavior:smooth}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}.rt i,.oc .mb i{transform:none;transition:none}.h2-cue::after{animation:none}.at-step.swap{animation:none}.tile{transition:none}}
 </style>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/site.css"><link rel="stylesheet" href="assets/cine.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/site.css"><link rel="stylesheet" href="assets/cine.css"><script src="assets/charts.js"></script>
 </head>
 <body>
 
@@ -466,19 +466,11 @@ function ym(p){return /^\d{6}$/.test(p||'')?p.slice(0,4)+'-'+p.slice(4):'—';}
 function svgEl(t,a){var e=document.createElementNS(NS,t);for(var k in a)e.setAttribute(k,a[k]);return e;}
 
 function barChart(vals,labels,opts){
-  var W=320,H=84,pad=14,max=Math.max.apply(null,vals.filter(num).concat([opts.minMax||0]))||1;
-  var s=svgEl('svg',{viewBox:'0 0 '+W+' '+H,class:'chart',role:'img','aria-label':opts.label});
-  var n=vals.length,bw=(W-2*pad)/n;
-  for(var i=0;i<n;i++){
-    if(!num(vals[i]))continue;
-    var bh=Math.max(1,(vals[i]/max)*(H-34)),x=pad+i*bw+bw*.15;
-    s.appendChild(svgEl('rect',{x:x,y:H-18-bh,width:bw*.7,height:bh,class:'bar'+(opts.hi===i?' cn':'')}));
-    if(opts.showVals){var vt=svgEl('text',{x:x+bw*.35,y:H-21-bh,'text-anchor':'middle'});vt.textContent=Math.round(vals[i])+'%';s.appendChild(vt);}
-  }
-  var show=opts.every||1;
-  for(var j=0;j<n;j+=show){var t=svgEl('text',{x:pad+j*bw+bw/2,y:H-5,'text-anchor':'middle'});t.textContent=labels[j];s.appendChild(t);}
-  var t2=svgEl('text',{x:pad,y:9});t2.textContent=opts.top(max);s.appendChild(t2);
-  return s;
+  var host=h('div','chart-host');host.style.minHeight='150px';
+  var items=vals.map(function(v,i){return{label:labels[i],full:(opts.fulls&&opts.fulls[i])||labels[i],value:num(v)?v:null};});
+  setTimeout(function(){ContangoCharts.columns(host,{items:items,height:opts.pct?170:160,yMin:0,yMax:opts.pct?100:undefined,heat:true,heatMax:opts.pct?100:undefined,name:opts.name,label:opts.label,
+    yFormat:opts.pct?function(v){return Math.round(v)+'%';}:function(v){return usd(v);},tipFormat:opts.pct?function(v){return pc(v);}:function(v){return usd(v);}});},0);
+  return host;
 }
 
 function stat(l,v,n){var d=h('div','cc-stat');d.appendChild(h('div','st-l',l));d.appendChild(h('div','st-v',v));if(n)d.appendChild(h('div','st-n',n));return d;}
@@ -506,7 +498,7 @@ function card(c){
     s1.appendChild(g);
     if(u.series&&u.series.length>1){
       var l=h('div','cs-l');l.style.marginTop='12px';l.appendChild(h('span',null,'China share of US imports by year (computed)'));s1.appendChild(l);
-      s1.appendChild(barChart(u.series.map(function(x){return x.china_share_pct_computed;}),u.series.map(function(x){return String(x.year);}),{minMax:100,hi:-1,showVals:true,label:'China share of US imports by year',top:function(){return '100% = all US imports';}}));
+      s1.appendChild(barChart(u.series.map(function(x){return x.china_share_pct_computed;}),u.series.map(function(x){return String(x.year);}),{pct:true,name:'China share',label:'China share of US imports by year'}));
     }
   }else s1.appendChild(h('div','nodata','No data in the latest run.'));
   el.appendChild(s1);
@@ -524,7 +516,7 @@ function card(c){
   if(m&&m.series&&m.series.length){
     var s3=h('div','cc-sec');s3.appendChild(secHead('China exports to the world, monthly · to '+ym(m.latest_period),m));
     var ser=m.series,vals=ser.map(function(x){return x.usd;}),labs=ser.map(function(x){return x.period.slice(2,4)+'/'+x.period.slice(4);});
-    s3.appendChild(barChart(vals,labs,{hi:-1,every:6,label:'China monthly exports',top:function(mx){return usd(mx)+' / month';}}));
+    s3.appendChild(barChart(vals,labs,{name:'China exports',label:'China monthly exports',fulls:ser.map(function(x){return x.period.slice(0,4)+'-'+x.period.slice(4);})}));
     s3.appendChild(h('div','st-n','Last 12 months '+usd(m.last12_usd_computed)+' vs prior 12 '+usd(m.prior12_usd_computed)+' · '+sgn(m.change_pct_computed)+' (computed; blank if any month is missing)'));
     el.appendChild(s3);
   }
@@ -544,7 +536,7 @@ function render(d){
     var hd=h('div','lg-row lg-head');['Commodity','China share of US imports','Share','US imports'].forEach(function(t){hd.appendChild(h('span',null,t));});lg.appendChild(hd);
     rows.forEach(function(r){
       var row=h('div','lg-row'),nm=h('div','lg-name',r.c.name);nm.appendChild(h('small',null,'HS '+r.c.hs+' · '+r.u.latest_year));
-      var bar=h('div','lg-bar'),i=document.createElement('i');i.style.width=Math.max(0,Math.min(100,r.s.china_share_pct_computed))+'%';bar.appendChild(i);
+      var bar=h('div','lg-bar'),i=document.createElement('i');i.style.width=Math.max(0,Math.min(100,r.s.china_share_pct_computed))+'%';i.style.background=ContangoCharts.thermal(.1+.85*r.s.china_share_pct_computed/100);bar.appendChild(i);
       row.appendChild(nm);row.appendChild(bar);row.appendChild(h('span','lg-num',pc(r.s.china_share_pct_computed,0)));row.appendChild(h('span','lg-num dim',usd(r.u.total_usd)));
       lg.appendChild(row);
     });
