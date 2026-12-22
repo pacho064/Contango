@@ -1,13 +1,13 @@
 {
  "_note": "Cracks are computed: futures price per gallon x 42 minus Brent futures, per barrel. Not a refiner margin. Source: ICE and NYMEX via Yahoo Finance.",
- "_updated": "2026-12-21T21:19Z",
+ "_updated": "2026-12-22T02:49Z",
  "cracks": {
-  "asof": "2026-12-21T21:09:24Z",
-  "brent": 88.67,
-  "ulsd_gal": 3.38,
+  "asof": "2026-12-22T02:36:42Z",
+  "brent": 88.51,
+  "ulsd_gal": 3.37,
   "rbob_gal": 2.48,
-  "diesel": 53.29,
-  "gasoline": 15.49,
+  "diesel": 53.03,
+  "gasoline": 15.65,
   "series": {
    "diesel": [
     65.92,
@@ -29,7 +29,7 @@
     49.97,
     50.8,
     49.91,
-    53.11
+    52.87
    ],
    "gasoline": [
     11.66,
@@ -51,7 +51,7 @@
     14.91,
     13.75,
     12.99,
-    15.54
+    15.57
    ]
   },
   "source": "ICE (Brent), NYMEX (ULSD, RBOB) via Yahoo Finance",
@@ -88,10 +88,10 @@
   "url": "https://finance.yahoo.com/quote/TTF=F"
  },
  "hh": {
-  "price": 3.48,
+  "price": 3.51,
   "unit": "$ per MMBtu",
-  "asof": "2026-12-21T21:09:14Z",
-  "chg": -2.44,
+  "asof": "2026-12-22T02:39:21Z",
+  "chg": -1.71,
   "series": [
    3.184,
    3.323,
@@ -112,29 +112,29 @@
    3.897,
    3.607,
    3.571,
-   3.484
+   3.51
   ],
   "source": "NYMEX via Yahoo Finance",
   "url": "https://finance.yahoo.com/quote/NG=F"
  },
  "vlsfo": {
-  "price": 780.0,
+  "price": 786.0,
   "unit": "$ per tonne",
-  "asof": "2026-12-18T00:00:00Z",
+  "asof": "2026-12-21T00:00:00Z",
   "source": "Ship & Bunker",
   "url": "https://shipandbunker.com/prices/emea/me/ae-fjr-fujairah"
  },
  "hsfo": {
-  "price": 539.0,
+  "price": 551.5,
   "unit": "$ per tonne",
-  "asof": "2026-12-18T00:00:00Z",
+  "asof": "2026-12-21T00:00:00Z",
   "source": "Ship & Bunker",
   "url": "https://shipandbunker.com/prices/emea/me/ae-fjr-fujairah"
  },
  "mgo": {
-  "price": 1315.5,
+  "price": 1328.5,
   "unit": "$ per tonne",
-  "asof": "2026-12-18T00:00:00Z",
+  "asof": "2026-12-21T00:00:00Z",
   "source": "Ship & Bunker",
   "url": "https://shipandbunker.com/prices/emea/me/ae-fjr-fujairah"
  }
