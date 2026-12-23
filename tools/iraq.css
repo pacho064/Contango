@@ -185,3 +185,10 @@
 .iq-mtog{display:none}.iq-mtog.on{display:flex}
 .iq-mapwrap .mapboxgl-ctrl-bottom-right{bottom:34px}
 @media(max-width:900px){.iq-hveil{background:linear-gradient(0deg,rgba(10,13,18,.96) 0,rgba(10,13,18,.5) 55%,rgba(10,13,18,.3) 100%)}}
+
+.iq-phband{max-width:1240px;margin:0 auto;padding:28px 16px 4px}
+.iq-phband .iq-phgrid{margin-top:0}
+.iq-phgrid figure:only-child{position:relative}
+.iq-phgrid figure:only-child figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 18px 14px;color:#dfe6ef;background:linear-gradient(transparent,rgba(5,8,13,.88))}
+.iq-phgrid figure:only-child figcaption a{color:#9fd3ff}
+.iq-phgrid figure:only-child img{height:clamp(260px,38vw,520px)}

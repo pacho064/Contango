@@ -477,6 +477,13 @@ html{scroll-behavior:smooth}
 .iq-mtog{display:none}.iq-mtog.on{display:flex}
 .iq-mapwrap .mapboxgl-ctrl-bottom-right{bottom:34px}
 @media(max-width:900px){.iq-hveil{background:linear-gradient(0deg,rgba(10,13,18,.96) 0,rgba(10,13,18,.5) 55%,rgba(10,13,18,.3) 100%)}}
+
+.iq-phband{max-width:1240px;margin:0 auto;padding:28px 16px 4px}
+.iq-phband .iq-phgrid{margin-top:0}
+.iq-phgrid figure:only-child{position:relative}
+.iq-phgrid figure:only-child figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 18px 14px;color:#dfe6ef;background:linear-gradient(transparent,rgba(5,8,13,.88))}
+.iq-phgrid figure:only-child figcaption a{color:#9fd3ff}
+.iq-phgrid figure:only-child img{height:clamp(260px,38vw,520px)}
 </style>
 <link href="https://api.mapbox.com/mapbox-gl-js/v3.9.0/mapbox-gl.css" rel="stylesheet">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/site.css"><link rel="stylesheet" href="assets/cine.css"><script src="assets/charts.js"></script>
@@ -496,6 +503,7 @@ html{scroll-behavior:smooth}
 </header>
 <nav class="iq-sub2" aria-label="On this page"><div><a href="#exports">Exports</a><a href="#routes">Routes</a><a href="#opec">OPEC+</a><a href="#price">Price</a><a href="#money">Budget</a><a href="#buyers">Buyers</a><a href="#attacks">Attacks</a><a href="#timeline">Timeline</a></div></nav>
 
+<section class="iq-phband" id="photos" hidden><div class="iq-phgrid" id="iq-ph"></div></section>
 <section class="iq-art" id="scene" aria-label="Illustration of tankers loading at an offshore terminal">
 <svg viewBox="0 0 1200 380" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration: supertankers loading at an offshore oil terminal at dusk">
 <defs>
@@ -547,7 +555,6 @@ html{scroll-behavior:smooth}
   <div class="iq-card" style="margin-top:18px"><h3 id="iq-cy-t"></h3><div id="iq-cy-bars"></div><div class="iq-n" id="iq-cy-note"></div></div>
 </section>
 
-<section class="iq-sec iq-phsec" id="photos" hidden><h2 class="iq-h">Beyond the terminal.</h2><p class="iq-lede">Photographs of the places in this story, credited to their photographers. They are not pictures of this year's events.</p><div class="iq-phgrid" id="iq-ph"></div></section>
 <section class="iq-sec" id="opec">
   <h2 class="iq-h">Four numbers for one country's output.</h2>
   <p class="iq-lede" id="iq-op-lede"></p>
