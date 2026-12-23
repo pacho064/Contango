@@ -25,13 +25,26 @@ Promise.all([get('data/iraq.json'),get('data/osp.json'),get('data/free-prices.js
   var hz=C&&C.chokepoints&&C.chokepoints.hormuz;
   if(hz&&hz.avg7_computed)num({v:String(Math.round(hz.avg7_computed.value*10)/10),u:'ships a day',l:'Through Hormuz, 7-day average',n:'A year earlier: '+Math.round(hz.avg7_year_earlier_computed.value)+' a day. Computed from daily counts.',src:'IMF PortWatch',url:'https://portwatch.imf.org/',d:dstr(hz.avg7_computed.to),cls:'dn'});
 
-  // exports chart
-  var EX=D.exports;
-  $('iq-ex-lede').textContent='Iraq shipped 3.36 million barrels a day in February. The closure of the strait cut that to 131,000 in April and 79,000 in May. Deep discounts, escorted ship-to-ship loadings and the northern pipelines brought it back to about 3.8 million in November, according to one tally of ministry data. Hover a bar for its source.';
-  $('iq-ex-t').textContent=EX.title;
-  ContangoCharts.columns($('iq-ex-chart'),{height:300,heat:true,heatMax:3.9,name:'Exports',label:'Iraq crude exports by month, 2026',yMin:0,yFormat:function(v){return v.toFixed(1);},tipFormat:function(v){return v.toFixed(2)+' million b/d';},
-    items:EX.bars.map(function(b){return{label:b.l,full:b.l+' 2026',value:b.v,note:b.n+(b.est?' (estimate, southern loadings only)':''),est:!!b.est};}),
-    ink3:'#8896ab',grid:'#1e2735',hiFill:'#e8eef6'});
+  // exports story (sticky chart + steps)
+  var EX=D.exports,ST=D.story||[];
+  $('iq-ex-lede').textContent='Monthly crude exports, February to November 2026, million barrels a day. Scroll through the five stages, or hover any bar for its source.';
+  $('iq-ex-t').textContent='Iraq crude exports, 2026';
+  var exBox=$('iq-ex-chart');
+  function dim(c,a){var m=/rgb\((\d+),(\d+),(\d+)\)/.exec(c);return m?'rgba('+m[1]+','+m[2]+','+m[3]+','+a+')':c;}
+  function drawEx(upto,hi){
+    ContangoCharts.columns(exBox,{height:Math.max(260,Math.min(400,Math.round(innerHeight*.42))),yMin:0,yMax:4.5,name:'Exports',label:'Iraq crude exports by month, 2026',yFormat:function(v){return v.toFixed(1);},tipFormat:function(v){return v.toFixed(2)+' million b/d';},
+      items:EX.bars.map(function(b,i){var on=hi.indexOf(i)>-1,c=ContangoCharts.thermal(Math.min(1,b.v/3.9)*.85+.1);return{label:b.l,full:b.l+' 2026',value:i<=upto?b.v:null,color:on?c:dim(c,.32),note:b.n+(b.est?' (estimate, southern loadings only)':''),est:!!b.est};}),
+      ink3:'#8896ab',grid:'#1e2735',hiFill:'#e8eef6',noValue:true});}
+  var stage=document.querySelector('.iq-stage'),bign=h('div','iq-bign'),bv=h('b'),bl2=h('span');bign.appendChild(bv);bign.appendChild(bl2);stage.insertBefore(bign,$('iq-rail'));
+  var rail=$('iq-rail'),prog=h('i');rail.appendChild(prog);var dots=[];
+  ST.forEach(function(st,i){var sp=h('span');sp.appendChild(h('b'));sp.appendChild(document.createTextNode(st.k.replace(/^\d+\s*/,'')));rail.appendChild(sp);dots.push(sp);});
+  var stepEls=[];
+  function setStep(i){var st=ST[i];if(!st)return;drawEx(st.upto,st.hi);bv.textContent=st.big;bl2.textContent=st.bl;prog.style.width=((i+.5)/ST.length*100)+'%';dots.forEach(function(d,k){d.classList.toggle('on',k===i);d.classList.toggle('done',k<i);});stepEls.forEach(function(e,k){e.classList.toggle('on',k===i);});}
+  ST.forEach(function(st,i){var e=h('div','iq-st');e.appendChild(h('p','k',st.k));e.appendChild(h('h3',null,st.h));e.appendChild(h('div','big',st.big));e.appendChild(h('p','bl',st.bl));e.appendChild(h('p','t',st.t));var sr=h('div','src');sr.appendChild(document.createTextNode('Source: '));st.srcs.forEach(function(x,k){if(k)sr.appendChild(document.createTextNode('; '));sr.appendChild(lnk(x.t,x.u));sr.appendChild(document.createTextNode(', '+x.d));});e.appendChild(sr);$('iq-steps').appendChild(e);stepEls.push(e);});
+  var curStep=-1;
+  if(innerWidth<900||!('IntersectionObserver' in window)){drawEx(99,[ST.length?ST[ST.length-1].hi[0]:7]);stepEls.forEach(function(e){e.classList.add('on');});}
+  else{setStep(0);curStep=0;var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var k=stepEls.indexOf(e.target);if(k!==curStep){curStep=k;setStep(k);}}});},{rootMargin:'-45% 0px -45% 0px'});stepEls.forEach(function(e){so.observe(e);});
+    var rz;addEventListener('resize',function(){clearTimeout(rz);rz=setTimeout(function(){if(innerWidth>=900&&curStep>-1)setStep(curStep);},200);});}
   var nn=$('iq-ex-note');nn.appendChild(document.createTextNode(EX.note+' '));srcline(nn,EX.src,'https://www.kurdistan24.net/en/story/959889','',' Sources: ');
 
   // routes + map
@@ -55,7 +68,7 @@ Promise.all([get('data/iraq.json'),get('data/osp.json'),get('data/free-prices.js
   function mkmap(cv,view,instant){if(!window.FlowMap||!cv)return null;var m=new FlowMap(cv,{drift:reduce?0:3,theme:theme});m.pulses=pulses();m.labels=lbls();paint(m);m.go(view,instant);if(reduce){m.draw(performance.now());}else{m.start();}
     if('IntersectionObserver' in window&&!reduce)new IntersectionObserver(function(e){e[0].isIntersecting?m.start():m.stop();}).observe(cv);maps.push(m);return m;}
   var mc=P(46.5,32.2);
-  var mc3=P(49.5,30.5),hero=mkmap($('iq-hcv'),{cx:mc3[0],cy:mc3[1],k:2.3,sx:.28,sy:.05},true);
+  var hero=null;
   var mc2=P(50.4,30.0),map=mkmap($('iq-mcv'),{cx:mc2[0],cy:mc2[1],k:5.4,sx:0,sy:0},true);
   var list=$('iq-rtlist'),det=$('iq-rtdetail'),btns={};
   function show(id){sel=(sel===id?null:id);Object.keys(btns).forEach(function(k){btns[k].classList.toggle('on',k===sel);btns[k].setAttribute('aria-pressed',k===sel?'true':'false');});maps.forEach(paint);if(GL){if(sel)GL.select(sel);else GL.overview();}if(map&&!reduce)map.dirty=true;if(map&&reduce)map.draw(performance.now());
@@ -82,11 +95,12 @@ Promise.all([get('data/iraq.json'),get('data/osp.json'),get('data/free-prices.js
   }
 
 
-  // Hero aerial video: autoplays while visible, still poster for reduced motion
-  (function(){var v=$('iq-hvid'),cv=$('iq-hcv');if(!v)return;var ok=function(){v.classList.add('on');if(cv)cv.style.visibility='hidden';if(hero)hero.stop();};
-    if(reduce){return;}
-    v.addEventListener('playing',ok,{once:true});var go=function(){var p=v.play();if(p&&p.catch)p.catch(function(){});};go();
-    if('IntersectionObserver' in window)new IntersectionObserver(function(e){if(e[0].isIntersecting)go();else v.pause();},{threshold:.05}).observe(v);})();
+  // Hero aerial video: plain, forward loop; a veil fades in as the text rises over it
+  (function(){var v=$('iq-hvid'),vl=$('iq-hveil'),hd=document.querySelector('.iq-hero'),vs=document.querySelector('.iq-vstage');if(!v)return;
+    if(!reduce){var go=function(){var p=v.play();if(p&&p.catch)p.catch(function(){});};go();
+      if('IntersectionObserver' in window)new IntersectionObserver(function(e){if(e[0].isIntersecting)go();else v.pause();},{threshold:.02}).observe(vs);}
+    var tick=0;function upd(){tick=0;var r=hd.getBoundingClientRect(),H=vs.offsetHeight||600;var t=Math.max(0,Math.min(1,(-r.top)/(H*.75)));vl.style.opacity=(t*.9).toFixed(3);}
+    addEventListener('scroll',function(){if(!tick)tick=requestAnimationFrame(upd);},{passive:true});upd();})();
 
   // Ceyhan composition
   var CY=D.ceyhan;$('iq-cy-t').textContent=CY.title;
@@ -96,8 +110,9 @@ Promise.all([get('data/iraq.json'),get('data/osp.json'),get('data/free-prices.js
   // OPEC
   var OP=D.opec;$('iq-op-lede').textContent='OPEC+ judges compliance on crude production as estimated by independent secondary sources, not on what a government reports or what it says it could pump. Iraq says its capacity is higher than the quota. OPEC+ ended its 29 November meeting without 2027 quotas.';
   $('iq-op-t').textContent=OP.title;
-  ContangoCharts.columns($('iq-op-chart'),{height:260,name:'Output',yMin:0,yMax:5.5,yFormat:function(v){return v.toFixed(1);},tipFormat:function(v){return v.toFixed(2)+' million b/d';},label:'Four estimates of Iraq output',
+  ContangoCharts.columns($('iq-op-chart'),{height:220,name:'Output',yMin:0,yMax:5.5,yFormat:function(v){return v.toFixed(1);},tipFormat:function(v){return v.toFixed(2)+' million b/d';},label:'Four estimates of Iraq output',
     items:OP.bars.map(function(b){return{label:b.l,value:b.v,color:b.col,note:b.n,est:!!b.est};}),ink3:'#8896ab',grid:'#1e2735',hiFill:'#e8eef6'});
+  var ofx=$('iq-op-facts');OP.bars.forEach(function(b){var r=h('div','iq-opf');r.appendChild(h('b',null,b.v.toFixed(2).replace(/0$/,'')));var sp=h('span',null,b.l);var em=h('em');em.appendChild(document.createTextNode(b.n+'. '));em.appendChild(lnk('Source',b.u));sp.appendChild(em);r.appendChild(sp);ofx.appendChild(r);});
   var on=$('iq-op-note');on.appendChild(document.createTextNode(OP.note+' Sources: '));
   [['Iraqi News','https://iraqinews.com/iraq/iraq-presses-opec-to-raise-oil-output'],['Gulf News','https://gulfnews.com/business/energy/opec-keeps-october-oil-output-quota-unchanged-from-september-levels-1.500665366'],['OilPrice.com','https://oilprice.com/Energy/Crude-Oil/Iraqs-5-Million-Bpd-Oil-Claim-Complicates-Its-OPEC-Quota-Push.html'],['Nation Thailand','https://nationthailand.com/news/world/40074080']].forEach(function(s,i){if(i)on.appendChild(document.createTextNode(', '));on.appendChild(lnk(s[0],s[1]));});
 
@@ -116,14 +131,14 @@ Promise.all([get('data/iraq.json'),get('data/osp.json'),get('data/free-prices.js
   // Money
   var MO=D.money;$('iq-mo-lede').textContent='More than nine-tenths of Iraq\u2019s budget is paid from oil. When exports stopped, oil revenue fell below $2.5 billion a month against a wage, pension and welfare bill of about $6.5 billion. The recovery to $8.8 billion in October covers the wage bill with room to spare; the 2027 draft budget assumes more.';
   $('iq-mo-t').textContent=MO.title;
-  ContangoCharts.columns($('iq-mo-chart'),{height:260,name:'Oil revenue',yMin:0,yFormat:function(v){return '$'+v;},tipFormat:function(v){return '$'+v.toFixed(1)+' billion';},label:'Iraq monthly oil revenue',
+  ContangoCharts.columns($('iq-mo-chart'),{height:230,name:'Oil revenue',yMin:0,yFormat:function(v){return '$'+v;},tipFormat:function(v){return '$'+v.toFixed(1)+' billion';},label:'Iraq monthly oil revenue',
     items:MO.bars.map(function(b){return{label:b.l,full:b.l+' 2026',value:b.v,color:ContangoCharts.thermal(.15+.75*b.v/9),note:b.n};}).concat([{label:'Wages',full:'Wages, pensions and welfare, per month',value:MO.wage,color:'#8896ab',note:'About $6.5 billion a month, Ministry of Finance'}]),ink3:'#8896ab',grid:'#1e2735',hiFill:'#e8eef6'});
   $('iq-mo-note').textContent=MO.note;
   var fb=$('iq-mo-facts');MO.facts.forEach(function(f){var d=h('div','iq-fact');d.appendChild(h('b',null,f.v));d.appendChild(h('span',null,f.l));var e=h('em');e.appendChild(lnk(f.src,f.url));d.appendChild(e);fb.appendChild(d);});
 
   // Buyers
   var BY=D.buyers;$('iq-by-t').textContent=BY.title;
-  ContangoCharts.columns($('iq-by-chart'),{height:240,heat:true,heatMax:650,name:'Imports',yMin:0,yFormat:function(v){return String(Math.round(v));},tipFormat:function(v){return Math.round(v)+' thousand b/d';},label:'India imports of Iraqi crude',
+  ContangoCharts.columns($('iq-by-chart'),{height:220,heat:true,heatMax:650,name:'Imports',yMin:0,yFormat:function(v){return String(Math.round(v));},tipFormat:function(v){return Math.round(v)+' thousand b/d';},label:'India imports of Iraqi crude',
     items:BY.bars.map(function(b){return{label:b.l,full:b.l+' 2026',value:b.v,note:b.n,est:!!b.est};}),ink3:'#8896ab',grid:'#1e2735',hiFill:'#e8eef6'});
   var bn=$('iq-by-note');srcline(bn,'Kpler via Enterprise',BY.url,'11 Dec 2026');
   BY.text.forEach(function(t){$('iq-by-text').appendChild(h('p',null,t));});
@@ -133,8 +148,5 @@ Promise.all([get('data/iraq.json'),get('data/osp.json'),get('data/free-prices.js
   function tl(host,rows){rows.slice().sort(function(a,b){return a.d<b.d?1:-1;}).forEach(function(e){var d=h('div','iq-ev');d.appendChild(h('time',null,dstr(e.d)));d.appendChild(h('p',null,e.t));var m=h('em');m.appendChild(lnk(e.src,e.url));d.appendChild(m);host.appendChild(d);});}
   tl($('iq-at'),D.attacks);tl($('iq-tl'),D.timeline);$('iq-foot').textContent=D.foot;
 
-  // video autoplay while visible
-  var vs=[].slice.call(document.querySelectorAll('.iq-vid video'));
-  if(reduce)vs.forEach(function(v){v.controls=true;});else if('IntersectionObserver' in window){var vo=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(e.isIntersecting){var p=v.play();if(p&&p.catch)p.catch(function(){});}else v.pause();});},{threshold:.4});vs.forEach(function(v){vo.observe(v);});}
 });
 })();
