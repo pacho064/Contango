@@ -58,12 +58,35 @@ Promise.all([get('data/iraq.json'),get('data/osp.json'),get('data/free-prices.js
   var mc3=P(49.5,30.5),hero=mkmap($('iq-hcv'),{cx:mc3[0],cy:mc3[1],k:2.3,sx:.28,sy:.05},true);
   var mc2=P(50.4,30.0),map=mkmap($('iq-mcv'),{cx:mc2[0],cy:mc2[1],k:5.4,sx:0,sy:0},true);
   var list=$('iq-rtlist'),det=$('iq-rtdetail'),btns={};
-  function show(id){sel=(sel===id?null:id);Object.keys(btns).forEach(function(k){btns[k].classList.toggle('on',k===sel);btns[k].setAttribute('aria-pressed',k===sel?'true':'false');});maps.forEach(paint);if(map&&!reduce)map.dirty=true;if(map&&reduce)map.draw(performance.now());
+  function show(id){sel=(sel===id?null:id);Object.keys(btns).forEach(function(k){btns[k].classList.toggle('on',k===sel);btns[k].setAttribute('aria-pressed',k===sel?'true':'false');});maps.forEach(paint);if(GL){if(sel)GL.select(sel);else GL.overview();}if(map&&!reduce)map.dirty=true;if(map&&reduce)map.draw(performance.now());
     det.textContent='';var r=R.filter(function(x){return x.id===sel;})[0]||R[0];det.appendChild(h('h3',null,r.label));
     det.appendChild(h('p',null,(r.kind==='planned'?'Proposed, not built. ':'')+r.n));var s=h('div','iq-n');srcline(s,r.src,r.url,r.d);det.appendChild(s);}
   R.forEach(function(r){var b=h('button','iq-rt'+(r.kind==='planned'?' pl':''));b.type='button';b.setAttribute('aria-pressed','false');var d=h('i');d.style.background=r.col;b.appendChild(d);b.appendChild(h('span',null,r.label));b.appendChild(h('b',null,r.kind==='planned'?'plan':(r.mb>=1?r.mb.toFixed(1):Math.round(r.mb*1000)+'k')));b.addEventListener('click',function(){show(r.id);});list.appendChild(b);btns[r.id]=b;});
   show(R[0].id);sel=R[0].id;paint(map||{});if(map){maps.forEach(paint);}btns[R[0].id].classList.add('on');
   var cap=$('iq-mcap');[['#e4513f','Through Hormuz'],['#3fb8af','Northern pipelines'],['#d4a24a','Trucks'],['#6fa8e6','Proposed']].forEach(function(l){var s=h('span');var i=h('i');i.style.background=l[0];s.appendChild(i);s.appendChild(document.createTextNode(l[1]));cap.appendChild(s);});
+
+
+  // Archive photos: shown only for files that exist (data/iraq.json photos[])
+  (function(){var ph=D.photos||[];var grid=$('iq-ph');if(!ph.length||!grid)return;var n=0;
+    ph.forEach(function(p,i){var im=new Image();im.onload=function(){var f=h('figure',i%3===0?'w':'');im.alt=p.alt;im.loading='lazy';f.appendChild(im);var c=h('figcaption');c.appendChild(document.createTextNode(p.caption+' '));c.appendChild(lnk(p.credit,p.url));c.appendChild(document.createTextNode(p.date?', '+p.date+'.':'. Free to use under the Unsplash licence.'));f.appendChild(c);grid.appendChild(f);if(!n++)$('photos').hidden=false;};im.src=p.file;});})();
+
+
+  // Mapbox globe (hero flyover + routes atlas). Falls back to the canvas maps above if Mapbox cannot load.
+  var GL=null;
+  if(window.IraqGlobe&&window.mapboxgl&&(!window.mapboxgl.supported||mapboxgl.supported())){
+    var mob=innerWidth<900;
+    var mg=$('iq-mgl');
+    GL=IraqGlobe.make(mg,{routes:R,onward:false,style:'dark',center:[45.5,32.8],zoom:mob?3.3:4.1,pitch:36,bearing:0,interactive:true,
+      onLoad:function(){mg.classList.add('on');var tg=$('iq-mtog');tg.classList.add('on');var cv=$('iq-mcv');if(cv)cv.style.visibility='hidden';if(map)map.stop();},onFail:function(){}});
+    var tg=$('iq-mtog');if(GL){[['dark','Dark'],['sat','Satellite'],['ter','Terrain']].forEach(function(s,i){var b=h('button',i===0?'on':'',s[1]);b.type='button';b.addEventListener('click',function(){GL.setStyle(s[0]);[].forEach.call(tg.children,function(x){x.classList.toggle('on',x===b);});});tg.appendChild(b);});}
+  }
+
+
+  // Hero aerial video: autoplays while visible, still poster for reduced motion
+  (function(){var v=$('iq-hvid'),cv=$('iq-hcv');if(!v)return;var ok=function(){v.classList.add('on');if(cv)cv.style.visibility='hidden';if(hero)hero.stop();};
+    if(reduce){return;}
+    v.addEventListener('playing',ok,{once:true});var go=function(){var p=v.play();if(p&&p.catch)p.catch(function(){});};go();
+    if('IntersectionObserver' in window)new IntersectionObserver(function(e){if(e[0].isIntersecting)go();else v.pause();},{threshold:.05}).observe(v);})();
 
   // Ceyhan composition
   var CY=D.ceyhan;$('iq-cy-t').textContent=CY.title;
