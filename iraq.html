@@ -466,13 +466,26 @@ html{scroll-behavior:smooth}
 .iq-phgrid figcaption{padding:10px 12px;font:italic 400 12px/1.45 var(--serif,Georgia,serif);color:var(--ink-3)}
 @media(max-width:900px){.iq-phgrid{grid-template-columns:1fr}.iq-phgrid figure,.iq-phgrid figure.w{grid-column:auto}}
 .iq-phgrid figure:only-child{grid-column:1/-1}.iq-phgrid figure:only-child img{height:clamp(240px,34vw,460px)}
+
+/* Mapbox globe layers */
+.iq-gl{position:absolute;inset:0;opacity:0;transition:opacity 1.2s ease;background:#05070b}.iq-gl.on{opacity:1}
+.iq-hero>.iq-gl{z-index:0}.iq-hero #iq-hcv{z-index:0}.iq-hveil{z-index:1}.iq-in{position:relative;z-index:2}
+.iq-hveil{background:linear-gradient(90deg,rgba(10,13,18,.9) 0,rgba(10,13,18,.55) 38%,rgba(10,13,18,0) 70%),linear-gradient(0deg,rgba(10,13,18,.95) 0,rgba(10,13,18,.2) 34%,transparent 60%)}
+.iq-mapwrap .iq-gl{z-index:1}.iq-mapwrap .iq-mapcap{z-index:3}
+.iq-mtog{position:absolute;top:12px;right:12px;z-index:4;display:flex;gap:2px;background:rgba(10,13,18,.82);border:1px solid var(--border);border-radius:8px;padding:3px}
+.iq-mtog button{font:500 11.5px var(--mono);color:var(--ink-3);background:none;border:0;border-radius:6px;padding:6px 10px;cursor:pointer}.iq-mtog button.on{background:#1b2536;color:var(--ink)}
+.iq-mtog{display:none}.iq-mtog.on{display:flex}
+.iq-mapwrap .mapboxgl-ctrl-bottom-right{bottom:34px}
+@media(max-width:900px){.iq-hveil{background:linear-gradient(0deg,rgba(10,13,18,.96) 0,rgba(10,13,18,.5) 55%,rgba(10,13,18,.3) 100%)}}
 </style>
+<link href="https://api.mapbox.com/mapbox-gl-js/v3.9.0/mapbox-gl.css" rel="stylesheet">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/site.css"><link rel="stylesheet" href="assets/cine.css"><script src="assets/charts.js"></script>
 <body>
 <nav class="sn" aria-label="Main"><div class="sn-in"><a class="sn-brand" href="index.html"><i></i>Contango</a><div class="sn-menu" id="sn-menu"><a class="sn-link" href="index.html">Today</a><details class="sn-dd"><summary>Countries</summary><div class="sn-panel"><a href="saudi-arabia.html">Saudi Arabia<small>Output, exports and the Yanbu reroute</small></a><a href="iraq.html">Iraq<small>Basra exports and the shut-in</small></a><a href="iran.html">Iran<small>Under the US blockade</small></a><a href="uae.html">UAE<small>The Fujairah bypass</small></a><a href="kuwait.html">Kuwait<small>No way around Hormuz</small></a><a href="qatar.html">Qatar<small>LNG and Ras Laffan</small></a><a href="oman.html">Oman<small>The Gulf's overflow</small></a><a href="bahrain.html">Bahrain<small>Sitra refinery</small></a></div></details><details class="sn-dd"><summary>Markets</summary><div class="sn-panel"><a href="terminal.html">Prices<small>Futures, history and daily moves</small></a><a href="buyer-exposure.html">Buyer exposure<small>Who depends on Gulf crude</small></a><a href="spare-capacity.html">Spare capacity<small>What can be switched on</small></a><a href="opec-compliance.html">OPEC+ compliance<small>Quotas against output</small></a><a href="osp-decoder.html">OSP decoder<small>Official selling prices</small></a><a href="grades.html">Crude grades<small>Quality and pricing</small></a></div></details><details class="sn-dd"><summary>Critical minerals</summary><div class="sn-panel"><a href="critical-minerals.html">Overview<small>The hub: all minerals, news, analysis</small></a><a href="critical-minerals.html#atlas">Periodic table<small>Every critical element, five lenses</small></a><a href="critical-chemicals.html">Chemicals<small>What sits between the ore and the product</small></a><a href="tracker.html">Global tracker<small>Supply routes and sea lanes on one map</small></a><a href="tracker-satellite.html">Satellite tracker<small>Source countries on a satellite globe</small></a><a href="critical-minerals.html#reliance">Import reliance chart<small>USGS Figure 2, sources by row</small></a><a href="critical-minerals.html#beyond">Beyond the elements<small>Ores, alloys, compounds</small></a><a href="critical-minerals.html#news">Latest news<small>Updated through the day</small></a><a href="critical-minerals.html#controls">Export controls and policy<small>China, Congo, Indonesia, Washington</small></a><a href="critical-minerals.html#minerals">Mineral by mineral<small>Supply, demand, price, risk</small></a><a href="critical-minerals.html#outlook">Supply and demand outlook<small>IEA, World Bank, USGS</small></a><a href="critical-minerals.html#companies">Companies<small>Producers, processors, magnet makers</small></a><a href="critical-minerals.html#trade">US import dependence<small>UN Comtrade, China share</small></a><a href="critical-minerals.html#reading">Think-tank reading list<small>CSIS, CFR, Atlantic Council, RFF</small></a></div></details><details class="sn-dd"><summary>Commodities</summary><div class="sn-panel"><a href="commodities.html">Beyond crude<small>LNG, helium, naphtha, fertiliser</small></a><a href="natural-gas.html">Gas<small>Natural gas, LNG and LPG</small></a><a href="gas-satellite.html">Gas satellite<small>LNG terminals on a satellite globe</small></a></div></details><details class="sn-dd"><summary>AI compute</summary><div class="sn-panel"><a href="ai-compute.html">Chokepoints<small>Where AI capacity is constrained</small></a><a href="compute-atlas.html">Compute Atlas<small>33 assets on a map</small></a></div></details><details class="sn-dd"><summary>About</summary><div class="sn-panel"><a href="methodology.html">Methodology<small>How figures are sourced</small></a><a href="sources.html">Sources<small>Every data source</small></a><a href="roadmap.html">Roadmap<small>What is next</small></a><a href="about.html">About<small>Who runs this</small></a></div></details></div><div class="sn-right"><span class="sn-brent" id="sn-brent"></span><button class="sn-btn" id="theme-btn" onclick="toggleTheme()">Dark</button><button class="sn-burger" aria-label="Menu" aria-expanded="false" aria-controls="sn-menu"><span></span></button></div></div></nav>
 <main class="iq">
 <header class="iq-hero" id="top">
   <canvas id="iq-hcv" aria-hidden="true"></canvas>
+  <div id="iq-hgl" class="iq-gl" aria-hidden="true"></div>
   <div class="iq-hveil" aria-hidden="true"></div>
   <div class="iq-in">
     <p class="iq-kick">Country brief · Iraq · OPEC+ · updated <span id="iq-upd"></span></p>
@@ -528,7 +541,7 @@ html{scroll-behavior:smooth}
   <p class="iq-lede" id="iq-rt-lede"></p>
   <div class="iq-rtgrid">
     <div class="iq-rtlist" id="iq-rtlist" role="list"></div>
-    <div class="iq-mapwrap"><canvas id="iq-mcv" aria-label="Map of Iraq's export routes. Lines are schematic, not surveyed pipeline paths." role="img"></canvas><div class="iq-mapcap" id="iq-mcap"></div></div>
+    <div class="iq-mapwrap"><div id="iq-mgl" class="iq-gl"></div><div class="iq-mtog" id="iq-mtog" role="group" aria-label="Basemap"></div><canvas id="iq-mcv" aria-label="Map of Iraq's export routes. Lines are schematic, not surveyed pipeline paths." role="img"></canvas><div class="iq-mapcap" id="iq-mcap"></div></div>
   </div>
   <div class="iq-card iq-rtdetail" id="iq-rtdetail"></div>
   <div class="iq-card" style="margin-top:18px"><h3 id="iq-cy-t"></h3><div id="iq-cy-bars"></div><div class="iq-n" id="iq-cy-note"></div></div>
@@ -584,6 +597,100 @@ html{scroll-behavior:smooth}
 <script src="assets/flowmap.js"></script>
 <script src="assets/viz.js"></script>
 <script src="assets/charts.js"></script>
+<script src="https://api.mapbox.com/mapbox-gl-js/v3.9.0/mapbox-gl.js"></script>
+<script>
+/* Iraq globe: Mapbox GL globe (satellite flyover hero + routes atlas), same look as the gas atlas.
+   Routes are schematic lanes, never surveyed pipeline or vessel tracks. Falls back silently to the canvas FlowMap. */
+(function(){
+"use strict";
+var TOKEN="pk.eyJ1IjoicGFydGg3MyIsImEiOiJjbXhuZnJjcGQwMXpzMzBvazhlcnUzM2t5In0.A9xmxi3d1BucxJ1IlONhrQ"; // public token (pk.), URL-restrict it in the Mapbox account
+var reduce=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+var STY={dark:"mapbox://styles/mapbox/dark-v11",sat:"mapbox://styles/mapbox/satellite-streets-v12",ter:"mapbox://styles/mapbox/outdoors-v12"};
+var INK="#e8eef6";
+// place name -> [lon,lat]
+var PL={abot:[48.81,29.68],bsr:[47.8,30.5],hzm:[56.3,26.55],kir:[44.39,35.47],erb:[44.01,36.19],cey:[35.93,36.88],had:[42.38,34.12],ban:[35.95,35.18],bag:[44.4,33.3],ind:[69.8,22.4],chn:[121.9,29.9],kor:[129.0,35.1]};
+// schematic lanes, lon/lat waypoints
+var LN={
+ hz:[[PL.abot,[49.9,28.9],[51.6,27.8],[54.0,26.7],PL.hzm]],
+ hzo:[[PL.hzm,[58.6,25.6],[62,23.8],PL.ind],[PL.hzm,[58.6,25.6],[63,22.5],[70,14],[77,7.2],[83,5.5],[92,5.6],[98,4.8],[101.5,2.6],[104,1.3],[109,4.5],[113,10],[118,17],[121,23.5],PL.chn],[[121,23.5],[124,30],PL.kor]],
+ kc:[[PL.kir,[43.2,36.1],[41.6,36.8],[39.5,37.1],[37.4,37.0],PL.cey]],
+ krg:[[PL.erb,[42.6,37.05],[40.8,37.2],[38.6,37.15],[36.8,37.0],PL.cey]],
+ tr:[[PL.bsr,[46.2,31.9],PL.bag,[44.2,34.4],PL.kir]],
+ bb:[[PL.bsr,[45.2,32.4],[43.6,33.4],PL.had,[40.2,34.4],[38,34.8],PL.ban]],
+ hf:[[PL.bsr,[44.9,32.5],[43.7,33.4],PL.had]]
+};
+var PTS=[["Basra Oil Terminal",PL.abot,"#e4513f",1],["Basra",PL.bsr,"#e8eef6",0],["Hormuz",PL.hzm,"#e4513f",1],["Kirkuk",PL.kir,"#3fb8af",0],["Erbil",PL.erb,"#3fb8af",0],["Ceyhan",PL.cey,"#3fb8af",1],["Haditha",PL.had,"#6fa8e6",0],["Baniyas",PL.ban,"#6fa8e6",0]];
+function lenOf(l){var s=0,c=[0];for(var i=1;i<l.length;i++){s+=Math.hypot(l[i][0]-l[i-1][0],l[i][1]-l[i-1][1]);c.push(s);}return{l:l,c:c,s:s};}
+function at(p,f){var d=f*p.s,i=1;while(i<p.c.length-1&&p.c[i]<d)i++;var t=(d-p.c[i-1])/Math.max(1e-9,p.c[i]-p.c[i-1]),a=p.l[i-1],b=p.l[i];return[a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t];}
+// Chaikin smoothing so lanes read as curves on the globe
+function smooth(l,n){for(var k=0;k<n;k++){var o=[l[0]];for(var i=0;i<l.length-1;i++){var a=l[i],b=l[i+1];o.push([a[0]*.75+b[0]*.25,a[1]*.75+b[1]*.25],[a[0]*.25+b[0]*.75,a[1]*.25+b[1]*.75]);}o.push(l[l.length-1]);l=o;}return l;}
+function sq(c,d,h,col){return{type:"Feature",properties:{h:h,c:col},geometry:{type:"Polygon",coordinates:[[[c[0]-d,c[1]-d],[c[0]+d,c[1]-d],[c[0]+d,c[1]+d],[c[0]-d,c[1]+d],[c[0]-d,c[1]-d]]]}};}
+
+function make(el,o){
+  if(!window.mapboxgl||!el)return null;
+  var R=o.routes,ST={style:o.style||"sat",sel:null,run:true},map,ships=[],self={},t0=performance.now(),raf=0,tour=0,tourT=0,idle=0;
+  var lanes=[];
+  R.forEach(function(r){(LN[r.id]||[]).forEach(function(l){lanes.push({id:r.id,col:r.col,w:1.4+Math.sqrt(r.mb)*1.5,planned:r.kind==="planned",mb:r.mb,p:lenOf(smooth(l,3))});});});
+  (o.onward?LN.hzo:[]).forEach(function(l){lanes.push({id:"hz",col:"#e4513f",w:1.2,planned:false,mb:.8,onward:true,p:lenOf(smooth(l,3))});});
+  lanes.forEach(function(L){var n=L.planned?0:Math.max(1,Math.round(L.mb*(L.onward?1.6:2.4)));for(var i=0;i<n;i++)ships.push({L:L,off:i/n,sp:(L.onward?.018:.03)/(1+L.p.s/60)*(L.id==="tr"?.7:1)});});
+  try{mapboxgl.accessToken=TOKEN;map=new mapboxgl.Map({container:el,style:STY[ST.style],projection:"globe",center:o.center||[48,30],zoom:o.zoom||4.2,pitch:o.pitch||40,bearing:o.bearing||0,interactive:!!o.interactive,attributionControl:!!o.interactive,fadeDuration:0});if(o.pad)map.setPadding(o.pad);}catch(e){return null;}
+  if(o.interactive){map.addControl(new mapboxgl.NavigationControl({showCompass:true,visualizePitch:true}),"bottom-right");map.addControl(new mapboxgl.FullscreenControl(),"bottom-right");map.scrollZoom.disable();map.on("click",function(){map.scrollZoom.enable();});}
+  function lineFC(){return{type:"FeatureCollection",features:lanes.map(function(L,i){return{type:"Feature",properties:{id:L.id,col:L.col,w:L.w,pl:L.planned?1:0,on:L.onward?1:0},geometry:{type:"LineString",coordinates:L.p.l}};})};}
+  function shipFC(t){return{type:"FeatureCollection",features:ships.map(function(s){var f=((t*s.sp)+s.off)%1;return{type:"Feature",properties:{id:s.L.id,col:s.L.col},geometry:{type:"Point",coordinates:at(s.L.p,f)}};})};}
+  function opAx(op){return["case",["==",ST.sel===null?"":ST.sel,""],op,["==",["get","id"],ST.sel||""],op,.1];}
+  function addAll(){
+    var sat=ST.style!=="dark";
+    try{map.setFog({color:"rgb(14,20,32)","high-color":"rgb(36,64,112)","horizon-blend":.06,"space-color":"rgb(5,7,11)","star-intensity":.35});}catch(e){}
+    if(sat){try{if(!map.getSource("dem"))map.addSource("dem",{type:"raster-dem",url:"mapbox://mapbox.mapbox-terrain-dem-v1",tileSize:512,maxzoom:14});map.setTerrain({source:"dem",exaggeration:1.5});}catch(e){}}
+    // Iraq highlight
+    map.addSource("cb",{type:"vector",url:"mapbox://mapbox.country-boundaries-v1"});
+    map.addLayer({id:"iq-fill",type:"fill",source:"cb","source-layer":"country_boundaries",filter:["==",["get","iso_3166_1"],"IQ"],paint:{"fill-color":"#3fb8af","fill-opacity":sat?.1:.16}});
+    map.addLayer({id:"iq-line",type:"line",source:"cb","source-layer":"country_boundaries",filter:["==",["get","iso_3166_1"],"IQ"],paint:{"line-color":"#7fe0d6","line-width":1.4,"line-opacity":.85}});
+    map.addSource("lanes",{type:"geojson",data:lineFC()});
+    map.addLayer({id:"iq-glow",type:"line",source:"lanes",layout:{"line-cap":"round","line-join":"round"},paint:{"line-color":["get","col"],"line-width":["+",["get","w"],7],"line-blur":6,"line-opacity":opAx(.28)}});
+    map.addLayer({id:"iq-lane",type:"line",source:"lanes",filter:["==",["get","pl"],0],layout:{"line-cap":"round","line-join":"round"},paint:{"line-color":["get","col"],"line-width":["get","w"],"line-opacity":opAx(.95)}});
+    map.addLayer({id:"iq-plan",type:"line",source:"lanes",filter:["==",["get","pl"],1],layout:{"line-cap":"butt"},paint:{"line-color":["get","col"],"line-width":["get","w"],"line-dasharray":[1.6,1.6],"line-opacity":opAx(.9)}});
+    // 3D columns: size scales with million b/d at the origin
+    var cols=[];R.forEach(function(r){if(r.kind==="planned")return;var c=r.id==="hz"?PL.abot:r.id==="kc"?PL.kir:r.id==="krg"?PL.erb:null;if(c)cols.push(sq(c,r.id==="hz"?.1:.06,Math.max(8000,r.mb*95000),r.col));});
+    map.addSource("cols",{type:"geojson",data:{type:"FeatureCollection",features:cols}});
+    map.addLayer({id:"iq-col",type:"fill-extrusion",source:"cols",maxzoom:9,paint:{"fill-extrusion-height":["get","h"],"fill-extrusion-color":["get","c"],"fill-extrusion-opacity":.85,"fill-extrusion-vertical-gradient":true}});
+    map.addSource("ships",{type:"geojson",data:shipFC(0)});
+    map.addLayer({id:"iq-ship-g",type:"circle",source:"ships",paint:{"circle-radius":["interpolate",["linear"],["zoom"],1,3,6,8,10,14],"circle-color":["get","col"],"circle-blur":1,"circle-opacity":.55,"circle-pitch-alignment":"map"}});
+    map.addLayer({id:"iq-ship",type:"circle",source:"ships",paint:{"circle-radius":["interpolate",["linear"],["zoom"],1,1.4,6,3.2,10,5.5],"circle-color":"#fff","circle-stroke-color":["get","col"],"circle-stroke-width":1.2,"circle-pitch-alignment":"map"}});
+    map.addSource("pts",{type:"geojson",data:{type:"FeatureCollection",features:PTS.map(function(p){return{type:"Feature",properties:{n:p[0],c:p[2],k:p[3]},geometry:{type:"Point",coordinates:p[1]}};})}});
+    map.addLayer({id:"iq-pt",type:"circle",source:"pts",paint:{"circle-radius":["case",["==",["get","k"],1],6,4],"circle-color":"#0a0d12","circle-stroke-color":["get","c"],"circle-stroke-width":2.2}});
+    map.addLayer({id:"iq-pt-l",type:"symbol",source:"pts",layout:{"text-field":["get","n"],"text-size":["interpolate",["linear"],["zoom"],2,10,7,13],"text-offset":[0,1.2],"text-anchor":"top","text-font":["DIN Pro Medium","Arial Unicode MS Regular"],"text-allow-overlap":false},paint:{"text-color":INK,"text-halo-color":"#0a0d12","text-halo-width":1.5}});
+  }
+  function paintSel(){if(!map.getLayer("iq-lane"))return;["iq-glow","iq-lane","iq-plan"].forEach(function(id){map.setPaintProperty(id,"line-opacity",opAx(id==="iq-glow"?.28:.95));});}
+  map.on("style.load",addAll);
+  var shown=false;
+  map.on("load",function(){shown=true;el.classList.add("on");if(o.onLoad)o.onLoad();frame();});
+  map.on("error",function(e){if(!shown&&e&&e.error&&/token|401|403|Failed to fetch|style/i.test(String(e.error.message||e.error))){if(o.onFail)o.onFail();}});
+  function frame(){
+    raf=requestAnimationFrame(frame);
+    if(!ST.run)return;var now=performance.now();
+    if(now-(frame.l||0)<33)return;frame.l=now;
+    var t=(now-t0)/1000;
+    if(!reduce){var s=map.getSource("ships");if(s)s.setData(shipFC(t));}
+    if(o.tour&&!reduce&&now>idle)stepTour(now);
+  }
+  function stepTour(now){
+    if(now<tourT)return;var sc=o.tour[tour%o.tour.length];tour++;
+    map.flyTo({center:sc.c,zoom:sc.z,pitch:sc.p,bearing:sc.b,duration:sc.d||6500,essential:true,curve:1.5});
+    tourT=now+(sc.d||6500)+(sc.hold||1800);
+  }
+  if(o.tour&&o.interactive){["mousedown","touchstart","wheel"].forEach(function(ev){el.addEventListener(ev,function(){idle=performance.now()+12000;tourT=idle;},{passive:true});});}
+  if("IntersectionObserver" in window)new IntersectionObserver(function(e){ST.run=e[0].isIntersecting;},{threshold:.01}).observe(el);
+  self.map=map;
+  self.setStyle=function(k){if(!STY[k]||k===ST.style)return;ST.style=k;map.setStyle(STY[k]);};
+  self.select=function(id,view){ST.sel=id;paintSel();var l=lanes.filter(function(L){return L.id===id&&!L.onward;});if(!l.length)return;var b=new mapboxgl.LngLatBounds();l.forEach(function(L){L.p.l.forEach(function(p){b.extend(p);});});idle=performance.now()+9000;tourT=idle;try{map.fitBounds(b,{padding:{top:70,bottom:80,left:60,right:60},pitch:view&&view.pitch!=null?view.pitch:35,bearing:0,maxZoom:7.5,duration:reduce?0:2200,essential:true});}catch(e){}};
+  self.overview=function(){ST.sel=null;paintSel();map.flyTo({center:o.center||[48,30],zoom:o.zoom||4.2,pitch:o.pitch||40,bearing:o.bearing||0,duration:reduce?0:1800,essential:true});};
+  return self;
+}
+window.IraqGlobe={make:make};
+})();
+
+</script>
 <script>
 (function(){
 "use strict";
@@ -645,7 +752,7 @@ Promise.all([get('data/iraq.json'),get('data/osp.json'),get('data/free-prices.js
   var mc3=P(49.5,30.5),hero=mkmap($('iq-hcv'),{cx:mc3[0],cy:mc3[1],k:2.3,sx:.28,sy:.05},true);
   var mc2=P(50.4,30.0),map=mkmap($('iq-mcv'),{cx:mc2[0],cy:mc2[1],k:5.4,sx:0,sy:0},true);
   var list=$('iq-rtlist'),det=$('iq-rtdetail'),btns={};
-  function show(id){sel=(sel===id?null:id);Object.keys(btns).forEach(function(k){btns[k].classList.toggle('on',k===sel);btns[k].setAttribute('aria-pressed',k===sel?'true':'false');});maps.forEach(paint);if(map&&!reduce)map.dirty=true;if(map&&reduce)map.draw(performance.now());
+  function show(id){sel=(sel===id?null:id);Object.keys(btns).forEach(function(k){btns[k].classList.toggle('on',k===sel);btns[k].setAttribute('aria-pressed',k===sel?'true':'false');});maps.forEach(paint);if(GL){if(sel)GL.select(sel);else GL.overview();}if(map&&!reduce)map.dirty=true;if(map&&reduce)map.draw(performance.now());
     det.textContent='';var r=R.filter(function(x){return x.id===sel;})[0]||R[0];det.appendChild(h('h3',null,r.label));
     det.appendChild(h('p',null,(r.kind==='planned'?'Proposed, not built. ':'')+r.n));var s=h('div','iq-n');srcline(s,r.src,r.url,r.d);det.appendChild(s);}
   R.forEach(function(r){var b=h('button','iq-rt'+(r.kind==='planned'?' pl':''));b.type='button';b.setAttribute('aria-pressed','false');var d=h('i');d.style.background=r.col;b.appendChild(d);b.appendChild(h('span',null,r.label));b.appendChild(h('b',null,r.kind==='planned'?'plan':(r.mb>=1?r.mb.toFixed(1):Math.round(r.mb*1000)+'k')));b.addEventListener('click',function(){show(r.id);});list.appendChild(b);btns[r.id]=b;});
@@ -656,6 +763,20 @@ Promise.all([get('data/iraq.json'),get('data/osp.json'),get('data/free-prices.js
   // Archive photos: shown only for files that exist (data/iraq.json photos[])
   (function(){var ph=D.photos||[];var grid=$('iq-ph');if(!ph.length||!grid)return;var n=0;
     ph.forEach(function(p,i){var im=new Image();im.onload=function(){var f=h('figure',i%3===0?'w':'');im.alt=p.alt;im.loading='lazy';f.appendChild(im);var c=h('figcaption');c.appendChild(document.createTextNode(p.caption+' '));c.appendChild(lnk(p.credit,p.url));c.appendChild(document.createTextNode(p.date?', '+p.date+'.':'. Free to use under the Unsplash licence.'));f.appendChild(c);grid.appendChild(f);if(!n++)$('photos').hidden=false;};im.src=p.file;});})();
+
+
+  // Mapbox globe (hero flyover + routes atlas). Falls back to the canvas maps above if Mapbox cannot load.
+  var GL=null,GH=null;
+  if(window.IraqGlobe&&window.mapboxgl&&(!window.mapboxgl.supported||mapboxgl.supported())){
+    var mob=innerWidth<900;
+    GH=IraqGlobe.make($('iq-hgl'),{routes:R,onward:true,style:'sat',center:[47.5,31],zoom:mob?3.6:4.4,pitch:44,bearing:-12,interactive:false,pad:mob?undefined:{left:Math.round(innerWidth*.28)},
+      tour:[{c:[47.5,31],z:mob?3.6:4.4,p:44,b:-12,d:3000,hold:2500},{c:[48.8,29.7],z:mob?8:9.2,p:62,b:35,d:7000,hold:3500},{c:[54.5,26.6],z:mob?5.5:6.6,p:55,b:-25,d:7000,hold:2500},{c:[41.5,36.2],z:mob?5:5.8,p:50,b:-30,d:7500,hold:2500},{c:[35.9,36.85],z:mob?8:9,p:62,b:25,d:7000,hold:3000}],
+      onLoad:function(){$('iq-hgl').classList.add('on');var cv=$('iq-hcv');if(cv)setTimeout(function(){cv.style.visibility='hidden';if(hero)hero.stop();},1300);},onFail:function(){}});
+    var mg=$('iq-mgl');
+    GL=IraqGlobe.make(mg,{routes:R,onward:false,style:'dark',center:[45.5,32.8],zoom:mob?3.3:4.1,pitch:36,bearing:0,interactive:true,
+      onLoad:function(){mg.classList.add('on');var tg=$('iq-mtog');tg.classList.add('on');var cv=$('iq-mcv');if(cv)cv.style.visibility='hidden';if(map)map.stop();},onFail:function(){}});
+    var tg=$('iq-mtog');if(GL){[['dark','Dark'],['sat','Satellite'],['ter','Terrain']].forEach(function(s,i){var b=h('button',i===0?'on':'',s[1]);b.type='button';b.addEventListener('click',function(){GL.setStyle(s[0]);[].forEach.call(tg.children,function(x){x.classList.toggle('on',x===b);});});tg.appendChild(b);});}
+  }
 
   // Ceyhan composition
   var CY=D.ceyhan;$('iq-cy-t').textContent=CY.title;

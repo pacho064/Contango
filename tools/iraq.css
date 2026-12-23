@@ -174,3 +174,14 @@
 .iq-phgrid figcaption{padding:10px 12px;font:italic 400 12px/1.45 var(--serif,Georgia,serif);color:var(--ink-3)}
 @media(max-width:900px){.iq-phgrid{grid-template-columns:1fr}.iq-phgrid figure,.iq-phgrid figure.w{grid-column:auto}}
 .iq-phgrid figure:only-child{grid-column:1/-1}.iq-phgrid figure:only-child img{height:clamp(240px,34vw,460px)}
+
+/* Mapbox globe layers */
+.iq-gl{position:absolute;inset:0;opacity:0;transition:opacity 1.2s ease;background:#05070b}.iq-gl.on{opacity:1}
+.iq-hero>.iq-gl{z-index:0}.iq-hero #iq-hcv{z-index:0}.iq-hveil{z-index:1}.iq-in{position:relative;z-index:2}
+.iq-hveil{background:linear-gradient(90deg,rgba(10,13,18,.9) 0,rgba(10,13,18,.55) 38%,rgba(10,13,18,0) 70%),linear-gradient(0deg,rgba(10,13,18,.95) 0,rgba(10,13,18,.2) 34%,transparent 60%)}
+.iq-mapwrap .iq-gl{z-index:1}.iq-mapwrap .iq-mapcap{z-index:3}
+.iq-mtog{position:absolute;top:12px;right:12px;z-index:4;display:flex;gap:2px;background:rgba(10,13,18,.82);border:1px solid var(--border);border-radius:8px;padding:3px}
+.iq-mtog button{font:500 11.5px var(--mono);color:var(--ink-3);background:none;border:0;border-radius:6px;padding:6px 10px;cursor:pointer}.iq-mtog button.on{background:#1b2536;color:var(--ink)}
+.iq-mtog{display:none}.iq-mtog.on{display:flex}
+.iq-mapwrap .mapboxgl-ctrl-bottom-right{bottom:34px}
+@media(max-width:900px){.iq-hveil{background:linear-gradient(0deg,rgba(10,13,18,.96) 0,rgba(10,13,18,.5) 55%,rgba(10,13,18,.3) 100%)}}
