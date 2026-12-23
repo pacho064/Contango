@@ -1,0 +1,446 @@
+{
+ "_note": "Hand-curated Iraq facts. Every figure has a source, link and the date or period it describes. Update after each Oil Ministry, Kpler, OPEC or Finance Ministry release. Estimates and conflicting figures are labelled.",
+ "_updated": "2026-12-23",
+ "hero": {
+  "title": "Iraq sells oil again, through the same strait.",
+  "sub": "OPEC's second-largest producer fell from 3.4 million barrels a day of exports in February to under 0.1 in May. By November it was back above 3.6. The budget, the buyers, the pipelines north and the attacks off Basra explain what that recovery rests on."
+ },
+ "nums": [
+  {
+   "v": "3.8",
+   "u": "million b/d",
+   "l": "Crude exports, November",
+   "n": "Economist al-Marsoumi's tally of ministry data: 3.605 from the south through Hormuz, the rest via Ceyhan. A record for the country.",
+   "src": "Kurdistan24",
+   "url": "https://www.kurdistan24.net/en/story/959889",
+   "d": "Nov 2026",
+   "cls": "up"
+  },
+  {
+   "v": "3.36",
+   "u": "million b/d",
+   "l": "Exports, February 2026",
+   "n": "The pre-war level (Kpler).",
+   "src": "Reuters via Zawya",
+   "url": "https://www.zawya.com/en/business/oil-gas/iraq-boosts-oil-exports-in-august-as-low-prices-draw-buyers-475416",
+   "d": "Feb 2026",
+   "cls": ""
+  },
+  {
+   "v": "$25–28",
+   "u": "per barrel",
+   "l": "Markdown SOMO accepts",
+   "n": "Iraq pays buyers to carry the shipping risk. A SOMO source said it could not sell above $85 while Brent traded at $113, and that its realised price averaged about $70.",
+   "src": "Enterprise",
+   "url": "https://enterpriseam.com/menaplus/2026/10/28/iraq-sells-crude-at-usd-25-28-markdowns-as-shipping-risk-eats-into-oil-revenue/",
+   "d": "28 Oct 2026",
+   "cls": "dn"
+  },
+  {
+   "v": "$8.8bn",
+   "u": "October revenue",
+   "l": "Against a $6.5bn monthly wage bill",
+   "n": "Oil revenue was $6.8bn in February and about $2.3bn in May and June. Salaries, pensions and welfare cost about $6.5bn a month.",
+   "src": "The National",
+   "url": "https://thenationalnews.com/business/energy/2026/11/26/iraqs-oil-revenues-hit-88bn-as-it-prepares-to-ask-for-higher-opec-quota",
+   "d": "26 Nov 2026",
+   "cls": ""
+  },
+  {
+   "v": "0.5",
+   "u": "million b/d",
+   "l": "Through Ceyhan, early November",
+   "n": "A North Oil Company source: 200,000 trucked Basra crude, 175,000 Kurdistan Region, 125,000 Kirkuk. Unconfirmed by officials.",
+   "src": "Kurdistan24",
+   "url": "https://www.kurdistan24.net/en/story/950123/iraqs-ceyhan-oil-exports-hit-500000-barrels",
+   "d": "2 Nov 2026",
+   "cls": ""
+  }
+ ],
+ "exports": {
+  "title": "Iraq crude exports by month, million b/d",
+  "unit": "million b/d",
+  "bars": [
+   {
+    "l": "Feb",
+    "v": 3.362,
+    "n": "Kpler provisional, pre-war",
+    "u": "https://www.zawya.com/en/business/oil-gas/iraq-boosts-oil-exports-in-august-as-low-prices-draw-buyers-475416"
+   },
+   {
+    "l": "Apr",
+    "v": 0.131,
+    "n": "Oil ministry figure via The National",
+    "u": "https://www.thenationalnews.com/business/energy/2026/11/17/iraq-resumes-pumping-crude-oil-for-export-through-pipeline-to-turkey/"
+   },
+   {
+    "l": "May",
+    "v": 0.079,
+    "n": "2.44 million barrels in the month, al-Marsoumi",
+    "u": "https://www.kurdistan24.net/en/story/959889"
+   },
+   {
+    "l": "Jul",
+    "v": 1.322,
+    "n": "Kpler provisional",
+    "u": "https://www.zawya.com/en/business/oil-gas/iraq-boosts-oil-exports-in-august-as-low-prices-draw-buyers-475416"
+   },
+   {
+    "l": "Aug",
+    "v": 2.17,
+    "n": "Kpler provisional. Officials said 2.34.",
+    "u": "https://www.zawya.com/en/business/oil-gas/iraq-boosts-oil-exports-in-august-as-low-prices-draw-buyers-475416"
+   },
+   {
+    "l": "Sep",
+    "v": 2.58,
+    "n": "Basrah loadings only, Kpler",
+    "est": true,
+    "u": "https://www.kpler.com/ko/blog/iraqi-basrah-crude-exports-rebound-toward-3-00-mbd-in-october"
+   },
+   {
+    "l": "Oct",
+    "v": 3.0,
+    "n": "Basrah loadings only, Kpler estimate at 27 Oct",
+    "est": true,
+    "u": "https://www.kpler.com/ko/blog/iraqi-basrah-crude-exports-rebound-toward-3-00-mbd-in-october"
+   },
+   {
+    "l": "Nov",
+    "v": 3.8,
+    "n": "al-Marsoumi: 3.605 from the south plus the north",
+    "u": "https://www.kurdistan24.net/en/story/959889"
+   }
+  ],
+  "note": "June and March are not shown: no figure we trust was found. Sep and Oct are southern Basrah loadings, not total exports, and are marked as such. The sources count differently, so read the shape, not the decimals.",
+  "src": "Kpler, Reuters, The National, Kurdistan24"
+ },
+ "routes": [
+  {
+   "id": "hz",
+   "label": "Basra terminals through Hormuz",
+   "kind": "active",
+   "mb": 3.6,
+   "col": "#e4513f",
+   "n": "Basra Oil Terminal and Khor al-Amaya carried an average 3.33 million b/d in 2025. In November 108.2 million barrels left through the strait, 3.605 a day. Tankers load by ship-to-ship transfer inside the Gulf and sail in stages.",
+   "src": "Kpler via Argus; Kurdistan24",
+   "url": "https://www.kurdistan24.net/en/story/959889",
+   "d": "Nov 2026"
+  },
+  {
+   "id": "kc",
+   "label": "Kirkuk–Ceyhan pipeline",
+   "kind": "active",
+   "mb": 0.12,
+   "col": "#3fb8af",
+   "n": "Restarted 17 November after a twelve-year halt at 120,000 b/d. The minister says it could reach 500,000 after repairs.",
+   "src": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/news/iraq-resumes-shipping-oil-export-turkey-pipeline",
+   "d": "17 Nov 2026"
+  },
+  {
+   "id": "krg",
+   "label": "Kurdistan pipeline to Ceyhan",
+   "kind": "active",
+   "mb": 0.175,
+   "col": "#3fb8af",
+   "n": "The Kurdistan Region's line carried about 175,000 b/d in early November. Regional output has fallen from about 950,000 b/d in 2017 to about 250,000 in 2026.",
+   "src": "Kurdistan24; Channel 8",
+   "url": "https://channel8.com/english/news/64395",
+   "d": "Nov 2026"
+  },
+  {
+   "id": "tr",
+   "label": "Trucks, Basra to the northern lines",
+   "kind": "truck",
+   "mb": 0.2,
+   "col": "#d4a24a",
+   "n": "About 200,000 b/d of Basra crude trucked to the Sarallu and Khurmala stations and pumped north. The figure was 250,000 in late September.",
+   "src": "Kurdistan24; Al Jazeera",
+   "url": "https://www.kurdistan24.net/en/story/950123/iraqs-ceyhan-oil-exports-hit-500000-barrels",
+   "d": "2 Nov 2026"
+  },
+  {
+   "id": "bb",
+   "label": "Basra–Haditha–Baniyas (proposed)",
+   "kind": "planned",
+   "mb": 2.0,
+   "col": "#6fa8e6",
+   "n": "The oil ministry says it is finalising talks with a US-Qatari consortium. A Syrian corridor of up to 2 million b/d was floated. Tanker trucks were loading at the Tuba depot for Baniyas on 12 November.",
+   "src": "The Middle East Observer; 964media",
+   "url": "https://meobserver.news/energy/2026/12/07/iraq-plans-new-oil-export-routes-through-syria-and-turkey-to-reduce-reliance-on-hormuz/",
+   "d": "6 Dec 2026"
+  },
+  {
+   "id": "hf",
+   "label": "Basra–Haditha pipeline (proposed)",
+   "kind": "planned",
+   "mb": 2.5,
+   "col": "#6fa8e6",
+   "n": "A new line with a planned capacity of 2.5 million b/d, feeding the northern and western export options. No start date has been published.",
+   "src": "The National",
+   "url": "https://www.thenationalnews.com/business/energy/2026/11/17/iraq-resumes-pumping-crude-oil-for-export-through-pipeline-to-turkey/",
+   "d": "17 Nov 2026"
+  }
+ ],
+ "ceyhan": {
+  "title": "What flowed to Ceyhan, early November, thousand b/d",
+  "items": [
+   {
+    "l": "Basra, trucked",
+    "v": 200,
+    "col": "#d4a24a"
+   },
+   {
+    "l": "Kurdistan Region",
+    "v": 175,
+    "col": "#3fb8af"
+   },
+   {
+    "l": "Kirkuk",
+    "v": 125,
+    "col": "#5b8def"
+   }
+  ],
+  "note": "Reported by a North Oil Company source to Kurdistan24 on 2 Nov; officials did not confirm. A separate source later gave 300,000 b/d after a second northern pipeline reopened.",
+  "src": "Kurdistan24",
+  "url": "https://www.kurdistan24.net/en/story/950123/iraqs-ceyhan-oil-exports-hit-500000-barrels"
+ },
+ "opec": {
+  "title": "One country, four output numbers, October, million b/d",
+  "bars": [
+   {
+    "l": "OPEC+ quota",
+    "v": 4.431,
+    "n": "Required production, set by OPEC+",
+    "u": "https://gulfnews.com/business/energy/opec-keeps-october-oil-output-quota-unchanged-from-september-levels-1.500665366",
+    "col": "#566277"
+   },
+   {
+    "l": "Secondary sources",
+    "v": 4.49,
+    "n": "OPEC's independent estimate, used to judge compliance",
+    "u": "https://iraqinews.com/iraq/iraq-presses-opec-to-raise-oil-output",
+    "col": "#5b8def"
+   },
+   {
+    "l": "Iraq reports",
+    "v": 4.88,
+    "n": "Iraq's own figure to OPEC",
+    "u": "https://iraqinews.com/iraq/iraq-presses-opec-to-raise-oil-output",
+    "col": "#d4a24a"
+   },
+   {
+    "l": "Iraq claims",
+    "v": 5.0,
+    "n": "Minister's claim of capacity above 5; compliance is judged on production, not capacity",
+    "u": "https://oilprice.com/Energy/Crude-Oil/Iraqs-5-Million-Bpd-Oil-Claim-Complicates-Its-OPEC-Quota-Push.html",
+    "col": "#e4513f",
+    "est": true
+   }
+  ],
+  "note": "OPEC+ deferred 2027 quotas on 29 November after Iraq disputed a capacity assessment of about 4.9 million b/d. Iraq's deputy prime minister said on 30 November it was seeking 5.9. Baghdad has threatened to leave OPEC+. The UAE left OPEC and OPEC+ in May 2026.",
+  "src": "Iraqi News; Gulf News; Nation Thailand; The Edge"
+ },
+ "price": {
+  "title": "The posted price and the price buyers got",
+  "rows": [
+   {
+    "l": "Basrah Medium, official price, December",
+    "v": -10.8,
+    "n": "Against the Oman/Dubai average. Prior month -8.8.",
+    "src": "Contango OSP ledger (live)",
+    "url": "osp-decoder.html",
+    "live": "basrah_medium"
+   },
+   {
+    "l": "Basrah Heavy, official price, December",
+    "v": -11.8,
+    "n": "Prior month -5.8.",
+    "src": "Contango OSP ledger (live)",
+    "url": "osp-decoder.html",
+    "live": "basrah_heavy"
+   },
+   {
+    "l": "IOC tender, Basrah Medium and Heavy, October delivery",
+    "v": -28,
+    "n": "About $28 a barrel below the October Dubai benchmark, bought from Mercuria.",
+    "src": "Reuters via Shafaq",
+    "url": "https://shafaq.com/en/Economy/India-buys-2M-Iraqi-oil-barrels",
+    "d": "28 Sep 2026"
+   }
+  ],
+  "note": "The posted price and traded prices are different measures taken at different dates. The gap is the shipping and insurance risk that buyers lifting from Basra price in."
+ },
+ "money": {
+  "title": "Oil revenue by month against the wage bill, $ billion",
+  "bars": [
+   {
+    "l": "Feb",
+    "v": 6.8,
+    "n": "Before the war",
+    "u": "https://thenationalnews.com/news/mena/2026/08/04/iraq-struggles-with-july-salary-payments-as-oil-revenue-fails-to-cover-budget"
+   },
+   {
+    "l": "May",
+    "v": 2.3,
+    "n": "About $2.3bn in May and June",
+    "u": "https://thenationalnews.com/news/mena/2026/08/04/iraq-struggles-with-july-salary-payments-as-oil-revenue-fails-to-cover-budget"
+   },
+   {
+    "l": "Jun",
+    "v": 2.3,
+    "n": "",
+    "u": "https://thenationalnews.com/news/mena/2026/08/04/iraq-struggles-with-july-salary-payments-as-oil-revenue-fails-to-cover-budget"
+   },
+   {
+    "l": "Oct",
+    "v": 8.8,
+    "n": "Oil ministry",
+    "u": "https://thenationalnews.com/business/energy/2026/11/26/iraqs-oil-revenues-hit-88bn-as-it-prepares-to-ask-for-higher-opec-quota"
+   }
+  ],
+  "wage": 6.5,
+  "facts": [
+   {
+    "v": "$23.9bn",
+    "l": "Budget deficit, first nine months of 2026, 346% above a year earlier",
+    "src": "Arab News",
+    "url": "https://www.arabnews.pk/business/iraqs-budget-deficit-surges-346-as-oil-revenues-slump-3006166"
+   },
+   {
+    "v": "79%",
+    "l": "Oil's share of state income, first half of 2026",
+    "src": "Shafaq News",
+    "url": "https://shafaq.com/en/Economy/Oil-share-slips-to-79-as-Iraq-spending-outpaces-revenue"
+   },
+   {
+    "v": "$58",
+    "l": "Oil price the draft 2027 budget is built on",
+    "src": "OilPrice.com",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Builds-2027-Budget-on-58-Oil-and-a-Very-Large-Deficit.html"
+   },
+   {
+    "v": "IQD 217tn",
+    "l": "Draft 2027 spending, against IQD 175tn of revenue; the biggest budget Iraq has written",
+    "src": "Enterprise",
+    "url": "https://enterpriseam.com/menaplus/2026/11/18/iraqs-draft-2027-budget-would-be-its-biggest-ever-and-its-first-full-federal-budget-in-four-years/"
+   }
+  ],
+  "note": "Revenue months are those the sources give; the months between are not shown. Salaries, pensions and welfare cost about $6.5bn a month (Ministry of Finance, via The National).",
+  "src": "The National; Iraqi Oil Ministry"
+ },
+ "buyers": {
+  "title": "India's imports of Iraqi crude, thousand b/d",
+  "bars": [
+   {
+    "l": "Apr",
+    "v": 0,
+    "n": "Zero. India cut Iraqi imports by 84% during the first round of fighting.",
+    "u": "https://shafaq.com/en/Economy/India-slashes-Iraqi-crude-imports-by-84"
+   },
+   {
+    "l": "Sep",
+    "v": 600,
+    "n": "Kpler via Enterprise",
+    "u": "https://enterpriseam.com/menaplus/2026/10/28/iraq-sells-crude-at-usd-25-28-markdowns-as-shipping-risk-eats-into-oil-revenue/"
+   },
+   {
+    "l": "Oct",
+    "v": 480,
+    "n": "Month to date at 28 Oct",
+    "est": true,
+    "u": "https://enterpriseam.com/menaplus/2026/10/28/iraq-sells-crude-at-usd-25-28-markdowns-as-shipping-risk-eats-into-oil-revenue/"
+   }
+  ],
+  "text": [
+   "Before the war about 72% of Iraqi crude went to Asia, with South Korea a major buyer, and about a fifth to Europe (EIA, via Shafaq). The buyers that came back first are the ones with complex refineries that can run Basrah Medium and Heavy at a deep discount: Indian Oil bought 2 million barrels of Basrah Heavy for late December and early January, and Chinese independents such as Hongrun, Qicheng and Chambroad bought Basrah Medium and Heavy.",
+   "India's imports of Iraqi crude nearly doubled in November, as Russian volumes slid, according to Enterprise's 11 December report."
+  ],
+  "src": "Kpler via Enterprise; Reuters; Shafaq News",
+  "url": "https://enterpriseam.com/menaplus/2026/12/11/indias-ioc-buys-more-iraqi-crude-as-gulf-exports-rebound-despite-repeated-attacks"
+ },
+ "attacks": [
+  {
+   "d": "2026-03-12",
+   "t": "Two tankers attacked in the ship-to-ship zone off Basrah; the General Company for Ports halts operations at Iraq's oil terminals.",
+   "src": "Argus",
+   "url": "https://www.argusmedia.com/es/news-and-insights/latest-market-news/2800010-iraq-s-somo-confirms-basrah-tankers-hit-oil-ports-shut"
+  },
+  {
+   "d": "2026-09-19",
+   "t": "Navy foils a piracy attempt on the tanker Maysal-Raym in the transfer area off the Basra Oil Terminal; 11 arrested.",
+   "src": "Shafaq News",
+   "url": "https://www.shafaq.com/en/Security/Oil-tanker-hijacking-thwarted-in-Iraq-s-territorial-waters"
+  },
+  {
+   "d": "2026-12-15",
+   "t": "A drone hits the tanker Pure Point in the waiting area near the terminal; minor damage, no casualties.",
+   "src": "Shafaq News",
+   "url": "https://shafaq.com/en/Security/Drone-targets-foreign-oil-tanker-near-Basra-oil-terminal%20"
+  },
+  {
+   "d": "2026-12-16",
+   "t": "Two more tankers are hit in the ship-to-ship zone 7 to 8 km west of the terminal; one is set ablaze and crews are evacuated. A third carrying Iraqi crude is targeted more than 100 nautical miles out.",
+   "src": "Al-Monitor (Reuters)",
+   "url": "https://al-monitor.com/originals/2026/12/two-oil-tankers-hit-drones-near-iraqs-basra-port-third-targeted-further-offshore"
+  },
+  {
+   "d": "2026-12-20",
+   "t": "Two tankers are struck by a drone in the ship-to-ship loading area, the third incident since 15 December.",
+   "src": "Reuters via gCaptain",
+   "url": "https://gcaptain.com/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports/"
+  }
+ ],
+ "timeline": [
+  {
+   "d": "2026-02",
+   "t": "Exports average 3.36 million b/d.",
+   "src": "Kpler via Reuters",
+   "url": "https://www.zawya.com/en/business/oil-gas/iraq-boosts-oil-exports-in-august-as-low-prices-draw-buyers-475416"
+  },
+  {
+   "d": "2026-03-18",
+   "t": "Iraq resumes Kirkuk exports to Ceyhan after a deal with the Kurdistan Regional Government. Output has fallen to about 1.4 million b/d.",
+   "src": "The National",
+   "url": "https://www.thenationalnews.com/business/energy/2026/03/18/iraq-to-resume-oil-exports-via-turkeys-ceyhan-port-amid-regional-tensions/"
+  },
+  {
+   "d": "2026-04-05",
+   "t": "The first tanker since the war, Ocean Thunder, crosses Hormuz with about 1 million barrels of Basrah Heavy.",
+   "src": "Kpler",
+   "url": "https://www.kpler.com/blog/resumption-of-iraqi-flows-via-strait-of-hormuz"
+  },
+  {
+   "d": "2026-07-31",
+   "t": "Iraq and Turkey sign a one-year pipeline agreement covering about 750,000 b/d of capacity through Ceyhan.",
+   "src": "Shafaq News",
+   "url": "https://shafaq.com/en/Economy/Kirkuk-Ceyhan-oil-exports-fall-to-around-130-000-bpd"
+  },
+  {
+   "d": "2026-08",
+   "t": "Exports recover to 2.2 million b/d on deep discounts and Iranian approval for Iraqi tankers to transit.",
+   "src": "Reuters via Zawya",
+   "url": "https://www.zawya.com/en/business/oil-gas/iraq-boosts-oil-exports-in-august-as-low-prices-draw-buyers-475416"
+  },
+  {
+   "d": "2026-11-17",
+   "t": "The Kirkuk–Ceyhan pipeline restarts at 120,000 b/d after a decade shut.",
+   "src": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/news/iraq-resumes-shipping-oil-export-turkey-pipeline"
+  },
+  {
+   "d": "2026-11-29",
+   "t": "OPEC+ ends talks without 2027 quotas after Iraq disputes its capacity assessment.",
+   "src": "Nation Thailand",
+   "url": "https://nationthailand.com/news/world/40074080"
+  },
+  {
+   "d": "2026-12-06",
+   "t": "The oil ministry says it is finalising talks on two new export pipelines, one through Syria.",
+   "src": "The Middle East Observer",
+   "url": "https://meobserver.news/energy/2026/12/07/iraq-plans-new-oil-export-routes-through-syria-and-turkey-to-reduce-reliance-on-hormuz/"
+  }
+ ],
+ "foot": "Iraq's own and third-party figures often differ by 5 to 15%. Where two numbers conflict both are shown. Not found in a source we can read: Iraq's December exports, Basra stock and floating storage levels since April, and a verified production series for the months between May and September."
+}

@@ -4,6 +4,7 @@ import json,os,datetime as dt
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'))
 # file, label, timestamp key(s), max age in hours before it counts as stale, how it is updated
 FILES=[
+ ("iraq.json","Iraq country page (hand-curated, sourced)",["_updated"],24*45,"Hand-updated monthly by the scheduled task"),
  ("free-prices.json","Futures, bunker fuel and Dubai benchmark",["_updated"],72,"Automatic, weekdays every 15 minutes"),
  ("prices.json","EIA benchmarks, production, chokepoint list",["_updated"],96,"Automatic, weekdays. Some fields inside are hand-typed"),
  ("chokepoints-live.json","Ship counts at chokepoints (IMF PortWatch)",["_updated","generated"],72,"Automatic, daily"),
