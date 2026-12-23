@@ -1,6 +1,6 @@
 {
   "_note": "Written by news_feed.py. Headlines, links and times belong to the named outlets; Contango adds no analysis. Inclusion is not endorsement or verification.",
-  "_updated": "2026-12-23T02:10:12Z",
+  "_updated": "2026-12-23T08:42:41Z",
   "sources": [
     {
       "id": "aljazeera",
@@ -9,7 +9,7 @@
       "status": "ok",
       "feed_used": "https://www.aljazeera.com/xml/rss/all.xml",
       "items_seen": 25,
-      "items_kept": 5,
+      "items_kept": 4,
       "error": null
     },
     {
@@ -18,8 +18,8 @@
       "origin": "US",
       "status": "ok",
       "feed_used": "https://rss.nytimes.com/services/xml/rss/nyt/MiddleEast.xml",
-      "items_seen": 32,
-      "items_kept": 12,
+      "items_seen": 31,
+      "items_kept": 11,
       "error": null
     },
     {
@@ -29,7 +29,7 @@
       "status": "ok",
       "feed_used": "https://news.google.com/rss/search?q=site%3Areuters.com+%28Hormuz+OR+Iran+OR+%22Red+Sea%22+OR+Houthi+OR+%22Persian+Gulf%22+OR+%22Bab+el-Mandeb%22+OR+OPEC+OR+Saudi+OR+Iraq%29+when%3A2d&hl=en-US&gl=US&ceid=US:en",
       "items_seen": 100,
-      "items_kept": 17,
+      "items_kept": 19,
       "error": null
     },
     {
@@ -38,8 +38,8 @@
       "origin": "Iran",
       "status": "ok",
       "feed_used": "https://news.google.com/rss/search?q=site%3Atasnimnews.ir+%28Hormuz+OR+Gulf+OR+oil+OR+sanctions+OR+navy%29+when%3A2d&hl=en-US&gl=US&ceid=US:en",
-      "items_seen": 17,
-      "items_kept": 10,
+      "items_seen": 16,
+      "items_kept": 9,
       "error": null
     },
     {
@@ -48,8 +48,8 @@
       "origin": "Lebanon",
       "status": "ok",
       "feed_used": "https://news.google.com/rss/search?q=site%3Aalmayadeen.net+%28Hormuz+OR+Iran+OR+%22Red+Sea%22+OR+Houthi+OR+%22Persian+Gulf%22+OR+%22Bab+el-Mandeb%22+OR+OPEC+OR+Saudi+OR+Iraq%29+when%3A2d&hl=en-US&gl=US&ceid=US:en",
-      "items_seen": 90,
-      "items_kept": 20,
+      "items_seen": 77,
+      "items_kept": 16,
       "error": null
     },
     {
@@ -58,7 +58,7 @@
       "origin": "US",
       "status": "ok",
       "feed_used": "https://news.google.com/rss/search?q=site%3Acriticalthreats.org+%22Iran+Update%22+when%3A7d&hl=en-US&gl=US&ceid=US:en",
-      "items_seen": 8,
+      "items_seen": 7,
       "items_kept": 6,
       "error": null
     }
@@ -100,6 +100,85 @@
   ],
   "items": [
     {
+      "t": "2026-12-23T08:35:42Z",
+      "source": "tasnim",
+      "source_name": "Tasnim News Agency",
+      "origin": "Iran",
+      "title": "IRGC Navy Reports Two Tanker Explosions in Strait of Hormuz despite US Protection",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPaHFXRDlzWHNRZEtReVR3TmpOSWZOQW9JT2RwcHMySm5nQ2ZDWFdrN3RuT0ZMcmtic2NvcU5NczZOUWdqM25WUGpGUndZVjBOaXdyNHF3a0VoNzhYX0MzaHc1NXpLM25YeHVxM3V0QWRVNVhsTXJ2Y05TNDFoODZSR0hNc0tJbkJWbUwzeVB5XzlHb1FsZ2w3cXBGSm9UcXFWMG1ic3c5TDM0YWxVUGE0R0EtR1JMWk94enpBa2JoUGhuTHpwZ3l5cFRPWEJJYVnSAdQBQVVfeXFMUDFOdU11SGRhOVk4Ri0tVmlYNVdJOU5obmxnaDB2R0l0SGRkMWlqbU1BUG92VUhrWVpTXy15cWw2ck1SUzlLM1I2Yk5YSUZqWW9PZTZ4QlI1WTlLMDFZb2RhaTZiZnRjLUVXQ3hRSjhvLVEwRG9vM1I3dlhlU2Zpay1tdkgtUTZySm5QNXlic0ltME9IVFJfLThoMVNJV1JQN2FUd0tKdEM1eWN4NXJJa042aE9NT251bWxIck9sOHJQZDlURk1tS0dKS2hvUTQxWE1QRE0?oc=5",
+      "tags": [
+        "hormuz",
+        "iran"
+      ]
+    },
+    {
+      "t": "2026-12-23T08:03:17Z",
+      "source": "tasnim",
+      "source_name": "Tasnim News Agency",
+      "origin": "Iran",
+      "title": "Iran Proposes EAEU-ECO Cooperation Framework in Trade, Transit",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOXotbkc3cG9GeEZMdjE0NWlhUkxYbTVQeEo0S2RRcGFzbWhyVWtpT3pEcE5qZWpOTXNqLTRxSmxmb3NJaHE0bTZVZEl2eGNyeVBJSHZlQUdreDBZR2tMYVVsT08zWnpOX3FEUjZ0bHV0R3BDQmxoelVpa1hYcWdqNzEzWF8weGM0S0g2VjdjRnZXaG16dzhYWEhsLW91cDd4bFgtWlNrc0NrY2lRVnNVVDFfdlHSAboBQVVfeXFMTXhmTHNWamd0LWZLRlJIVWlHbzJIcWRfWmMyUEwxeVZGYktBRkV5Wm1IdUZxUHIwN2JSUVBCaFNQN3lEQ01RT0Fsd1Ytd0tqblFSZnRtN3VZZGJETDVXYmFKRG5Kd0UyenVNQkg3UDNXT1RfQ1BaWHFtbTVyVVZkTEtqY25KY09aU2RPdkxFVjUxYXRiM0RMTUZJR0xDRGR1Um1uby1GOTZ5d1BuOUVlRDByc3AxbHpzYkRB?oc=5",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2026-12-23T07:55:25Z",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "origin": "Qatar",
+      "title": "Did Trump and Eisenkot strike a chord on Iran war in first meeting?",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/did-trump-and-eisenkot-strike-a-chord-on-iran-war-in-first-meeting?traffic_source=rss",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2026-12-23T07:48:59Z",
+      "source": "reuters",
+      "source_name": "Reuters",
+      "origin": "UK",
+      "title": "Oil prices fall after Trump says no immediate plan on Iran",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2026-12-23T07:23:19Z",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "origin": "Qatar",
+      "title": "Qatar’s hedge against Hormuz, and the opportunity beyond it",
+      "url": "https://www.aljazeera.com/opinions/2026/12/23/qatars-hedge-against-hormuz-and-the-opportunity-beyond-it?traffic_source=rss",
+      "tags": [
+        "hormuz",
+        "gulf"
+      ]
+    },
+    {
+      "t": "2026-12-23T05:52:55Z",
+      "source": "tasnim",
+      "source_name": "Tasnim News Agency",
+      "origin": "Iran",
+      "title": "UN Must Not Remain Inactive in Face of US, Israeli Lawlessness: Iran’s FM",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOV1F5ZmFPeERCdTZNdXdIZmwxMWx5WWNscFJSRGx0VWx2Vm0tS0NnSHhtWVp6dGdhNHRwaWJrV1V1bF9LYXZxUWlwVkhQXzJ5ZWhHNUJXZW0teVg2S0tFbjhzUTFZM1AwR0p2blhIaHdiajhVMU0xNmNqazA4WUpIc1hWdGNQQWREOEhDeHJ5dFBTX2VyYVQ2Umo4VjlBQUxLWFRGY3N5OEdsN3lEQU9OQmhXV1RoX2gzU0VSR3Z2NGpuQdIBxwFBVV95cUxNd1ZKbzIzZUFfOU11T3JrbmJOX3R3Y1g2STI0cW1seWlCcWtqYzJ6dHVpZGJISzNwbUFhcXZyYjlycmxDTjFiRDFITGhIWUxUZ3BqV0NGcEQ3VWFPRmYxWDBhdVphRmJ0VHBzbTJhOWhmNTIxajVyYTlGNDd6X1loT0hCZHdMRHduZ25KRThLQmZjM0QxTmpGbE5aTnFyYUtWT2lUQWVoMXVqSGJES2U2WUlfNXJHMmtnSUJ4LXY1YlJiOWw5TUY0?oc=5",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2026-12-23T05:23:10Z",
+      "source": "reuters",
+      "source_name": "Reuters",
+      "origin": "UK",
+      "title": "US-Iran war triggers profound shift in energy markets, IEA chief tells FT",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQLUxfckhMUmFiMDFVNmNaN05OWXdiWmlCSGdLQW0zT19kQjJwckNuNFo3YjFocTMwc3JwTFRpaEgwZm9heU9QUm41b0pzY3VUNUVlUTlISU5MTXN4YkNheDVfQTFIWjk4QlVRMHpGWWRsSVQyYk1HS3ZpMEY2VGxOQ1d3eURScW50YS1pMWNBekFob05qUVVFZDlnaWk2ZHJGVGdqN0d1QjlLcjFsREdPSHdNLUhfbXVVeGdEQTFB?oc=5",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
       "t": "2026-12-23T01:49:45Z",
       "source": "aljazeera",
       "source_name": "Al Jazeera",
@@ -127,22 +206,11 @@
       "source": "aljazeera",
       "source_name": "Al Jazeera",
       "origin": "Qatar",
-      "title": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
+      "title": "Iran war live: IRGC says 2 tankers on fire after hitting mines in Hormuz",
       "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
       "tags": [
-        "iran",
-        "gulf"
-      ]
-    },
-    {
-      "t": "2026-12-22T22:36:31Z",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "origin": "Qatar",
-      "title": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
-      "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss",
-      "tags": [
-        "gulf"
+        "hormuz",
+        "iran"
       ]
     },
     {
@@ -169,23 +237,23 @@
       ]
     },
     {
+      "t": "2026-12-22T21:53:00Z",
+      "source": "almayadeen",
+      "source_name": "Al Mayadeen",
+      "origin": "Lebanon",
+      "title": "Al-Bukhaiti: UAE reduced ops in Yemen due to operations against it",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSGVKTFI4UTV1T1QxenJObnZGLXl0aFNaN1hsTGFpMTNzRnh0SHN2OUJLVDZXMjVBeDU5MGstMkFfMnJxYy04cGxtNEwyYWx4SGVjV3ZIMU04bEVSSHNDZm16ejFHNjh5NGpJNl9jLW9LaC1VU2lPa3pYcUM3VW0yNjRiS1E0STcweHVUaGdNOHl5MWJaYU5xZEtGZHUycWxNcUlBT1M0dVFrdHM?oc=5",
+      "tags": [
+        "gulf"
+      ]
+    },
+    {
       "t": "2026-12-22T21:00:05Z",
       "source": "nyt",
       "source_name": "The New York Times",
       "origin": "US",
       "title": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
       "url": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
-      "tags": [
-        "iran"
-      ]
-    },
-    {
-      "t": "2026-12-22T20:57:23Z",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "origin": "Qatar",
-      "title": "Hegseth summoned to answer for Iran war when Democrats take Senate control",
-      "url": "https://www.aljazeera.com/news/2026/12/22/top-senate-democrat-summons-hegseth-to-face-congress-in-january?traffic_source=rss",
       "tags": [
         "iran"
       ]
@@ -202,25 +270,14 @@
       ]
     },
     {
-      "t": "2026-12-22T20:26:31Z",
-      "source": "almayadeen",
-      "source_name": "Al Mayadeen",
-      "origin": "Lebanon",
-      "title": "Saudi strike on displacement camp kills 19; Sanaa vows retribution",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNREJyU09ScG9uakQ0WWFkblduYnBYNzBWc1NjRVZmeldCbkcyVXJ3TU5nakdSeGlGeXpZNTM2eEJtX3VKSTZTZlIwZWU5MmEzMDVfSFJyRTZodnVjVUhjak5LNDJDcXROSlhFb2dROExLUjVGQUstXzBpX0ZYN2pQLTRUaTZyRFhVaFdLZnNoWEpaakVrdWpPNGJLMnh4dlh2SnlJOUdFWko?oc=5",
+      "t": "2026-12-22T17:33:37Z",
+      "source": "reuters",
+      "source_name": "Reuters",
+      "origin": "UK",
+      "title": "Maersk says container ship hit by debris off UAE",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaXpVc3VrZ0czUUh6WVdpV0RMclVXUlI4cUJyWW5wYk44SklkSXM1LXdaN3doZjRRSDVwdnVvamdqWnh2UXktUklHZHV4UnE1eUlyblZGbEY5dnVrREZDQWU5SENWR0EtZ3NkOWMxMG9Tc0g1NTlwQjE5VE1wTnpmTlctcDBwUGJBRTFpN3Y4QjhTQTRr?oc=5",
       "tags": [
         "gulf"
-      ]
-    },
-    {
-      "t": "2026-12-22T20:01:27Z",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "origin": "Qatar",
-      "title": "Live: Trump meets Israel’s Eisenkot, says ‘no immediate plan’ on Iran",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm?traffic_source=rss",
-      "tags": [
-        "iran"
       ]
     },
     {
@@ -380,30 +437,6 @@
       ]
     },
     {
-      "t": "2026-12-22T10:28:52Z",
-      "source": "almayadeen",
-      "source_name": "Al Mayadeen",
-      "origin": "Lebanon",
-      "title": "'Criminal assault': Iran blasts US over deadly Iraq assault",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVThRVWhuNXF5MVBXYTdYd2FjQ1VJNGhSYVk4Z3hGUzkxSUhvdEtXa1o1UEU4Slh3cmlEbnJGYXNQZFRXUUxzN19hYmVrVzFxb0ppaGxLN2pHQUt4R3Fnakxqa1BqdjdLZmVUWFNjWE02XzB6c0N2THpQbFk0VHdwZE05OE8taXFpRV9ZUkpPZlhBSHhVVi14SURnNXREXzdFWlgw?oc=5",
-      "tags": [
-        "iran",
-        "gulf"
-      ]
-    },
-    {
-      "t": "2026-12-22T10:28:15Z",
-      "source": "almayadeen",
-      "source_name": "Al Mayadeen",
-      "origin": "Lebanon",
-      "title": "Iran Army: Violating tanker hits mine in Strait of Hormuz",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQLVduVF82SW0za3hzTzVKVE5UYllrVmdMdHF3YTNJUnJmTHZ2ajdQSjhud2ZLbTBWZ1NoVnZSMFg4SmJQd2Y3MGZXX1c5bGR5N0ZRRlRPZTNCQW4ycVlLSVBDN0hoRk9QdkRac2xBN0NBWWlDWUhiV2UwVUI1cXJMZGZLOWlDUy1HcjR5T25DVEh2THRUUFZKZXZNUWhQblZKZGJr?oc=5",
-      "tags": [
-        "hormuz",
-        "iran"
-      ]
-    },
-    {
       "t": "2026-12-22T10:09:04Z",
       "source": "reuters",
       "source_name": "Reuters",
@@ -423,17 +456,6 @@
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWGZKbkZWUFNqblZPMkVzMTU1YnhKbDJwQ1JCWXA5cHM1QWtNU1l3cExXb3hiWnNMSmU2MWRXbFFDYkYyQW82R0c1dlZ3ZVpYMWJ6N3poRmk4WHA1elZtX2p6bUZMWWNacTBTWE90OW1RdkFtczFiYTBDcm1IVWs1VmhSa2pmRnJoNXZOLWJVZzljbnpncmlCekhYWXo0bll5R0sxRTNfbm8?oc=5",
       "tags": [
         "iran"
-      ]
-    },
-    {
-      "t": "2026-12-22T09:32:23Z",
-      "source": "almayadeen",
-      "source_name": "Al Mayadeen",
-      "origin": "Lebanon",
-      "title": "US approves $12B Saudi missile warning sale as air defenses falter",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbkpCNExlVHQtU05SV2xIcjlLaWpBdjJxT0k3QkhGZld2Ull0MUtoNW1UdHI0alltWVhGV0lMS1NSNklWSDlWWTdsQkl5MmxHdVRrRE9Wc0R2MWFteTNSTUpwWEVMWHY3d25nWWlyNV82LUt1VFVTeWRnUWFOZ3I0RWRqUTVXX2l1dmRUMG5nTUNLY2hzaHNxWE02Z3RwYkpuRzVnS3h6ano?oc=5",
-      "tags": [
-        "gulf"
       ]
     },
     {
@@ -504,18 +526,6 @@
       ]
     },
     {
-      "t": "2026-12-22T06:07:36Z",
-      "source": "almayadeen",
-      "source_name": "Al Mayadeen",
-      "origin": "Lebanon",
-      "title": "IRGC targets US Patriot system in Kuwait over Jask aggression",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVDhBQ29MR2l2dDBqdU9sc202aGFialJvZUZsaDlZaHAzXzNFR0xYMXoxVW5QWnNFbWV0LW9SbkVkMzRfVHIxSDVPeWlBSkNUaWtZVENGakhwY2Ztd0laaVNHSlhlOGE0NlkxdFlpTmpnTDJvS0xIajFBTjVldkRzNU5rR3pYWjJ0bEhwYW1YeWRua3hpNzlFT1o2REdseDhFU1NVMTV3Wlg?oc=5",
-      "tags": [
-        "iran",
-        "gulf"
-      ]
-    },
-    {
       "t": "2026-12-22T03:32:58Z",
       "source": "nyt",
       "source_name": "The New York Times",
@@ -550,18 +560,6 @@
       ]
     },
     {
-      "t": "2026-12-22T00:42:20Z",
-      "source": "reuters",
-      "source_name": "Reuters",
-      "origin": "UK",
-      "title": "Iran's Revolutionary Guards says they struck US Patriot system at Kuwait airbase",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZlZjdHJyLVBYc0cyRU4tR0o3QkRuaEt1dmgtTUk0NHF3MmpqUm43VHIxSFAtSEMzaU1OZ1JyVG9UdTFyWWFyenZScHJSSlM0bHNSalFyd0NqOFAtdUw0UXQ3ZzZYY29mVEhCVnd1b3hlNzVjNWZSOHQ2azFzOGg4TTJKYm1ieVlWb2t4Ui1xM0Uxa0ttdjdBZ3BrQU9VVHZFaGRqSEhIMDczN3VsY1RjZE44OWxfUXFkMkE?oc=5",
-      "tags": [
-        "iran",
-        "gulf"
-      ]
-    },
-    {
       "t": "2026-12-21T22:29:41Z",
       "source": "almayadeen",
       "source_name": "Al Mayadeen",
@@ -569,6 +567,18 @@
       "title": "Iraq orders probe into drone strike that killed PMF commander",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU2NqSndvdVhiYWNSc2J3OHVUN181XzNLWVBPQzdWcVZuWlhEaTR1UWNnRXMxMDVMNmNzb1k5ek9FWURtNEFTZFdyY3hJbVhTNmN1WkZ0SlAyRkQxdkd5Wll0enVEMk13QTNCRlprVGdSeWVMLTVaVDVXZFBCcmQtVmhRTEljcXNkSklYamgyWHFaZXM5dHdHaVk2Z0RBM2k4M24wSTVjb24?oc=5",
       "tags": [
+        "gulf"
+      ]
+    },
+    {
+      "t": "2026-12-21T22:06:00Z",
+      "source": "reuters",
+      "source_name": "Reuters",
+      "origin": "UK",
+      "title": "Iran's Revolutionary Guards says they struck US Patriot system at Kuwait airbase",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZlZjdHJyLVBYc0cyRU4tR0o3QkRuaEt1dmgtTUk0NHF3MmpqUm43VHIxSFAtSEMzaU1OZ1JyVG9UdTFyWWFyenZScHJSSlM0bHNSalFyd0NqOFAtdUw0UXQ3ZzZYY29mVEhCVnd1b3hlNzVjNWZSOHQ2azFzOGg4TTJKYm1ieVlWb2t4Ui1xM0Uxa0ttdjdBZ3BrQU9VVHZFaGRqSEhIMDczN3VsY1RjZE44OWxfUXFkMkE?oc=5",
+      "tags": [
+        "iran",
         "gulf"
       ]
     },
@@ -695,63 +705,6 @@
       ]
     },
     {
-      "t": "2026-12-21T08:00:00Z",
-      "source": "reuters",
-      "source_name": "Reuters",
-      "origin": "UK",
-      "title": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmVfZUJHRDhkLVhvMlVVRHo2NDJvQTdENFRTdUVQNHRHZFNqMWh4UEtWUWcxSTZFNkNMRlhoS0k4UXlqRmVVR3gzN2RON21VZHU2T2JZb0toa01BYldBamFoUEdHTWQwQVlHVXRkRkhnczNxWFpONkN3a0tEQjZ6NUc4N01tTWZ6VGFVWGJ3ZG1ldTNqdEdJRHd5a3E5VEFFdWJTMEhEdGtzNUNVcERyYnJtaw?oc=5",
-      "tags": [
-        "iran"
-      ]
-    },
-    {
-      "t": "2026-12-21T07:42:35Z",
-      "source": "tasnim",
-      "source_name": "Tasnim News Agency",
-      "origin": "Iran",
-      "title": "Iran Releases First Footage of Emirati Fighter Jet Interception during US-Israeli War",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQd3FoT01mSXZvaHk1d3lfYlo3SEJpWE9RREZKdlZVSU00bXhJSzdkUWROVmJsVVNyM2Njay1NQ1ZENE4tVVgtYXhseUdHcWZ4eDFPYVBXTUh5LWJ4c2hyaFJPN3BqaUtfS1lnN09qVlhEejMxcTZCQzVlNkxSMExUSTFDdHhLNUV0aWFiVG1QenY3WWkwZW5fbXpiTkJwUTBQS0hKbG4yTlF5ODZUdzdxWnBiLWZDN0pHeFlCbk9nWTFpal93UElhM3pKWm9mOGZyMXhzQw?oc=5",
-      "tags": [
-        "iran",
-        "gulf"
-      ]
-    },
-    {
-      "t": "2026-12-21T07:24:34Z",
-      "source": "tasnim",
-      "source_name": "Tasnim News Agency",
-      "origin": "Iran",
-      "title": "IRGC Spokesman Ridicules US Aircraft Carrier Deployment with Jeffrey Epstein Reference",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRDl2R3RsQ2ZXMno4SFNUX0Jhdm5KcmdkT2cwRHNKLWxLVlkwMWVfYVAteS1BbEYyVmhLVHZjRzMybkFJeE1tTG5FWmJhenA3YVpGbXU3X2p2bHBudHlBUVFqQjhyRlRjNkV4QjBFd2FzUEdyeEJyTnBqYW9yY2d6T0dGWmNhV0FfNTJTQW9rdTNPWnc1R1VfVEx5Q2dQdTJHbVNoZ0tCZWdoOVNVblFiYzVUeHRNeWREbXYya25qT1plb3NoMGFYVTRmd05qYlJxTEtVd0N30gHbAUFVX3lxTFBZcy1aTDRzby1vU1hRbW9nX0ctSWZiSk8zZXd5X2ZudjR0cU1zbjB3b2s2NHdPOExnZEluODVCZGNKU1kzY0dDNzZnYkpYOHJwUTY4RUxHTHVMRzlhNWVSZGY1c0dwZGdaQVJBaG81cllvZE8waUJOWU1fd2Y4THB4M3dEVHgyYVliV00ydnl1NkxUVW1QTHpTb211Q0FRcmQ2WkkxNVlXRWdic2pYQ0dvVE1mSm9ibTJsVVBwbk9felJGMUFrWFYxY2lfZ08wS2RYc1l6YUdHTjBfNA?oc=5",
-      "tags": [
-        "iran"
-      ]
-    },
-    {
-      "t": "2026-12-21T07:04:52Z",
-      "source": "tasnim",
-      "source_name": "Tasnim News Agency",
-      "origin": "Iran",
-      "title": "Araqchi: Iranian People Will Never Bow to Enemy Pressure",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQkxaeWRoWlRRcUtfM010Mk9qUXNJSGtMSUp0MC1rVF9MM05vSFpOclFzVVQ0eEl5ZWhCRmMwN253eDN3am1PTjZ3UUxDZ1A0a2h5T1JHZUQ0di1FRFhWSXJtUjkzaVk3N3Q0YWcwUVZpWEN2U3U0M1htV2FZLWI3eng1ZkdoMW5JdTNQbk00QVZuRXA4cE1wLUgxa29ldFU3bHR5TnpIRVY1ZWc50gGyAUFVX3lxTFBfOG1EZ0Y1QUhzZkVXOXRmSEg1NUoxemdqd1FsSFhmVGpzOFZPR2RQWkMyQTdTNXJfNFQzWV9OTzRQZU1aSDdfSEQ2YTExaDBHZkYwRlM1XzI4Ti1faHR3N1Y4T0VhU0RDejRIbThPd3N6d2s2U1M1d0gxUEJTTzdpZ1NlM2RyN2RpZ1JLNG0tdnhvdUY4UDY3YlZUMEFvYjdYaTNHME9vVG03Y1BaQnFodGc?oc=5",
-      "tags": [
-        "iran"
-      ]
-    },
-    {
-      "t": "2026-12-21T06:38:13Z",
-      "source": "tasnim",
-      "source_name": "Tasnim News Agency",
-      "origin": "Iran",
-      "title": "No Warships, Military Equipment Allowed to Pass through Hormuz Strait: Iranian Deputy FM",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQWMwZklNSkRNd0pKUldxR0g5bjB4OW9NVUY5eE1meUFmOTBFU0hTVUd2YTJZbHhPX1R3WXlCNHltVU5kM1VKbzNNOFloeU5Hb05yeWxvQXlNQ2VYbVlCUGRtT213LVAwOEt1cUtYcDRMRFRseXo5LUswTFdCc1lGM3BjTEs1NnY0d01vU2ZqRTlkNlh3LTFGakZjMXJqc3kwbHZJMm5wdVFSWGxQM2F2Q1ZsNHNaSDc2MTB4SV81WEk1MXFaY0wtNlE4OXEzZ3hYZlFVRHB30gHbAUFVX3lxTFB4WHJSWTk1WFZJTy1BQWo0eF9iZTJJMXJtT1NTaFBHNzRiMnBYbllXWHBTLUVCQTQ5RlFMcU95a2VkZFA4OHN1TUdjclI4ZWFXakRmdV9rbmxId0hYMFpTVDFnQ2ZhQ0pFN0d2YUZsWXl5N1NBWkNQb09ucUhobFpxZHpUVmtqRXVHa1dKUnZNOFdxcGV1NmdVcEdxVWVwSUlsZWJMMjdJVUphUFB3cFBGZnNMejJ2Qmw1UWE0c3NDVHAxc194OWppTkc2TEt5Rm5UeWRsQzg5M1J0Zw?oc=5",
-      "tags": [
-        "hormuz",
-        "iran"
-      ]
-    },
-    {
       "t": "2026-12-20T23:39:25Z",
       "source": "nyt",
       "source_name": "The New York Times",
@@ -827,17 +780,6 @@
       "url": "https://www.nytimes.com/2026/12/16/business/iran-war-strait-hormuz-ship-sailors-dead.html",
       "tags": [
         "hormuz"
-      ]
-    },
-    {
-      "t": "2026-12-16T14:54:07Z",
-      "source": "nyt",
-      "source_name": "The New York Times",
-      "origin": "US",
-      "title": "Schools, Factories, Businesses: Iran Shuts Down Under Energy Crisis",
-      "url": "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html",
-      "tags": [
-        "iran"
       ]
     }
   ]
