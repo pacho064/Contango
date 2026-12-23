@@ -65,6 +65,11 @@ Promise.all([get('data/iraq.json'),get('data/osp.json'),get('data/free-prices.js
   show(R[0].id);sel=R[0].id;paint(map||{});if(map){maps.forEach(paint);}btns[R[0].id].classList.add('on');
   var cap=$('iq-mcap');[['#e4513f','Through Hormuz'],['#3fb8af','Northern pipelines'],['#d4a24a','Trucks'],['#6fa8e6','Proposed']].forEach(function(l){var s=h('span');var i=h('i');i.style.background=l[0];s.appendChild(i);s.appendChild(document.createTextNode(l[1]));cap.appendChild(s);});
 
+
+  // Archive photos: shown only for files that exist (data/iraq.json photos[])
+  (function(){var ph=D.photos||[];var grid=$('iq-ph');if(!ph.length||!grid)return;var n=0;
+    ph.forEach(function(p,i){var im=new Image();im.onload=function(){var f=h('figure',i%3===0?'w':'');im.alt=p.alt;im.loading='lazy';f.appendChild(im);var c=h('figcaption');c.appendChild(document.createTextNode(p.caption+' '));c.appendChild(lnk(p.credit,p.url));c.appendChild(document.createTextNode(', '+p.date+'. Archive image.'));f.appendChild(c);grid.appendChild(f);if(!n++)$('photos').hidden=false;};im.src=p.file;});})();
+
   // Ceyhan composition
   var CY=D.ceyhan;$('iq-cy-t').textContent=CY.title;
   ContangoCharts.hbars($('iq-cy-bars'),{items:CY.items.map(function(i){return{label:i.l,value:i.v,color:i.col};}),format:function(v){return v+'k';}});
