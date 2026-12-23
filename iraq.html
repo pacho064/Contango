@@ -465,6 +465,7 @@ html{scroll-behavior:smooth}
 .iq-phgrid figure.w{grid-column:span 3}.iq-phgrid img{display:block;width:100%;height:240px;object-fit:cover}
 .iq-phgrid figcaption{padding:10px 12px;font:italic 400 12px/1.45 var(--serif,Georgia,serif);color:var(--ink-3)}
 @media(max-width:900px){.iq-phgrid{grid-template-columns:1fr}.iq-phgrid figure,.iq-phgrid figure.w{grid-column:auto}}
+.iq-phgrid figure:only-child{grid-column:1/-1}.iq-phgrid figure:only-child img{height:clamp(240px,34vw,460px)}
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/site.css"><link rel="stylesheet" href="assets/cine.css"><script src="assets/charts.js"></script>
 <body>
@@ -533,7 +534,7 @@ html{scroll-behavior:smooth}
   <div class="iq-card" style="margin-top:18px"><h3 id="iq-cy-t"></h3><div id="iq-cy-bars"></div><div class="iq-n" id="iq-cy-note"></div></div>
 </section>
 
-<section class="iq-sec iq-phsec" id="photos" hidden><h2 class="iq-h">The terminal, in pictures.</h2><p class="iq-lede">Archive photographs of the Basra terminals and the tankers that load there. They show the infrastructure, not this year's events.</p><div class="iq-phgrid" id="iq-ph"></div></section>
+<section class="iq-sec iq-phsec" id="photos" hidden><h2 class="iq-h">Beyond the terminal.</h2><p class="iq-lede">Photographs of the places in this story, credited to their photographers. They are not pictures of this year's events.</p><div class="iq-phgrid" id="iq-ph"></div></section>
 <section class="iq-sec" id="opec">
   <h2 class="iq-h">Four numbers for one country's output.</h2>
   <p class="iq-lede" id="iq-op-lede"></p>
@@ -654,7 +655,7 @@ Promise.all([get('data/iraq.json'),get('data/osp.json'),get('data/free-prices.js
 
   // Archive photos: shown only for files that exist (data/iraq.json photos[])
   (function(){var ph=D.photos||[];var grid=$('iq-ph');if(!ph.length||!grid)return;var n=0;
-    ph.forEach(function(p,i){var im=new Image();im.onload=function(){var f=h('figure',i%3===0?'w':'');im.alt=p.alt;im.loading='lazy';f.appendChild(im);var c=h('figcaption');c.appendChild(document.createTextNode(p.caption+' '));c.appendChild(lnk(p.credit,p.url));c.appendChild(document.createTextNode(', '+p.date+'. Archive image.'));f.appendChild(c);grid.appendChild(f);if(!n++)$('photos').hidden=false;};im.src=p.file;});})();
+    ph.forEach(function(p,i){var im=new Image();im.onload=function(){var f=h('figure',i%3===0?'w':'');im.alt=p.alt;im.loading='lazy';f.appendChild(im);var c=h('figcaption');c.appendChild(document.createTextNode(p.caption+' '));c.appendChild(lnk(p.credit,p.url));c.appendChild(document.createTextNode(p.date?', '+p.date+'.':'. Free to use under the Unsplash licence.'));f.appendChild(c);grid.appendChild(f);if(!n++)$('photos').hidden=false;};im.src=p.file;});})();
 
   // Ceyhan composition
   var CY=D.ceyhan;$('iq-cy-t').textContent=CY.title;
