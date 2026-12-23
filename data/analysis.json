@@ -1,417 +1,647 @@
 {
-  "_note": "Hand-curated current figures for the four analysis pages. Every row names its source and date. Refresh after each IEA Oil Market Report (mid-month), Aramco OSP release (about the 5th) and OPEC+ meeting. Written by Claude, updated 19 Dec 2026.",
-  "_updated": "2026-12-19",
-  "opec": {
-    "kick": "OPEC+ compliance · current figures",
-    "asof": "2026-12-19",
-    "headline": "OPEC+ output edged up in November, but the group still has no 2027 targets and OPEC and the IEA are 2.8 million b/d apart on 2026 demand.",
-    "lede": "OPEC's December report (14 December) has the wider OPEC+ group at 41.45 million b/d in November, up about 110,000 b/d. Saudi Arabia told OPEC it pumped 9.30 million b/d, down from 10.56 in October, while OPEC's secondary sources put it at 9.50. Russia fell 218,000 b/d to 8.49 million. On 29 November the group made no new decision and put 2027 targets off until 6 June 2027.",
-    "figs": [
-      {
-        "l": "Group target for the seven core members, November",
-        "v": "31.01",
-        "u": "million b/d",
-        "n": "Held unchanged on 4 October for November. A 1 November meeting kept it for December too. Saudi Arabia 10.478, Russia 9.949, Iraq 4.431, Kuwait 2.676, Kazakhstan 1.628, Algeria 1.007, Oman 0.841.",
-        "src": "OPEC press release / Nairametrics",
-        "url": "https://nairametrics.com/2026/10/05/opec-keeps-november-oil-production-unchanged-at-31-01-million-bpd/",
-        "d": "5 Oct 2026"
-      },
-      {
-        "l": "Saudi Arabia, November output",
-        "v": "9.30",
-        "u": "million b/d",
-        "n": "Saudi Arabia's own figure to OPEC, down from 10.56 in October. OPEC's secondary sources have 9.50, up 308,000 b/d. Supply to the market was 9.534.",
-        "src": "OPEC Monthly Oil Market Report, December 2026, via Khaleej Times",
-        "url": "https://www.khaleejtimes.com/business/saudi-arabia-cuts-oil-production-sharply-in-november-2",
-        "d": "14 Dec 2026"
-      },
-      {
-        "l": "Iraq, November output",
-        "v": "4.55",
-        "u": "million b/d",
-        "n": "Up 110,000 b/d and the highest since 2022. Its target is 4.431. It is asking OPEC for 5.9 million.",
-        "src": "Bloomberg survey, via EnergyConnects",
-        "url": "https://www.energyconnects.com/news/oil/2026/december/opec-s-crude-production-slipped-on-saudi-setback-survey-shows/",
-        "d": "Dec 2026"
-      },
-      {
-        "l": "OPEC+ group output, November",
-        "v": "41.45",
-        "u": "million b/d",
-        "n": "Up about 110,000 b/d from October on secondary sources.",
-        "src": "OPEC Monthly Oil Market Report, December 2026, via Devdiscourse",
-        "url": "https://www.devdiscourse.com/article/international/4020912-saudi-arabia-cuts-oil-production-sharply-in-november",
-        "d": "14 Dec 2026"
-      },
-      {
-        "l": "Russia, November output",
-        "v": "8.49",
-        "u": "million b/d",
-        "n": "Down 218,000 b/d from October on secondary sources. Russia does not report its own figure.",
-        "src": "OPEC Monthly Oil Market Report, December 2026, via Egypt Oil & Gas",
-        "url": "https://egyptoil-gas.com/news/opec-saudi-arabia-drives-gulf-oil-output-increase-as-russian-production-falls/",
-        "d": "14 Dec 2026"
-      },
-      {
-        "l": "World oil demand growth, 2026",
-        "v": "OPEC +0.12 / IEA −2.7",
-        "u": "million b/d",
-        "n": "OPEC trimmed 2026 demand growth to 120,000 b/d. The IEA expects demand to contract by 2.7 million b/d. OPEC kept 2027 growth at 2.55 million.",
-        "src": "OPEC MOMR via Geo.tv (Reuters); IEA Oil Market Report, December 2026",
-        "url": "https://www.iea.org/reports/oil-market-report-december-2026",
-        "d": "11 and 14 Dec 2026"
-      }
+ "_note": "Hand-curated current figures for the four analysis pages. Every row names its source and date. Refresh after each IEA Oil Market Report (mid-month), Aramco OSP release (about the 5th) and OPEC+ meeting. Written by Claude, updated 19 Dec 2026.",
+ "_updated": "2026-12-19",
+ "opec": {
+  "kick": "OPEC+ compliance · current figures",
+  "asof": "2026-12-19",
+  "headline": "OPEC+ output edged up in November, but the group still has no 2027 targets and OPEC and the IEA are 2.8 million b/d apart on 2026 demand.",
+  "lede": "OPEC's December report (14 December) has the wider OPEC+ group at 41.45 million b/d in November, up about 110,000 b/d. Saudi Arabia told OPEC it pumped 9.30 million b/d, down from 10.56 in October, while OPEC's secondary sources put it at 9.50. Russia fell 218,000 b/d to 8.49 million. On 29 November the group made no new decision and put 2027 targets off until 6 June 2027.",
+  "figs": [
+   {
+    "l": "Group target for the seven core members, November",
+    "v": "31.01",
+    "u": "million b/d",
+    "n": "Held unchanged on 4 October for November. A 1 November meeting kept it for December too. Saudi Arabia 10.478, Russia 9.949, Iraq 4.431, Kuwait 2.676, Kazakhstan 1.628, Algeria 1.007, Oman 0.841.",
+    "src": "OPEC press release / Nairametrics",
+    "url": "https://nairametrics.com/2026/10/05/opec-keeps-november-oil-production-unchanged-at-31-01-million-bpd/",
+    "d": "5 Oct 2026"
+   },
+   {
+    "l": "Saudi Arabia, November output",
+    "v": "9.30",
+    "u": "million b/d",
+    "n": "Saudi Arabia's own figure to OPEC, down from 10.56 in October. OPEC's secondary sources have 9.50, up 308,000 b/d. Supply to the market was 9.534.",
+    "src": "OPEC Monthly Oil Market Report, December 2026, via Khaleej Times",
+    "url": "https://www.khaleejtimes.com/business/saudi-arabia-cuts-oil-production-sharply-in-november-2",
+    "d": "14 Dec 2026"
+   },
+   {
+    "l": "Iraq, November output",
+    "v": "4.55",
+    "u": "million b/d",
+    "n": "Up 110,000 b/d and the highest since 2022. Its target is 4.431. It is asking OPEC for 5.9 million.",
+    "src": "Bloomberg survey, via EnergyConnects",
+    "url": "https://www.energyconnects.com/news/oil/2026/december/opec-s-crude-production-slipped-on-saudi-setback-survey-shows/",
+    "d": "Dec 2026"
+   },
+   {
+    "l": "OPEC+ group output, November",
+    "v": "41.45",
+    "u": "million b/d",
+    "n": "Up about 110,000 b/d from October on secondary sources.",
+    "src": "OPEC Monthly Oil Market Report, December 2026, via Devdiscourse",
+    "url": "https://www.devdiscourse.com/article/international/4020912-saudi-arabia-cuts-oil-production-sharply-in-november",
+    "d": "14 Dec 2026"
+   },
+   {
+    "l": "Russia, November output",
+    "v": "8.49",
+    "u": "million b/d",
+    "n": "Down 218,000 b/d from October on secondary sources. Russia does not report its own figure.",
+    "src": "OPEC Monthly Oil Market Report, December 2026, via Egypt Oil & Gas",
+    "url": "https://egyptoil-gas.com/news/opec-saudi-arabia-drives-gulf-oil-output-increase-as-russian-production-falls/",
+    "d": "14 Dec 2026"
+   },
+   {
+    "l": "World oil demand growth, 2026",
+    "v": "OPEC +0.12 / IEA −2.7",
+    "u": "million b/d",
+    "n": "OPEC trimmed 2026 demand growth to 120,000 b/d. The IEA expects demand to contract by 2.7 million b/d. OPEC kept 2027 growth at 2.55 million.",
+    "src": "OPEC MOMR via Geo.tv (Reuters); IEA Oil Market Report, December 2026",
+    "url": "https://www.iea.org/reports/oil-market-report-december-2026",
+    "d": "11 and 14 Dec 2026"
+   }
+  ],
+  "table": {
+   "title": "Output against target, October 2026, million b/d",
+   "cols": [
+    "Country",
+    "Output",
+    "Target",
+    "Over or under",
+    "Sustainable capacity",
+    "Capacity minus output"
+   ],
+   "rows": [
+    [
+     "Saudi Arabia",
+     9.99,
+     10.48,
+     -0.48,
+     12.11,
+     2.12
     ],
-    "table": {
-      "title": "Output against target, October 2026, million b/d",
-      "cols": [
-        "Country",
-        "Output",
-        "Target",
-        "Over or under",
-        "Sustainable capacity",
-        "Capacity minus output"
-      ],
-      "rows": [
-        [
-          "Saudi Arabia",
-          9.99,
-          10.48,
-          -0.48,
-          12.11,
-          2.12
-        ],
-        [
-          "Russia",
-          8.73,
-          9.95,
-          -1.22,
-          9.3,
-          0.57
-        ],
-        [
-          "Iraq",
-          4.6,
-          4.43,
-          0.17,
-          4.87,
-          0.27
-        ],
-        [
-          "Kuwait",
-          2.03,
-          2.68,
-          -0.65,
-          2.88,
-          0.85
-        ],
-        [
-          "Kazakhstan",
-          1.76,
-          1.63,
-          0.13,
-          1.94,
-          0.18
-        ],
-        [
-          "Nigeria",
-          1.44,
-          1.5,
-          -0.06,
-          1.52,
-          0.08
-        ],
-        [
-          "Algeria",
-          0.98,
-          1.01,
-          -0.03,
-          1.01,
-          0.03
-        ],
-        [
-          "Oman",
-          0.88,
-          0.84,
-          0.04,
-          0.9,
-          0.02
-        ],
-        [
-          "Azerbaijan",
-          0.43,
-          0.55,
-          -0.12,
-          0.44,
-          0.01
-        ]
-      ],
-      "note": "Targets are the IEA's 'implied target', which includes voluntary curbs and compensation cuts. Capacity can be reached within 90 days and sustained. The last column is our arithmetic, not an IEA figure. The UAE left OPEC and OPEC+ on 1 May and is not in this table. Iran, Libya and Venezuela are exempt from cuts.",
-      "src": "IEA Oil Market Report, November 2026",
-      "url": "https://iea.org/reports/oil-market-report-november-2026"
-    },
-    "chart": {
-      "title": "Output minus target, October 2026, million b/d",
-      "unit": "million b/d",
-      "bars": [
-        {
-          "l": "Russia",
-          "v": 1.22,
-          "n": "under"
-        },
-        {
-          "l": "Kuwait",
-          "v": 0.65,
-          "n": "under"
-        },
-        {
-          "l": "Saudi",
-          "v": 0.48,
-          "n": "under"
-        },
-        {
-          "l": "Iraq",
-          "v": 0.17,
-          "n": "over",
-          "alt": true
-        },
-        {
-          "l": "Kazakhstan",
-          "v": 0.13,
-          "n": "over",
-          "alt": true
-        }
-      ],
-      "note": "Teal bars are barrels under target and amber bars are barrels over. Source: IEA table, our reshaping.",
-      "src": "IEA Oil Market Report, November 2026",
-      "url": "https://iea.org/reports/oil-market-report-november-2026"
-    },
-    "timeline": [
-      {
-        "d": "2026-10-04",
-        "t": "Seven core members keep November targets unchanged at 31.01 million b/d.",
-        "src": "Nairametrics",
-        "url": "https://nairametrics.com/2026/10/05/opec-keeps-november-oil-production-unchanged-at-31-01-million-bpd/"
-      },
-      {
-        "d": "2026-11-01",
-        "t": "They keep September's required production for December.",
-        "src": "OPEC",
-        "url": "https://www.opec.org/pr-detail/2033620-1-november-2026.html"
-      },
-      {
-        "d": "2026-11-13",
-        "t": "The IEA says supply will pass demand in the fourth quarter for the first time since the war began.",
-        "src": "Argus Media",
-        "url": "https://www.argusmedia.com/es/news-and-insights/latest-market-news/2904013-global-oil-supply-to-surpass-demand-in-4q-iea"
-      },
-      {
-        "d": "2026-11-29",
-        "t": "The full OPEC+ ministerial meeting sets no new targets. It endorses an independent capacity assessment as the basis for 2027 baselines and defers the decision to 6 June 2027. Iraq says on 30 November it wants 5.9 million b/d.",
-        "src": "OGJ",
-        "url": "https://www.ogj.com/general-interest/economics-markets/news/55421942/opec-defers-2027-output-decision-amid-production-capacity-disputes"
-      }
+    [
+     "Russia",
+     8.73,
+     9.95,
+     -1.22,
+     9.3,
+     0.57
     ],
-    "foot": "Where sources differ we show both: the IEA estimates October, and Bloomberg's survey estimates November. Nothing here is a Contango estimate unless the card says computed."
+    [
+     "Iraq",
+     4.6,
+     4.43,
+     0.17,
+     4.87,
+     0.27
+    ],
+    [
+     "Kuwait",
+     2.03,
+     2.68,
+     -0.65,
+     2.88,
+     0.85
+    ],
+    [
+     "Kazakhstan",
+     1.76,
+     1.63,
+     0.13,
+     1.94,
+     0.18
+    ],
+    [
+     "Nigeria",
+     1.44,
+     1.5,
+     -0.06,
+     1.52,
+     0.08
+    ],
+    [
+     "Algeria",
+     0.98,
+     1.01,
+     -0.03,
+     1.01,
+     0.03
+    ],
+    [
+     "Oman",
+     0.88,
+     0.84,
+     0.04,
+     0.9,
+     0.02
+    ],
+    [
+     "Azerbaijan",
+     0.43,
+     0.55,
+     -0.12,
+     0.44,
+     0.01
+    ]
+   ],
+   "note": "Targets are the IEA's 'implied target', which includes voluntary curbs and compensation cuts. Capacity can be reached within 90 days and sustained. The last column is our arithmetic, not an IEA figure. The UAE left OPEC and OPEC+ on 1 May and is not in this table. Iran, Libya and Venezuela are exempt from cuts.",
+   "src": "IEA Oil Market Report, November 2026",
+   "url": "https://iea.org/reports/oil-market-report-november-2026"
   },
-  "spare": {
-    "kick": "Spare capacity · current figures",
-    "asof": "2026-12-19",
-    "headline": "The IEA counts only 0.45 million b/d of effective spare capacity across OPEC+, and its table leaves the Gulf producers blank.",
-    "lede": "Effective spare capacity excludes shut-in Iranian and Russian crude. Saudi Arabia produced 9.99 million b/d in October against 12.11 million of sustainable capacity. Whether that gap can be sold depends on export routes as well as the wells. These capacity figures are from the IEA's November report; the December report was not read for them.",
-    "figs": [
-      {
-        "l": "Effective spare capacity, total OPEC+",
-        "v": "0.45",
-        "u": "million b/d",
-        "n": "Excludes shut-in Iranian and Russian crude. The IEA table gives no figure for the Gulf producers.",
-        "src": "IEA Oil Market Report, November 2026",
-        "url": "https://iea.org/reports/oil-market-report-november-2026",
-        "d": "Nov 2026"
-      },
-      {
-        "l": "Saudi sustainable capacity",
-        "v": "12.11",
-        "u": "million b/d",
-        "n": "Reachable within 90 days and sustained. Output in October was 9.99. Saudi Arabia told OPEC 9.30 for November and OPEC's secondary sources have 9.50.",
-        "src": "IEA Oil Market Report, November 2026",
-        "url": "https://iea.org/reports/oil-market-report-november-2026",
-        "d": "Nov 2026"
-      },
-      {
-        "l": "Saudi Arabia against its target, October",
-        "v": "−0.48",
-        "u": "million b/d",
-        "n": "Output 9.99 against an implied target of 10.48. For November, Saudi Arabia's own figure to OPEC is 9.30.",
-        "src": "IEA Oil Market Report, November 2026",
-        "url": "https://iea.org/reports/oil-market-report-november-2026",
-        "d": "Nov 2026"
-      },
-      {
-        "l": "World oil supply, November",
-        "v": "103.1",
-        "u": "million b/d",
-        "n": "Down about 2.3 million b/d, giving back most of October's rise as attacks on energy infrastructure in the Middle East and Russia accelerated.",
-        "src": "IEA Oil Market Report, December 2026, via TalkMarkets",
-        "url": "https://talkmarkets.com/article/oil-price-forecast-opec-and-the-iea-are-28-million-barrels-apart",
-        "d": "11 Dec 2026"
-      }
-    ],
-    "chart": {
-      "title": "Sustainable capacity minus October output, million b/d (computed)",
-      "unit": "million b/d",
-      "bars": [
-        {
-          "l": "Saudi",
-          "v": 2.12
-        },
-        {
-          "l": "Iraq",
-          "v": 0.27
-        },
-        {
-          "l": "Kuwait",
-          "v": 0.85
-        },
-        {
-          "l": "Russia",
-          "v": 0.57,
-          "alt": true
-        },
-        {
-          "l": "Kazakhstan",
-          "v": 0.18
-        },
-        {
-          "l": "Nigeria",
-          "v": 0.08
-        }
-      ],
-      "note": "Computed from the IEA table (capacity minus October supply). It is headroom on paper, not an IEA figure. Russia is amber because the IEA excludes Russian crude from its effective spare capacity.",
-      "src": "IEA Oil Market Report, November 2026",
-      "url": "https://iea.org/reports/oil-market-report-november-2026"
+  "chart": {
+   "title": "Output minus target, October 2026, million b/d",
+   "unit": "million b/d",
+   "bars": [
+    {
+     "l": "Russia",
+     "v": 1.22,
+     "n": "under"
     },
-    "foot": "The analysis further down this page was written in March and July 2026. Where it disagrees with the figures above, trust the figures above."
-  },
-  "osp": {
-    "kick": "Aramco OSP · January 2027 cycle",
-    "asof": "2026-12-09",
-    "headline": "Aramco cut its January Arab Light price to Asia by $1, to $8 below the benchmark, for a third straight cut.",
-    "lede": "Traders had expected a cut of about $5, so the cut was smaller than expected. A refiner loading in January pays the Oman/Dubai average minus $8.",
-    "figs": [
-      {
-        "l": "Arab Light to Asia, January 2027",
-        "v": "−8.00",
-        "u": "$/bbl vs Oman/Dubai",
-        "n": "Down $1 from December. Aramco published on Saturday 5 December.",
-        "src": "Reuters, via investingLive",
-        "url": "https://investinglive.com/education/saudi-arabia-cuts-asia-oil-prices-for-a-third-month-how-its-official-pricing-works/",
-        "d": "5 Dec 2026"
-      },
-      {
-        "l": "Arab Light to Asia, December 2026",
-        "v": "−7.00",
-        "u": "$/bbl vs Oman/Dubai",
-        "n": "Implied by the $1 cut to January. The November price was −$5.",
-        "src": "KURS, citing Reuters",
-        "url": "https://kurs.com.ua/en/novost/1491329-saudi-aramco-znovu-znizila-cini-na-naftu-dlja-aziyi",
-        "d": "5 Dec 2026"
-      },
-      {
-        "l": "What traders expected",
-        "v": "−5",
-        "u": "$ cut to January",
-        "n": "The actual cut was $1. Recovering Gulf exports and weaker refining margins are cited as the reasons.",
-        "src": "investingLive",
-        "url": "https://investinglive.com/education/saudi-arabia-cuts-asia-oil-prices-for-a-third-month-how-its-official-pricing-works/",
-        "d": "5 Dec 2026"
-      },
-      {
-        "l": "Other grades, January",
-        "v": "—",
-        "u": "",
-        "n": "We found other January grades only on a low-quality site, so we do not show them. The ledger on this page keeps the December figures.",
-        "src": "Contango",
-        "url": "",
-        "d": "9 Dec 2026"
-      }
-    ],
-    "chart": {
-      "title": "Arab Light to Asia, discount to Oman/Dubai, $/bbl",
-      "unit": "$/bbl discount",
-      "bars": [
-        {
-          "l": "Nov 2026",
-          "v": 5,
-          "n": "loading"
-        },
-        {
-          "l": "Dec 2026",
-          "v": 7
-        },
-        {
-          "l": "Jan 2027",
-          "v": 8
-        }
-      ],
-      "note": "Bars show the size of the discount (all three are below the benchmark). Nov and Dec are from KURS, citing Reuters. Jan is from Reuters via investingLive.",
-      "src": "KURS, citing Reuters",
-      "url": "https://kurs.com.ua/en/novost/1491329-saudi-aramco-znovu-znizila-cini-na-naftu-dlja-aziyi"
+    {
+     "l": "Kuwait",
+     "v": 0.65,
+     "n": "under"
     },
-    "foot": "Contango does not republish Platts assessments. The April 2026 +$11.84 and +$2.50 figures further down this page were true for that month and are kept as history."
+    {
+     "l": "Saudi",
+     "v": 0.48,
+     "n": "under"
+    },
+    {
+     "l": "Iraq",
+     "v": 0.17,
+     "n": "over",
+     "alt": true
+    },
+    {
+     "l": "Kazakhstan",
+     "v": 0.13,
+     "n": "over",
+     "alt": true
+    }
+   ],
+   "note": "Teal bars are barrels under target and amber bars are barrels over. Source: IEA table, our reshaping.",
+   "src": "IEA Oil Market Report, November 2026",
+   "url": "https://iea.org/reports/oil-market-report-november-2026"
   },
-  "buyers": {
-    "kick": "Buyer exposure · what has changed since March",
-    "asof": "2026-12-19",
-    "headline": "The crude squeeze eased in October and came back in November. LNG and Kuwait never recovered.",
-    "lede": "The matrix below was built in March with the strait shut. The IEA said in November that supply had recovered. Its December report says world supply fell about 2.3 million b/d in November as attacks resumed, and that Gulf oil exports of 17.8 million b/d are 28% below pre-war. Kuwait and Qatar had not recovered even in November.",
-    "figs": [
-      {
-        "l": "World oil supply, November",
-        "v": "103.1",
-        "u": "million b/d",
-        "n": "Down about 2.3 million b/d from October. The IEA now trims its 2027 surplus to 2.5 million b/d.",
-        "src": "IEA Oil Market Report, December 2026, via TalkMarkets and Energy Digital",
-        "url": "https://talkmarkets.com/article/oil-price-forecast-opec-and-the-iea-are-28-million-barrels-apart",
-        "d": "11 Dec 2026"
-      },
-      {
-        "l": "Gulf oil exports, November",
-        "v": "17.8",
-        "u": "million b/d",
-        "n": "28% below pre-war levels, per the IEA.",
-        "src": "IEA Oil Market Report, December 2026, via Energy Digital",
-        "url": "https://energydigital.com/news/iea-2027-global-oil-demand-to-remain-below-2025-levels",
-        "d": "14 Dec 2026"
-      },
-      {
-        "l": "Exports above pre-war level, late November",
-        "v": "Saudi, UAE",
-        "u": "",
-        "n": "Kpler said both had passed their pre-war crude and condensate export volumes. Kuwait and Qatar were still below. The IEA's December figure for the Gulf as a whole is below (28% under pre-war).",
-        "src": "Iran International, citing Kpler",
-        "url": "https://www.iranintl.com/en/202611249881",
-        "d": "24 Nov 2026"
-      },
-      {
-        "l": "Kuwait oil output",
-        "v": "2.0",
-        "u": "million b/d",
-        "n": "Just over 2 million b/d against about 2.6 before the war. It has no pipeline around Hormuz.",
-        "src": "OPIS",
-        "url": "https://www.opis.com/resources/energy-market-news-from-opis/kuwaits-kpc-says-oil-output-just-over-2-million-barrels-a-day-could-reach-3-million-if-hormuz-reopens/",
-        "d": "5 Oct 2026"
-      },
-      {
-        "l": "Qatar LNG, November",
-        "v": "3.3",
-        "u": "million tonnes",
-        "n": "Projected, against more than 6.5 million in a normal month. Most loadings are AIS-dark.",
-        "src": "The National, citing Kpler",
-        "url": "https://thenationalnews.com/business/energy/2026/11/27/qatar-lng-exports-hit-highest-level-since-war-began-despite-disruption-in-strait-of-hormuz",
-        "d": "27 Nov 2026"
-      }
+  "timeline": [
+   {
+    "d": "2026-10-04",
+    "t": "Seven core members keep November targets unchanged at 31.01 million b/d.",
+    "src": "Nairametrics",
+    "url": "https://nairametrics.com/2026/10/05/opec-keeps-november-oil-production-unchanged-at-31-01-million-bpd/"
+   },
+   {
+    "d": "2026-11-01",
+    "t": "They keep September's required production for December.",
+    "src": "OPEC",
+    "url": "https://www.opec.org/pr-detail/2033620-1-november-2026.html"
+   },
+   {
+    "d": "2026-11-13",
+    "t": "The IEA says supply will pass demand in the fourth quarter for the first time since the war began.",
+    "src": "Argus Media",
+    "url": "https://www.argusmedia.com/es/news-and-insights/latest-market-news/2904013-global-oil-supply-to-surpass-demand-in-4q-iea"
+   },
+   {
+    "d": "2026-11-29",
+    "t": "The full OPEC+ ministerial meeting sets no new targets. It endorses an independent capacity assessment as the basis for 2027 baselines and defers the decision to 6 June 2027. Iraq says on 30 November it wants 5.9 million b/d.",
+    "src": "OGJ",
+    "url": "https://www.ogj.com/general-interest/economics-markets/news/55421942/opec-defers-2027-output-decision-amid-production-capacity-disputes"
+   }
+  ],
+  "foot": "Where sources differ we show both: the IEA estimates October, and Bloomberg's survey estimates November. Nothing here is a Contango estimate unless the card says computed."
+ },
+ "spare": {
+  "kick": "Analysis · Spare capacity · Current figures",
+  "asof": "2026-12-21",
+  "headline": "The IEA counts 0.55 million b/d of effective spare capacity across OPEC+. The sustainable headroom on paper is 7.7.",
+  "lede": "Both numbers come from the same IEA table. The 7.7 is sustainable capacity minus November output, and almost none of it can be counted on: Saudi Arabia, Iran and Russia hold 6.1 of it, behind a strait that carried 11.8 million b/d in November, sanctions, or damaged infrastructure. The IEA’s December table leaves the Gulf producers’ effective-spare cells blank.",
+  "figs": [
+   {
+    "l": "Effective spare capacity, total OPEC+",
+    "v": "0.55",
+    "u": "million b/d",
+    "n": "OPEC-8 holds 0.08, Kazakhstan 0.31 and Libya 0.15. The IEA leaves Saudi Arabia, Iraq, Kuwait and Russia blank. It was 0.45 in the November report.",
+    "src": "IEA Oil Market Report, December 2026",
+    "url": "https://www.iea.org/reports/oil-market-report-december-2026",
+    "d": "11 Dec 2026"
+   },
+   {
+    "l": "Sustainable capacity minus November output, OPEC+",
+    "v": "7.68",
+    "u": "million b/d (computed)",
+    "n": "43.95 sustainable against 36.27 produced, including Iran at 3.80 sustainable and 1.80 produced. Headroom on paper, not an IEA figure.",
+    "src": "IEA Oil Market Report, December 2026, computed",
+    "url": "https://www.iea.org/reports/oil-market-report-december-2026",
+    "d": "11 Dec 2026"
+   },
+   {
+    "l": "Saudi Arabia, November output",
+    "v": "9.25",
+    "u": "million b/d",
+    "n": "Against an implied target of 10.48 (−1.23) and sustainable capacity of 12.11. October was 9.99.",
+    "src": "IEA Oil Market Report, December 2026",
+    "url": "https://www.iea.org/reports/oil-market-report-december-2026",
+    "d": "11 Dec 2026"
+   },
+   {
+    "l": "Gulf oil exports, November",
+    "v": "17.8",
+    "u": "million b/d",
+    "n": "Down nearly 1 million b/d on October and 28% below pre-war. Hormuz flows were 11.8 and bypass routes 6.0, down 0.88.",
+    "src": "IEA Oil Market Report, December 2026",
+    "url": "https://www.iea.org/reports/oil-market-report-december-2026",
+    "d": "11 Dec 2026"
+   },
+   {
+    "l": "Middle East shut-in production, November",
+    "v": "3.2",
+    "u": "million b/d",
+    "n": "Up from 1.8 in October and below the 10.9 peak in May. EIA assumes shut-ins stay flat in December.",
+    "src": "EIA Short-Term Energy Outlook, December 2026",
+    "url": "https://www.eia.gov/outlooks/steo/report/global_oil.php",
+    "d": "8 Dec 2026"
+   }
+  ],
+  "table": {
+   "title": "Output against sustainable capacity, November 2026, million b/d",
+   "cols": [
+    "Producer",
+    "November output",
+    "Sustainable capacity",
+    "Headroom (computed)",
+    "IEA effective spare"
+   ],
+   "rows": [
+    [
+     "Saudi Arabia",
+     9.25,
+     12.11,
+     2.86,
+     "blank"
     ],
-    "foot": "We have not refreshed the importer table (dependency, reserve days, exposure score) since March. Those are structural numbers but they carry March dates, and the Zero Carbon Analytics exposure score has not been re-run."
-  }
+    [
+     "Iran",
+     1.8,
+     3.8,
+     2.0,
+     "blank"
+    ],
+    [
+     "Russia",
+     8.06,
+     9.3,
+     1.24,
+     "blank"
+    ],
+    [
+     "Kuwait",
+     2.0,
+     2.88,
+     0.88,
+     "blank"
+    ],
+    [
+     "Kazakhstan",
+     1.63,
+     1.94,
+     0.31,
+     "0.31"
+    ],
+    [
+     "Iraq",
+     4.71,
+     4.87,
+     0.16,
+     "blank"
+    ],
+    [
+     "Libya",
+     1.19,
+     1.34,
+     0.15,
+     "0.15"
+    ],
+    [
+     "Algeria",
+     0.95,
+     1.01,
+     0.06,
+     "0.06"
+    ],
+    [
+     "Venezuela",
+     1.1,
+     1.12,
+     0.02,
+     "0.02"
+    ],
+    [
+     "Oman",
+     0.92,
+     0.9,
+     -0.02,
+     "—"
+    ],
+    [
+     "Nigeria",
+     1.58,
+     1.52,
+     -0.06,
+     "blank"
+    ],
+    [
+     "Total OPEC+ (21 members)",
+     36.27,
+     43.95,
+     7.68,
+     "0.55"
+    ]
+   ],
+   "note": "Headroom is the IEA’s sustainable capacity minus its November supply estimate. “Blank” means the IEA prints no effective-spare figure for that producer. The UAE is not in the IEA table; it left OPEC+ on 1 May 2026. Rows are sorted by the size of headroom, apart from the total.",
+   "src": "IEA Oil Market Report, December 2026",
+   "url": "https://www.iea.org/reports/oil-market-report-december-2026"
+  },
+  "chart": {
+   "title": "Headroom on paper by producer, November 2026, million b/d (computed)",
+   "unit": "million b/d",
+   "bars": [
+    {
+     "l": "Saudi",
+     "v": 2.86
+    },
+    {
+     "l": "Iran",
+     "v": 2.0,
+     "alt": true
+    },
+    {
+     "l": "Russia",
+     "v": 1.24,
+     "alt": true
+    },
+    {
+     "l": "Kuwait",
+     "v": 0.88
+    },
+    {
+     "l": "Kazakh.",
+     "v": 0.31
+    },
+    {
+     "l": "Iraq",
+     "v": 0.16
+    },
+    {
+     "l": "Libya",
+     "v": 0.15
+    }
+   ],
+   "note": "Amber bars are Iran and Russia, which the IEA excludes from effective spare capacity. Computed from the IEA table (sustainable capacity minus November supply).",
+   "src": "IEA Oil Market Report, December 2026",
+   "url": "https://www.iea.org/reports/oil-market-report-december-2026"
+  },
+  "sections": [
+   {
+    "h": "Three counts of the same buffer",
+    "p": [
+     "The IEA’s effective spare capacity is 0.55 million b/d. Its sustainable-capacity column implies 7.68 of headroom over November output. One reading, reported by a secondary source quoting Dow Jones, has OPEC+’s own audit finding 7.193 million b/d untapped against October output, excluding Iran. These are not contradictory. They answer different questions: what can reach the market within 90 days, and what the wells could sustain once the route, the sanctions and the damage are fixed.",
+     "The EIA publishes its own “OPEC surplus crude oil production capacity” series in the Short-Term Energy Outlook. The chart is on its December page, but the figures are in a data link we have not read, so none are quoted here."
+    ],
+    "src": "IEA, December 2026 · Indrastra, Dec 2026, quoting Dow Jones (secondary) · EIA STEO, 8 Dec 2026",
+    "url": "https://www.indrastra.com/2026/12/opecs-deferred-2027-quotas-when-spare.html"
+   },
+   {
+    "h": "The constraint is the route",
+    "p": [
+     "Saudi Arabia produced 9.25 million b/d in November against 12.11 of sustainable capacity. The gap is mostly a shipping problem. The IEA puts Hormuz flows at 11.8 million b/d and bypass shipments at 6.0, down 0.88. The EIA says Middle East exports stay constrained by limited tanker availability and by the need for ship-to-ship transfers.",
+     "Princeton Policy Advisors estimated in November that Yanbu can export about 5 million b/d of crude, against pre-war Saudi crude exports of about 7.3. Flows on the East-West pipeline fell to 2 million b/d in August during Houthi disruption and recovered to 5.8 by October, so the bypass is contested as well as small. Attacks on tankers at the Fujairah anchorage and near Basra on 16 and 17 December make both bypasses less certain."
+    ],
+    "src": "IEA, Dec 2026 · EIA STEO, Dec 2026 · Princeton Policy Advisors, 9 Nov 2026 · CTOL, Dec 2026",
+    "url": "https://www.princetonpolicy.com/ppa-blog/2026/11/9/want-to-avoid-the-strait-of-hormuz-good-luck"
+   },
+   {
+    "h": "What the agencies expect next",
+    "p": [
+     "The IEA has cut its 2027 supply forecast by 1.3 million b/d to 106.9, citing rising security risks and the absence of new OPEC+ production targets for next year. That is 5.6 above the 2026 average. The EIA expects Middle East production outside Iran to be back at pre-conflict averages by the end of the second quarter of 2027, and has Brent at $96 in 2026 and $85 in 2027.",
+     "Until then, headroom that exists on paper behind Hormuz does not behave like spare capacity. It matters for 2027, when the route reopens, more than for a disruption this winter."
+    ],
+    "src": "IEA, Dec 2026 · EIA STEO, Dec 2026",
+    "url": "https://www.iea.org/reports/oil-market-report-december-2026"
+   }
+  ],
+  "timeline": [
+   {
+    "d": "2026-12-17",
+    "t": "Up to eight tankers were reported hit in one day from Basra to the Fujairah anchorage and the Red Sea. Saudi loadings at Yanbu continued.",
+    "src": "HNGN, 17 Dec",
+    "url": "https://www.hngn.com/articles/274151/20261217/tanker-attacks-spread-across-gulf-iran-threatens-us-warships.htm"
+   },
+   {
+    "d": "2026-12-11",
+    "t": "IEA December report: effective OPEC+ spare capacity 0.55 million b/d; world supply 103.1 after a 2.3 million b/d fall in November.",
+    "src": "IEA",
+    "url": "https://www.iea.org/reports/oil-market-report-december-2026"
+   },
+   {
+    "d": "2026-12-08",
+    "t": "EIA December outlook: Middle East shut-ins 3.2 million b/d in November, Brent $96 for 2026 and $85 for 2027.",
+    "src": "EIA",
+    "url": "https://www.eia.gov/outlooks/steo/report/global_oil.php"
+   },
+   {
+    "d": "2026-11-30",
+    "t": "OPEC+ ministers deferred 2027 quotas and endorsed a maximum-sustainable-capacity audit as the reference, per a secondary report.",
+    "src": "Indrastra",
+    "url": "https://www.indrastra.com/2026/12/opecs-deferred-2027-quotas-when-spare.html"
+   }
+  ],
+  "foot": "Figures from the IEA December report were read from the IEA’s own page on 21 December. Secondary sources are labelled. Headroom, totals and differences are computed here and marked as such."
+ },
+ "osp": {
+  "kick": "Aramco OSP · January 2027 cycle",
+  "asof": "2026-12-09",
+  "headline": "Aramco cut its January Arab Light price to Asia by $1, to $8 below the benchmark, for a third straight cut.",
+  "lede": "Traders had expected a cut of about $5, so the cut was smaller than expected. A refiner loading in January pays the Oman/Dubai average minus $8.",
+  "figs": [
+   {
+    "l": "Arab Light to Asia, January 2027",
+    "v": "−8.00",
+    "u": "$/bbl vs Oman/Dubai",
+    "n": "Down $1 from December. Aramco published on Saturday 5 December.",
+    "src": "Reuters, via investingLive",
+    "url": "https://investinglive.com/education/saudi-arabia-cuts-asia-oil-prices-for-a-third-month-how-its-official-pricing-works/",
+    "d": "5 Dec 2026"
+   },
+   {
+    "l": "Arab Light to Asia, December 2026",
+    "v": "−7.00",
+    "u": "$/bbl vs Oman/Dubai",
+    "n": "Implied by the $1 cut to January. The November price was −$5.",
+    "src": "KURS, citing Reuters",
+    "url": "https://kurs.com.ua/en/novost/1491329-saudi-aramco-znovu-znizila-cini-na-naftu-dlja-aziyi",
+    "d": "5 Dec 2026"
+   },
+   {
+    "l": "What traders expected",
+    "v": "−5",
+    "u": "$ cut to January",
+    "n": "The actual cut was $1. Recovering Gulf exports and weaker refining margins are cited as the reasons.",
+    "src": "investingLive",
+    "url": "https://investinglive.com/education/saudi-arabia-cuts-asia-oil-prices-for-a-third-month-how-its-official-pricing-works/",
+    "d": "5 Dec 2026"
+   },
+   {
+    "l": "Other grades, January",
+    "v": "—",
+    "u": "",
+    "n": "We found other January grades only on a low-quality site, so we do not show them. The ledger on this page keeps the December figures.",
+    "src": "Contango",
+    "url": "",
+    "d": "9 Dec 2026"
+   }
+  ],
+  "chart": {
+   "title": "Arab Light to Asia, discount to Oman/Dubai, $/bbl",
+   "unit": "$/bbl discount",
+   "bars": [
+    {
+     "l": "Nov 2026",
+     "v": 5,
+     "n": "loading"
+    },
+    {
+     "l": "Dec 2026",
+     "v": 7
+    },
+    {
+     "l": "Jan 2027",
+     "v": 8
+    }
+   ],
+   "note": "Bars show the size of the discount (all three are below the benchmark). Nov and Dec are from KURS, citing Reuters. Jan is from Reuters via investingLive.",
+   "src": "KURS, citing Reuters",
+   "url": "https://kurs.com.ua/en/novost/1491329-saudi-aramco-znovu-znizila-cini-na-naftu-dlja-aziyi"
+  },
+  "foot": "Contango does not republish Platts assessments. The April 2026 +$11.84 and +$2.50 figures further down this page were true for that month and are kept as history."
+ },
+ "buyers": {
+  "kick": "Buyer exposure · current figures",
+  "asof": "2026-12-21",
+  "headline": "Asian crude imports hit a record in November on cargoes loaded earlier. Gulf exports then fell, so the January arrivals are the test.",
+  "lede": "Asia’s seaborne crude imports reached 28.4 million b/d in November, with China taking about 11 million, according to Kpler data cited by Reuters. The Middle East shipped 15.94 million b/d in November, 16% below October, as Iranian attacks on tankers resumed. Kpler’s numbers differ between published reports, so treat the Gulf export level as a range. The importer matrix further down is the March record.",
+  "figs": [
+   {
+    "l": "Asia seaborne crude imports, November",
+    "v": "28.4",
+    "u": "million b/d",
+    "n": "A record, as earlier Middle East cargoes arrived. Less oil was on the water for January delivery, so imports are likely to fall back.",
+    "src": "Kpler via Reuters (Clyde Russell)",
+    "url": "https://boereport.com/2026/12/01/asia-seaborne-crude-oil-imports-hit-record-high-but-fuel-remains-tight-russell/",
+    "d": "1 Dec 2026"
+   },
+   {
+    "l": "Middle East crude exports, November",
+    "v": "15.94",
+    "u": "million b/d",
+    "n": "Down 16%, just over 3 million b/d, from October. A second report citing Kpler has 17.03 against 19.15 in October. The two assessments differ; both show a fall of about 2 to 3 million.",
+    "src": "Kpler via Reuters; China Global South",
+    "url": "https://boereport.com/2026/12/01/asia-seaborne-crude-oil-imports-hit-record-high-but-fuel-remains-tight-russell/",
+    "d": "1 Dec 2026"
+   },
+   {
+    "l": "China crude imports, November",
+    "v": "12.2",
+    "u": "million b/d",
+    "n": "Up 24% on October, the highest in nine months. Kpler counts 11.5 on an arrival basis, with stocks rising only about 0.4 million b/d, so most of the extra oil was refined or lost to unidentified cargoes.",
+    "src": "China Global South; Kpler",
+    "url": "https://www.kpler.com/blog/chinas-crude-imports-rise-to-11-5-mbd-in-november-as-saudi-barrels-return-while-stocks-rebuild-only-slowly",
+    "d": "Dec 2026"
+   },
+   {
+    "l": "Japan: US share of crude imports, October",
+    "v": "17.6%",
+    "u": "",
+    "n": "US shipments were 435,920 b/d, more than four times a year earlier, making the US Japan’s third-largest supplier. Total imports averaged 2.095 million b/d in January to October, 10.7% lower than a year earlier.",
+    "src": "S&P Global Platts, citing METI",
+    "url": "https://www.spglobal.com/energy/en/news-research/latest-news/crude-oil/120126-japans-us-crude-imports-top-120-million-barrels-in-jan-oct-on-diversification-drive",
+    "d": "1 Dec 2026"
+   },
+   {
+    "l": "China strategic and commercial oil stocks, Dec 2025",
+    "v": "~1.4",
+    "u": "billion bbl",
+    "n": "The EIA estimates China added about 1.1 million b/d to strategic inventories in 2025. These figures predate the March emergency release and have not been updated.",
+    "src": "EIA Today in Energy",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=67504",
+    "d": "20 Apr 2026"
+   }
+  ],
+  "chart": {
+   "title": "Government oil stocks before the war, December 2025, million barrels",
+   "unit": "million bbl",
+   "bars": [
+    {
+     "l": "China",
+     "v": 1400
+    },
+    {
+     "l": "US",
+     "v": 413
+    },
+    {
+     "l": "Japan",
+     "v": 263
+    },
+    {
+     "l": "Europe",
+     "v": 179
+    },
+    {
+     "l": "S. Korea",
+     "v": 79
+    }
+   ],
+   "note": "China is an estimate that includes stocks the government does not publish. Japan adds a further 220 million barrels that industry must hold. The US began a 172 million barrel release in March, and the IEA agreed a 400 million barrel coordinated release.",
+   "src": "EIA Today in Energy, 20 Apr 2026",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=67504"
+  },
+  "sections": [
+   {
+    "h": "Buyers have diversified, but not out of the Gulf",
+    "p": [
+     "Japan’s refiners say continued access to North and South American crude is essential insurance against sudden disruption, and its US purchases have more than quadrupled. Asia still buys about 80% of the Middle East’s pre-war crude volumes, which is why a fall in Gulf exports shows up in Asian arrivals about a month later.",
+     "South Korea has leaned on two routes around the strait: Saudi crude loaded at Yanbu on the Red Sea, which Korean refiners plan to keep using even if Gulf flows normalise, with at least 6 million barrels a month, and UAE crude, which reached 13.15 million barrels in May."
+    ],
+    "src": "S&P Global Platts, 17 Sep 2026; Reuters (Russell), 1 Nov 2026",
+    "url": "https://www.spglobal.com/energy/en/news-research/blog/crude-oil/091726-asian-refiners-rewrite-energy-security-playbook"
+   },
+   {
+    "h": "What to watch in January",
+    "p": [
+     "November’s record was cargoes loaded before the attacks resumed. China’s own analysts expect its imports to fall back by January as Middle East exports pull back. The size of that fall, and whether Saudi Yanbu and UAE Fujairah loadings hold, tells you which importers are exposed. India’s figures were not refreshed in this review."
+    ],
+    "src": "China Global South, Dec 2026",
+    "url": "https://chinaglobalsouth.com/analysis/china-crude-oil-imports-november-2026/"
+   }
+  ],
+  "timeline": [
+   {
+    "d": "2026-12-17",
+    "t": "Up to eight tankers were reported hit in one day from Basra to the Fujairah anchorage and the Red Sea.",
+    "src": "HNGN, 17 Dec",
+    "url": "https://www.hngn.com/articles/274151/20261217/tanker-attacks-spread-across-gulf-iran-threatens-us-warships.htm"
+   },
+   {
+    "d": "2026-12-01",
+    "t": "Reuters column: Asia’s seaborne crude imports hit a record in November, but Middle East shipments fell 16%.",
+    "src": "Reuters via BOE Report",
+    "url": "https://boereport.com/2026/12/01/asia-seaborne-crude-oil-imports-hit-record-high-but-fuel-remains-tight-russell/"
+   }
+  ],
+  "foot": "The importer matrix (dependency, reserve days, exposure score) is the March 2026 record from Zero Carbon Analytics and has not been re-run. Kpler figures are as reported by Reuters and others, not read from Kpler directly except the China note. The Gulf export numbers are two different Kpler assessments."
+ }
 }
