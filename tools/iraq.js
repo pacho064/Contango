@@ -72,17 +72,21 @@ Promise.all([get('data/iraq.json'),get('data/osp.json'),get('data/free-prices.js
 
 
   // Mapbox globe (hero flyover + routes atlas). Falls back to the canvas maps above if Mapbox cannot load.
-  var GL=null,GH=null;
+  var GL=null;
   if(window.IraqGlobe&&window.mapboxgl&&(!window.mapboxgl.supported||mapboxgl.supported())){
     var mob=innerWidth<900;
-    GH=IraqGlobe.make($('iq-hgl'),{routes:R,onward:true,style:'sat',center:[47.5,31],zoom:mob?3.6:4.4,pitch:44,bearing:-12,interactive:false,pad:mob?undefined:{left:Math.round(innerWidth*.28)},
-      tour:[{c:[47.5,31],z:mob?3.6:4.4,p:44,b:-12,d:3000,hold:2500},{c:[48.8,29.7],z:mob?8:9.2,p:62,b:35,d:7000,hold:3500},{c:[54.5,26.6],z:mob?5.5:6.6,p:55,b:-25,d:7000,hold:2500},{c:[41.5,36.2],z:mob?5:5.8,p:50,b:-30,d:7500,hold:2500},{c:[35.9,36.85],z:mob?8:9,p:62,b:25,d:7000,hold:3000}],
-      onLoad:function(){$('iq-hgl').classList.add('on');var cv=$('iq-hcv');if(cv)setTimeout(function(){cv.style.visibility='hidden';if(hero)hero.stop();},1300);},onFail:function(){}});
     var mg=$('iq-mgl');
     GL=IraqGlobe.make(mg,{routes:R,onward:false,style:'dark',center:[45.5,32.8],zoom:mob?3.3:4.1,pitch:36,bearing:0,interactive:true,
       onLoad:function(){mg.classList.add('on');var tg=$('iq-mtog');tg.classList.add('on');var cv=$('iq-mcv');if(cv)cv.style.visibility='hidden';if(map)map.stop();},onFail:function(){}});
     var tg=$('iq-mtog');if(GL){[['dark','Dark'],['sat','Satellite'],['ter','Terrain']].forEach(function(s,i){var b=h('button',i===0?'on':'',s[1]);b.type='button';b.addEventListener('click',function(){GL.setStyle(s[0]);[].forEach.call(tg.children,function(x){x.classList.toggle('on',x===b);});});tg.appendChild(b);});}
   }
+
+
+  // Hero aerial video: autoplays while visible, still poster for reduced motion
+  (function(){var v=$('iq-hvid'),cv=$('iq-hcv');if(!v)return;var ok=function(){v.classList.add('on');if(cv)cv.style.visibility='hidden';if(hero)hero.stop();};
+    if(reduce){return;}
+    v.addEventListener('playing',ok,{once:true});var go=function(){var p=v.play();if(p&&p.catch)p.catch(function(){});};go();
+    if('IntersectionObserver' in window)new IntersectionObserver(function(e){if(e[0].isIntersecting)go();else v.pause();},{threshold:.05}).observe(v);})();
 
   // Ceyhan composition
   var CY=D.ceyhan;$('iq-cy-t').textContent=CY.title;
