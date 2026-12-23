@@ -452,5 +452,110 @@
    "url": "https://unsplash.com/photos/aerial-view-of-city-buildings-during-daytime-8eJTLS3lIiw",
    "date": ""
   }
+ ],
+ "story": [
+  {
+   "k": "1 Before",
+   "h": "The pre-war level.",
+   "big": "3.36",
+   "bl": "million b/d, February 2026",
+   "t": "Iraq exported about 3.36 million barrels a day in February, before the strait closed. This is Kpler's provisional count.",
+   "upto": 0,
+   "hi": [
+    0
+   ],
+   "srcs": [
+    {
+     "t": "Kpler via Zawya",
+     "u": "https://www.zawya.com/en/business/oil-gas/iraq-boosts-oil-exports-in-august-as-low-prices-draw-buyers-475416",
+     "d": "Aug 2026"
+    }
+   ]
+  },
+  {
+   "k": "2 The closure",
+   "h": "Almost nothing left.",
+   "big": "0.08",
+   "bl": "million b/d, May 2026 (0.13 in April)",
+   "t": "The oil ministry put April exports at 131,000 barrels a day. In May Iraq shipped 2.44 million barrels in the whole month, according to economist al-Marsoumi.",
+   "upto": 2,
+   "hi": [
+    1,
+    2
+   ],
+   "srcs": [
+    {
+     "t": "The National",
+     "u": "https://www.thenationalnews.com/business/energy/2026/11/17/iraq-resumes-pumping-crude-oil-for-export-through-pipeline-to-turkey/",
+     "d": "17 Nov 2026"
+    },
+    {
+     "t": "Kurdistan24",
+     "u": "https://www.kurdistan24.net/en/story/959889",
+     "d": "Nov 2026"
+    }
+   ]
+  },
+  {
+   "k": "3 Reopening",
+   "h": "Above one million, then above two.",
+   "big": "2.17",
+   "bl": "million b/d, August (1.32 in July)",
+   "t": "Kpler's provisional counts; officials said August was 2.34. Buyers returned against deep discounts: SOMO has accepted markdowns of $25 to $28 a barrel.",
+   "upto": 4,
+   "hi": [
+    3,
+    4
+   ],
+   "srcs": [
+    {
+     "t": "Kpler via Zawya",
+     "u": "https://www.zawya.com/en/business/oil-gas/iraq-boosts-oil-exports-in-august-as-low-prices-draw-buyers-475416",
+     "d": "Aug 2026"
+    },
+    {
+     "t": "Enterprise",
+     "u": "https://enterpriseam.com/menaplus/2026/10/28/iraq-sells-crude-at-usd-25-28-markdowns-as-shipping-risk-eats-into-oil-revenue/",
+     "d": "28 Oct 2026"
+    }
+   ]
+  },
+  {
+   "k": "4 Recovery",
+   "h": "Basra loads close to three.",
+   "big": "3.0",
+   "bl": "million b/d, October, southern loadings only (2.58 in September)",
+   "t": "Kpler counts southern Basrah loadings only, so these bars understate total exports. October is Kpler's estimate as of 27 October. Hatched bars mark these two months.",
+   "upto": 6,
+   "hi": [
+    5,
+    6
+   ],
+   "srcs": [
+    {
+     "t": "Kpler",
+     "u": "https://www.kpler.com/ko/blog/iraqi-basrah-crude-exports-rebound-toward-3-00-mbd-in-october",
+     "d": "Oct 2026"
+    }
+   ]
+  },
+  {
+   "k": "5 Now",
+   "h": "Back above the pre-war level.",
+   "big": "3.8",
+   "bl": "million b/d, November",
+   "t": "Economist al-Marsoumi's tally of ministry data: 3.605 million b/d from the south, through Hormuz, and the rest through the northern pipelines. Almost all of it still passes the same strait.",
+   "upto": 7,
+   "hi": [
+    7
+   ],
+   "srcs": [
+    {
+     "t": "Kurdistan24",
+     "u": "https://www.kurdistan24.net/en/story/959889",
+     "d": "Nov 2026"
+    }
+   ]
+  }
  ]
 }
