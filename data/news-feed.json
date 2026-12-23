@@ -1,6 +1,6 @@
 {
   "_note": "Written by news_feed.py. Headlines, links and times belong to the named outlets; Contango adds no analysis. Inclusion is not endorsement or verification.",
-  "_updated": "2026-12-22T21:24:00Z",
+  "_updated": "2026-12-23T02:10:12Z",
   "sources": [
     {
       "id": "aljazeera",
@@ -9,7 +9,7 @@
       "status": "ok",
       "feed_used": "https://www.aljazeera.com/xml/rss/all.xml",
       "items_seen": 25,
-      "items_kept": 3,
+      "items_kept": 5,
       "error": null
     },
     {
@@ -18,8 +18,8 @@
       "origin": "US",
       "status": "ok",
       "feed_used": "https://rss.nytimes.com/services/xml/rss/nyt/MiddleEast.xml",
-      "items_seen": 33,
-      "items_kept": 13,
+      "items_seen": 32,
+      "items_kept": 12,
       "error": null
     },
     {
@@ -29,7 +29,7 @@
       "status": "ok",
       "feed_used": "https://news.google.com/rss/search?q=site%3Areuters.com+%28Hormuz+OR+Iran+OR+%22Red+Sea%22+OR+Houthi+OR+%22Persian+Gulf%22+OR+%22Bab+el-Mandeb%22+OR+OPEC+OR+Saudi+OR+Iraq%29+when%3A2d&hl=en-US&gl=US&ceid=US:en",
       "items_seen": 100,
-      "items_kept": 19,
+      "items_kept": 17,
       "error": null
     },
     {
@@ -38,7 +38,7 @@
       "origin": "Iran",
       "status": "ok",
       "feed_used": "https://news.google.com/rss/search?q=site%3Atasnimnews.ir+%28Hormuz+OR+Gulf+OR+oil+OR+sanctions+OR+navy%29+when%3A2d&hl=en-US&gl=US&ceid=US:en",
-      "items_seen": 16,
+      "items_seen": 17,
       "items_kept": 10,
       "error": null
     },
@@ -48,8 +48,8 @@
       "origin": "Lebanon",
       "status": "ok",
       "feed_used": "https://news.google.com/rss/search?q=site%3Aalmayadeen.net+%28Hormuz+OR+Iran+OR+%22Red+Sea%22+OR+Houthi+OR+%22Persian+Gulf%22+OR+%22Bab+el-Mandeb%22+OR+OPEC+OR+Saudi+OR+Iraq%29+when%3A2d&hl=en-US&gl=US&ceid=US:en",
-      "items_seen": 79,
-      "items_kept": 17,
+      "items_seen": 90,
+      "items_kept": 20,
       "error": null
     },
     {
@@ -58,8 +58,8 @@
       "origin": "US",
       "status": "ok",
       "feed_used": "https://news.google.com/rss/search?q=site%3Acriticalthreats.org+%22Iran+Update%22+when%3A7d&hl=en-US&gl=US&ceid=US:en",
-      "items_seen": 9,
-      "items_kept": 7,
+      "items_seen": 8,
+      "items_kept": 6,
       "error": null
     }
   ],
@@ -100,6 +100,75 @@
   ],
   "items": [
     {
+      "t": "2026-12-23T01:49:45Z",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "origin": "Qatar",
+      "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
+      "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2026-12-23T00:52:08Z",
+      "source": "reuters",
+      "source_name": "Reuters",
+      "origin": "UK",
+      "title": "Iran says attack that killed Iranians in Iraq will not go unanswered",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa2RzdTZDWG50MlRZNURSSUQ1UlNuWWI4aEhjV0FJbFdnZ1pqSldJa3BxRHk0cGtuUV96WFY5T3pMOXFlTE1oYWxZMUFXRlBJZS1vNWpNUlJxOG13QXBWb2QxUzF6TEVrbldCN0N3VzRfSDJwb29jNmN0VlhHVjFWalBod0VDY3RJaE8tR21GMDNHNHZzRWdQM2g2RGJBOFlaNFRtUzRlUklqMW1KQlE?oc=5",
+      "tags": [
+        "iran",
+        "gulf"
+      ]
+    },
+    {
+      "t": "2026-12-23T00:00:00Z",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "origin": "Qatar",
+      "title": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
+      "tags": [
+        "iran",
+        "gulf"
+      ]
+    },
+    {
+      "t": "2026-12-22T22:36:31Z",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "origin": "Qatar",
+      "title": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
+      "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss",
+      "tags": [
+        "gulf"
+      ]
+    },
+    {
+      "t": "2026-12-22T21:53:42Z",
+      "source": "almayadeen",
+      "source_name": "Al Mayadeen",
+      "origin": "Lebanon",
+      "title": "Iran vows firm response after US kills Iranians in Iraq; urges UN case",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYXllUEk2NmI5UEUyMHRkNjFKb3NSVkNYdGRqY1ZKYTY4Sk5CVVBQb3lzSHgwWG03QWhrOWVpNkFONkRhMGdIUmxScXpRa2VlNUNrdEZyWENPTmZkWjE3Nkp1QzBuMWltTXZXQm5ia3E4VmljbHZPMzJVR3BvNXQwYndOTXBCVmRSVmJVcTZsd3drdWNPWHlLaXRLT2lUQUJSYWJJUGVZUQ?oc=5",
+      "tags": [
+        "iran",
+        "gulf"
+      ]
+    },
+    {
+      "t": "2026-12-22T21:53:01Z",
+      "source": "almayadeen",
+      "source_name": "Al Mayadeen",
+      "origin": "Lebanon",
+      "title": "Thousands protest in Mogadishu against UAE interference in Somalia",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPd0FvYUFGMmFTM05BTk12OUdNeTY1Y2ltQi16WlJNZ2NnZzFxeXNJUE90U2xoVWsyRWZxcTdfOWtBaExQRXh5R0dlSGtZNDV0dC1uVmsybUFzM1NWYkVmeE4xZm94QUdONFhmV01feEdYRENrS0NBVmJWWkRHNnRuLWZzdnRVNGxBa09jZnJBbWdDdXkyMDI0S01PNXdLNDRqT3VEb2ZkNVE?oc=5",
+      "tags": [
+        "gulf"
+      ]
+    },
+    {
       "t": "2026-12-22T21:00:05Z",
       "source": "nyt",
       "source_name": "The New York Times",
@@ -122,38 +191,36 @@
       ]
     },
     {
-      "t": "2026-12-22T19:01:37Z",
+      "t": "2026-12-22T20:29:19Z",
       "source": "reuters",
       "source_name": "Reuters",
       "origin": "UK",
-      "title": "Iran says attack that killed Iranians in Iraq will not go unanswered",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa2RzdTZDWG50MlRZNURSSUQ1UlNuWWI4aEhjV0FJbFdnZ1pqSldJa3BxRHk0cGtuUV96WFY5T3pMOXFlTE1oYWxZMUFXRlBJZS1vNWpNUlJxOG13QXBWb2QxUzF6TEVrbldCN0N3VzRfSDJwb29jNmN0VlhHVjFWalBod0VDY3RJaE8tR21GMDNHNHZzRWdQM2g2RGJBOFlaNFRtUzRlUklqMW1KQlE?oc=5",
-      "tags": [
-        "iran",
-        "gulf"
-      ]
-    },
-    {
-      "t": "2026-12-22T16:53:23Z",
-      "source": "reuters",
-      "source_name": "Reuters",
-      "origin": "UK",
-      "title": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2dqRmlUbzh4NGtxTjllM1ZWSV9xc2ZTN0FBVEJCb21BWWo5OGhsNFlRY1BYUjRnb0I4WlQtTEhSQ0hiNkUtZUc3S3hsaE0wbnNoTnRncXQySkt5alcwYzFwaFJpV2FWcEZ2NXBtcGtZMlRrNFdHT0FPcEhVQjZybUU5RGx2YnI0NHFNak8zNnYwVkxqUm1BSVNOeG9aTlB0aXNLdmFfZ1c2STZZVVQ0NkdpT3Q?oc=5",
+      "title": "PODCAST: Iran vows revenge, Ukraine ballistic missile, Maradona verdict (updated)",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdzB4U0JzdDB4Qkh2cEYxTVg1aE4yUVpyck9BNGtkakswRXgyeEctYW9aam5SbnpscHZDVjdNY3ZOU0VHbE5sN0wyZVpRb2MzdGNZbGJRcGY1ZElsRkF1aVlOYkxjcko2WGlzNGh2Rk5rWkFrVzk4TURQbFE2MHZRVVZ4N3NNY3QwZmw2Y0tweWRiU3ZBaHN4UWphTWRLV0tOMW1EZw?oc=5",
       "tags": [
         "iran"
       ]
     },
     {
-      "t": "2026-12-22T16:35:18Z",
+      "t": "2026-12-22T20:26:31Z",
+      "source": "almayadeen",
+      "source_name": "Al Mayadeen",
+      "origin": "Lebanon",
+      "title": "Saudi strike on displacement camp kills 19; Sanaa vows retribution",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNREJyU09ScG9uakQ0WWFkblduYnBYNzBWc1NjRVZmeldCbkcyVXJ3TU5nakdSeGlGeXpZNTM2eEJtX3VKSTZTZlIwZWU5MmEzMDVfSFJyRTZodnVjVUhjak5LNDJDcXROSlhFb2dROExLUjVGQUstXzBpX0ZYN2pQLTRUaTZyRFhVaFdLZnNoWEpaakVrdWpPNGJLMnh4dlh2SnlJOUdFWko?oc=5",
+      "tags": [
+        "gulf"
+      ]
+    },
+    {
+      "t": "2026-12-22T20:01:27Z",
       "source": "aljazeera",
       "source_name": "Al Jazeera",
       "origin": "Qatar",
-      "title": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
-      "url": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know?traffic_source=rss",
+      "title": "Live: Trump meets Israel’s Eisenkot, says ‘no immediate plan’ on Iran",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm?traffic_source=rss",
       "tags": [
-        "iran",
-        "gulf"
+        "iran"
       ]
     },
     {
@@ -188,17 +255,6 @@
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdE8wdjAzYS1mMzBCa1BZWVhDbzRIckZzOXFGSUN0a3VaMTFzcmkwV3lybV9GZTl0T2NnN1dQQlhVektUbXlzWlZjcE1GalpqUTJmU2N5RUw3QXBmaVZKSVNXUVRIbEl5N0YtNWY5UHRrSVlKdVVaOVJwOWQyS2Y5R3RpMTc4QllXSUpBT01pUEhfZ0I4MndlVnZQV09EN1ZwS1dienV0THg?oc=5",
       "tags": [
         "iran"
-      ]
-    },
-    {
-      "t": "2026-12-22T15:06:08Z",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "origin": "Qatar",
-      "title": "US approves $12bn ballistic warning system sale to Saudi Arabia",
-      "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia?traffic_source=rss",
-      "tags": [
-        "gulf"
       ]
     },
     {
@@ -436,18 +492,6 @@
       ]
     },
     {
-      "t": "2026-12-22T07:20:54Z",
-      "source": "reuters",
-      "source_name": "Reuters",
-      "origin": "UK",
-      "title": "Iraq PM says drone hit vehicle after report of US strike targeting Iranians",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNEh0Z3ZPaTFNSUtxVnBONmN5aGgtclRoQUhac0J6dGxGSlM5NmtXbHVIa3M0RzRNSFRReUd0eGpVWlVsempiTXl2NjgwQ1dvU1hXUnZEODNTWk9oQ2x2RDRxVW9vVUNqenBaZlN3TVhoT3dkNnRlZjVzZkVaTHBwaTJuVDRfX3h4ODN4Wm5ERXV4RC1xNENqMERvYzJDSkFmZVBxQlUtNjk?oc=5",
-      "tags": [
-        "iran",
-        "gulf"
-      ]
-    },
-    {
       "t": "2026-12-22T06:14:08Z",
       "source": "tasnim",
       "source_name": "Tasnim News Agency",
@@ -537,6 +581,18 @@
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObm8xdEhFVFR6dXJqaXZ2SWxrVGlyZC1LaExRLXBOOWVzY0JBc2RHaVhaazVlcmcydllIb2d5R203MXFFNlhscTctUEF4TlJNZUFHRHBCbDhNUjlQVUx5cnNSVUE0ckNEaWZLZnhBYXowME1KQTJuV0ZjY28wR0V4dC1IM0ZRVVJQMVRsaGJzeGZjb2VkSXVVdVFVcWhROWNKUExCaGNsVQ?oc=5",
       "tags": [
         "iran"
+      ]
+    },
+    {
+      "t": "2026-12-21T17:59:00Z",
+      "source": "reuters",
+      "source_name": "Reuters",
+      "origin": "UK",
+      "title": "Iraq PM says drone hit vehicle after report of US strike targeting Iranians",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNEh0Z3ZPaTFNSUtxVnBONmN5aGgtclRoQUhac0J6dGxGSlM5NmtXbHVIa3M0RzRNSFRReUd0eGpVWlVsempiTXl2NjgwQ1dvU1hXUnZEODNTWk9oQ2x2RDRxVW9vVUNqenBaZlN3TVhoT3dkNnRlZjVzZkVaTHBwaTJuVDRfX3h4ODN4Wm5ERXV4RC1xNENqMERvYzJDSkFmZVBxQlUtNjk?oc=5",
+      "tags": [
+        "iran",
+        "gulf"
       ]
     },
     {
@@ -707,29 +763,6 @@
       ]
     },
     {
-      "t": "2026-12-20T23:35:00Z",
-      "source": "reuters",
-      "source_name": "Reuters",
-      "origin": "UK",
-      "title": "Two vessels struck by projectiles in Strait of Hormuz, UKMTO says",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQnQxWFJGMHBCNjRrZm9Wc3pXMDZTaVRUX2tWMTdvSkZUVXdlSnpjRnZFU1pReHViamVweUh5RXdrbGpmWFZWMTNKejVVSjZwOTdqTE5zUENTamRxV2JTTE81Yy1UVFJJS2RrdVNkT1kwLU5OTk94NUJPOVNZbTV5RnhxYUIxTzhDZ3FDSDBYTzRmT0Q5QkI4M2xWOE1MdVdBZGdoZWx1RlFQdlMwYnV0a1RR?oc=5",
-      "tags": [
-        "hormuz"
-      ]
-    },
-    {
-      "t": "2026-12-20T23:01:14Z",
-      "source": "reuters",
-      "source_name": "Reuters",
-      "origin": "UK",
-      "title": "Saudi-led coalition says Houthis attack pier at Jazan City industrial port",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYUlnRTQ5YXRuazZYOXZZbTJTMVlSTjBDc3Z3X1RsdE1GUEpLaGJfNWY5NlhmUkZ2VG5mbDF0d1JsSkszaXpRLXlSRVQxQnlVR0xUNFZ0c3FkY2FXbTFrVzBIUHY0d2k2Zm1jLXBoRzJ5RGpHVTFnLXpnaUxnYWlvTkZPUEM2aHhjMlhqbVU0SXM2bi1PMjhPd1FaXzM4ZjRONTd3N0hMSmlfMUdIVTFIR25QRkF3b1hJWDBKaE4zRWtjLXM?oc=5",
-      "tags": [
-        "red_sea",
-        "gulf"
-      ]
-    },
-    {
       "t": "2026-12-18T19:37:36Z",
       "source": "ctp",
       "source_name": "ISW / CTP",
@@ -805,18 +838,6 @@
       "url": "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html",
       "tags": [
         "iran"
-      ]
-    },
-    {
-      "t": "2026-12-16T00:01:27Z",
-      "source": "nyt",
-      "source_name": "The New York Times",
-      "origin": "US",
-      "title": "ICE Deportation Flight Carrying Iranians Heads to Oman",
-      "url": "https://www.nytimes.com/2026/12/15/world/middleeast/iran-deportation-flight-oman.html",
-      "tags": [
-        "iran",
-        "gulf"
       ]
     }
   ]
