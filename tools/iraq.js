@@ -105,7 +105,7 @@ Promise.all([get('data/iraq.json'),get('data/osp.json'),get('data/free-prices.js
   (function(){var v=$('iq-hvid'),vl=$('iq-hveil'),hd=document.querySelector('.iq-hero'),vs=document.querySelector('.iq-vstage');if(!v)return;
     if(!reduce){var go=function(){var p=v.play();if(p&&p.catch)p.catch(function(){});};go();
       if('IntersectionObserver' in window)new IntersectionObserver(function(e){if(e[0].isIntersecting)go();else v.pause();},{threshold:.02}).observe(vs);}
-    var tick=0;function upd(){tick=0;var r=hd.getBoundingClientRect(),H=vs.offsetHeight||600;var t=Math.max(0,Math.min(1,(-r.top)/(H*.75)));vl.style.opacity=(t*.9).toFixed(3);}
+    var tick=0;function upd(){tick=0;var r=hd.getBoundingClientRect(),H=vs.offsetHeight||600;var t=Math.max(0,Math.min(1,(-r.top)/(H*.6)));vl.style.opacity=(t*.97).toFixed(3);}
     addEventListener('scroll',function(){if(!tick)tick=requestAnimationFrame(upd);},{passive:true});upd();})();
 
   // Ceyhan composition
