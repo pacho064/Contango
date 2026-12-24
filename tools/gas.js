@@ -237,3 +237,5 @@ Promise.all([get('data/gas-world.json'),get('data/gas-storage.json'),get('data/f
   conv();setTimeout(conv,800);
 });
 })();
+
+;(function(){if(window.Scenic)Scenic.mount(document.getElementById("top"),{video:"media/gas/hero-refinery-v1.mp4",poster:"media/gas/hero-refinery-v1.jpg"});})();
