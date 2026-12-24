@@ -253,7 +253,22 @@ html{scroll-behavior:smooth}
 .legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px;background:var(--c)}
 .axis{display:grid;grid-template-columns:260px 1fr 70px;gap:16px;font:400 9.5px var(--mono);color:var(--ink-4);position:sticky;top:var(--stick);background:var(--bg);z-index:5;padding:8px 0;border-bottom:1px solid var(--border)}
 .axis div{display:flex;justify-content:space-between}
-.relchart{margin-bottom:8px}
+.relchart{display:grid;grid-template-columns:repeat(auto-fill,minmax(176px,1fr));gap:12px;margin-bottom:10px}
+.rt2{position:relative;border:1px solid var(--border);border-radius:10px;background:var(--card);padding:14px 14px 12px;overflow:hidden;opacity:0;transform:translateY(10px);transition:opacity .5s ease,transform .5s cubic-bezier(.2,.7,.2,1),border-color .25s,box-shadow .25s;transition-delay:calc(var(--i)*22ms),calc(var(--i)*22ms),0s,0s;cursor:default}
+.rt2.in{opacity:1;transform:none}
+.rt2:hover{border-color:var(--c);box-shadow:0 0 0 1px var(--c),0 10px 26px rgba(0,0,0,.18);transition-delay:0s}
+.rt2:before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:var(--c)}
+.rt2 .ring{position:absolute;right:10px;top:12px;width:52px;height:52px}
+.rt2 .ring circle{fill:none;stroke-width:5;stroke-linecap:round}
+.rt2 .ring .bg{stroke:var(--border)}.rt2 .ring .fg{stroke:var(--c);stroke-dasharray:var(--len) 200;stroke-dashoffset:var(--len);transition:stroke-dashoffset 1.2s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--i)*22ms + 200ms);transform:rotate(-90deg);transform-origin:50% 50%}
+.rt2.in .ring .fg{stroke-dashoffset:0}
+.rt2 .big{font:500 34px/1 var(--cg);color:var(--ink);margin-top:2px;font-variant-numeric:tabular-nums}
+.rt2 .nm{font:600 14px/1.2 var(--ss);margin-top:8px;padding-right:56px;min-height:34px}
+.rt2 .cn{display:inline-block;margin-top:6px;font:500 9.5px var(--mono);letter-spacing:.04em;color:#fff;background:var(--c);border-radius:99px;padding:2px 8px}
+.rt2 .sr{font:400 9.5px/1.5 var(--mono);color:var(--ink-4);margin-top:8px;max-height:0;opacity:0;overflow:hidden;transition:max-height .3s,opacity .3s}
+.rt2:hover .sr,.rt2:focus .sr{max-height:90px;opacity:1}.rt2 .sr u{text-decoration:none;color:var(--red);font-weight:500}
+@media(hover:none){.rt2 .sr{max-height:90px;opacity:1}}
+@media(prefers-reduced-motion:reduce){.rt2,.rt2 .ring .fg{transition:none;opacity:1;transform:none}.rt2 .ring .fg{stroke-dashoffset:0}}
 .rr{display:grid;grid-template-columns:260px 1fr 70px;gap:16px;align-items:center;padding:7px 0;border-bottom:1px solid var(--border)}
 .rn b{display:block;font-size:14.5px;font-weight:600;line-height:1.25}
 .rn span{display:block;font:400 9.5px/1.45 var(--mono);color:var(--ink-4)}
@@ -327,10 +342,9 @@ html{scroll-behavior:smooth}
 <div class="wx">
 <section class="hs" id="reliance">
   <div class="rel-h rv"><div><div class="sec-label">The big picture</div><h2 class="sec-title">How much of each one the United States imports</h2></div></div>
-  <div class="sec-sub rv">Net import reliance in 2025, as a share of US apparent consumption, with the leading import sources for 2021-24. Source: USGS Mineral Commodity Summaries 2026, Figure 2. Bars fill as you scroll.</div>
+  <div class="sec-sub rv">Net import reliance in 2025, as a share of US apparent consumption, with the leading import sources for 2021-24. Source: USGS Mineral Commodity Summaries 2026, Figure 2. Rings fill as you scroll; hover a tile for its leading sources.</div>
   <div class="chips rv" id="rel-chips"></div>
   <div class="legend rv" id="rel-legend"></div>
-  <div class="axis"><div>Commodity and leading sources</div><div><span>0%</span><span>25</span><span>50</span><span>75</span><span>100%</span></div><div style="justify-content:flex-end">Reliance</div></div>
   <div class="relchart" id="relchart"></div>
   <p class="rnote" id="rel-note"></p>
 </section>
@@ -753,13 +767,17 @@ function init(D){
     var rows=D.chart.filter(function(r){return mode==='all'||(mode==='critical'&&r.usgs)||(mode==='china'&&chinaRank(r)===0);});
     rows.sort(function(a,b){return b.nir-a.nir||a.name.localeCompare(b.name);});
     rows.forEach(function(r,i){
-      var row=h('div','rr');row.style.setProperty('--i',String(i%24));
-      var n=h('div','rn');n.appendChild(h('b',null,r.name));var s=h('span');
-      (r.sources||[]).forEach(function(x,k){if(/^China/.test(x)){s.appendChild(h('u',null,x));}else s.appendChild(document.createTextNode(x));if(k<r.sources.length-1)s.appendChild(document.createTextNode(' · '));});n.appendChild(s);row.appendChild(n);
-      var t=h('div','rt');var bar=h('i',chinaRank(r)===0?'cr':(chinaRank(r)>0?'ca':''));bar.style.setProperty('--w',String(r.nir));t.appendChild(bar);row.appendChild(t);
-      row.appendChild(h('div','rv2',(r.q||'')+r.nir+'%'));rc.appendChild(row);watch(row);
+      var cr=chinaRank(r),col=cr===0?'var(--red)':(cr>0?'var(--amber)':'var(--navy)');
+      var t=h('article','rt2');t.tabIndex=0;t.style.setProperty('--i',String(i%30));t.style.setProperty('--c',col);
+      var NSV='http://www.w3.org/2000/svg',sv=document.createElementNS(NSV,'svg');sv.setAttribute('class','ring');sv.setAttribute('viewBox','0 0 52 52');sv.setAttribute('aria-hidden','true');
+      var c1=document.createElementNS(NSV,'circle');c1.setAttribute('class','bg');c1.setAttribute('cx',26);c1.setAttribute('cy',26);c1.setAttribute('r',21);var c2=document.createElementNS(NSV,'circle');c2.setAttribute('class','fg');c2.setAttribute('cx',26);c2.setAttribute('cy',26);c2.setAttribute('r',21);
+      var L=2*Math.PI*21;c2.style.setProperty('--len',String((L*r.nir/100).toFixed(1)));sv.appendChild(c1);sv.appendChild(c2);t.appendChild(sv);
+      t.appendChild(h('div','big',(r.q||'')+r.nir+'%'));t.appendChild(h('div','nm',r.name));
+      if(cr===0)t.appendChild(h('span','cn','China first'));else if(cr>0)t.appendChild(h('span','cn','China listed'));
+      var s2=h('div','sr');s2.appendChild(document.createTextNode('Leading sources: '));(r.sources||[]).forEach(function(x,k){if(/^China/.test(x))s2.appendChild(h('u',null,x));else s2.appendChild(document.createTextNode(x));if(k<r.sources.length-1)s2.appendChild(document.createTextNode(' · '));});t.appendChild(s2);
+      rc.appendChild(t);watch(t);
     });
-    $('rel-note').textContent=rows.length+' commodities shown'+(mode==='critical'?' of '+D.chart.length+' in USGS Figure 2 (critical-list members only)':'')+'. Red bars: China is the first-listed import source. Amber: China is a listed source but not the first. Sources are listed in the order USGS gives them. Qualifiers such as ">" are as printed in the figure. Net import reliance is imports minus exports plus stock change, as a share of apparent consumption.';
+    $('rel-note').textContent=rows.length+' commodities shown'+(mode==='critical'?' of '+D.chart.length+' in USGS Figure 2 (critical-list members only)':'')+'. Red tiles: China is the first-listed import source. Amber: China is a listed source but not the first. Sources are listed in the order USGS gives them. Qualifiers such as ">" are as printed in the figure. Net import reliance is imports minus exports plus stock change, as a share of apparent consumption.';
   }
   var ch=$('rel-chips');[['critical','Critical-list minerals'],['all','All commodities in the figure'],['china','China is first-listed source']].forEach(function(x,i){var b=h('button','chip'+(i===0?' on':''),x[1]);b.type='button';b.addEventListener('click',function(){mode=x[0];[].forEach.call(ch.children,function(c){c.classList.toggle('on',c===b);});drawChart();});ch.appendChild(b);});
   var lg=$('rel-legend');[['var(--red)','China is first-listed source'],['var(--amber)','China is a listed source'],['var(--navy)','China is not listed']].forEach(function(x){var s=h('span',null,x[1]);s.style.setProperty('--c',x[0]);lg.appendChild(s);});
