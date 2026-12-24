@@ -1,0 +1,42 @@
+name: Re-render data loops
+
+on:
+  schedule:
+    - cron: '23 3 * * 2'   # Tuesdays, after the weekend data lands
+  workflow_dispatch:
+
+concurrency:
+  group: update-loops
+  cancel-in-progress: false
+
+jobs:
+  loops:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install fonts, ffmpeg and matplotlib
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-inter ffmpeg
+          pip install matplotlib numpy
+      - name: Render loops
+        run: |
+          python tools/loop_oil.py
+          python tools/loop_hormuz.py
+          ffmpeg -y -loglevel error -ss 7.9 -i media/oil-2026.mp4 -frames:v 1 media/oil-poster.jpg
+          ffmpeg -y -loglevel error -ss 9 -i media/hormuz-transits.mp4 -frames:v 1 media/hormuz-poster.jpg
+      - name: Commit and push if changed
+        run: |
+          git config user.name "Contango Bot"
+          git config user.email "bot@contango-energy.noreply"
+          git add media
+          if git diff --staged --quiet; then echo "No change."; else
+            git commit -m "media: re-render data loops $(date -u +%Y-%m-%d)"
+            git pull --rebase origin main
+            git push
+          fi

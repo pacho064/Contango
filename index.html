@@ -148,7 +148,7 @@ button{cursor:pointer;background:none;border:none;color:inherit;font:inherit}
 .legendrow{display:flex;gap:14px;flex-wrap:wrap;font-family:var(--mono);font-size:10px;color:var(--ink-3);margin-top:6px}
 .legendrow i{display:inline-block;width:14px;height:0;border-top:2.5px solid;vertical-align:middle;margin-right:5px}
 .legendrow i.dash{border-top-style:dashed;border-top-width:2px}
-.legendrow i.rng5{height:9px;border:none;background:var(--ink-4);opacity:.3;width:14px}
+.legendrow i.band{height:9px;border:none;background:var(--ink-4);opacity:.3;width:14px}
 
 /* headlines + prices */
 .cols{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:20px;align-items:start}
@@ -273,7 +273,7 @@ body{overflow-x:clip}
 .band .corr{border-color:var(--border);background:var(--card)}
 .band .mapbox,.band .ckt{background:var(--card)}
 .band .ckr.hl{background:var(--card-alt)}
-.band .ckr svg rect{transform-box:fill-box;transform-origin:bottom;transform:scaleY(0);transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.band .ckr svg rect{fill:var(--navy);transform-box:fill-box;transform-origin:bottom;transform:scaleY(0);transition:transform .9s cubic-bezier(.2,.7,.2,1)}
 .band .corr.in .ckr svg rect{transform:scaleY(1)}
 .band .note{color:var(--ink-4)}
 @media(max-width:900px){.notes2{columns:1}.band .corr{grid-template-columns:1fr}.box.lead .dv-row{grid-template-columns:100px 1fr 60px}}
@@ -515,7 +515,7 @@ body{overflow-x:clip}
       <div class="bh"><h3>EU gas storage against last year and the five-year range</h3><span class="meta" id="gas-meta"></span></div>
       <div class="bb">
         <div id="gas-chart"></div>
-        <div class="legendrow"><span><i style="border-color:var(--navy)"></i>This year</span><span><i class="dash" style="border-color:var(--ink-3)"></i>Same day last year</span><span><i class="rng5"></i>Five-year range</span></div>
+        <div class="legendrow"><span><i style="border-color:var(--navy)"></i>This year</span><span><i class="dash" style="border-color:var(--ink-3)"></i>Same day last year</span><span><i class="band"></i>Five-year range</span></div>
         <p class="note" id="gas-note"></p>
       </div>
     </div>
@@ -546,6 +546,76 @@ body{overflow-x:clip}
     </div>
     <div class="mx-links" id="mx-links"></div>
   </section>
+
+  
+
+  
+
+  <section class="sec two" aria-label="Price and traffic charts">
+    <div class="box">
+      <div class="bh"><h3>Brent and WTI, daily spot</h3><span class="meta" id="oil-meta"></span></div>
+      <div class="bb">
+        <div class="rng" id="oil-rng"><button data-n="30">1M</button><button data-n="90">3M</button><button data-n="250" class="on">1Y</button><button data-n="0">All</button></div>
+        <div id="oil-chart"></div>
+        <div class="legendrow"><span><i style="border-color:var(--navy)"></i>Brent</span><span><i style="border-color:var(--teal)"></i>WTI</span></div>
+        <p class="note" id="oil-note"></p>
+      </div>
+    </div>
+    <div class="box">
+      <div class="bh"><h3>Vessels per day, last 60 days</h3><span class="meta" id="vs-meta"></span></div>
+      <div class="bb">
+        <div id="vs-chart"></div>
+        <div class="legendrow" id="vs-leg"></div>
+        <p class="note">Daily vessel counts by passage (IMF PortWatch, AIS-derived). Counts are vessels, not barrels.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec two" aria-label="Gas storage and critical minerals">
+    <div class="box">
+      <div class="bh"><h3>EU gas storage against last year and the five-year range</h3><span class="meta" id="gas-meta"></span></div>
+      <div class="bb">
+        <div id="gas-chart"></div>
+        <div class="legendrow"><span><i style="border-color:var(--navy)"></i>This year</span><span><i class="dash" style="border-color:var(--ink-3)"></i>Same day last year</span><span><i class="band"></i>Five-year range</span></div>
+        <p class="note" id="gas-note"></p>
+      </div>
+    </div>
+    <div class="box">
+      <div class="bh"><h3>China's share of US imports, critical minerals</h3><span class="meta" id="cm-meta"></span></div>
+      <div class="bb">
+        <div id="cm-chart"></div>
+        <p class="note">Share of the dollar value of US imports declared as coming from China, latest year per commodity, from UN Comtrade (computed). <a href="critical-minerals.html" style="color:var(--navy);text-decoration:underline">Full trade data</a></p>
+      </div>
+    </div>
+  </section>
+
+  
+
+  <section class="sec cols">
+    <div class="box" aria-labelledby="news-h">
+      <div class="bh"><h3 id="news-h">Headlines</h3><span class="meta" id="news-when"></span></div>
+      <div class="bb">
+        <div class="daily" id="news-daily" style="display:none"></div>
+        <div class="chips" id="news-chips"></div>
+        <div id="news-list"></div>
+        <button class="more" id="news-more" type="button" style="display:none">Show more headlines</button>
+        <p class="note" id="news-note"></p>
+      </div>
+    </div>
+    <div class="box" aria-labelledby="px-h">
+      <div class="bh"><h3 id="px-h">Benchmarks and output</h3><span class="meta">each row dated</span></div>
+      <div class="bb" id="px-body"></div>
+    </div>
+  </section>
+
+  <section class="sec" id="loops" aria-labelledby="lp-h">
+    <div class="sec-h"><h2 id="lp-h">The year in two loops</h2><p class="sec-sub">Short silent clips drawn from the same data files as the charts. They are re-rendered from the latest data; each carries its source.</p></div>
+    <div class="vl-grid">
+      <figure class="vl"><video muted loop playsinline preload="metadata" poster="media/oil-poster.jpg" aria-label="Animated line chart of Brent and WTI spot prices through 2026"><source src="media/oil-2026.mp4" type="video/mp4"></video><figcaption>Brent and WTI spot prices, 2026. Source: <a href="https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm" rel="noopener">EIA</a>. <a href="media/oil-2026.gif" download>GIF</a></figcaption></figure>
+      <figure class="vl"><video muted loop playsinline preload="metadata" poster="media/hormuz-poster.jpg" aria-label="Animated bar chart of daily vessel transits through the Strait of Hormuz"><source src="media/hormuz-transits.mp4" type="video/mp4"></video><figcaption>Daily vessel transits, Strait of Hormuz. Source: <a href="https://portwatch.imf.org/" rel="noopener">IMF PortWatch</a>. <a href="media/hormuz-transits.gif" download>GIF</a></figcaption></figure>
+    </div>
+  </section>
+
   <section class="sec" id="explore" aria-labelledby="ex-h">
     <div class="sh"><h2 id="ex-h">Explore the tracker</h2></div>
     <div class="ex">
@@ -585,6 +655,7 @@ body{overflow-x:clip}
 <script src="assets/flowmap.js"></script>
 <script src="assets/viz.js"></script>
 <script src="assets/home-cine.js"></script>
+<script>(function(){var r=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;var vs=[].slice.call(document.querySelectorAll(".vl video"));vs.forEach(function(v){if(r){v.controls=true;return;}});if(r||!("IntersectionObserver"in window))return;var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(e.isIntersecting){var p=v.play();if(p&&p.catch)p.catch(function(){});}else v.pause();});},{threshold:.4});vs.forEach(function(v){io.observe(v);});})();</script>
 <script src="assets/charts.js"></script>
 <script src="assets/site.js" defer></script>
 <script>
@@ -713,7 +784,7 @@ function renderGulf(){
   if(!rows.length){dv.appendChild(el('div','empty','Official prices have not loaded.'));$('dv-meta').textContent='';return;}
   var max=Math.max.apply(null,rows.map(function(e){return Math.abs(e.diff);}).concat([12]));
   rows.sort(function(a,b){return a.diff-b.diff;});
-  rows.forEach(function(e){var r=el('div','dv-row');r.appendChild(el('span',null,e.grade));var t=el('div','dv-t'),b=el('div','dv-b'),w=Math.abs(e.diff)/max*50;b.style.width=w+'%';b.style.background=ContangoCharts.thermal(.2+.65*Math.abs(e.diff)/max);if(e.diff<0)b.style.right='50%';else b.style.left='50%';t.appendChild(b);r.appendChild(t);r.appendChild(el('span','dv-v',(e.diff>0?'+':'\u2212')+Math.abs(e.diff).toFixed(2)));dv.appendChild(r);});
+  rows.forEach(function(e){var r=el('div','dv-row');r.appendChild(el('span',null,e.grade));var t=el('div','dv-t'),b=el('div','dv-b'),w=Math.abs(e.diff)/max*50;b.style.width=w+'%';b.style.background=e.diff<0?'#b33000':'#4a7c6f';if(e.diff<0)b.style.right='50%';else b.style.left='50%';t.appendChild(b);r.appendChild(t);r.appendChild(el('span','dv-v',(e.diff>0?'+':'\u2212')+Math.abs(e.diff).toFixed(2)));dv.appendChild(r);});
   dv.appendChild(el('p','note','$ per barrel against Oman/Dubai (Murban against Dubai). A discount means the producer is cutting its price to hold buyers.'));
   $('dv-meta').textContent=(o.cycle_label||'')+' · as reported';
 }
@@ -904,11 +975,10 @@ function renderMap(){
 
 /* ---------- chokepoint table ---------- */
 function miniBars(series){
-  var W=300,H=44;
-  var svg=svgEl('svg',{viewBox:'0 0 '+W+' '+H,preserveAspectRatio:'none',role:'img','aria-label':'Daily vessel counts, last 60 days, coloured by volume'});
+  var svg=svgEl('svg',{viewBox:'0 0 300 28',preserveAspectRatio:'none',role:'img','aria-label':'Daily vessel counts, last 60 days'});
   var ser=(Array.isArray(series)?series:[]).filter(function(r){return r&&ok(r.n_total);});
-  var max=Math.max.apply(null,[1].concat(ser.map(function(r){return r.n_total;}))),w=W/(ser.length||1);
-  ser.forEach(function(r,i){var bh=Math.max(1.5,r.n_total/max*(H-3));var rc=svgEl('rect',{x:(i*w+.3).toFixed(1),y:(H-bh).toFixed(1),width:Math.max(.4,w-.6).toFixed(1),height:bh.toFixed(1),},svg);rc.style.fill=ContangoCharts.thermal(.15+.8*r.n_total/max);rc.style.opacity='1';var t=svgEl('title',{},rc);t.textContent=day(r.date)+': '+r.n_total+' vessels'+(ok(r.n_tanker)?' ('+r.n_tanker+' tankers)':'');});
+  var max=Math.max.apply(null,[1].concat(ser.map(function(r){return r.n_total;}))),w=300/(ser.length||1);
+  ser.forEach(function(r,i){var bh=Math.max(1,r.n_total/max*26);var rc=svgEl('rect',{x:(i*w+.3).toFixed(1),y:(28-bh).toFixed(1),width:Math.max(.4,w-.6).toFixed(1),height:bh.toFixed(1)},svg);var t=svgEl('title',{},rc);t.textContent=day(r.date)+': '+r.n_total;});
   return svg;
 }
 function renderTable(){
@@ -928,7 +998,7 @@ function renderTable(){
     r.appendChild(sub);r.appendChild(miniBars(d.series));box.appendChild(r);
   });
   $('corr-meta').textContent=latest?'IMF PortWatch · latest data day '+day(latest):'IMF PortWatch';
-  $('corr-note').textContent='Counts are vessels, not barrels (AIS-derived). PortWatch runs several days behind, so each row shows its own data day. The 7-day average and the year-earlier comparison are computed from PortWatch’s daily totals. Bars run from the quietest to the busiest day shown, in the thermal scale; hover a bar for its date and count.';
+  $('corr-note').textContent='Counts are vessels, not barrels (AIS-derived). PortWatch runs several days behind, so each row shows its own data day. The 7-day average and the year-earlier comparison are computed from PortWatch’s daily totals. Marker colour compares the 7-day average with the same days a year earlier.';
 }
 
 /* ---------- charts ---------- */
@@ -940,7 +1010,7 @@ function renderOil(){
   var s=[{name:'Brent',color:'#1d4480',points:pts(o.brent),area:true,endLabel:null}];
   if(Array.isArray(o.wti)&&o.wti.length>1)s.push({name:'WTI',color:'#4a7c6f',points:pts(o.wti)});
   s.forEach(function(x){var l=x.points[x.points.length-1];if(l)x.endLabel='$'+l.y.toFixed(2);});
-  charts.oil=ContangoCharts.line(host,{series:s,height:250,yFormat:function(v){return'$'+(Math.round(v*100)/100);},label:'Brent and WTI daily spot prices',matchWithin:4*86400000,delta:true});
+  charts.oil=ContangoCharts.line(host,{series:s,height:250,yFormat:function(v){return'$'+(Math.round(v*100)/100);},label:'Brent and WTI daily spot prices',matchWithin:4*86400000});
   var last=o.brent[o.brent.length-1];
   $('oil-meta').textContent='EIA · to '+day(last[0]);
   $('oil-note').textContent='EIA spot prices (Europe Brent, Cushing WTI) at their observation dates; the EIA publishes with a lag of several days. Live quotes, when available, appear in the ticker and the price list.';
@@ -981,12 +1051,12 @@ function renderMinerals(){
   var rows=[];
   if(cm&&Array.isArray(cm.commodities))cm.commodities.forEach(function(c){
     var u=c.us_imports;if(!u||!u.series||!u.series.length)return;var s=u.series[u.series.length-1];
-    if(ok(s.china_share_pct_computed))rows.push({label:c.name,sub:'HS '+c.hs+' · '+u.latest_year,value:s.china_share_pct_computed,color:null});
+    if(ok(s.china_share_pct_computed))rows.push({label:c.name,sub:'HS '+c.hs+' · '+u.latest_year,value:s.china_share_pct_computed,color:s.china_share_pct_computed>=50?'#b33000':null});
   });
   if(!rows.length){host.appendChild(el('div','empty','Mineral trade data has not loaded yet. It refreshes monthly from UN Comtrade.'));$('cm-meta').textContent='';return;}
   rows.sort(function(a,b){return b.value-a.value;});
   rows=rows.slice(0,8);
-  ContangoCharts.hbars(host,{items:rows,max:100,heat:true,heatMax:100,format:function(v){return v.toFixed(0)+'%';}});
+  ContangoCharts.hbars(host,{items:rows,max:100,format:function(v){return v.toFixed(0)+'%';}});
   $('cm-meta').textContent='UN Comtrade · refreshed '+day(cm.generated_utc);
 }
 
