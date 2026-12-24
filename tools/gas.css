@@ -128,3 +128,7 @@
 .gf-stage .gs-bar .tr i{transform:scaleX(1);animation:gfb .8s cubic-bezier(.2,.7,.2,1)}@keyframes gfb{from{transform:scaleX(0)}}
 .gf-stage .gs-bar{grid-template-columns:128px 1fr 132px}.gf-stage .gs-bar .v{white-space:nowrap}
 @media(max-width:900px){.gf-stage .gs-bar{grid-template-columns:96px 1fr 104px}.gf-grad i{width:100px}}
+
+.gs-hero.sc-host{overflow:visible;padding-top:0;background:var(--bg)}.gs-hero.sc-host:before{content:none}
+.gs-hero.sc-host .gs-rise{padding-top:clamp(40px,9vh,110px)}
+.gs-credit{font:italic 12px/1.5 'Source Serif 4',Georgia,serif;color:var(--ink-4);margin-top:22px}.gs-credit a{color:var(--ink-3)}

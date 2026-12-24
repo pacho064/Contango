@@ -403,12 +403,15 @@ body{overflow-x:clip}
   .fl-body{grid-template-columns:1fr;height:auto}.fl-map{height:84vw;min-height:300px;border-right:none;border-bottom:1px solid #1e2735}.fl-legend{display:none}
   .fl-map .world{transition:none}.fl-map .ln.run{animation:none}
 }
+.sc-credit{background:#0a0d12;margin:0;padding:6px 20px 10px;text-align:right;font:italic 12px/1.4 "Source Serif 4",Georgia,serif;color:#6f7d92}.sc-credit a{color:#8896ab}
 </style>
 <link rel="stylesheet" href="assets/cine.css">
 </head>
 <body>
 <!--NAV-->
 
+<section class="sc-open" id="sc-open" aria-label="Opening"></section>
+<p class="sc-credit" id="sc-credit">Opening footage: <a href="https://www.pexels.com/video/4k-factories-16011629/" target="_blank" rel="noopener noreferrer">Matheus De Moraes Gugelmim</a>, Pexels.</p>
 <section class="cine dk" id="top" style="--n:5" aria-label="Opening: energy and commodities in five scenes">
   <div class="cine-s">
     <canvas id="cine-cv" aria-hidden="true"></canvas>
@@ -654,6 +657,8 @@ body{overflow-x:clip}
 <script src="assets/world-map.js"></script>
 <script src="assets/flowmap.js"></script>
 <script src="assets/viz.js"></script>
+<script src="assets/scenic.js"></script>
+<script>Scenic.mount(document.getElementById("sc-open"),{video:"media/home/hero-dawn-v1.mp4",poster:"media/home/hero-dawn-v1.jpg",solo:true});</script>
 <script src="assets/home-cine.js"></script>
 <script>(function(){var r=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;var vs=[].slice.call(document.querySelectorAll(".vl video"));vs.forEach(function(v){if(r){v.controls=true;return;}});if(r||!("IntersectionObserver"in window))return;var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(e.isIntersecting){var p=v.play();if(p&&p.catch)p.catch(function(){});}else v.pause();});},{threshold:.4});vs.forEach(function(v){io.observe(v);});})();</script>
 <script src="assets/charts.js"></script>
