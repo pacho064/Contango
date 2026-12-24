@@ -95,6 +95,12 @@ Promise.all([get('data/iraq.json'),get('data/osp.json'),get('data/free-prices.js
   }
 
 
+  // Scenic opening: pull the hero up under the header and hide the header until the first scroll
+  (function(){var hd=document.querySelector('.iq-hero');if(!hd)return;var b=document.body;
+    function fit(){hd.style.marginTop='0px';var t=hd.getBoundingClientRect().top+scrollY;hd.style.marginTop=(-t)+'px';}
+    function chk(){b.classList.toggle('scenic-top',scrollY<4);}
+    fit();chk();addEventListener('scroll',chk,{passive:true});addEventListener('resize',fit);addEventListener('load',fit);})();
+
   // Hero aerial video: plain, forward loop; a veil fades in as the text rises over it
   (function(){var v=$('iq-hvid'),vl=$('iq-hveil'),hd=document.querySelector('.iq-hero'),vs=document.querySelector('.iq-vstage');if(!v)return;
     if(!reduce){var go=function(){var p=v.play();if(p&&p.catch)p.catch(function(){});};go();
