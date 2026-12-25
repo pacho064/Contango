@@ -8,7 +8,8 @@
   '.sc-vid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.sc-veil{position:absolute;inset:0;background:#0a0d12;opacity:0;will-change:opacity}'+
   '.sc-host>*:not(.sc-stage){position:relative;z-index:2}.sc-host.sc-solo{height:100vh;height:100svh}'+
   '.sc-host.sc-solo:after{content:"";position:absolute;left:0;right:0;bottom:0;height:140px;background:linear-gradient(transparent,#0a0d12);z-index:3;pointer-events:none}'+
-  '.sn{transition:transform .35s ease,opacity .35s ease}body.scenic-top .sn{transform:translateY(-110%);opacity:0;pointer-events:none}';
+  '.sn{transition:transform .35s ease,opacity .35s ease}body.scenic-top .sn{transform:translateY(-110%);opacity:0;pointer-events:none}'+
+  '.sc-credit{background:#0a0d12;margin:0;padding:6px 20px 10px;text-align:right;font:italic 12px/1.4 "Source Serif 4",Georgia,serif;color:#6f7d92}.sc-credit a{color:#8896ab}';
   var st=document.createElement('style');st.textContent=css;document.head.appendChild(st);
   function mount(host,o){
     if(!host||!o||!o.video)return;
