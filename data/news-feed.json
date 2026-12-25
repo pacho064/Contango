@@ -1,6 +1,6 @@
 {
   "_note": "Written by news_feed.py. Headlines, links and times belong to the named outlets; Contango adds no analysis. Inclusion is not endorsement or verification.",
-  "_updated": "2026-12-25T19:44:33Z",
+  "_updated": "2026-12-25T23:52:57Z",
   "sources": [
     {
       "id": "aljazeera",
@@ -9,7 +9,7 @@
       "status": "ok",
       "feed_used": "https://www.aljazeera.com/xml/rss/all.xml",
       "items_seen": 25,
-      "items_kept": 1,
+      "items_kept": 4,
       "error": null
     },
     {
@@ -29,7 +29,7 @@
       "status": "ok",
       "feed_used": "https://news.google.com/rss/search?q=site%3Areuters.com+%28Hormuz+OR+Iran+OR+%22Red+Sea%22+OR+Houthi+OR+%22Persian+Gulf%22+OR+%22Bab+el-Mandeb%22+OR+OPEC+OR+Saudi+OR+Iraq%29+when%3A2d&hl=en-US&gl=US&ceid=US:en",
       "items_seen": 100,
-      "items_kept": 9,
+      "items_kept": 8,
       "error": null
     },
     {
@@ -38,7 +38,7 @@
       "origin": "Iran",
       "status": "ok",
       "feed_used": "https://news.google.com/rss/search?q=site%3Atasnimnews.ir+%28Hormuz+OR+Gulf+OR+oil+OR+sanctions+OR+navy%29+when%3A2d&hl=en-US&gl=US&ceid=US:en",
-      "items_seen": 19,
+      "items_seen": 16,
       "items_kept": 14,
       "error": null
     },
@@ -49,7 +49,7 @@
       "status": "ok",
       "feed_used": "https://news.google.com/rss/search?q=site%3Aalmayadeen.net+%28Hormuz+OR+Iran+OR+%22Red+Sea%22+OR+Houthi+OR+%22Persian+Gulf%22+OR+%22Bab+el-Mandeb%22+OR+OPEC+OR+Saudi+OR+Iraq%29+when%3A2d&hl=en-US&gl=US&ceid=US:en",
       "items_seen": 100,
-      "items_kept": 22,
+      "items_kept": 25,
       "error": null
     },
     {
@@ -100,6 +100,84 @@
   ],
   "items": [
     {
+      "t": "2026-12-25T22:56:26Z",
+      "source": "nyt",
+      "source_name": "The New York Times",
+      "origin": "US",
+      "title": "Qatar, Sitting on Its Own Massive Reservoir of Gas, Is Buying From America",
+      "url": "https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html",
+      "tags": [
+        "gulf"
+      ]
+    },
+    {
+      "t": "2026-12-25T22:13:39Z",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "origin": "Qatar",
+      "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+      "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2026-12-25T20:45:35Z",
+      "source": "almayadeen",
+      "source_name": "Al Mayadeen",
+      "origin": "Lebanon",
+      "title": "US war on Iran reshapes global airline routes, operations",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYkN4TEo5bmVJN0hoLWppSElyYzEtUVBXQW9xS3pONEdfVXNMY3BzQXVGMnN6R2tDbUdWamFRUTRpREZESGJlUVMzRkxLMHpWMFFYajc5elRaWVF6VU40WEtVemFqWnFxZWo5cHoxZEpNc1JZSFVoNWVORHRsazlFajZOcWQwSWJFNkVxUEVyTVpCWjVmNzFSWWhBbnIxaVp0c0Yw?oc=5",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2026-12-25T20:35:35Z",
+      "source": "almayadeen",
+      "source_name": "Al Mayadeen",
+      "origin": "Lebanon",
+      "title": "No one spared; US-Israeli war targeted Iran's Christians: ScheerPost",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeWhDaXFuVGNibndCV1ZMLUlYQVp6ZkxObW9zUzVUMVBOUEpIU2NFaTlib05OWUR3bkx6RC16djV4M3JOYU1lcnM0VWNaeWVSWXdGdE83ejFTbUJnWE05ZXQ4SnZMS2lfZjFFZjYxd1dQd2ZBZlR0Mk53V1BseUQ3SV90c3k1bzlTejBIaEd4NVJDdEVOTTFWYml3UkNjYW9yZWNCeEpobW0?oc=5",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2026-12-25T20:32:24Z",
+      "source": "reuters",
+      "source_name": "Reuters",
+      "origin": "UK",
+      "title": "Iran-backed Iraq militia says it attacked US base in Kuwait",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ?oc=5",
+      "tags": [
+        "iran",
+        "gulf"
+      ]
+    },
+    {
+      "t": "2026-12-25T20:21:17Z",
+      "source": "almayadeen",
+      "source_name": "Al Mayadeen",
+      "origin": "Lebanon",
+      "title": "Iraq's Kataib Hezbollah says it targeted US base in Kuwait",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd0JSdjRtYUJHcUhrbEFLOXU3ZExtNmN3ZGlRV3NSQ1ZXeWh3em1DZFRHM0VHbUtlMlU2WTJBTjVOYi0zNElKTHZwbmlUbU5YQ0VZcmxubF9wWXJYMkJncXFVeWdjZnRYS3N1bjhxa0g1NWVSbVI5VXlfVU9nbk1XYWhhRnlHMlpEbUdhR3NkdE1veUNHbUd2RldhVGpwNkpvMXFfU3h3?oc=5",
+      "tags": [
+        "gulf"
+      ]
+    },
+    {
+      "t": "2026-12-25T20:12:52Z",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "origin": "Qatar",
+      "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
+      "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
       "t": "2026-12-25T18:18:20Z",
       "source": "aljazeera",
       "source_name": "Al Jazeera",
@@ -111,12 +189,23 @@
       ]
     },
     {
-      "t": "2026-12-25T17:15:39Z",
-      "source": "reuters",
-      "source_name": "Reuters",
-      "origin": "UK",
-      "title": "Drone attacks on Kuwait were launched from Iraqi territory, Kuwait foreign ministry says",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ?oc=5",
+      "t": "2026-12-25T17:51:58Z",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "origin": "Qatar",
+      "title": "Air strike hits Yemen fuel port as Houthis claim gains in Taiz",
+      "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
+      "tags": [
+        "red_sea"
+      ]
+    },
+    {
+      "t": "2026-12-25T17:21:35Z",
+      "source": "almayadeen",
+      "source_name": "Al Mayadeen",
+      "origin": "Lebanon",
+      "title": "UKMTO reports tanker attack northeast of Saudi Arabia",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZGNMSG55WHBGTkdISDVTc0I4YzRlX0g0ZFh5WXdCeHFaOXFNMHVXejdWNENQa0VFaDJlY3IwTW5neEhiSzZ0eTdySjJObFYxYWNyMWxmV1B1X0F3eGRBV21YMHU1azFLMTNFYjBwdlJrWWc5UWtQRlNfeU16bzUyMTdSanIya3E4cno0MVlUQVRDT19DbnpGVF95N3cydFk?oc=5",
       "tags": [
         "gulf"
       ]
@@ -234,17 +323,6 @@
       ]
     },
     {
-      "t": "2026-12-25T10:00:50Z",
-      "source": "nyt",
-      "source_name": "The New York Times",
-      "origin": "US",
-      "title": "Qatar, Sitting on Its Own Massive Reservoir of Gas, Is Buying From America",
-      "url": "https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html",
-      "tags": [
-        "gulf"
-      ]
-    },
-    {
       "t": "2026-12-25T09:25:04Z",
       "source": "tasnim",
       "source_name": "Tasnim News Agency",
@@ -355,6 +433,17 @@
       ]
     },
     {
+      "t": "2026-12-25T03:28:47Z",
+      "source": "almayadeen",
+      "source_name": "Al Mayadeen",
+      "origin": "Lebanon",
+      "title": "Tags #Iranian Military",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Xc01MUFJTaVZZWV9wdXZZY0FVa0VOVVAtdlNvek5qUGdwNUZMaUJwdGVDU0R5bFB6aDd4eW9QdDVNYV9IUXlGZl8wMXF4ejg5YmpwbThkbldSMm1WWS1OREJfMHQ?oc=5",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
       "t": "2026-12-25T02:55:45Z",
       "source": "almayadeen",
       "source_name": "Al Mayadeen",
@@ -408,6 +497,17 @@
       "tags": [
         "iran",
         "gulf"
+      ]
+    },
+    {
+      "t": "2026-12-24T16:20:32Z",
+      "source": "reuters",
+      "source_name": "Reuters",
+      "origin": "UK",
+      "title": "Oil steady as Iran fears ease; crude set for 40% annual gain",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
+      "tags": [
+        "iran"
       ]
     },
     {
@@ -567,17 +667,6 @@
       ]
     },
     {
-      "t": "2026-12-24T03:05:57Z",
-      "source": "almayadeen",
-      "source_name": "Al Mayadeen",
-      "origin": "Lebanon",
-      "title": "US pilots doubted targets in war on Iran, airman says: MS NOW",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcEFyNUh2N2JOclZ5dTJiN2J3MVoycGpuWHlTTkZlaVZIYks5bnRVWjV1Z2RpbTVOeHFfOTRfQldvNHdGME90WHZEUFBwbWM5MUhWSGVPQmI2bmhZb0R1dE1FRGZHOEpTc0tnSUQta0pjZGRhTXNwODd5MUo2LU95R0RPcFVrWXpHci1oTlduOWFvS3E0RHRNYW1rUWJVUk1RNmlXZXBSSQ?oc=5",
-      "tags": [
-        "iran"
-      ]
-    },
-    {
       "t": "2026-12-24T02:23:31Z",
       "source": "almayadeen",
       "source_name": "Al Mayadeen",
@@ -586,17 +675,6 @@
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYkF3ampYQmNqcEhUNXdpZVUwUjQ4czlldDRIWWpoSHc1NlFEd0dLb3JSLTVzdllmYVJiUV91bHZmWHlMM0hLaFdiSjljN3dfeFlyRVFkalgtQnA4bW0teTgyLUo2Mmc2aktIYllnTnExVUt0Z3RPeGNZaEhzN2QydWxkM05BcHNTZ3FLTml5QS1FWTk1VnB4bF8td0VVOUdjQlNXY2ZDN1I?oc=5",
       "tags": [
         "gulf"
-      ]
-    },
-    {
-      "t": "2026-12-24T01:49:00Z",
-      "source": "reuters",
-      "source_name": "Reuters",
-      "origin": "UK",
-      "title": "Oil steady as Iran fears ease; crude set for 40% annual gain",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
-      "tags": [
-        "iran"
       ]
     },
     {
@@ -611,17 +689,6 @@
       ]
     },
     {
-      "t": "2026-12-23T21:38:53Z",
-      "source": "almayadeen",
-      "source_name": "Al Mayadeen",
-      "origin": "Lebanon",
-      "title": "Ansar Allah says YAF secured Jabal al-Arus summit in Taiz: Excl.",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQzNmOGdOZ0lVOU9pVFREcWQzWDMzQllZZ0xxTkMtMzlhczZSR2ZCVmhYODFCQ3pNSmFVUE9XSTVXY1JCejhLeDlhOXhNYUhKTVpWMF94VFh1MEJvdEw0QWdhR3ZzbW1wT0dRVVJPbVJ1YXRSZWtwSzBwZGVZT1JkZFpGLVByamNXa0JJTGk3Z0RrdDFsUVlxU2hjVWs2NWh0MUhTVHF3NXk?oc=5",
-      "tags": [
-        "red_sea"
-      ]
-    },
-    {
       "t": "2026-12-23T21:07:46Z",
       "source": "nyt",
       "source_name": "The New York Times",
@@ -629,18 +696,6 @@
       "title": "Emirati-Backed Firm Pulls Trump Crypto Investment Amid Prospect of Probes",
       "url": "https://www.nytimes.com/2026/12/23/business/tahnoon-uae-world-liberty-financial.html",
       "tags": [
-        "gulf"
-      ]
-    },
-    {
-      "t": "2026-12-23T21:03:51Z",
-      "source": "reuters",
-      "source_name": "Reuters",
-      "origin": "UK",
-      "title": "Iranian consul says Iraq drone attack victims targeted for their nationality",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOd3g2UHB5Mng1ZjhzUnVCdTc3bVdDblhZTnF2Qy1Jd3htWWpMQUwzSlhVSWZwZWYxbm5SYmlLZ08xT1BBalg1MWJMUjk4Z3FhWFVLbzd3eGVDeXU2U2xSbWpwTWUweFozSFZYNW9fbEZMdkpIMWFVdmhJQlJuczlhRmVJSnhUMjViNklLMF9IQ3F2c3ZvM2dWbHFBRmtfRzA2a0hfaFZGU1o1MkJ0M083bEh0dkFSNkV4dERQRDNOZHZhZm1N?oc=5",
-      "tags": [
-        "iran",
         "gulf"
       ]
     },
