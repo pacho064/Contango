@@ -1,6 +1,6 @@
 {
   "_note": "Written by news_feed.py. Headlines, links and times belong to the named outlets; Contango adds no analysis. Inclusion is not endorsement or verification.",
-  "_updated": "2026-12-25T00:05:25Z",
+  "_updated": "2026-12-25T05:47:14Z",
   "sources": [
     {
       "id": "aljazeera",
@@ -9,7 +9,7 @@
       "status": "ok",
       "feed_used": "https://www.aljazeera.com/xml/rss/all.xml",
       "items_seen": 25,
-      "items_kept": 3,
+      "items_kept": 2,
       "error": null
     },
     {
@@ -29,7 +29,7 @@
       "status": "ok",
       "feed_used": "https://news.google.com/rss/search?q=site%3Areuters.com+%28Hormuz+OR+Iran+OR+%22Red+Sea%22+OR+Houthi+OR+%22Persian+Gulf%22+OR+%22Bab+el-Mandeb%22+OR+OPEC+OR+Saudi+OR+Iraq%29+when%3A2d&hl=en-US&gl=US&ceid=US:en",
       "items_seen": 100,
-      "items_kept": 14,
+      "items_kept": 15,
       "error": null
     },
     {
@@ -38,8 +38,8 @@
       "origin": "Iran",
       "status": "ok",
       "feed_used": "https://news.google.com/rss/search?q=site%3Atasnimnews.ir+%28Hormuz+OR+Gulf+OR+oil+OR+sanctions+OR+navy%29+when%3A2d&hl=en-US&gl=US&ceid=US:en",
-      "items_seen": 19,
-      "items_kept": 9,
+      "items_seen": 22,
+      "items_kept": 12,
       "error": null
     },
     {
@@ -49,7 +49,7 @@
       "status": "ok",
       "feed_used": "https://news.google.com/rss/search?q=site%3Aalmayadeen.net+%28Hormuz+OR+Iran+OR+%22Red+Sea%22+OR+Houthi+OR+%22Persian+Gulf%22+OR+%22Bab+el-Mandeb%22+OR+OPEC+OR+Saudi+OR+Iraq%29+when%3A2d&hl=en-US&gl=US&ceid=US:en",
       "items_seen": 100,
-      "items_kept": 18,
+      "items_kept": 20,
       "error": null
     },
     {
@@ -59,13 +59,13 @@
       "status": "ok",
       "feed_used": "https://news.google.com/rss/search?q=site%3Acriticalthreats.org+%22Iran+Update%22+when%3A7d&hl=en-US&gl=US&ceid=US:en",
       "items_seen": 7,
-      "items_kept": 6,
+      "items_kept": 5,
       "error": null
     }
   ],
   "daily_updates": [
     {
-      "t": "2026-12-24T22:27:37Z",
+      "t": "2026-12-24T22:32:31Z",
       "source": "ctp",
       "source_name": "ISW / CTP",
       "origin": "US",
@@ -100,6 +100,62 @@
   ],
   "items": [
     {
+      "t": "2026-12-25T05:44:13Z",
+      "source": "tasnim",
+      "source_name": "Tasnim News Agency",
+      "origin": "Iran",
+      "title": "Iranian Army Downs MQM-170 Drone near Qeshm Island",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSUFuNXE1VzNDNmRuTW92U0NNMEIwUmZjMEJMVEpyTmJVVUxWUEx4MkxmRkNLaTFjZHFjYVVScEVLbWZ6YWEzbkJaUUpVaFFKdnVTT2g2TUNTWHhxczU5UXdpZWs0N0ZPNTR0S3M4TGdscl9kVVhnWlhQWjBlRzdQY2V2ZHRsNzJva3dVS2QyNVg2SlprbngzeDBjVVpOTXZESXByNXB30gGrAUFVX3lxTE9rdTNKcm9scTRLMkpySGRULUFvNGU2WExpZXZpdUlodHVVTFVfQ0F2NW1ueXZpYmk4dTBMQjNJSW95TnVvN2NJQVZWX0R6N0JtMkl0M3Ezb1JYUmlTc2MyUUx2SktFLWNCOFlkNTFlTHZjTUk1cGlldDRFX3VJY3JGRU5qdzVickhySFJLRjVsX3I3b2lUcWctbzZtMTVWcU9fV1h2V3h5U19tMA?oc=5",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2026-12-25T04:48:14Z",
+      "source": "tasnim",
+      "source_name": "Tasnim News Agency",
+      "origin": "Iran",
+      "title": "Threats, Sanctions Undermine Diplomacy: Iranian President",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYTlsb2xDZmwyTXd2SGhlekMxeDhxaG80QnZ2eTkxVTRwQ3NJZHd3ZzVsRVhDZ3VVMm1rUVBXNHdpbUdqblNzWXQ2b1hQdU11OTBYTmJxeDMxNFlITElJekpQYjB2dUV1N3hNTm9FOE5Hbmx0SXRLZ1lQZVVSVTF1ZERPZS1tTWdJbDl3YWI3ZEpXOVZ2WlhZWm1XTzhQcEF1QVR2S01SaUNQTU9o0gGyAUFVX3lxTE1FaVlSbkFDUWs4cDhLTDdpekloUk5aQVJKMDVETjMyTmwtWm1MNGRubW1LbHpybEktYUJiS0NvcEJkZC1Ha2k2azRsZzl0cU1ScTRWdmV5WnlwYlg5WkxQazh0WUZEYjBOR2RnR2ItVjU1ZWxYUXNucmtkR0Y2S1d3UzgxLTBLTVo1ck9DMmpFcVZXSlJrVldpdTg1ZkdabEhzdVBZWXVHQ2J2WG4zRHM0UlE?oc=5",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2026-12-25T04:37:56Z",
+      "source": "tasnim",
+      "source_name": "Tasnim News Agency",
+      "origin": "Iran",
+      "title": "Two More Tankers Catch Fire in Strait of Hormuz",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcTVjUW1aLWM5bFpSdlZNYlBlWk5NSHFVejZzLVhaRUdta0xzRll5c0FOR3JEWUQ5S1lmQzRFVW1Jekc5aHpyRXBCUTlXSjdXREJZeGVjTXIwRy1CTjZNMzJ4d1VHTWl5c2x5Uk5SSl9INV9JYmE0UUNQSWRpek5CYzVsVlJmVmpTc3ZJSmlta0lQQ0RDc1BnR011RG1seE90QmfSAacBQVVfeXFMUEloaWdCeFhyM3hsemstTm54TVVHb2RhWExzd09ReE5pRUdmaHMwd1N0aFFLM0dnY2d4NmdPcC15YmIycXcwc1JtaXZUTFc3NzhSUDVidnpXNFNaNGFFZjZxRDR0SldIemttcE41d0JwSGZHbTdJTEZoTFhUUG4zYTlYNkpkeVVfeWJJMVBTNGVnWTFLd2NCY2JUTGVneDJTXzFxNUNpdjQ?oc=5",
+      "tags": [
+        "hormuz"
+      ]
+    },
+    {
+      "t": "2026-12-25T00:00:00Z",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "origin": "Qatar",
+      "title": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
+      "tags": [
+        "hormuz",
+        "iran"
+      ]
+    },
+    {
+      "t": "2026-12-24T23:42:21Z",
+      "source": "reuters",
+      "source_name": "Reuters",
+      "origin": "UK",
+      "title": "Five killed in Iraq militia incident, cause disputed",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcDdCdGVPUkI3ejV6QTI2NWVxU0s0cXBnZEx0QklJdjU0ZzE5NmxvY29MNFdSRGpiZHIzLXJrYnlVRl9Mb3BRNkxfeUdHMEc0R2tRY0lxQ2dOUlJwZWRLSEdkODV2WFFFa3lrS3dmcFI0bGQ1YUdLVFVVMzJTZDA4ZVBneGh5ZzdiU25DeThMalBydWVnTWhtTEpuWm5Rd1VvS0hOeQ?oc=5",
+      "tags": [
+        "gulf"
+      ]
+    },
+    {
       "t": "2026-12-24T23:37:00Z",
       "source": "aljazeera",
       "source_name": "Al Jazeera",
@@ -111,6 +167,17 @@
       ]
     },
     {
+      "t": "2026-12-24T21:29:50Z",
+      "source": "almayadeen",
+      "source_name": "Al Mayadeen",
+      "origin": "Lebanon",
+      "title": "Shipowners refuse UAE Fujairah port calls over war risks",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOS281WWZoZEx1RGdnRU1CVDJCTThCOHd0X2FlZHJHTHNoRzhUTVlsMFlCM0pqSl9zTlBfdVBxS3lheFc4MnVwNTBGZjBpUHo3S2NpNEZQV1g3czBxMERMWjRIMjlUcGQySzlxREtTQ3FIYnAyeHJ4REhDN0Q2RkxSRDQwVGlOMm5ZX1hMOXM4R2k0emVqWFhVbTZBQU1OT1hwamc?oc=5",
+      "tags": [
+        "gulf"
+      ]
+    },
+    {
       "t": "2026-12-24T20:01:53Z",
       "source": "reuters",
       "source_name": "Reuters",
@@ -119,28 +186,6 @@
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
       "tags": [
         "iran"
-      ]
-    },
-    {
-      "t": "2026-12-24T19:36:19Z",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "origin": "Qatar",
-      "title": "Explosions rock former Kataib Hezbollah stronghold in Iraq",
-      "url": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss",
-      "tags": [
-        "gulf"
-      ]
-    },
-    {
-      "t": "2026-12-24T16:04:11Z",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "origin": "Qatar",
-      "title": "Two Indian crew missing after tankers struck off Oman coast",
-      "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
-      "tags": [
-        "gulf"
       ]
     },
     {
@@ -255,18 +300,6 @@
       ]
     },
     {
-      "t": "2026-12-24T07:14:38Z",
-      "source": "reuters",
-      "source_name": "Reuters",
-      "origin": "UK",
-      "title": "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRXJqVjlmTUJzWjZXOHBjeDZjLVB1SF9aTkk5R2sySmF1cEdfZU5pRmxnWmxhSHJQVDYwNWRxRjJyVkpWN2UxWGV5S0IwVDJoQnVyV1p1NmsyUVpqZFBxckt5MWFsV1hFMldhOU9paEdwazJOSUFVUE93d2lYSHJqbUNyUEFkNFZmUERlUHI2SktKdy1jMXlsVUdsZ0xEelBIbVZPMHM1b0lYV3lPbjh4S2k5ZTJKYjVxeE52a01iSHBuU0hKU2NF?oc=5",
-      "tags": [
-        "red_sea",
-        "gulf"
-      ]
-    },
-    {
       "t": "2026-12-24T06:23:05Z",
       "source": "almayadeen",
       "source_name": "Al Mayadeen",
@@ -297,6 +330,18 @@
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcEFyNUh2N2JOclZ5dTJiN2J3MVoycGpuWHlTTkZlaVZIYks5bnRVWjV1Z2RpbTVOeHFfOTRfQldvNHdGME90WHZEUFBwbWM5MUhWSGVPQmI2bmhZb0R1dE1FRGZHOEpTc0tnSUQta0pjZGRhTXNwODd5MUo2LU95R0RPcFVrWXpHci1oTlduOWFvS3E0RHRNYW1rUWJVUk1RNmlXZXBSSQ?oc=5",
       "tags": [
         "iran"
+      ]
+    },
+    {
+      "t": "2026-12-24T02:43:00Z",
+      "source": "reuters",
+      "source_name": "Reuters",
+      "origin": "UK",
+      "title": "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRXJqVjlmTUJzWjZXOHBjeDZjLVB1SF9aTkk5R2sySmF1cEdfZU5pRmxnWmxhSHJQVDYwNWRxRjJyVkpWN2UxWGV5S0IwVDJoQnVyV1p1NmsyUVpqZFBxckt5MWFsV1hFMldhOU9paEdwazJOSUFVUE93d2lYSHJqbUNyUEFkNFZmUERlUHI2SktKdy1jMXlsVUdsZ0xEelBIbVZPMHM1b0lYV3lPbjh4S2k5ZTJKYjVxeE52a01iSHBuU0hKU2NF?oc=5",
+      "tags": [
+        "red_sea",
+        "gulf"
       ]
     },
     {
@@ -433,6 +478,39 @@
       ]
     },
     {
+      "t": "2026-12-23T16:55:50Z",
+      "source": "almayadeen",
+      "source_name": "Al Mayadeen",
+      "origin": "Lebanon",
+      "title": "War on Iran could reshape global energy trade for 25 years, IEA warns",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOb1F6LVhrUWFGaV9Lb1RGT0ZLcDhCRE8xYlJOa050WmlDVWhIUzBWbzVFckFuQ04yX2lWc0Y2SGNkMXhkZ1VMYXoyM1FWU2J6U002R1BOLWc1NW1iWFk1MHF3QUg3elZxck9ZTTZXQmdmNnlWdGFVV1FvX2RGUTh5RDF1ZEgtZnRiRGc0S01TcS1qR3dpblhjRi0xOFRwd0V5b2ZQSy1rYw?oc=5",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2026-12-23T16:13:38Z",
+      "source": "almayadeen",
+      "source_name": "Al Mayadeen",
+      "origin": "Lebanon",
+      "title": "'Let your warplanes hide the smoke': IRGC says 4 oil tanker hit mines",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbC02VkZwSkM1a3VMOU92c19GZWREU2F6MmNGYlJ5ak5fNmJFQ05IazR1a0llaDctOWZSMGYzNUIxZFhrZDg0dmZTN1l0R0Z6SUFZbGk1SE1jN2VEUWdWOVJqeHdyM2VDRXM1cEd0cEwzU3dBUjc3dFlYNllwcU5FVVJtQ0dDQ3NnR0ZkTllPc0VXS1RNV3RyeEJpNHZWcjV0azk1U0I5MVY?oc=5",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2026-12-23T15:45:53Z",
+      "source": "almayadeen",
+      "source_name": "Al Mayadeen",
+      "origin": "Lebanon",
+      "title": "US winning skirmishes, losing Iran war: Ex-Trump negotiator",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdVFubXFJbmJFVDBHWU4xa29UUWlHNEMxNkdodFgyWXo5enBqY0w3QThMRzNVendsMG5uN19DYUVLdzVCVFJ6Vm91a0FXM0k3ZnZHVlhZbGNVUmM0MTJvenZXUmo2ZDFIMHQweUg0b0x6SF9BTWZzSWFVbzM5Z3RnQl9hS1dERS1qNm1qMkltSk4xSE1xeDRLZGVpdW1XcXRFcVJwQw?oc=5",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
       "t": "2026-12-23T15:15:12Z",
       "source": "reuters",
       "source_name": "Reuters",
@@ -452,6 +530,17 @@
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPenNVWDlVdXM3Z2Y2RDBlTnBDV3p4RzJDaDNmVXEyRjRxUncxWmowT0ZCOUdRY1RPeC15ZHlwZjZnV0xHUGtjLU9xdnE3ZEJHUzJvai13bHlfZW1SRmZOVVFBcldBa3Mta2t0eUQxSWE1UDM1YlZ4bHN6SGx2UjcwVDRoemEzU05KX2pZZzc1czd3LXBGdWpVVGpEVFhraDJWNU9iaVVLcU4?oc=5",
       "tags": [
         "gulf"
+      ]
+    },
+    {
+      "t": "2026-12-23T14:11:12Z",
+      "source": "almayadeen",
+      "source_name": "Al Mayadeen",
+      "origin": "Lebanon",
+      "title": "Iran condemns US military, economic threats against Cuba",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRTRmUng4c05MOHU2YlNVZXZNaHlzVlEtVXJfUU9walEwT3pxWU1PenVjMTI2RVFadHBHcmU3b0ppRy1ZLXFfMUEzTURJQ1NGbnVSc3RVY2JLeHk1YkRERDZmZnFhUDZpT0xzNE80SVFpei1rRWhUMkRwVWgzRVBsOTI3Z2xjaWdyWEhHYU5WcE1qS3MyOTVPVi1kY01kOXdCMlE?oc=5",
+      "tags": [
+        "iran"
       ]
     },
     {
@@ -573,39 +662,6 @@
       "origin": "Iran",
       "title": "UN Must Not Remain Inactive in Face of US, Israeli Lawlessness: Iran’s FM",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOV1F5ZmFPeERCdTZNdXdIZmwxMWx5WWNscFJSRGx0VWx2Vm0tS0NnSHhtWVp6dGdhNHRwaWJrV1V1bF9LYXZxUWlwVkhQXzJ5ZWhHNUJXZW0teVg2S0tFbjhzUTFZM1AwR0p2blhIaHdiajhVMU0xNmNqazA4WUpIc1hWdGNQQWREOEhDeHJ5dFBTX2VyYVQ2Umo4VjlBQUxLWFRGY3N5OEdsN3lEQU9OQmhXV1RoX2gzU0VSR3Z2NGpuQdIBxwFBVV95cUxNd1ZKbzIzZUFfOU11T3JrbmJOX3R3Y1g2STI0cW1seWlCcWtqYzJ6dHVpZGJISzNwbUFhcXZyYjlycmxDTjFiRDFITGhIWUxUZ3BqV0NGcEQ3VWFPRmYxWDBhdVphRmJ0VHBzbTJhOWhmNTIxajVyYTlGNDd6X1loT0hCZHdMRHduZ25KRThLQmZjM0QxTmpGbE5aTnFyYUtWT2lUQWVoMXVqSGJES2U2WUlfNXJHMmtnSUJ4LXY1YlJiOWw5TUY0?oc=5",
-      "tags": [
-        "iran"
-      ]
-    },
-    {
-      "t": "2026-12-23T04:09:18Z",
-      "source": "almayadeen",
-      "source_name": "Al Mayadeen",
-      "origin": "Lebanon",
-      "title": "Tags #US-Saudi strikes",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ORTJRdndaODRpbHk2dFNkMzJmVHdrYlZTZkNzY3pkUVhBSWxDdlhYb29SRnJncHRVTjlQODFtYXYya09QdzRPUmE0MXBBdDd3SmRIbHhOeERZaTZxTENtVWotdjQ?oc=5",
-      "tags": [
-        "gulf"
-      ]
-    },
-    {
-      "t": "2026-12-23T03:44:26Z",
-      "source": "almayadeen",
-      "source_name": "Al Mayadeen",
-      "origin": "Lebanon",
-      "title": "Al-Zaidi warns against aggression, forms committee to visit Iran",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMmU5a21ROGlOR1FMSTUxaEQ2YWJKVGprVm5xendGN21vLVlXT0JUQlVjQUhfRWFBeEM3dmhDSHVHUk5GLWFueXBSU1dzVUhKQ05oN29FUFFVN29Vb0pDX01yMk44ZEs1LWdMYXdlanB2eU5Jd1RxLWdOZlo0X0w1dGEyb0dCLTVvR3oxaThDRDlFbkdYa1BMU1luOXk5WDlpNHR5ZENza2U?oc=5",
-      "tags": [
-        "iran"
-      ]
-    },
-    {
-      "t": "2026-12-23T01:42:13Z",
-      "source": "almayadeen",
-      "source_name": "Al Mayadeen",
-      "origin": "Lebanon",
-      "title": "Trump after meeting Eisenkot: No 'immediate plan' regarding Iran",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSDA2TzF6TmVDS0llNWJldFVDa0RkTG14S3NHMGEyTEY2OTdSWDlxcTZYX2JFRjJoOUVDM3B5Nl9JVWo1eVZrUG4wSGhYTTM1a1AzeVhCR0p2SVhxZmNxUjV3d3pONTIyeGtTcVRMck5yeUJXeVk3RmtoSGNoRXlpTUJuTDE2elFOY0ttQWNCcDF5YjJMd3pzY0dNN2xtRWk0RWpicm84QlM?oc=5",
       "tags": [
         "iran"
       ]
