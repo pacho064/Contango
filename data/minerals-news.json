@@ -1,19 +1,19 @@
 {
- "generated_utc": "2026-12-24T19:03:39Z",
+ "generated_utc": "2026-12-25T01:30:27Z",
  "source": "Google News RSS search, publisher as reported by Google",
  "window_days": 10,
  "status": {
   "Rare earths": {
    "ok": true,
-   "items": 87
+   "items": 86
   },
   "Battery metals": {
    "ok": true,
-   "items": 45
+   "items": 43
   },
   "Minor metals": {
    "ok": true,
-   "items": 78
+   "items": 83
   },
   "Policy": {
    "ok": true,
@@ -26,11 +26,60 @@
  },
  "items": [
   {
+   "title": "Lithium Price Bottom Debate: Rebound Expected in Q2 Next Year on Chinese Battery Recovery",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBydWdFQUt3cWNmQkRka1FvOXpHeGh4NGNFN3Rpem9UVGZDNGpreHotVFFQbFNLR05JSmF3VVlnZTdhX0NvNDRfajl0eEw2cjk3VDR1WlhveXczZWhmc1NNUEpfc3U4MTVNNS12dHBNSHk0OHIydkE?oc=5",
+   "outlet": "BigGo Finance",
+   "published": "2026-12-24T22:35:00Z",
+   "topic": "Battery metals"
+  },
+  {
+   "title": "Rosatom develops graphite for HTGR",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YNS1TX0E5ZWdiQnNWOE1mOFkwM196dTA5bDNraktwNjhGbVRRU2RKZFNNQ1lRSDR1RFlnUFp6N3k3bHdjeXZ4cWRBRTM0MTdEbS1qWXhMVFhOR0xyT3ZrMHFVOXFyN3JMS3lYTy1QRmlnTDIzZDVn?oc=5",
+   "outlet": "Nuclear Engineering International",
+   "published": "2026-12-24T22:10:40Z",
+   "topic": "Minor metals"
+  },
+  {
+   "title": "Proposed graphite mine moves through permitting process",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVmxpdzItSmYyVlJGWjRybW01N0xjVE1rbTNZYlJfOHhJbUc2Sl9YcncxS3hyYXI4bHlscGplMEozVVo0VkhIa0FUMUI1emlVTnhBN0E2elhwaDdWaWQ4aFlQR3d1UXppWU8xS0ExVXFnWjhHQTZWX1Z0ZjA5Y0dQNU9GS0ktUHpfLU1uZTJyUWY?oc=5",
+   "outlet": "The Nome Nugget",
+   "published": "2026-12-24T21:15:03Z",
+   "topic": "Minor metals"
+  },
+  {
+   "title": "Rare-Earth Stocks Retreat After US-China Trade Truce Extension",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOGJQRmV4VjJRMEJrZnB6ektia09mR0lnOGVWZ2tPNk1mR3I5QzYxdGppbmdCbV9GV1VnTVYtYVkxNmhvSmI3Q2Z4NnFWYTNXUDRzN3lmZDQ3anJqdnRfQUo4bjZ2RjhTbzRyUWNBYTNLTWpXMUF1eGxfaFRjWVBVc0s1TUpHLU0tMjB2ZDlTZFQtNWRRT09ucDZVQ0k2Y1JtdHBUUXVjclE1SVp0dmlJaXZaQQ?oc=5",
+   "outlet": "Bloomberg.com",
+   "published": "2026-12-24T19:50:52Z",
+   "topic": "Rare earths"
+  },
+  {
+   "title": "China weighs rare earth export ban in response to US chip legislation targeting allies",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcXowbGE2b2N6dDVtaWFMVWVkS1NObC1mVnREVlphd0VxOGNxdW1TMlhrNFJwUllkclBzbmdTd19KYUo3NkdWVUNYQnpMM28yVGExVzBIb09aT3J0OXBrZTVieFRYc2otc0FUVkYzVzA2RWw5NE96RDVKcmhYUXhTLWZwMlJiczZHRGRKemNLaFlpUDlsbDdaUG9nN2ZMMDZhM00xaDFBNXFWX0NCVDZSamRBczBFT2t3ZWF5Y2hEMmxRal9WcWd0NVlhS0VlSGJHaG1kejlVNVpaY1cyazduNm9VYUk4OTd4NjZn0gHwAUFVX3lxTE50VmVqbUlLZjJ0UDBRQm5DaktZaWZ4dlNUSnRadXBIMDNUYW4wTjVKc0NiQm9taC1CS3VGa1N2TkV4amNUc3R6WUZiWVh0czFJU21TbVpBNVNBWVF1SnJ0T2s1YzBZcE9PNmM3UFhocEs1YVplbU9BQmI4dkFvZEUyQTRidVBBeWowbG1TZ3F4RXBESTdmSEFDN1FJbkdaWEluZHJjd3hrTkN1REdPUi03SWpBMHY1dExRQnRqeVJHUEVHWmJxRjRUMFZsdFJrWDJOa05iaEJuaUpJMHZGMlNFUHJDQnBpRmx0a1dOY25PQg?oc=5",
+   "outlet": "rajasthan.economictimes.indiatimes.com",
+   "published": "2026-12-24T19:34:51Z",
+   "topic": "Rare earths"
+  },
+  {
+   "title": "Rare earth stocks swing after US-China extend trade truce, easing fears of supply disruptions",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQeVN4Rmp2N210cTgwM0sxb0JGQ2s2dUhHckkwdHVGYWxoSkd6cG1LbEhhOHZHTk1Kblg1ZEh4WVBBVkNGSURmYVlFMHNXTmtFYnNtQk5zakM3bWVFU2xOa1FnZXhJVWNrakRmbmpza1Z2VWppQ1J0RXR0dmNSNDNFbllXelFOMEUwa2RJZDR1N2Q3ZjlnWk9rVUREei1zaExQR1FNNktSY29YbGRGWnNaaWRQbnJoYl9PcE44UmF4TmljcmluUnNXLTFvYlRybFp6NllFNTV2dEhvR21KNklvR0p1SdIB6AFBVV95cUxOQ0lVbktwVkpsYUtZd1RvVVRFTGctXy1IUUlmQnVsOThuOWpoSndxSHVqd1ZnMlBfS0xKdG8xVGpaZGJ2RERqYjhCNmNTcFJiTVpERU92SWJtSTdSQTV6VEJ3b3hvbG4wbkduQkZsTUQtNFBhZ2lvU2hMa3NOb3NxV3kyanJFQnBjTFlQOVNRR2VjblE2VVhqaloyY2JXUVFETncweDhvUkRoZDNYUzFEUXZ5azctRkg4a0FGRXZzQ3ZaQ2J0b2tZSmNTeGM1YlBCU1A4ZEFOTUhSbHJmZ0laTC0wdGdxRi05?oc=5",
+   "outlet": "Moneycontrol.com",
+   "published": "2026-12-24T19:13:22Z",
+   "topic": "Rare earths"
+  },
+  {
+   "title": "Rare earth stocks sink as US-China trade truce extension eases worries of global supply",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNazN3RHowSUtGbWExUGRiX3ZBMTFQNFFraU8yUmNOd3ZEQUpfdXE1Y3Q1UFk3UVZuVVBDSmdYRi03TVA1N2ktXzZMSkNXZ0ZWQS04aFBBTXluclFYUlpUaldFdGJvZUx2bW93NHozUUcyQ1lBYUdRRndYbmxWaHVFTXF3U0pBSFdJODFRQUVweEpsY05iMjBnZkV1WjRZZlJuczZJR1pMdUdGNnRBdGxjZGNzRXNIMU1NREtINA?oc=5",
+   "outlet": "Yahoo Finance",
+   "published": "2026-12-24T17:12:09Z",
+   "topic": "Supply chain"
+  },
+  {
    "title": "Rare-earth stocks fall after US-China trade truce extension",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWDdaSEJzUUpYVTIwVGpiMHhFbjZ5OXZua0FLUEdQX1ZhUk0wVDhHelhTU09wN0tUMTRyb091dTE5RVlwb0xkajZVU3g0OVZ1cXNEZ3ZTMGx6RXNiUjAySkpIekI2UmJSRkdxT0QxNUZDTW9jeVoxemhyY0FxdUh0WEQybERVcXRpMW94dnFzUDM?oc=5",
    "outlet": "Mining.com",
    "published": "2026-12-24T16:44:37Z",
-   "topic": "Battery metals"
+   "topic": "Rare earths"
   },
   {
    "title": "China Weighs Rare Earth Curbs Reaching Foreign-Made Chip Tools Over US Bill",
@@ -47,39 +96,18 @@
    "topic": "Minor metals"
   },
   {
-   "title": "Rare-Earth Stocks Retreat After US-China Trade Truce Extension",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOGJQRmV4VjJRMEJrZnB6ektia09mR0lnOGVWZ2tPNk1mR3I5QzYxdGppbmdCbV9GV1VnTVYtYVkxNmhvSmI3Q2Z4NnFWYTNXUDRzN3lmZDQ3anJqdnRfQUo4bjZ2RjhTbzRyUWNBYTNLTWpXMUF1eGxfaFRjWVBVc0s1TUpHLU0tMjB2ZDlTZFQtNWRRT09ucDZVQ0k2Y1JtdHBUUXVjclE1SVp0dmlJaXZaQQ?oc=5",
-   "outlet": "Bloomberg.com",
-   "published": "2026-12-24T15:25:11Z",
-   "topic": "Rare earths"
+   "title": "Zimbabwe may delay lithium concentrate export ban, grant quotas",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYmYyYmJRSExhdFVCTjM1S01DWjRDU1FOV2VtbEdXeWQ1QVZIOGRmQzZsSFRmWHFMNXlucVBrMndkMnBqa0RheEpTMHdCWkhic2k0enlSTjZNLXJLQmdsdnR2cEZDN29HYklMRDlOZGNHSzNKQlFXMzNWTGF0WlN6ODVPMXNsSGMzZkY2QkV3VEkxNDF0UzliTnVOSGNxMzNpNWkwYWRnZDZqRnJ4S01UdWxVbU1TRXNzaENWeG5qNjlfMVFkOTBjbTFPZnZ3d3Ezd05n?oc=5",
+   "outlet": "Shanghai Metals Market",
+   "published": "2026-12-24T15:42:00Z",
+   "topic": "Battery metals"
   },
   {
    "title": "Huayou Cobalt unit in advanced talks to buy Andrada Mining for $322 million",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcGtCcW43RTQ4b2ZVdl9STkdRbFlwRFpDNlhoYXhNZXlkdEwzOFNtX3FzVHhYZmVfLWhvTXB5cDMtY04wR1dsUy1pbnRxSmxkczR0enVtNk1IXzhOdXk5MDMzYnlTZlRpVWNlOU01V1h5NldreHpwNmtKQnJVelFwaDR5N3hYWmlCMjg1bzd5Slc4SXplU0VTZFdrd1BxeGMtekZtQw?oc=5",
    "outlet": "Mining.com",
-   "published": "2026-12-24T15:14:58Z",
+   "published": "2026-12-24T15:15:45Z",
    "topic": "Battery metals"
-  },
-  {
-   "title": "Rare earth stocks reverse gains on U.S.-China trade truce extension (REMX:NYSEARCA)",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPc25TQWJlaERReHZ4eTV1TmVFZWRCQTdReW9ZRm5YaG02TFpaUE5LMXdsLUNZTVNvSEVIUl9xU0xjUDVZZDRFMXctc0tOUG1fam8tM3lQZTBsdTZrSTFURjVzZHZwNXVtU2RTSnFYeGUxTnJFVWlpaFJGZ256SVVvU3lhZTZXOXNuamhNTzdsNGUtMk5LbXBiRlhGTnhjVUc1SXVaVUl3?oc=5",
-   "outlet": "Seeking Alpha",
-   "published": "2026-12-24T15:10:14Z",
-   "topic": "Rare earths"
-  },
-  {
-   "title": "Zimbabwe may delay lithium concentrate export ban, grant quotas",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1JMF8yRVVHU0piUWowOFhCOWc5NzJ4QVlvLXB2VGdFQnZWb0ZDWXVmb1B2NWZyNjJ3N2J0b0w4MTc4WkxfT3hoZGdQcVhDeHBmMmwxaE9nUGhPci1xM2hWOURjM1c?oc=5",
-   "outlet": "TRT Afrika",
-   "published": "2026-12-24T14:11:19Z",
-   "topic": "Battery metals"
-  },
-  {
-   "title": "China weighs rare earth export ban in response to US chip legislation targeting allies",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcXowbGE2b2N6dDVtaWFMVWVkS1NObC1mVnREVlphd0VxOGNxdW1TMlhrNFJwUllkclBzbmdTd19KYUo3NkdWVUNYQnpMM28yVGExVzBIb09aT3J0OXBrZTVieFRYc2otc0FUVkYzVzA2RWw5NE96RDVKcmhYUXhTLWZwMlJiczZHRGRKemNLaFlpUDlsbDdaUG9nN2ZMMDZhM00xaDFBNXFWX0NCVDZSamRBczBFT2t3ZWF5Y2hEMmxRal9WcWd0NVlhS0VlSGJHaG1kejlVNVpaY1cyazduNm9VYUk4OTd4NjZn0gHwAUFVX3lxTE50VmVqbUlLZjJ0UDBRQm5DaktZaWZ4dlNUSnRadXBIMDNUYW4wTjVKc0NiQm9taC1CS3VGa1N2TkV4amNUc3R6WUZiWVh0czFJU21TbVpBNVNBWVF1SnJ0T2s1YzBZcE9PNmM3UFhocEs1YVplbU9BQmI4dkFvZEUyQTRidVBBeWowbG1TZ3F4RXBESTdmSEFDN1FJbkdaWEluZHJjd3hrTkN1REdPUi03SWpBMHY1dExRQnRqeVJHUEVHWmJxRjRUMFZsdFJrWDJOa05iaEJuaUpJMHZGMlNFUHJDQnBpRmx0a1dOY25PQg?oc=5",
-   "outlet": "rajasthan.economictimes.indiatimes.com",
-   "published": "2026-12-24T13:34:51Z",
-   "topic": "Rare earths"
   },
   {
    "title": "Reuters: China weighs rare earth export ban over US chip legislation",
@@ -120,7 +148,7 @@
    "title": "China Fines Two Japanese Firms USD74 Million for Unlicensed Gallium Exports",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOV25kRTdiSHlTbjJLUTg4dkhGSWpWZ0R1a05ZQnJJTTdwTVY4akpycFhQR2V6T3BXS0VVSzlpSWpQNHE1N0NrNmtiS3Q3UlFPdzFaeTBNUjBnY2pwQVQycTJ0RWxDdnFaMzU2cS1nRDZHZ0x4MEpkZTMzcXI0TVFKSjc5QmQtdWk0WlFlWENxUmtLSWZ4ZDFCVzk0RW52TUlHRE1BdW45UEtqUDdiYUFMalRfNXhkQQ?oc=5",
    "outlet": "Yicai Global",
-   "published": "2026-12-24T10:23:41Z",
+   "published": "2026-12-24T10:24:00Z",
    "topic": "Minor metals"
   },
   {
@@ -153,7 +181,7 @@
   },
   {
    "title": "US manufacturers step up search for alternative rare earth suppliers as fears grow of Chinese cut-off",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQX25JM0xBdGtlRGhySDl4MktPdHBIR21xenlidXItUHJhemVDQTlGN0gtcHh3Tm9wLVJYeDdvaDFUZUI0UWJGcV8yXzZSZDg1cnloVUNnejREckkxaHQxc2dJaW1EVEJXbE9KV2VDQXRmS2w5NE53RE8xTTdmcS1QMWtTbkhjVjJZdE1NXzhKdHVwWkxIYVp2QV9sN3IydGJWU20zUmFjbG9KODhKSkdtSUdnWldsUzB5aXdqdmVLOGhmWXB3VHpFQUZ6cGNEaU9KRTZuaVhpUFpoR05QSWc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOFFzRGtoYnhzdzBtSTFpQ3BxWHZuSlU2eURpSmJPcGtzc1ZnZ2ZCRi10ME1TTmpWODFndF8zLW5xZXhrSjItQmd1TEpSRGZULVd4dUlfUU0yVUdVTzhtX1l0UWhJY2NZYmxMdjBKZGxSbzFPM0RkaTkwd0MwQVBqckVJNHFfZU5FSlJLYVZfdzhfWmItUUExd0dDWG43ZUZyeUsyNnFmZkdNNUJiYTMxWUwzRzV6ZlFXbWlwNlgwUHJDZw?oc=5",
    "outlet": "联合早报",
    "published": "2026-12-24T08:41:31Z",
    "topic": "Rare earths"
@@ -215,10 +243,31 @@
    "topic": "Supply chain"
   },
   {
+   "title": "US-China trade truce adds to uncertainty - Why is REalloys stock surging? China rare-earth curbs trigger rally",
+   "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQX1NTWUdTYXoxaWVtdzNuNFVsLU5OSk5RTzgzZ2J5VzFicXdRR2ZWVDFPWWUxbjdOUDdzN2F4eVY1WTkyR2NRMGtDalZ5cTBIUC1EWHhQNEdaT2gzeW84YlBvSVdFdkNZZ2FCUVdfcXIzb2I3OEpLbVl5TzFqblFDZG45MUNLMFlqSlN2X2thRFI5OUwtdVJja213YUpyVTRybXF3UDQ5X2JWX2d6bU1DMlc2Y0dnLUVVY0lDV2ktb3FXczBad3FKR19TUWxiWDlSb0owWGt6NXlCTFZ4U2gwbjJsZmwwZkVBRVJmV0htT0I2M01UM3dCYlRocTNoWjZ0VDR5OFUwNXRJYVRpY1A0QXhBbkVtdHFRN1R1dGQzMEQ?oc=5",
+   "outlet": "The Economic Times",
+   "published": "2026-12-24T06:42:01Z",
+   "topic": "Rare earths"
+  },
+  {
+   "title": "Battery | China Lithium Battery Exports Reach About USD 100.8 Bln in Jan-Nov, Up 46% YoY",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPbTBtV1lGamRoRzBZZDR6UmlueDFzZTZXS1ZKeUFsSHZIVGFkNEdQTG9GQzJlYVpPT2diaV81VXFVdExQd1RJaV9GTmw2UV9pbk5mUXVGTGR6SlZaOGRMOGhhU3NESjhCdzBaUUY0MEMySzJXRDdvbTZrcm9GMC1JaURKNVVWQXNKRnFSVHhLclFRaWFqQWY5VjhId2MzUjhPRVFtVENYTnM0LUlDd2lRYkw0Qll5ZkMxaDUwYzhYR255YkxSZHVfdDVVRGF4Y1FoZDhxVWZtREhGeXNMVXB6MUJvNUFwYk92cUh4UHJVSQ?oc=5",
+   "outlet": "Shanghai Metals Market",
+   "published": "2026-12-24T05:47:00Z",
+   "topic": "Battery metals"
+  },
+  {
    "title": "USAR, CRML, TMC Stock Extend Gains as China Weighs Rare Earth Export Ban Retaliations",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbVA1RnJoUUpZWHFrM1hnX004aE9KbkFZVjZ0b1dyWVVuY3NMT3EwNkpaaWtLRkNPbmN3LWVnVTdGZ2VFOXBqOE5qNFFhc2o0OC1jUDRwZWp6d3hvTWR3ZldXZHBzcXZSd3ZLdi0tSGJSeS1JUFdDaHp2QnJYWEFnZUdEMGc4eVFYZndxMDhOcTNIZnZqNlBZQjdqSXVkYTltbVNiTjJZYXZBVTNnUlowOGVoTDRPNTFNR1AyWWxMdFh0czJr?oc=5",
    "outlet": "FXLeaders",
    "published": "2026-12-24T04:22:39Z",
+   "topic": "Rare earths"
+  },
+  {
+   "title": "US and China Extend Trade Truce as Beijing Weighs Rare-Earth Curbs on Chip Tools",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNY3M1TTFsX0szMWVsWkZTdW03ZnhOYTYyS2dTWUpwRGhUNTI3aDRhcGxyb2gtbTJJTldkLTM0R28yM2VPTi1pYjNFX1pwWDl3ZFBQT1o3WFp5UjFQcElWVUNuQkFadlp2bFlsWkM4bEpVMGxDSjhPbW5aNVgweDZPWEFkb1dQRVU3T1dIdFkzQVdCNUN2ZS16U0NiUQ?oc=5",
+   "outlet": "CTOL Digital Solutions",
+   "published": "2026-12-24T04:11:11Z",
    "topic": "Rare earths"
   },
   {
@@ -285,13 +334,6 @@
    "topic": "Rare earths"
   },
   {
-   "title": "U.S. Firms Seek New Sources for Rare Earths Amid Trade Sparring With China",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcC13YjVmR256UDBvYWh6T0dKbW1fQ1NpQzRnaFk2djU0eVVPUXRGVGdIZkxyVDFzRkF5R2JCVW1tQnd0eG5PWWNTRGdXWHNWd1BFUy10VG5nMGs5QlVNREprS1VyaHNSV05yYTN5XzNXNTAxVU90bmdkZ3hUVWhjWWlpRU90akR6bGhn?oc=5",
-   "outlet": "The New York Times",
-   "published": "2026-12-24T01:57:23Z",
-   "topic": "Rare earths"
-  },
-  {
    "title": "Countering US Chip Act? China Reportedly Evaluating Expanded Rare Earth Export Controls",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBGWUhyZUtHNk9veUZiUEZTbUdDcExYZThfOWViR3pjUHRKcVlfOW1jbTFyZko0SkdLVXhLNXl0LVRndTlPR1N1V0tJalBaeEdHT3AxQ3pjcHVSdUhFcUhtUmh6Z1JBaWlHVlJXR0NyUUs1bWZVMndkVzVkTQ?oc=5",
    "outlet": "VOCO News",
@@ -334,10 +376,24 @@
    "topic": "Minor metals"
   },
   {
+   "title": "A new magnet-free EV motor made in India sidesteps China's rare-earth grip",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNeHNuTXNCX1BpZWY4WXllM2d5TEwxYTZBUmZqMnRVLWV1Z2xLc1dLY05QcFdpcWxIZVZsSWhHQ3BXdVpzRi1LM3l3eElxM252YzZKRkRPeWpnNTJjaFNzcExUTWkxcENqaFdPSEVzSkhFQlhsRG5pUVV5NXBLejFaNVA0a24yeHBpTXA3ZHplbmNvU1NrcjJaTU13cHlRUzZQS2hySzI2Vl9QeUhqZDhfWnpnT2ZaVTdHRW05bVBwcWZpMEM1dXlrY3plNUVlem40eVZfN1g3WHZVTDktaGZJY0FrX0ZwZm9SV2hMSUVHZ1B6b2g4MUE?oc=5",
+   "outlet": "TechRadar",
+   "published": "2026-12-23T23:10:00Z",
+   "topic": "Rare earths"
+  },
+  {
    "title": "US Mining Stocks Surge on China Rare Earths Export Ban Rumors, Then Retreat After Trade Truce Extension",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JRGNCN2lZOWU0M21FT2F4cFZ6Qmk5bzVsQ0JKeWsyRUwzdGVMTmxKNC1ZQkE2eTFCSkhfRDByeVMybnJqSEZUNGxOcjh1NTRWcUZjTG9PZWxaS0Q4d1NvNFFlcTZTMDE2cUlXTG9pWk9jVFhSTnc?oc=5",
    "outlet": "BigGo Finance",
    "published": "2026-12-23T22:55:00Z",
+   "topic": "Rare earths"
+  },
+  {
+   "title": "China weighs new rare earth export restrictions",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5RRHZHMTNQdEdlR1JOX3lqOGp0X0ZWUzkwcEFQMXduZ1B5LTJtejJ4dGFNNFRab2VjeVhVM2ExRWUyUlF6TEZFZ0dUZER2Q0ZiSFNJU2lLRm9PWm5SZTNreHNGS211ZHNGd1phdUJESQ?oc=5",
+   "outlet": "Azat TV",
+   "published": "2026-12-23T22:30:00Z",
    "topic": "Rare earths"
   },
   {
@@ -348,11 +404,11 @@
    "topic": "Rare earths"
   },
   {
-   "title": "'White Petroleum' Lithium Prices Halved... Lower in First Half, Higher in Second Half Next Year [Click e Market]",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA5akJVUml0TU9fV0FwNE0tYUxLakhuM1JnT1VWTkx0eVNJQmdnZEVfQVU3enhDYmR5dmZKUTRXVmExc1NTX3gyend5aVJoSHA1Szl2LUFkLXE1a3daRkNvZ0xGT1o?oc=5",
-   "outlet": "아시아경제",
-   "published": "2026-12-23T22:00:00Z",
-   "topic": "Battery metals"
+   "title": "China weighs rare earth export ban in response to US chip restrictions",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeDItN3lCRm91aHpXcjh4OVI4dXgyQVJvc2ppS2RkZXhPTGdtR3hWSUV3NHJvbGY2Ulk2LWRXalA3Z3lRdXRISng3YWoxYUdWSGZybW94TzY1S0FBSENtZ3Rab2daUlFOWUp6ODVET1lhcTJIcFZ5OXpPZ2lpSmNQTWNHRUl4VjVnWjF4S1RJenYzZlpXdlE?oc=5",
+   "outlet": "The Journal Record",
+   "published": "2026-12-23T19:34:56Z",
+   "topic": "Rare earths"
   },
   {
    "title": "China could turn US chip crackdown against America’s own military by cutting off rare earths",
@@ -383,6 +439,13 @@
    "topic": "Supply chain"
   },
   {
+   "title": "U.S. Firms Seek New Sources for Rare Earths Amid Trade Sparring With China",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcC13YjVmR256UDBvYWh6T0dKbW1fQ1NpQzRnaFk2djU0eVVPUXRGVGdIZkxyVDFzRkF5R2JCVW1tQnd0eG5PWWNTRGdXWHNWd1BFUy10VG5nMGs5QlVNREprS1VyaHNSV05yYTN5XzNXNTAxVU90bmdkZ3hUVWhjWWlpRU90akR6bGhn?oc=5",
+   "outlet": "The New York Times",
+   "published": "2026-12-23T18:30:48Z",
+   "topic": "Rare earths"
+  },
+  {
    "title": "China’s Threatened Rare Earth Ban Hands Pricing Power to Refiners Outside China",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcnotMFlaNVg3YmtOQVB3WE5mYi1QSlB1Y3JwbEkxY0FvVXdsa3E1RU9sb0dWOXBoSG8tSThDZko5NUQyMHdiUWdET3dOSTFPWS1qOWZGSU9XajFZdllUX1FCOHlpbnhycktiaEswNnljUjh4bVF0RUEyMWNxSkpVRmZaZkJFbzA2TXhZUi1KbGxJdjhDNVYtSGlDdk5tVVhKU3JLSXVyX3gxSUZDajFmX3lhVQ?oc=5",
    "outlet": "Crux Investor",
@@ -408,6 +471,13 @@
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWUFqUkNlU09aa3RTbUFrMzdaUkhEeUhMeUVHTmVzdlBqOHduVXhTSVMzZW1hVmNndU0zUzhQSldpM3BnRU9ZQWJ1enRhcEJzNXFyYVJNTjYzcHZ1TXlMRkp3OTVLOVFsSHNJVkZEVWI1QVNGd0NaQU1ZUlBKOGxmZlh2NlRsYWFlVjJ2Wlc0REZYNEl0X0xTVUx2WkJURnExbnROcDRTX3RaenVwZFdURnF1XzZoWXNGMy1vMUlIdmtFQ2M?oc=5",
    "outlet": "NewsBreak: Local News & Alerts",
    "published": "2026-12-23T17:46:49Z",
+   "topic": "Rare earths"
+  },
+  {
+   "title": "China Eyes Rare Earth Export Ban as US Tightens AI Chip Curbs",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOXZZSVlsTTlBZG0zb0xMbXNWbThJTEs3Q2tYV2EwY3dVMU1sTjN2VzFNa2ZlS0dlRFNmRjZFLTRLX3lYSlhKTlRNdUxHRlYwcXRnQ3RxdTF1emZOMkVGYzZ3bmdpdmQxMjRpY18yTjM3QzJFMDk5aDRjdWhNVkpsTHB0VkNzSGRyWHNKMUEzVDZIRWt1VGUwRnN5VHZMNS1wU3lkVGlUNGpwcVZMNkQ0UUp1R0PSAboBQVVfeXFMUFA0Y2M4ZGs4OVN2cHlxUWZGb0hCMG53dGhHSWlCeDIzVkJrLVJHUW1GSEp0WmFkUVJsMTZOUkVUX21yWTRzb2x4Wl82N29Kc215Q19NS185TnF4RmRSejc2TjJKV1FydlR6TGw1cFN4OEZ6ZXc4R0lOcllIYnlPTzktS2FBajBiekowTUtNWlg0R1RaUWV6VFRjSlNfQWxNQ2ZDclQwaGo2Z3FLT3ZxUG13b3hBak1kcW1R?oc=5",
+   "outlet": "Times Now",
+   "published": "2026-12-23T17:42:07Z",
    "topic": "Rare earths"
   },
   {
@@ -502,13 +572,6 @@
    "topic": "Rare earths"
   },
   {
-   "title": "China Weighs Full Rare Earths Embargo to Counter U.S. Chip Curbs; MP Materials Jumps Over 2% Premarket",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DLUdRMUxpcDlKRVB6aXROZFNmOHFKSmxtQVpfczA2V09NcGdJRlBXcmJ4TlNyVzFiNU42NDB0Y2RMRzNld043ZnVGWVRiNGJDLTFENWNLb21YVnNKaEx1YXh4UG5ubWRSY1hoSFBoWkdpbkwzVVE?oc=5",
-   "outlet": "BigGo Finance",
-   "published": "2026-12-23T14:55:00Z",
-   "topic": "Rare earths"
-  },
-  {
    "title": "Fox Tungsten grants 4.92 million stock options",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPY0RjeE51TFQtNmtTT05heERaQmd3Znk5U1hUcHV3R0FUYTlEVG1ocWh3T0liaFp2ckxJN2cxYjFYQm52UUYtOGV5T1NCckdZTjRuNHg5T2FjR1d3SHR6VmJUbjRDaXBuSjZqT2U3ZW1VVlB0bFR0ZDZIcjdCejFNNndvcEpOQUNNcjRkY3hsSXp6Z2xhMmFmU0NDN0dSc0d3b0daWTZ1aTZ6UGxQTm54WEYwSmllc0pv?oc=5",
    "outlet": "Proactive financial news",
@@ -520,69 +583,6 @@
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5oNThPYW1weGdSYVpCWHViQmZUMmJkRVRwLWY4aW10RHNJWXR1R25RWHpCb0V5Y1hxRFVrQzFhSGN3UGhFa2QwTFptMFplSExScGotTXItNjg4ZnBKVVFSQUZva2JDREtwV1hJQ3Ywdw?oc=5",
    "outlet": "The Cryptonomist",
    "published": "2026-12-23T14:46:13Z",
-   "topic": "Rare earths"
-  },
-  {
-   "title": "China weighs a rare earth ban: Europe’s factories are in the blast zone",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQY2RxY0RVMzV5RWhBZXFON2ZadllCTDVvdjBlRjdLYlVRWlV3SHRkdTFRUENuM3JEb05WeDZVUldVVmVvUl9iaUV4N3FqWFYzclJiSFB2TjU1ZktQZG5GeFJ0SXlBWUpUQkk3VlM4cnhiVm5aQ3FqLWlJcmMzUjVSMm9OUDcwOXM?oc=5",
-   "outlet": "Il Politico Web",
-   "published": "2026-12-23T14:45:04Z",
-   "topic": "Rare earths"
-  },
-  {
-   "title": "Glencore studies cobalt metal plant as Congo restricts exports",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVDR4V2Q3RktLVFhMcVhuWnZ2RG5zY0w1T2Q4bWJYS00wY0Rvd1hSbzN2cnhpbVpYMzZJLTBWZ0wzZkdlZThHS1V4ajRwRTl6ZTBIS2FBNVQwNUJ1UjFEVnBJeXRweEZMQnJjYldyVVJsbjB6M19Cek1fRGtlUy1BdEY4dGR0LWRsWTh5Ylc2UlRDNlZf?oc=5",
-   "outlet": "Mining.com",
-   "published": "2026-12-23T13:59:59Z",
-   "topic": "Battery metals"
-  },
-  {
-   "title": "Rare Earth Stocks Jump As China Vows Payback For Chip Law",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT0ZnZC1ZUWZOMnp6OWdNcDVuUGU5djJhRk15NENpbzVCUzVESW5sM2VsMW1aZ2FBaUplb2FOOG9LalVuS2l2clJnSjdZTnJpakJBbjZnVG9zUGxvLTNkMlpSSmVld2xDTEs0dXI0MzlDZnVtWi1xX01ZR2IyaU8wMk9zLVFWRDNDXzJGbGRlMXp1Ni1ROHVYVkJ5MGQ?oc=5",
-   "outlet": "Investor's Business Daily",
-   "published": "2026-12-23T13:58:00Z",
-   "topic": "Rare earths"
-  },
-  {
-   "title": "Rare Earth Stocks Rise on China Export Concerns Dec 23",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE42V2RraU1feGx1VXNUamhXUlNiV2pDc2M1TjRVVGk1WmJGdTA5T1ZNTWJaYk95ZTlEWkNxMERIMXBpNUFSSDlIOUloT0QwemFsdWI3UnNXVk9qSFBD?oc=5",
-   "outlet": "Peradaban.id",
-   "published": "2026-12-23T13:48:07Z",
-   "topic": "Rare earths"
-  },
-  {
-   "title": "China fines 2 Japanese companies for violating export restrictions on gallium",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYk85M1hwdkFSZ1NxLXhOd1dtN0J6RlpJNlFjREZDb0ZFQ1hBeENNQ3F5Q3lGLXR5R2dDR1NFYldvbWJoN2F0dl9CYktUQTVlU3J1YjRoWXNTN01hUDdoQWhmR04xZkhSMzYzR0JlUU5DQWZlOUk4cnowbFI1UEZaV2F2MWVTNklZQkp1R19Bc2ZMbnFhZ2VvNk95dDdBTmR3ZWhXZGtKNTBNc3ZIalRpd2tKakdENHFfeHUwdy02S2dqTU5TYm9RSQ?oc=5",
-   "outlet": "Anadolu Ajansı",
-   "published": "2026-12-23T13:37:13Z",
-   "topic": "Minor metals"
-  },
-  {
-   "title": "Why Rare Earth Stocks Are Rising: MP Materials Jumps 14%. Is a China Export Ban Next?",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORVlZWmhUTUxtblhFOVdTVUN0XzhxR1lmYy1ldnBjaTNsWERiOVNqSWpYOWJQYnppOVYzUS1nd2pVcXRad25oRVZsci00RS1hVHk0OG9Faks5b29TaDI4ZFpkdHRxMmE2WGVqbm9iRGg3a3JlX0RpczJkclA0VWhFNGhfQkRVQW9LVTJCYlRBRnFmNEdHdTdlbGVPZw?oc=5",
-   "outlet": "Admirals",
-   "published": "2026-12-23T13:33:35Z",
-   "topic": "Rare earths"
-  },
-  {
-   "title": "China weighs wider rare-earth export curbs in response to US chip bill",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPU2R2SnlJbHZOTTlNNVpaTWVrWUkzNk1FWWR6QVJLcjhqbnNjME1wMjVVeEctUTV1OWliOGc3dXdBZXc5MWNIQUNLR09Fbjk2cmswMnU1VmNvdUZfd1JnVjRiOXhRYnYxTUFFY2V3LWdwZjRLdUxkWFZWRjMyRG5KVUlVS3Y3S3UxZTlpSzZCQ1dDRXJONkN0QzRnSk13MHgtZTNOR0VFOUZDUQ?oc=5",
-   "outlet": "Minute Mirror",
-   "published": "2026-12-23T13:31:29Z",
-   "topic": "Rare earths"
-  },
-  {
-   "title": "Infineon introduces next-generation medium-voltage gallium nitride product portfolio",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNF9yckplU2NXR1RDSnlMcWZINmZONl9Vbm5pdWt2UXJickU0UGk3Mm1KVVRldG1US2YtQ3VndFRjWDZHT1I0S1ZhcGFlOGs3Q3Y1Vl93Q1dYTTJweTdjN2RPdnBwQ29tYThTYUhWRFh2eTlRREI3TEJBa0E1QW5CRGViejdOMUg4MkxoZ0hmM3ZOY19adlJld2RjN1J1Y2ZPU182M2Z5VVhBSVBBeVJLdVFaaWFnRzRPNnprTmRpMURRYWgtcVo3X3hiS0QtWFhKbVVManpjOWdGVnppS0Nr?oc=5",
-   "outlet": "Gasgoo",
-   "published": "2026-12-23T12:24:30Z",
-   "topic": "Minor metals"
-  },
-  {
-   "title": "China Reportedly Weighs Rare Earth Export Ban As Trump Expresses Doubts About AI Chip Bill",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUUlyRXdVZ3lVR3FrM280TEJ4WVJ2eHdhclFWQXpyUk9TcEhMMmVQc01hZEczWXY5TmxYQ0xfRTRJZzc0a2NvTGczS1hjSGpXcmRBdGJRcHA4ZHpNVDFuYjQ3WUlEY2hVc2FtNDU1LWUyNGZ0OFpmRkNEMUh5RnhQOXpnTjZ5d2dQSGp3bkpBTm5kdzByOGRFWjlDQzlveUlNLWNqXzNHb3hTaVBCSXZ6T0F6YTgtd2R2NVM1bmwzWGVVQTNHRE5HSlpBRXRUVjN4VHRkU1JfVQ?oc=5",
-   "outlet": "Forbes Middle East",
-   "published": "2026-12-23T12:16:05Z",
    "topic": "Rare earths"
   }
  ]
