@@ -1,6 +1,6 @@
 {
  "_note": "Cracks are computed: futures price per gallon x 42 minus Brent futures, per barrel. Not a refiner margin. Source: ICE and NYMEX via Yahoo Finance.",
- "_updated": "2026-12-24T23:22Z",
+ "_updated": "2026-12-25T11:58Z",
  "cracks": {
   "asof": "2026-12-24T18:44:59Z",
   "brent": 88.22,
@@ -30,7 +30,7 @@
     49.01,
     49.79,
     47.38,
-    44.95
+    41.92
    ],
    "gasoline": [
     7.97,
@@ -53,7 +53,7 @@
     13.15,
     11.24,
     13.39,
-    13.52
+    10.76
    ]
   },
   "source": "ICE (Brent), NYMEX (ULSD, RBOB) via Yahoo Finance",
@@ -84,7 +84,8 @@
    71.694,
    68.42,
    70.093,
-   66.506
+   66.506,
+   63.84
   ],
   "source": "ICE Endex via Yahoo Finance",
   "url": "https://finance.yahoo.com/quote/TTF=F"
@@ -93,7 +94,7 @@
   "price": 3.12,
   "unit": "$ per MMBtu",
   "asof": "2026-12-24T18:44:59Z",
-  "chg": -11.8,
+  "chg": -9.26,
   "series": [
    3.269,
    3.491,
@@ -115,29 +116,29 @@
    3.499,
    3.579,
    3.543,
-   3.125
+   3.444
   ],
   "source": "NYMEX via Yahoo Finance",
   "url": "https://finance.yahoo.com/quote/NG=F"
  },
  "vlsfo": {
-  "price": 795.5,
+  "price": 788.5,
   "unit": "$ per tonne",
-  "asof": "2026-12-23T00:00:00Z",
+  "asof": "2026-12-24T00:00:00Z",
   "source": "Ship & Bunker",
   "url": "https://shipandbunker.com/prices/emea/me/ae-fjr-fujairah"
  },
  "hsfo": {
-  "price": 561.5,
+  "price": 565.0,
   "unit": "$ per tonne",
-  "asof": "2026-12-23T00:00:00Z",
+  "asof": "2026-12-24T00:00:00Z",
   "source": "Ship & Bunker",
   "url": "https://shipandbunker.com/prices/emea/me/ae-fjr-fujairah"
  },
  "mgo": {
-  "price": 1313.0,
+  "price": 1305.0,
   "unit": "$ per tonne",
-  "asof": "2026-12-23T00:00:00Z",
+  "asof": "2026-12-24T00:00:00Z",
   "source": "Ship & Bunker",
   "url": "https://shipandbunker.com/prices/emea/me/ae-fjr-fujairah"
  }
