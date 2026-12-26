@@ -1,35 +1,27 @@
 {
   "_note": "Written by gie_update.py from GIE AGSI. gas_day is the source's own day, not the date this file was written.",
-  "_updated": "2026-12-25T15:09:05Z",
+  "_updated": "2026-12-26T14:26:28Z",
   "source": {
     "name": "GIE AGSI",
     "url": "https://agsi.gie.eu/",
     "note": "EU aggregate of member-state storage operator data; revised by GIE after first publication."
   },
   "eu": {
-    "gas_day": "2026-12-23",
-    "full_pct": 54.78,
-    "gas_in_storage_twh": 620.2815,
+    "gas_day": "2026-12-24",
+    "full_pct": 54.74,
+    "gas_in_storage_twh": 619.8779,
     "working_gas_volume_twh": 1132.3616,
-    "injection_gwh": 1029.22,
-    "withdrawal_gwh": 2991.2,
+    "injection_gwh": 2429.04,
+    "withdrawal_gwh": 2453.5,
     "status": "E",
     "year_earlier": {
-      "gas_day": "2025-12-23",
-      "full_pct": 66.08
+      "gas_day": "2025-12-24",
+      "full_pct": 65.67
     },
-    "vs_year_earlier_pts_computed": -11.3,
-    "avg_prior_5y_full_pct_computed": 73.26,
-    "vs_avg_prior_5y_pts_computed": -18.48,
+    "vs_year_earlier_pts_computed": -10.93,
+    "avg_prior_5y_full_pct_computed": 73.05,
+    "vs_avg_prior_5y_pts_computed": -18.31,
     "seasonal": [
-      {
-        "gas_day": "2025-12-23",
-        "full_pct": 66.08,
-        "prior_year_pct": 75.3,
-        "range_5y_min": 55.01,
-        "range_5y_max": 86.96,
-        "range_5y_mean_computed": 75.54
-      },
       {
         "gas_day": "2025-12-24",
         "full_pct": 65.67,
@@ -2928,7 +2920,7 @@
       },
       {
         "gas_day": "2026-12-21",
-        "full_pct": 55.24,
+        "full_pct": 55.21,
         "prior_year_pct": 66.89,
         "range_5y_min": 56.4,
         "range_5y_max": 87.25,
@@ -2936,7 +2928,7 @@
       },
       {
         "gas_day": "2026-12-22",
-        "full_pct": 54.95,
+        "full_pct": 54.91,
         "prior_year_pct": 66.48,
         "range_5y_min": 55.62,
         "range_5y_max": 87.08,
@@ -2944,18 +2936,22 @@
       },
       {
         "gas_day": "2026-12-23",
-        "full_pct": 54.78,
+        "full_pct": 54.74,
         "prior_year_pct": 66.08,
         "range_5y_min": 55.01,
         "range_5y_max": 86.96,
         "range_5y_mean_computed": 73.26
+      },
+      {
+        "gas_day": "2026-12-24",
+        "full_pct": 54.74,
+        "prior_year_pct": 65.67,
+        "range_5y_min": 54.66,
+        "range_5y_max": 86.91,
+        "range_5y_mean_computed": 73.05
       }
     ],
     "series": [
-      {
-        "gas_day": "2026-08-26",
-        "full_pct": 63.81
-      },
       {
         "gas_day": "2026-08-27",
         "full_pct": 64.09
@@ -3422,15 +3418,19 @@
       },
       {
         "gas_day": "2026-12-21",
-        "full_pct": 55.24
+        "full_pct": 55.21
       },
       {
         "gas_day": "2026-12-22",
-        "full_pct": 54.95
+        "full_pct": 54.91
       },
       {
         "gas_day": "2026-12-23",
-        "full_pct": 54.78
+        "full_pct": 54.74
+      },
+      {
+        "gas_day": "2026-12-24",
+        "full_pct": 54.74
       }
     ]
   }
