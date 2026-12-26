@@ -1,6 +1,6 @@
 {
   "_note": "Written by news_feed.py. Headlines, links and times belong to the named outlets; Contango adds no analysis. Inclusion is not endorsement or verification.",
-  "_updated": "2026-12-26T18:47:11Z",
+  "_updated": "2026-12-26T23:35:38Z",
   "sources": [
     {
       "id": "aljazeera",
@@ -18,8 +18,8 @@
       "origin": "US",
       "status": "ok",
       "feed_used": "https://rss.nytimes.com/services/xml/rss/nyt/MiddleEast.xml",
-      "items_seen": 28,
-      "items_kept": 12,
+      "items_seen": 30,
+      "items_kept": 13,
       "error": null
     },
     {
@@ -29,7 +29,7 @@
       "status": "ok",
       "feed_used": "https://news.google.com/rss/search?q=site%3Areuters.com+%28Hormuz+OR+Iran+OR+%22Red+Sea%22+OR+Houthi+OR+%22Persian+Gulf%22+OR+%22Bab+el-Mandeb%22+OR+OPEC+OR+Saudi+OR+Iraq%29+when%3A2d&hl=en-US&gl=US&ceid=US:en",
       "items_seen": 100,
-      "items_kept": 8,
+      "items_kept": 11,
       "error": null
     },
     {
@@ -38,7 +38,7 @@
       "origin": "Iran",
       "status": "ok",
       "feed_used": "https://news.google.com/rss/search?q=site%3Atasnimnews.ir+%28Hormuz+OR+Gulf+OR+oil+OR+sanctions+OR+navy%29+when%3A2d&hl=en-US&gl=US&ceid=US:en",
-      "items_seen": 20,
+      "items_seen": 21,
       "items_kept": 15,
       "error": null
     },
@@ -100,6 +100,52 @@
   ],
   "items": [
     {
+      "t": "2026-12-26T20:45:09Z",
+      "source": "nyt",
+      "source_name": "The New York Times",
+      "origin": "US",
+      "title": "Two Killed in Houthi Attack on Saudi Capital, Authorities Say",
+      "url": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html",
+      "tags": [
+        "red_sea",
+        "gulf"
+      ]
+    },
+    {
+      "t": "2026-12-26T20:22:46Z",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "origin": "Qatar",
+      "title": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss",
+      "tags": [
+        "gulf"
+      ]
+    },
+    {
+      "t": "2026-12-26T19:41:40Z",
+      "source": "reuters",
+      "source_name": "Reuters",
+      "origin": "UK",
+      "title": "Iraq puts security forces on highest alert after militia threat",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLXV0V3huN1N0cWVfNklNNnVPd0hjTWNGdldyd1I5TDQ4aEpqbEJhVGtfRXBRbG5IbHdsaWttQVo0VUpzU0dENUxqSFBMcU1UVTkyOXVJbGptVkdET2RGSXlHMkwySnZSbzNHa2x2MnZ4Q0xDSDZISVE4bzh3QkQwRmpoakMzdUlRcm5kLWl1SGxGSDNYeFNRVUluRHJBVnowajdqLXdHZEZkSUI1X1JVZzhILXBmVy1pb1E?oc=5",
+      "tags": [
+        "gulf"
+      ]
+    },
+    {
+      "t": "2026-12-26T18:51:15Z",
+      "source": "nyt",
+      "source_name": "The New York Times",
+      "origin": "US",
+      "title": "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate",
+      "url": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
+      "tags": [
+        "iran",
+        "gulf"
+      ]
+    },
+    {
       "t": "2026-12-26T17:11:21Z",
       "source": "reuters",
       "source_name": "Reuters",
@@ -108,17 +154,6 @@
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA?oc=5",
       "tags": [
         "red_sea"
-      ]
-    },
-    {
-      "t": "2026-12-26T17:11:03Z",
-      "source": "reuters",
-      "source_name": "Reuters",
-      "origin": "UK",
-      "title": "Iraq puts security forces on highest alert after militia threat",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLXV0V3huN1N0cWVfNklNNnVPd0hjTWNGdldyd1I5TDQ4aEpqbEJhVGtfRXBRbG5IbHdsaWttQVo0VUpzU0dENUxqSFBMcU1UVTkyOXVJbGptVkdET2RGSXlHMkwySnZSbzNHa2x2MnZ4Q0xDSDZISVE4bzh3QkQwRmpoakMzdUlRcm5kLWl1SGxGSDNYeFNRVUluRHJBVnowajdqLXdHZEZkSUI1X1JVZzhILXBmVy1pb1E?oc=5",
-      "tags": [
-        "gulf"
       ]
     },
     {
@@ -131,18 +166,6 @@
       "tags": [
         "hormuz",
         "iran"
-      ]
-    },
-    {
-      "t": "2026-12-26T16:53:01Z",
-      "source": "nyt",
-      "source_name": "The New York Times",
-      "origin": "US",
-      "title": "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate",
-      "url": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
-      "tags": [
-        "iran",
-        "gulf"
       ]
     },
     {
@@ -223,15 +246,14 @@
       ]
     },
     {
-      "t": "2026-12-26T12:38:46Z",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "origin": "Qatar",
-      "title": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
-      "url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
+      "t": "2026-12-26T12:35:56Z",
+      "source": "reuters",
+      "source_name": "Reuters",
+      "origin": "UK",
+      "title": "Reuters Iran Briefing",
+      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNVlFjOUxPQUhINmJXQ1dXblBsQ0N5RTREMmxwOXE2eXZRVUh2bE1yZGNNTk91dGhUV3hYblF0Q1VUR1JESkpVMkkxTjEwUzdwaDdTMjVuT0ptSGUwOTR6aXNYWmJJaWFpSmdWSTROR2s4S1ZBdkF6dXVmWFRzXzhyQk95eFRKZGpvN0hSQVdvb2lOdGFNQ2pyclVLTW5wVFdZUk9OdWY1QVp3YWpZSXZ5Y0plUmRBTW8tTkVMbGUwN09Femx3SnJUT0ZEeDl2LUE0dU1CX0tGaDJ5d1JsWnJPOVYtaFFNRTBjQTJGTTZ0YXhRSkxIdjB4WlRXZW9wdmlwS0lGbklLRU41aXNqTkN1ZDJwMVBTZEFZQ3lNcmFBc3o4VVF5R3JwYg?oc=5",
       "tags": [
-        "iran",
-        "gulf"
+        "iran"
       ]
     },
     {
@@ -333,6 +355,17 @@
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPd3lzb1BDM3hUaTdUYzNMZmxiRG5MVnE5dFpYOEEtM1kxcm9VNzhtTlNPTE5UaFdIU1lHNXM5WFJ2a0FCRWszN2tDVjlZLWJwVExERGtZcVVGRmZoWG5kQVBXLXlsbm9TbGNBaDZwdlRmNFp2OHRTWnJ5Yk1oUHRuSEhWbXozSmgtMWpCZ1NNY3h6VXNrNzZnZFpPUlZvWGNKTzFKUDJERTA?oc=5",
       "tags": [
         "gulf"
+      ]
+    },
+    {
+      "t": "2026-12-26T02:05:25Z",
+      "source": "almayadeen",
+      "source_name": "Al Mayadeen",
+      "origin": "Lebanon",
+      "title": "Tags #Iranian frozen funds",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1SNkZaRXBuZUp0X1BNUUpIWHhuN3BUaW9hdXFWdVQ5dGt4a1RjUVpDdDJ6TlVublY5QUNYYTZfWXBra21QQUYyU1dVMjgyZi1vTUVUZnNaTl8xUlV3Z0JvRmhyVDQ5TWVwNXZBSg?oc=5",
+      "tags": [
+        "iran"
       ]
     },
     {
@@ -538,6 +571,17 @@
       ]
     },
     {
+      "t": "2026-12-25T09:41:47Z",
+      "source": "reuters",
+      "source_name": "Reuters",
+      "origin": "UK",
+      "title": "Saudi Manpower Solutions Company SCJSC (1834.SE) | Stock Price & Latest News",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE95aDI1MllEZjJURWFya2hQWUtBcW9uOVN1VVpPeGZhekoxa1VNTjBMZmVVRU1QbGYyRTdLWWp6bVB2TW12ZFAtUVl2MGFTNHRDMDd1a3pxMUJaeFFpOHpBTEp2UkktVmFw?oc=5",
+      "tags": [
+        "gulf"
+      ]
+    },
+    {
       "t": "2026-12-25T09:25:04Z",
       "source": "tasnim",
       "source_name": "Tasnim News Agency",
@@ -670,23 +714,23 @@
       ]
     },
     {
+      "t": "2026-12-24T23:58:33Z",
+      "source": "reuters",
+      "source_name": "Reuters",
+      "origin": "UK",
+      "title": "iShares MSCI Saudi Arabia Capped UCITS ETF USD D (IUSW.DE) | Stock Price & Latest News",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51SEpoNXk5XzQtcnJMbkhROVBfbUNES0N2eHdqSm1KdHI5UlMzdGwyc0YzWGZpbHhnaC1UMjZTZG82Sng0OURJZ1JCTXhyaVliNHo3N0NLdnEzVXczSDJ1WXBUdGF2MUhwTHF6OQ?oc=5",
+      "tags": [
+        "gulf"
+      ]
+    },
+    {
       "t": "2026-12-24T23:42:21Z",
       "source": "reuters",
       "source_name": "Reuters",
       "origin": "UK",
       "title": "Five killed in Iraq militia incident, cause disputed",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcDdCdGVPUkI3ejV6QTI2NWVxU0s0cXBnZEx0QklJdjU0ZzE5NmxvY29MNFdSRGpiZHIzLXJrYnlVRl9Mb3BRNkxfeUdHMEc0R2tRY0lxQ2dOUlJwZWRLSEdkODV2WFFFa3lrS3dmcFI0bGQ1YUdLVFVVMzJTZDA4ZVBneGh5ZzdiU25DeThMalBydWVnTWhtTEpuWm5Rd1VvS0hOeQ?oc=5",
-      "tags": [
-        "gulf"
-      ]
-    },
-    {
-      "t": "2026-12-24T21:29:50Z",
-      "source": "almayadeen",
-      "source_name": "Al Mayadeen",
-      "origin": "Lebanon",
-      "title": "Shipowners refuse UAE Fujairah port calls over war risks",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOS281WWZoZEx1RGdnRU1CVDJCTThCOHd0X2FlZHJHTHNoRzhUTVlsMFlCM0pqSl9zTlBfdVBxS3lheFc4MnVwNTBGZjBpUHo3S2NpNEZQV1g3czBxMERMWjRIMjlUcGQySzlxREtTQ3FIYnAyeHJ4REhDN0Q2RkxSRDQwVGlOMm5ZX1hMOXM4R2k0emVqWFhVbTZBQU1OT1hwamc?oc=5",
       "tags": [
         "gulf"
       ]
