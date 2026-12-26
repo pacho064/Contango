@@ -1,6 +1,6 @@
 {
   "_note": "Written by news_feed.py. Headlines, links and times belong to the named outlets; Contango adds no analysis. Inclusion is not endorsement or verification.",
-  "_updated": "2026-12-25T23:52:57Z",
+  "_updated": "2026-12-26T05:41:17Z",
   "sources": [
     {
       "id": "aljazeera",
@@ -9,7 +9,7 @@
       "status": "ok",
       "feed_used": "https://www.aljazeera.com/xml/rss/all.xml",
       "items_seen": 25,
-      "items_kept": 4,
+      "items_kept": 5,
       "error": null
     },
     {
@@ -18,7 +18,7 @@
       "origin": "US",
       "status": "ok",
       "feed_used": "https://rss.nytimes.com/services/xml/rss/nyt/MiddleEast.xml",
-      "items_seen": 25,
+      "items_seen": 24,
       "items_kept": 11,
       "error": null
     },
@@ -29,7 +29,7 @@
       "status": "ok",
       "feed_used": "https://news.google.com/rss/search?q=site%3Areuters.com+%28Hormuz+OR+Iran+OR+%22Red+Sea%22+OR+Houthi+OR+%22Persian+Gulf%22+OR+%22Bab+el-Mandeb%22+OR+OPEC+OR+Saudi+OR+Iraq%29+when%3A2d&hl=en-US&gl=US&ceid=US:en",
       "items_seen": 100,
-      "items_kept": 8,
+      "items_kept": 9,
       "error": null
     },
     {
@@ -39,7 +39,7 @@
       "status": "ok",
       "feed_used": "https://news.google.com/rss/search?q=site%3Atasnimnews.ir+%28Hormuz+OR+Gulf+OR+oil+OR+sanctions+OR+navy%29+when%3A2d&hl=en-US&gl=US&ceid=US:en",
       "items_seen": 16,
-      "items_kept": 14,
+      "items_kept": 13,
       "error": null
     },
     {
@@ -49,7 +49,7 @@
       "status": "ok",
       "feed_used": "https://news.google.com/rss/search?q=site%3Aalmayadeen.net+%28Hormuz+OR+Iran+OR+%22Red+Sea%22+OR+Houthi+OR+%22Persian+Gulf%22+OR+%22Bab+el-Mandeb%22+OR+OPEC+OR+Saudi+OR+Iraq%29+when%3A2d&hl=en-US&gl=US&ceid=US:en",
       "items_seen": 100,
-      "items_kept": 25,
+      "items_kept": 24,
       "error": null
     },
     {
@@ -58,8 +58,8 @@
       "origin": "US",
       "status": "ok",
       "feed_used": "https://news.google.com/rss/search?q=site%3Acriticalthreats.org+%22Iran+Update%22+when%3A7d&hl=en-US&gl=US&ceid=US:en",
-      "items_seen": 7,
-      "items_kept": 5,
+      "items_seen": 6,
+      "items_kept": 4,
       "error": null
     }
   ],
@@ -99,6 +99,51 @@
     }
   ],
   "items": [
+    {
+      "t": "2026-12-26T01:01:03Z",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "origin": "Qatar",
+      "title": "Iranians mark Christmas amid war and economic hardship",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2026-12-26T00:34:22Z",
+      "source": "reuters",
+      "source_name": "Reuters",
+      "origin": "UK",
+      "title": "Iran-backed Iraq militia says it attacked US base in Kuwait",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ?oc=5",
+      "tags": [
+        "iran",
+        "gulf"
+      ]
+    },
+    {
+      "t": "2026-12-26T00:28:49Z",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "origin": "Qatar",
+      "title": "Iraqi Christians mark Christmas in Qaraqosh a decade after ISIL",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_iraqi-christians-mark-christmas-decade-after-isil-251226?traffic_source=rss",
+      "tags": [
+        "gulf"
+      ]
+    },
+    {
+      "t": "2026-12-26T00:00:00Z",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "origin": "Qatar",
+      "title": "Iran war live: Tehran sees no serious US moves on ceasefire talks",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
+      "tags": [
+        "iran"
+      ]
+    },
     {
       "t": "2026-12-25T22:56:26Z",
       "source": "nyt",
@@ -144,18 +189,6 @@
       ]
     },
     {
-      "t": "2026-12-25T20:32:24Z",
-      "source": "reuters",
-      "source_name": "Reuters",
-      "origin": "UK",
-      "title": "Iran-backed Iraq militia says it attacked US base in Kuwait",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ?oc=5",
-      "tags": [
-        "iran",
-        "gulf"
-      ]
-    },
-    {
       "t": "2026-12-25T20:21:17Z",
       "source": "almayadeen",
       "source_name": "Al Mayadeen",
@@ -175,28 +208,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
       "tags": [
         "iran"
-      ]
-    },
-    {
-      "t": "2026-12-25T18:18:20Z",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "origin": "Qatar",
-      "title": "How is Iran exporting oil despite the US naval blockade?",
-      "url": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss",
-      "tags": [
-        "iran"
-      ]
-    },
-    {
-      "t": "2026-12-25T17:51:58Z",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "origin": "Qatar",
-      "title": "Air strike hits Yemen fuel port as Houthis claim gains in Taiz",
-      "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
-      "tags": [
-        "red_sea"
       ]
     },
     {
@@ -275,6 +286,17 @@
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONE4yWlpQS1pzcmNKME96aERmNHRKSzNuUElrY0ZMdWFiVXkzRXE2YlJaazctWlplQzFxRzBmR1hUbkR5QjVFSU0xNm52ajJnU2dWcXVFR2RhOXUxc0NjMjBUbEE3c1F1MTRvek9HekJLNURoNEVfVG96UXQ2S2N0SEtkdTBMcGxPMVhsSk1uMk5CYU9HOHVod01TNkZyLTQwVE9JcEdLR3U?oc=5",
       "tags": [
         "iran"
+      ]
+    },
+    {
+      "t": "2026-12-25T12:46:58Z",
+      "source": "reuters",
+      "source_name": "Reuters",
+      "origin": "UK",
+      "title": "UAE markets subdued as US interest rate expectations weigh",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbzBjXzNIZW9QSDhKMFc4aFRQSlYwRm5rdXE5dVJYQ09WN19aVWd3dm0zYVpqQlFvd3ZWUHpMdEc5UnRCYnJiMnlwcm4zWFZVRjZFcFFJM0dVYjh6WFpUUXNqY2dqeWJVZmFTMWFZSFA1WmhWWFRnQTlTRFZuMDhxV2dPQmtzRmVwald4a2p2S1JVOVZEMnc0bVFjVXVpSHI5VWJjeEpGenQzVmUya0E?oc=5",
+      "tags": [
+        "gulf"
       ]
     },
     {
@@ -555,6 +577,17 @@
       ]
     },
     {
+      "t": "2026-12-24T13:21:38Z",
+      "source": "reuters",
+      "source_name": "Reuters",
+      "origin": "UK",
+      "title": "Most Gulf shares little changed as investors eschew risk",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYlI1WTQ0X0dETVRMdmhkUjFpWm0xRFlnV2J3R2hwRGRQcGpIU1lYT2xNajJNLTJRVkZkbU5ieDRFQnNKZWpMaS1aeDZBUVdzWnpiSEEzUXFwV2ZYRngxZkVQbTROYXQ5MllfSmR0YVF4WC1PZzZHUWs1WHk2VF9yTE1hMW5zblVJMFBHellOajV4bVNQTWdQeXpxNjRQdXFKck9ndFdGV19xbUZRbVhWQWc2ZFIwaUFNeGx3aDlCSU53aE9zcExrWnlJMWE?oc=5",
+      "tags": [
+        "gulf"
+      ]
+    },
+    {
       "t": "2026-12-24T12:55:57Z",
       "source": "almayadeen",
       "source_name": "Al Mayadeen",
@@ -651,39 +684,6 @@
       "origin": "Lebanon",
       "title": "Tags #saudi attacks on yemen",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Pazkxb0xiVUowNV92bk5WU2xKekYtX1p0cFg5ZUxmVGc0X0NkaDNGRHJnUXNvdThZZ1FqcWZnZFlwTDBVR2R2ckdDNm5sQ3pzSUFsYzM0Sl9qNS1FTUFQZVFTTXdCWXdpc0tvckxub3NfZw?oc=5",
-      "tags": [
-        "gulf"
-      ]
-    },
-    {
-      "t": "2026-12-24T05:39:14Z",
-      "source": "tasnim",
-      "source_name": "Tasnim News Agency",
-      "origin": "Iran",
-      "title": "Four More Tankers Strike Sea Mines in Strait of Hormuz",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWEZaS0tpNmp1djlhZVBzNW5LaWJfTFdZLTIyNkJfN2E0bGhIeXByR0JfNy1kTUc3YnJXbjM1enBIUmtMNU5KSFFwaDB4eFdHTGNVbG00cGdRLVVwSjBfV005dU1QNWllWE5zcGthVWt0WXRVS083eEFKN1lhWXRsTllTcVVObm1XREs3NXVzV0hkbUd0OHFUT0FzdFdlQk5oaFdld0FuTlRZMEnSAbABQVVfeXFMTXBSQmVOLUs2M1BRS3JtMU5OYUU2V3J1dHdiUXRPZXlmQ1pURHRseGN3Z2RlQjdjRE9tRU5Ra2hpeDRPZUFjbE0tUUw3NnZuMTdMYUVFbkVjS2N2YW01OXQ5X2FlTk5lWWh1V1JiQ3Z4OENVTElpUXllOXlKSUZKbVdQMTk3MFN3UmVRT1dMLWh1UzhoaDJqQ1lya2NyMW05eFhTOGc0d3h3UGVXaTZiTlM?oc=5",
-      "tags": [
-        "hormuz"
-      ]
-    },
-    {
-      "t": "2026-12-24T02:23:31Z",
-      "source": "almayadeen",
-      "source_name": "Al Mayadeen",
-      "origin": "Lebanon",
-      "title": "YAF strike Yanbu, Riyadh refineries in response to Saudi aggression",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYkF3ampYQmNqcEhUNXdpZVUwUjQ4czlldDRIWWpoSHc1NlFEd0dLb3JSLTVzdllmYVJiUV91bHZmWHlMM0hLaFdiSjljN3dfeFlyRVFkalgtQnA4bW0teTgyLUo2Mmc2aktIYllnTnExVUt0Z3RPeGNZaEhzN2QydWxkM05BcHNTZ3FLTml5QS1FWTk1VnB4bF8td0VVOUdjQlNXY2ZDN1I?oc=5",
-      "tags": [
-        "gulf"
-      ]
-    },
-    {
-      "t": "2026-12-24T01:00:52Z",
-      "source": "reuters",
-      "source_name": "Reuters",
-      "origin": "UK",
-      "title": "Bahrain says threat has passed after issuing security alert",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeG1vMEFsbm53TUFmdFpZalhFa0t5djNrTXZaRDk5a0JnUWNZZU1NMWVnZmM2cFNCQ0R1ZE54a1Fxa2RPZVFiZ2ViSkZwVWFnX3Itd0tDQVRDMFBEWE9BbnNwb2g2MUphOFFBb0x5YmJQN1dRS2dKLXliM2xuRlQxbm9xam1Vdmw2cDJvdWoxNGlERGtFVWVRekRRTU9aaW9jdl91Z3FFdEVJMXd2c2lmYWNmOA?oc=5",
       "tags": [
         "gulf"
       ]
