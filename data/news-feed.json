@@ -1,6 +1,6 @@
 {
   "_note": "Written by news_feed.py. Headlines, links and times belong to the named outlets; Contango adds no analysis. Inclusion is not endorsement or verification.",
-  "_updated": "2026-12-27T05:30:59Z",
+  "_updated": "2026-12-27T13:01:38Z",
   "sources": [
     {
       "id": "aljazeera",
@@ -9,7 +9,7 @@
       "status": "ok",
       "feed_used": "https://www.aljazeera.com/xml/rss/all.xml",
       "items_seen": 25,
-      "items_kept": 3,
+      "items_kept": 2,
       "error": null
     },
     {
@@ -38,8 +38,8 @@
       "origin": "Iran",
       "status": "ok",
       "feed_used": "https://news.google.com/rss/search?q=site%3Atasnimnews.ir+%28Hormuz+OR+Gulf+OR+oil+OR+sanctions+OR+navy%29+when%3A2d&hl=en-US&gl=US&ceid=US:en",
-      "items_seen": 17,
-      "items_kept": 13,
+      "items_seen": 13,
+      "items_kept": 8,
       "error": null
     },
     {
@@ -49,7 +49,7 @@
       "status": "ok",
       "feed_used": "https://news.google.com/rss/search?q=site%3Aalmayadeen.net+%28Hormuz+OR+Iran+OR+%22Red+Sea%22+OR+Houthi+OR+%22Persian+Gulf%22+OR+%22Bab+el-Mandeb%22+OR+OPEC+OR+Saudi+OR+Iraq%29+when%3A2d&hl=en-US&gl=US&ceid=US:en",
       "items_seen": 100,
-      "items_kept": 25,
+      "items_kept": 23,
       "error": null
     },
     {
@@ -58,7 +58,7 @@
       "origin": "US",
       "status": "ok",
       "feed_used": "https://news.google.com/rss/search?q=site%3Acriticalthreats.org+%22Iran+Update%22+when%3A7d&hl=en-US&gl=US&ceid=US:en",
-      "items_seen": 7,
+      "items_seen": 6,
       "items_kept": 4,
       "error": null
     }
@@ -100,12 +100,89 @@
   ],
   "items": [
     {
-      "t": "2026-12-27T00:00:00Z",
+      "t": "2026-12-27T12:30:09Z",
+      "source": "reuters",
+      "source_name": "Reuters",
+      "origin": "UK",
+      "title": "Iraq appoints new navy and air defence commanders amid heightened security alert",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZmI5a3N5N0tnNWFRUFBBNDc2YTJ0M0pwQ2R5emZZZ196ZkZhVHM1QUwzME5qWUthWjJvMzA5c3Q0ekpERzdUY3psRzAzTzdIck9fdllOcnpEQk9fRFJ4VzhHY0hXRGhxRGRKaC12UXlnekxyNUFKSUswY19CRUxETzlqTEd4UURDSG8yOWpJN3hDOXJhRVpGdUdRckdSejF5akxMa3h4MWw0RGE1cGwxdW9XYnpOSkZPU0JpTUJpVmtrdUhBa3M2bTN3?oc=5",
+      "tags": [
+        "gulf"
+      ]
+    },
+    {
+      "t": "2026-12-27T11:50:09Z",
+      "source": "reuters",
+      "source_name": "Reuters",
+      "origin": "UK",
+      "title": "Iran prioritises military spending as war squeezes finances",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTkxWY0NoRERBWTNEMUtzVVRWZjZJTXVQMUJaZDdyR1psYWZLdGJobUV4T1o0NURUelk1Q3Q0dkYwTFo3SXZYMWU4UFV3NDE5SXptLVRrWFA2TkNWZHBXZnhyT2FIZVh3QXR1Rk1hWUtnU29DTFlKNjM4Vml4SUVGcVRIUGp5cGpBV3dydGdvWlpSdW9NM0pXUjdxWXZ1cGZjRHhtdTZRV19CQUtZWGQ4?oc=5",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2026-12-27T11:11:06Z",
       "source": "aljazeera",
       "source_name": "Al Jazeera",
       "origin": "Qatar",
-      "title": "Iran war live: Israel kills Hezbollah chief of staff in strike near Beirut",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
+      "title": "‘You think things can’t get worse’: Iran’s civilians endure tumultuous year",
+      "url": "https://www.aljazeera.com/news/2026/12/27/you-think-things-cant-get-worse-irans-civilians-endure-tumultuous-year?traffic_source=rss",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2026-12-27T10:57:42Z",
+      "source": "tasnim",
+      "source_name": "Tasnim News Agency",
+      "origin": "Iran",
+      "title": "President Submits Iran Budget Bill to Parliament",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTkp5REFHVGZRcmtKVTl6NkNjOGNXclJsRHlFWDFyNjBnQkRWdE1lVl90a3VSaTJrckFVNndLUnE1Qmx4bHcxd2ZZZzlXTzVrSTMxQmFuYTJBV1N5RGdEbVg5SVB2VnctTUhLVkJRalA3NEU1ZHo5ejZqc3BWQ1huUGVldDBJNXpiQTVKTVYzRkR6Y1pFWnFnT3JnV3FuV2JkeENr0gGoAUFVX3lxTFBEalBmVGFnUVB3Q0hQRkJLX01UMEZLTG82Wm1PWERzUk9IWXlTeXNyaDFPWnhHX05QQnVSVmpXNWdVY1JNMEZXcHJydEpPVjc5ZWFXN0IzNy1iRWdvY0tGeVN1ZmhueVNEQ3VfN1MwOHhTYW5XOU1BWWhXSGRnT003TUNlMmNwUWZDSjJ6cnFqMXN5WFVlcVIyVWZ1RG4tQkJQdVBZdlU0bA?oc=5",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2026-12-27T10:57:40Z",
+      "source": "tasnim",
+      "source_name": "Tasnim News Agency",
+      "origin": "Iran",
+      "title": "Two Tankers Catch Fire in Strait of Hormuz",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdkJpVVFwb2N2cHFTZ0RxQkx2dWZZMGV4ZTBnZ0pFQlo2WDBEQ25Pd1hYQnhaYUJSTF9MdkRZZ2huT0NPcm55QUR2VHUwMzhmYXpnMzdreUJSSlkzUFo5LUxTN3NJZ3NoNDFzdzltcGVPZjRsa3lwakhnQXBsaDlrOHZoQjR1SEtuckFoUjFMQ245SmQzVDYyLU5mQdIBoAFBVV95cUxNYzd6S0d2dFU5ekNhNzhTd2hoRU9QYzM3S3M3cW4wQTVoYUJub0JxSHZTbFBfZWg4UWFhdnZBR0doVlRVT2FuS25EWTJfbzA4SEtoZ0NyMnFubUhLM0Npcmt0dnRzZWlxMDBtT05kZ3V0TWxZekhLcmJNelNFeXFSRndHbGhFSE1MNEJNZTgzQlVfM3R5V0xRbDZIZEEyUkJC?oc=5",
+      "tags": [
+        "hormuz"
+      ]
+    },
+    {
+      "t": "2026-12-27T09:41:08Z",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "origin": "Qatar",
+      "title": "Yemen gov’t forces launch air raids on Houthi targets in several provinces",
+      "url": "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces?traffic_source=rss",
+      "tags": [
+        "red_sea"
+      ]
+    },
+    {
+      "t": "2026-12-27T07:23:36Z",
+      "source": "tasnim",
+      "source_name": "Tasnim News Agency",
+      "origin": "Iran",
+      "title": "Iran Seeks Closer Ties with Japan, Malaysia, Lithuania, Bangladesh - Politics news - Tasnim News Agency",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSGhMdUJhQlIxaTdFMUNyV3JFclFXdjJyTUYwVzRYdHVKZk1EN1d1U1FOYmxYT21CRXM3QnNvUExIU3ppdmFsVHhtN2JsbmdnWHNrZGloTjJjOUZFTEY3NEVLNmNPcG1JOVN0MlFBVS1jWm9nMTlmMTctRFhuLUZEMEZtMjM4XzNmTm5sS0xJWWFxMzlzZnpaemFsaVBNN0MxdHR0bFMtVUdnTS1aSmU3YmNyM3NZZ1k?oc=5",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2026-12-27T07:04:54Z",
+      "source": "tasnim",
+      "source_name": "Tasnim News Agency",
+      "origin": "Iran",
+      "title": "Pezeshkian Warns against Foreign Interference in Iran-Azerbaijan Relations",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQ29DZm9jdnhaazk2SVRsTWV3dk5zM1dzdFVjV0JVbFQyZGR0cXNmU09SV1U2RXVfdk1kNE5pbGN3V0ktYlRiVjhBem5OYk9ocmRjc1E5NVN1bEtMNjRtV0o2ZlBQMWF0cDBqYkl6VUxLNGpCUlAydi1LblRhWjVKVnRPWGVLY0tLU1ZaNkswc2VzRjZLOUVJcUdTbVpVUmlOUm9zcW03UWxucUtGaW1rNnNXQVdYdzZad29pa2xvZzkwczRXZnfSAcsBQVVfeXFMUFhhcnVncUhkTVM3QmJMVXFvdWxLRG9mbXVjZldjcHN4bk9KY2xhRXRxZEJUM1BNOU9sQUJQZ0ItRmRIZXBTWHloWHBsQXJ0cEhmendXVEFjeHBBUFo4T0N1Rm8zQ0RsbDROT3NuOWo3Z1lKYmw1Z2ljWVRHNjFGMVdzM1VBazdLaVFybWxYdTBpUGZrWWFJOWM0VDBlLW82eFZYV1NZVGw5UlE0NkwtLXRXVk8tWksyQlpBWW9PS3lrUUZtNUtiVC1RRWc?oc=5",
       "tags": [
         "iran"
       ]
@@ -117,17 +194,6 @@
       "origin": "UK",
       "title": "Iraq puts security forces on highest alert after militia threat",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLXV0V3huN1N0cWVfNklNNnVPd0hjTWNGdldyd1I5TDQ4aEpqbEJhVGtfRXBRbG5IbHdsaWttQVo0VUpzU0dENUxqSFBMcU1UVTkyOXVJbGptVkdET2RGSXlHMkwySnZSbzNHa2x2MnZ4Q0xDSDZISVE4bzh3QkQwRmpoakMzdUlRcm5kLWl1SGxGSDNYeFNRVUluRHJBVnowajdqLXdHZEZkSUI1X1JVZzhILXBmVy1pb1E?oc=5",
-      "tags": [
-        "gulf"
-      ]
-    },
-    {
-      "t": "2026-12-26T23:53:03Z",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "origin": "Qatar",
-      "title": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
-      "url": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know?traffic_source=rss",
       "tags": [
         "gulf"
       ]
@@ -175,17 +241,6 @@
       "url": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html",
       "tags": [
         "red_sea",
-        "gulf"
-      ]
-    },
-    {
-      "t": "2026-12-26T20:22:46Z",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "origin": "Qatar",
-      "title": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss",
-      "tags": [
         "gulf"
       ]
     },
@@ -335,17 +390,6 @@
       ]
     },
     {
-      "t": "2026-12-26T11:35:15Z",
-      "source": "reuters",
-      "source_name": "Reuters",
-      "origin": "UK",
-      "title": "From desert skies to Gulf buyers, Libya's falcons offer lifeline to hard-up workers",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQjVBdTU3OVZtT25seW9ReFEzRnA5OTFwb1RFVklPc05oUC1RekRkZXhiY2thUkg1VHc4SlpScXNsOWJsZ3Rja1Z6R0pHVnY2UUNtMlZyalppNDd3N2E3LUE1NEhrcnFIS1ZHakJhUFRSZ3dVZ2IyWEowTDlUdGFaS19YUWV1a0plaVRnMnBjWHlNNGN6S280c24tYTZmbS1pZTBmN3VTRFh4R2tNODlGV01fZVR2eE93TXk4d1B5Z3N4Zw?oc=5",
-      "tags": [
-        "gulf"
-      ]
-    },
-    {
       "t": "2026-12-26T10:54:41Z",
       "source": "tasnim",
       "source_name": "Tasnim News Agency",
@@ -387,6 +431,17 @@
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSXlNYUdqbjBkbEtuZkpXZGFnaWpaR0lYWGU5ZHdXRDVacjNITzFvQlFTNE5KR1M3WkowYUlUbzNFcmNwRmNlbkJzdW5CSnJwbjZiclRzQWRqeHhKcXVzS2xNNXFBVE1RWTJpRkppT1dMYldpWG5jZUUxZGZPMzNvQ1JlM2ljOV90OVAtX3I2UlktQWlYY1h2VHF4YUVJalJtSFZQY0ZGSXk?oc=5",
       "tags": [
         "iran",
+        "gulf"
+      ]
+    },
+    {
+      "t": "2026-12-26T07:03:00Z",
+      "source": "reuters",
+      "source_name": "Reuters",
+      "origin": "UK",
+      "title": "From desert skies to Gulf buyers, Libya's falcons offer lifeline to hard-up workers",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQjVBdTU3OVZtT25seW9ReFEzRnA5OTFwb1RFVklPc05oUC1RekRkZXhiY2thUkg1VHc4SlpScXNsOWJsZ3Rja1Z6R0pHVnY2UUNtMlZyalppNDd3N2E3LUE1NEhrcnFIS1ZHakJhUFRSZ3dVZ2IyWEowTDlUdGFaS19YUWV1a0plaVRnMnBjWHlNNGN6S280c24tYTZmbS1pZTBmN3VTRFh4R2tNODlGV01fZVR2eE93TXk4d1B5Z3N4Zw?oc=5",
+      "tags": [
         "gulf"
       ]
     },
@@ -565,150 +620,6 @@
       "origin": "Lebanon",
       "title": "War on Iran hit deadlock, era of US aircraft carriers over: IRGC",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONE4yWlpQS1pzcmNKME96aERmNHRKSzNuUElrY0ZMdWFiVXkzRXE2YlJaazctWlplQzFxRzBmR1hUbkR5QjVFSU0xNm52ajJnU2dWcXVFR2RhOXUxc0NjMjBUbEE3c1F1MTRvek9HekJLNURoNEVfVG96UXQ2S2N0SEtkdTBMcGxPMVhsSk1uMk5CYU9HOHVod01TNkZyLTQwVE9JcEdLR3U?oc=5",
-      "tags": [
-        "iran"
-      ]
-    },
-    {
-      "t": "2026-12-25T12:46:58Z",
-      "source": "reuters",
-      "source_name": "Reuters",
-      "origin": "UK",
-      "title": "UAE markets subdued as US interest rate expectations weigh",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbzBjXzNIZW9QSDhKMFc4aFRQSlYwRm5rdXE5dVJYQ09WN19aVWd3dm0zYVpqQlFvd3ZWUHpMdEc5UnRCYnJiMnlwcm4zWFZVRjZFcFFJM0dVYjh6WFpUUXNqY2dqeWJVZmFTMWFZSFA1WmhWWFRnQTlTRFZuMDhxV2dPQmtzRmVwald4a2p2S1JVOVZEMnc0bVFjVXVpSHI5VWJjeEpGenQzVmUya0E?oc=5",
-      "tags": [
-        "gulf"
-      ]
-    },
-    {
-      "t": "2026-12-25T12:26:13Z",
-      "source": "almayadeen",
-      "source_name": "Al Mayadeen",
-      "origin": "Lebanon",
-      "title": "Tags #US-Iran memorandum of understanding",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeXZKeDNLNl80UTRYemMwVUdMS29DS29IRHh1WnZvSU12ckhEVlg2RnhsUVB0Z3hCYlppcDR2Yk81YXFoSTFySzlUVTEtRS1XOUZ6NHlBVUUtUnhLa3Z3ajlkcnBuQkNrcHVmV0puTnBUVUFaZ2EtYlBQXzk5alNKbzdwZw?oc=5",
-      "tags": [
-        "iran"
-      ]
-    },
-    {
-      "t": "2026-12-25T12:12:51Z",
-      "source": "tasnim",
-      "source_name": "Tasnim News Agency",
-      "origin": "Iran",
-      "title": "IRGC Warns of Retaliatory Strikes on Enemy AI Datacenters",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOG9Bd2UzY213bzlMMjRDdlhOVmYtc210ek1TcVhWZmE2eUhXNXUxUi1RNmdOSVJQV0JHOHZ0MktFRFQ0aTRmTkRSTDBTWUpEVjZPNG9PcVI3RUlYX05LUngwVnpCeU5NTzRFaDNoTmNNRUtQbGhFT2RSRFUxejZKQjFRQm5acEwzclNjRkFjSGt5S05BRnFTRHlkVF9ZRmE1WWlBcGl3YWRINFBTb2hz0gG0AUFVX3lxTFBLSlQxZE9KRmRVNFZMVnhrN3NrSHd2Z1hYUF9UNE83bnBiMkh6YkN4UTBkeUIySldyWEd0Q3VXSTNkekJabGJOUExmTk5MdTd5X0dRX0hLb25PRTdDdjQ3Y0NKakJXRTcwczA4VnA4T3Nmd2VWX0p6YklQMjBZN0VuZy1RTEdpby1xMUZObmllUWpYRjJ0MV8yU2M2aE43enJ5SDZ1WDFoR3NCb1RWd1dVbGY0bg?oc=5",
-      "tags": [
-        "iran"
-      ]
-    },
-    {
-      "t": "2026-12-25T11:16:45Z",
-      "source": "tasnim",
-      "source_name": "Tasnim News Agency",
-      "origin": "Iran",
-      "title": "Iran Designates Australian Navy as Terrorist Organization",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYjhWaE9ydGI1VVYzWWF2bk9vWTFkaTk5Q3hVUS1mbmFUVEtVMWp3MkdtZFU4S2ZXRlhXRFl3cWhIS0pFcGV4VjVlWGxoWjZyd3g4eWI2OXFxRy1tM3BfVjVjZmJTNy1NTURzek03cUJOSUZUZExPcUxaQThMTUc1a3ptTDRNQXQ1akdnQXMwTWYtMkl3UUk3czk5Mlc2QjB5am5TelhUZWJQWEJENnNR0gG0AUFVX3lxTE5iZXA0T2VBb24zbmdjbmd6UGlKVmd0eFRIUlZSRWNpREVMRXJlTVkxa2VuZWE0UnA4X2ZnU0ZuTERqWUN0NUwzNDQxSTRHc2tBeUVURm5HQURpdVJSSmdqY0twelZ0RjFJT3lTaDhoM2RjTkhuQzhRWWdicGl3SWdtVm9wVlkyN19yVUlEZW9KTkRJakVNQjVvY2hGMHhoa1pnUlR0ZXNjTHAtaVRIeVNJQ0ZmLQ?oc=5",
-      "tags": [
-        "iran"
-      ]
-    },
-    {
-      "t": "2026-12-25T11:09:50Z",
-      "source": "almayadeen",
-      "source_name": "Al Mayadeen",
-      "origin": "Lebanon",
-      "title": "Two oil tankers explode near Strait of Hormuz: IRGC Navy",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZnBaNC1TUUQtY2ZNbHpFSGxjd25hamRQZ3VLZkQteXk3NXV4ZHZHWTFVZkdibWxrLU1mUXZvS0FuOEQ0MmpzbUt3cl91NVpnWHBPMnhvTjZaLWxDYjd2N2NqVEppVktWa0Z3YlVGelVMUndKQUtWMEhxeC1uOS1hTFRKR3BVSWpPS0NYOXF6dGpOdmFBNHpIZDFGem0tQ0ZXdGc?oc=5",
-      "tags": [
-        "hormuz",
-        "iran"
-      ]
-    },
-    {
-      "t": "2026-12-25T11:02:36Z",
-      "source": "tasnim",
-      "source_name": "Tasnim News Agency",
-      "origin": "Iran",
-      "title": "Iran Seeks New Regional Order Free of US Interference: Qalibaf",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcHg1M1ktRzRTMUZNc19wZGRYUzFZTlVxb3lMeVJ0eEU2ejVqZmR0UFVXRUtYTERQbHFpaUZWWHp6TjdEWDQxWHl0LXJibmxWSUxnY1JGSUFsOHl0TjdtRlJyR1NEYkV1YjJ3ZGVQMmFZYk9CeWpkM18zaWp0dzlYZnJ3b1VBZllFR2NfdWpGWHloTHA3U1BGbXBPR0hoZ21samkwNllRcWpMV0FkdmFYc3JWaDTSAboBQVVfeXFMUDY5NEpOVGs3Sl9pSlB2NTBRREJUVlB5M1VJVFVWaXZnaWFDal9YM3RjUXFoV3B5ZUpyUXdrTGdfSXdpWExlQjJybkxOQzE0OVM5YUpUZXBtZHU4YzhBaVVLNzFNWDdOeEFlclZ3TUdET2dvWWZET2otRmVRclBzUmd4RHZ5WDNWeTctemNDZ3dLZjdwcnZLZDJXQ0huWjRwUHh5WXBxdmJpSFVQcEVhNWo5U0JtWVljcFNB?oc=5",
-      "tags": [
-        "iran"
-      ]
-    },
-    {
-      "t": "2026-12-25T09:41:47Z",
-      "source": "reuters",
-      "source_name": "Reuters",
-      "origin": "UK",
-      "title": "Saudi Manpower Solutions Company SCJSC (1834.SE) | Stock Price & Latest News",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE95aDI1MllEZjJURWFya2hQWUtBcW9uOVN1VVpPeGZhekoxa1VNTjBMZmVVRU1QbGYyRTdLWWp6bVB2TW12ZFAtUVl2MGFTNHRDMDd1a3pxMUJaeFFpOHpBTEp2UkktVmFw?oc=5",
-      "tags": [
-        "gulf"
-      ]
-    },
-    {
-      "t": "2026-12-25T09:25:04Z",
-      "source": "tasnim",
-      "source_name": "Tasnim News Agency",
-      "origin": "Iran",
-      "title": "Two Tankers Hit Sea Mines in Strait of Hormuz",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeGtCdElZVWRaNGk4YTkxbVNQSGZKOHlmUElEcEM0RDVnQ2dfcmhmZTh2N21TR19vOWF1RXg1am9IX3lsaVVrT1ZRdkRITG8xd01raFpvSm9RQ0RibXlaT3NlTW5saWM5cmdESnpOR2tzOWNaTlBpTnItRUU1eGJTdUtiUjdIQnJNSGVwd290WFVTeWd4UUJBOU4zdE5GU2vSAaQBQVVfeXFMTkdRQUwtQjl0eXY2MkI1YkFmVlI4bnJVLUlBR0xXWWprMDY3dHdZbXMzUi1jZnhQYmg5c2NUMzJFZnh6YWNfSHAzc3dFRFlOS3NfV0JoX1B5MG1kOEdDTXBMYkVEMlZSSXo3V1BabnlJeVJ4R3NBRV82VVJCeWJNRE5FWjhlcmEzXzhUSDZZRExPYkx2S1hPX2psN3g2LUxZaS1oUjM?oc=5",
-      "tags": [
-        "hormuz"
-      ]
-    },
-    {
-      "t": "2026-12-25T09:14:12Z",
-      "source": "tasnim",
-      "source_name": "Tasnim News Agency",
-      "origin": "Iran",
-      "title": "IRGC Sends Christmas Message to Americans, Urges End to Support for Israel",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaW9LYVdkNWhmTG1QVHUxRVByNWY4Rmw1Z18wR3pleVNwVGNmenlsNlRRT2xsV0F4SzNKTC1XRFkyd0tlQS1sYVhFLUdiZlVUa2x4TXQxRWZzUFNpVTBRajZNMGFycGhHalAzelBCOVpEYjllTWZLRy14MTh4N044WDFpVzE4N1Zmb3d2SlNscDM5a0QxZnk1cUJ1Q1NBQ3g0OFJCaGVtYXVUZ0RCXzVyazFGVFpKX1lfVms2MnRjRHFoNkpD0gHKAUFVX3lxTE5rSFRvVEphdlh5Q3g3Q1dHd29nMXhLYkktMExGdTA2Z1RhQVg5NkktNk1ueWZEVVNaN0JKRnc1dG84XzRLQ1Mxb0pTY3FNei1tMU54MGRhOGlSeHpucl9RT1lTZnRFVjZwX3pHLUhvcVJBQmhQSkNPSTZwdDdMZTRfeU14T1ZwRXJPRjcySC05TF9ROEY4a3RFSWRZN1VYWVV4dWlIbmlmQ29nWGszeUJKbTRpWi1CVFlYS1RkLUdoU05CelBGazg2UlE?oc=5",
-      "tags": [
-        "iran"
-      ]
-    },
-    {
-      "t": "2026-12-25T08:03:52Z",
-      "source": "tasnim",
-      "source_name": "Tasnim News Agency",
-      "origin": "Iran",
-      "title": "Iran Cannot Be Isolated, Blockaded: FM",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNd3F4dS0xYXljUnZ5b3hRVlBIaHR4LTVuTF9WM3Jkb2lBV3F2Vm14N1Q4eEhWaEJLUGExS3E0cG5YMFozTzNCSV9VcjBNUUNDLVdmdFR1QjlGblJBN0wweThhOGNIbi1nNGpkT0JMVTNQRWJ1RG9uZnNEd2xpclJGS1F5aEU2VVNrYllrMl9lakZvWjjSAZgBQVVfeXFMTVc1UkhJUHhhMFhscXpERDd6LW53bVRQM1pWd3hxNjZFSzUwV3RVSEpxV3ZhZWtyY1BUV1U1SEpXUzRfRGJRRzBNb1FEN0J1bXdOUl9QY0JoQ2tXRzNiVE5RRDhRUWNYSnJXc1gyT2o2b1BPWTBrTGdJQW1tX1lnWDNGeVFYdmVubWJZV095SmluTEMtNnhnRVY?oc=5",
-      "tags": [
-        "iran"
-      ]
-    },
-    {
-      "t": "2026-12-25T06:52:32Z",
-      "source": "tasnim",
-      "source_name": "Tasnim News Agency",
-      "origin": "Iran",
-      "title": "Iran Hails Uzbekistan for Support during US-Israeli War of Aggression",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONlVaMnRIMEowaDgxSVlTU2tMbXBlNkNXaFF6S0VWdU12bXMteTNwcXhFUTlNX1lqRW1rWnpSdU1QVzVIeVNUSEVGWGI3ZHlGM3FpLVdCNVppWlg5NXRMTDhFQmhrRUJLTDRETlZnSVFRa014dTNPUlpnWGY2RGE1ckZKeU9IMUN2cF9uZF9ZVFhLS3hlY1hLMTdWYmpxeWlzZjBTSk9GaG1leEN0Q1VyRFAxeFRKQ2RkYTdNSlBBa9IBxAFBVV95cUxNM01RcElBRV8ySmlhQ3BENnluOTQ4NW01SXlQeWtLcTBOT0ZPSlZ4dFMySHRrM0hmbUFiQTd0cGxwZW1DRU5yNzY4bkpDNEZERWRFSDNCV0t3M2d0R2JvczB5MlhQMXRabmpYV3hXczJpTC1BcllxbWFuWmRlbFFNTlM4ZkJKdktUdjAybVprQXVBNzhiT1dmN2tjZmR0YXFiSmZnVGRvUTJucDFaTUdwTW93Y1J2MWk1dnUtLXp1N0xuLVB1?oc=5",
-      "tags": [
-        "iran"
-      ]
-    },
-    {
-      "t": "2026-12-25T06:36:25Z",
-      "source": "tasnim",
-      "source_name": "Tasnim News Agency",
-      "origin": "Iran",
-      "title": "Milei Rapped for Justifying Israeli Aggression against Iran, Genocide in Gaza",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNR1RSeHhhUG0wQ3VERGVZc0pXd0lfTk1sQ044ZldoQmFpMkVlM2J2dmlMc0JyYjc2Z1ZWRHM5elNmZzItVlZjYXZWbjV2MElCVVdPQUZwSUdnbXB3ZjQtVnFIOXF3QUJKOG9naC1SVVRxNTlnSzNOVFFBSFVmdFlDWktTOGhuYnJSWE5OSWNmYnp0X01WNGRNQk9QaDRDcHd4cWViTnZDN2VoZTlodG1CRlJwQ3VVYm1wa0g2NXJ2VHpqalNKMldJNtIBzgFBVV95cUxNQTBxaG9MVVhzWHpCMWgwUVBZU1Y1QjRpWi1nS2MxRURudTJ5TUNHOURLZGRudHFIcTdreTNxV3BrUktDMXNzZU9PdTJSYjhNaVM5cXRGODVETDVqMVFZSnNRRG41ZUp3QVdHSEQ3XzNqUG9CX1BOWFM4bTZ0Wk5GMEd6WUNReGlWZkN5VDJjMUVhTm43Y1FYR3I3TUhCdVdpUUo3QWNkTjkxQ3pyNFZwdzhpa0p3czlNRGEzMXFsX2d6cGx1bmJfTDE1Zk1SUQ?oc=5",
-      "tags": [
-        "iran"
-      ]
-    },
-    {
-      "t": "2026-12-25T05:44:13Z",
-      "source": "tasnim",
-      "source_name": "Tasnim News Agency",
-      "origin": "Iran",
-      "title": "Iranian Army Downs MQM-170 Drone near Qeshm Island",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSUFuNXE1VzNDNmRuTW92U0NNMEIwUmZjMEJMVEpyTmJVVUxWUEx4MkxmRkNLaTFjZHFjYVVScEVLbWZ6YWEzbkJaUUpVaFFKdnVTT2g2TUNTWHhxczU5UXdpZWs0N0ZPNTR0S3M4TGdscl9kVVhnWlhQWjBlRzdQY2V2ZHRsNzJva3dVS2QyNVg2SlprbngzeDBjVVpOTXZESXByNXB30gGrAUFVX3lxTE9rdTNKcm9scTRLMkpySGRULUFvNGU2WExpZXZpdUlodHVVTFVfQ0F2NW1ueXZpYmk4dTBMQjNJSW95TnVvN2NJQVZWX0R6N0JtMkl0M3Ezb1JYUmlTc2MyUUx2SktFLWNCOFlkNTFlTHZjTUk1cGlldDRFX3VJY3JGRU5qdzVickhySFJLRjVsX3I3b2lUcWctbzZtMTVWcU9fV1h2V3h5U19tMA?oc=5",
       "tags": [
         "iran"
       ]
