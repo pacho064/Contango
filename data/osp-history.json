@@ -1,0 +1,151 @@
+{
+ "_note": "Saudi Aramco Arab Light official selling price for Asia, as a differential to the Oman/Dubai average, by loading month. Each point keeps its own source and report date. Append one row each month when the ledger (osp.json) updates.",
+ "_updated": "2026-12-26",
+ "series": "Arab Light, Asia, vs Oman/Dubai average, $/bbl",
+ "events": [
+  {
+   "date": "2026-02-28",
+   "label": "War begins",
+   "source_name": "An-Nahar",
+   "source_url": "https://en.annahar.com/en/307145/after-hormuz-crisis-peak-aramco-reduces-premium-for-light-arab-crude-to-asia-in-june",
+   "note": "An-Nahar dates the US-Israeli attacks on Iran to late February 2026."
+  },
+  {
+   "date": "2026-06-17",
+   "label": "Interim peace",
+   "source_name": "Reuters, via BOE Report",
+   "source_url": "https://boereport.com/2026/08/06/saudi-arabia-cuts-september-arab-light-price-to-asia-to-six-year-low/",
+   "note": "Reuters dates the US-Iran interim agreement to 17 June."
+  }
+ ],
+ "points": [
+  {
+   "month": "2025-10",
+   "diff": 2.2,
+   "source_name": "Reuters survey table (October column), via Yahoo Finance",
+   "source_url": "https://finance.yahoo.com/news/saudi-arabia-expected-lift-november-093527517.html",
+   "reported": "Oct 2025",
+   "note": "Shown as the prior-month level in a Reuters survey of refiners."
+  },
+  {
+   "month": "2025-11",
+   "diff": 2.2,
+   "source_name": "Reuters, via BOE Report",
+   "source_url": "https://boereport.com/?p=527681",
+   "reported": "Nov 2025",
+   "note": "Held unchanged from October; confirmed by the December report that cut it $1.20 from $2.20."
+  },
+  {
+   "month": "2025-12",
+   "diff": 1.0,
+   "source_name": "Reuters, via Zawya",
+   "source_url": "https://www.zawya.com/en/business/energy/saudi-arabia-cuts-january-oil-prices-to-asia-to-five-year-low-ws3g6ijo",
+   "reported": "5 Dec 2025",
+   "note": "December level, quoted as the prior month in the January report."
+  },
+  {
+   "month": "2026-01",
+   "diff": 0.6,
+   "source_name": "Reuters, via Zawya",
+   "source_url": "https://www.zawya.com/en/business/energy/saudi-arabia-cuts-january-oil-prices-to-asia-to-five-year-low-ws3g6ijo",
+   "reported": "5 Dec 2025",
+   "note": ""
+  },
+  {
+   "month": "2026-02",
+   "diff": 0.3,
+   "source_name": "Reuters, via Zawya",
+   "source_url": "https://www.zawya.com/en/business/commodities/saudi-arabia-cuts-february-arab-light-crude-price-to-asia-for-third-straight-month-v0yia1hb",
+   "reported": "Jan 2026",
+   "note": ""
+  },
+  {
+   "month": "2026-03",
+   "diff": 0.0,
+   "source_name": "Reuters, via Zawya",
+   "source_url": "https://www.zawya.com/en/business/energy/saudi-arabia-cuts-arab-light-march-osp-to-asia-for-fourth-straight-month-ygipilgp",
+   "reported": "5 Feb 2026",
+   "note": "Set at parity with Oman/Dubai, before the war began."
+  },
+  {
+   "month": "2026-04",
+   "diff": 2.5,
+   "source_name": "AGBI",
+   "source_url": "https://www.agbi.com/article/saudi-raises-arab-light-crude-price-to-asia-for-second-month/",
+   "reported": "Mar 2026",
+   "note": ""
+  },
+  {
+   "month": "2026-05",
+   "diff": 19.5,
+   "source_name": "Reuters, via Dawn",
+   "source_url": "https://www.dawn.com/news/1989074",
+   "reported": "6 Apr 2026",
+   "note": "Record premium during the Hormuz disruption."
+  },
+  {
+   "month": "2026-06",
+   "diff": 15.5,
+   "source_name": "An-Nahar",
+   "source_url": "https://en.annahar.com/en/307145/after-hormuz-crisis-peak-aramco-reduces-premium-for-light-arab-crude-to-asia-in-june",
+   "reported": "6 May 2026",
+   "note": ""
+  },
+  {
+   "month": "2026-07",
+   "diff": 9.5,
+   "source_name": "Reuters, via BOE Report",
+   "source_url": "https://boereport.com/2026/06/07/saudi-arabia-sharply-cuts-july-osp-for-asia-on-slow-demand/",
+   "reported": "7 Jun 2026",
+   "note": ""
+  },
+  {
+   "month": "2026-08",
+   "diff": -1.5,
+   "source_name": "Reuters, via BOE Report",
+   "source_url": "https://boereport.com/2026/07/06/saudi-arabia-cuts-august-arab-light-asia-osp-biggest-drop-in-over-two-decades/",
+   "reported": "6 Jul 2026",
+   "note": "An $11 cut, the biggest monthly drop in Reuters data back to 2003."
+  },
+  {
+   "month": "2026-09",
+   "diff": -2.0,
+   "source_name": "Reuters, via BOE Report",
+   "source_url": "https://boereport.com/2026/08/06/saudi-arabia-cuts-september-arab-light-price-to-asia-to-six-year-low/",
+   "reported": "6 Aug 2026",
+   "note": ""
+  },
+  {
+   "month": "2026-10",
+   "diff": -2.0,
+   "source_name": "Argaam",
+   "source_url": "https://www.argaam.com/en/article/articledetail/id/1934034",
+   "reported": "Sep 2026",
+   "note": ""
+  },
+  {
+   "month": "2026-11",
+   "diff": -5.0,
+   "source_name": "Reuters, via Zawya",
+   "source_url": "https://www.zawya.com/en/business/oil-gas/saudi-arabia-unexpectedly-cuts-november-oil-prices-to-asia-to-6-year-lows-1499131",
+   "reported": "5 Oct 2026",
+   "note": "Widest discount since June 2020."
+  },
+  {
+   "month": "2026-12",
+   "diff": -7.0,
+   "source_name": "Reuters, via KURS (Dec 5 report)",
+   "source_url": "https://kurs.com.ua/en/novost/1491329-saudi-aramco-znovu-znizila-cini-na-naftu-dlja-aziyi",
+   "reported": "5 Dec 2026",
+   "note": "The first report of this level (5 Nov) gave a $6.50 discount; the 5 Dec report puts December $1 above the January discount, i.e. $7.00."
+  },
+  {
+   "month": "2027-01",
+   "diff": -8.0,
+   "source_name": "Reuters, via KURS and Investing Live",
+   "source_url": "https://investinglive.com/education/saudi-arabia-cuts-asia-oil-prices-for-a-third-month-how-its-official-pricing-works/",
+   "reported": "5 Dec 2026",
+   "note": "Deepest discount in Reuters data back to at least 2003, per House of Saud's reading of Reuters."
+  }
+ ]
+}

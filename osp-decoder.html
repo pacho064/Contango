@@ -214,17 +214,17 @@ body{animation:fadeIn .25s ease-in}
   <!-- OSP history chart -->
   <div class="sec">
     <div class="sec-label">Historical context</div>
-    <h2 class="sec-title">Arab Light OSP for Asia — 13-month differential history</h2>
+    <h2 class="sec-title">Arab Light OSP for Asia — differential history, Oct 2025 to Jan 2027</h2>
     <div class="body">
-      <p>The chart below shows the Arab Light OSP differential vs Oman/Dubai for Asian buyers. A positive number means Asian buyers paid a premium above the benchmark; negative means a discount. The current situation — a war premium replacing the normal demand-driven signal — is visible in the April 2026 reading.</p>
+      <p>The chart below shows the Arab Light OSP differential vs Oman/Dubai for Asian buyers. A positive number means Asian buyers paid a premium above the benchmark; negative means a discount. The war premium shows as the May 2026 peak of +$19.50; the slide to a discount that followed marks Gulf supply returning, and the line ends at the deepest discount in the series.</p>
     </div>
 
 <div style="background:var(--card);border:1px solid var(--border);padding:1.5rem;border-radius:2px;margin:1.5rem 0">
-  <div style="font-family:'IBM Plex Mono',monospace;font-size:.7rem;text-transform:uppercase;letter-spacing:.08em;color:var(--row-label);margin-bottom:1rem">Arab Light OSP vs Oman/Dubai · Asia · $/bbl · Jan 2025–Apr 2026</div>
+  <div style="font-family:'IBM Plex Mono',monospace;font-size:.7rem;text-transform:uppercase;letter-spacing:.08em;color:var(--row-label);margin-bottom:1rem">Arab Light OSP vs Oman/Dubai · Asia · $/bbl · by loading month, Oct 2025–Jan 2027</div>
   <div style="position:relative;height:260px">
     <canvas id="ospLineChart"></canvas>
   </div>
-  <div style="font-family:'IBM Plex Mono',monospace;font-size:.62rem;color:var(--source-line);margin-top:1rem">Saudi Aramco monthly OSP releases · MacroMicro OSP series · Arab News · Zawya · Argaam</div>
+  <div style="font-family:'IBM Plex Mono',monospace;font-size:.62rem;color:var(--source-line);margin-top:1rem">Each point is sourced and dated: Reuters (via Zawya, BOE Report, Dawn), AGBI, An-Nahar and Argaam. Full list under the second chart.</div>
 </div>
   </div>
 
@@ -479,21 +479,27 @@ document.addEventListener('DOMContentLoaded', renderOSPChart);
 </script>
 <script>
 (function(){
-  var L=['Jan 25','Feb 25','Mar 25','Apr 25','May 25','Jun 25','Jul 25','Aug 25','Sep 25','Oct 25','Nov 25','Dec 25','Jan 26','Feb 26','Mar 26','Apr 26'];
-  var D=[0.60,1.50,3.90,3.50,2.20,2.00,1.80,1.70,1.50,1.20,0.90,0.60,0.30,0.10,0.00,2.50];
   var MN=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
   function money(v){return(v>=0?'+$':'\u2212$')+Math.abs(v).toFixed(2);}
-  function ts(i){var p=L[i].split(' ');return Date.UTC(2000+parseInt(p[1],10),MN.indexOf(p[0]),1);}
-  var lh=document.getElementById('ospLineChart');
-  if(lh){lh=lh.parentNode;lh.textContent='';
-    ContangoCharts.line(lh,{height:260,yMin:-1,yMax:5,yFormat:money,label:'Arab Light official selling price against Oman/Dubai, Asia, monthly',matchWithin:20*86400000,pills:false,
-      xFormat:function(t){var d=new Date(t);return MN[d.getUTCMonth()]+' '+String(d.getUTCFullYear()).slice(2);},
-      marks:[{x:ts(14),label:'War'}],
-      series:[{name:'Arab Light vs O/D',color:'#1d4480',area:true,dots:true,width:2,points:D.map(function(v,i){return{x:ts(i),y:v};})}]});}
-  var bh=document.getElementById('ospBarChart');
-  if(bh){bh=bh.parentNode;bh.textContent='';
-    ContangoCharts.columns(bh,{height:210,yMin:-1,yMax:5,heat:true,heatMax:4,rot:true,name:'Differential',yFormat:money,label:'Arab Light differential by month, coloured by size',
-      items:D.map(function(v,i){return{label:L[i],value:v};})});}
+  function ts(m){var p=m.split('-');return Date.UTC(+p[0],+p[1]-1,1);}
+  function lab(m){var p=m.split('-');return MN[+p[1]-1]+' '+p[0].slice(2);}
+  var lh=document.getElementById('ospLineChart'),bh=document.getElementById('ospBarChart');
+  function fail(){[lh,bh].forEach(function(n){if(n&&n.parentNode){var t=document.createElement('div');t.className='cc-src';t.textContent='History not available right now.';n.parentNode.textContent='';n.parentNode.appendChild(t);}});}
+  fetch('data/osp-history.json?_='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():null;}).then(function(d){
+    if(!d||!Array.isArray(d.points)||!d.points.length){fail();return;}
+    var P=d.points;
+    if(lh){var lp=lh.parentNode;lp.textContent='';
+      ContangoCharts.line(lp,{height:260,yMin:-10,yMax:22,yFormat:money,label:'Arab Light official selling price against Oman/Dubai, Asia, by loading month',matchWithin:20*86400000,pills:false,
+        xFormat:function(t){var x=new Date(t);return MN[x.getUTCMonth()]+' '+String(x.getUTCFullYear()).slice(2);},
+        marks:(d.events||[]).map(function(e){var q=e.date.split('-');return{x:Date.UTC(+q[0],+q[1]-1,+q[2]),label:e.label};}),
+        series:[{name:'Arab Light vs O/D',color:'#1d4480',area:true,dots:true,width:2,points:P.map(function(p){return{x:ts(p.month),y:p.diff};})}]});}
+    if(bh){var bp=bh.parentNode;bp.textContent='';
+      ContangoCharts.columns(bp,{height:210,yMin:-10,yMax:22,heat:true,heatMax:20,rot:true,name:'Differential',yFormat:money,label:'Arab Light differential by loading month, coloured by size',
+        items:P.map(function(p){return{label:lab(p.month),value:p.diff,note:p.source_name+' · '+p.reported+(p.note?' · '+p.note:'')};})});
+      var ls=document.createElement('div');ls.className='cc-src';ls.style.marginTop='8px';ls.appendChild(document.createTextNode('Sources by month: '));
+      P.forEach(function(p,i){var a=document.createElement('a');a.href=p.source_url;a.target='_blank';a.rel='noopener noreferrer';a.textContent=lab(p.month);ls.appendChild(a);ls.appendChild(document.createTextNode(i<P.length-1?' \u00b7 ':'. '));});
+      ls.appendChild(document.createTextNode('Data updated '+(d._updated||'')+'.'));bp.appendChild(ls);}
+  }).catch(fail);
 })();
 </script>
 <script>/* live "data last updated" stamp from data/prices.json — stays hidden on any failure */
