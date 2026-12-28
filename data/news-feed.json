@@ -1,6 +1,6 @@
 {
   "_note": "Written by news_feed.py. Headlines, links and times belong to the named outlets; Contango adds no analysis. Inclusion is not endorsement or verification.",
-  "_updated": "2026-12-27T23:43:15Z",
+  "_updated": "2026-12-28T06:03:19Z",
   "sources": [
     {
       "id": "aljazeera",
@@ -9,7 +9,7 @@
       "status": "ok",
       "feed_used": "https://www.aljazeera.com/xml/rss/all.xml",
       "items_seen": 25,
-      "items_kept": 4,
+      "items_kept": 3,
       "error": null
     },
     {
@@ -29,7 +29,7 @@
       "status": "ok",
       "feed_used": "https://news.google.com/rss/search?q=site%3Areuters.com+%28Hormuz+OR+Iran+OR+%22Red+Sea%22+OR+Houthi+OR+%22Persian+Gulf%22+OR+%22Bab+el-Mandeb%22+OR+OPEC+OR+Saudi+OR+Iraq%29+when%3A2d&hl=en-US&gl=US&ceid=US:en",
       "items_seen": 100,
-      "items_kept": 17,
+      "items_kept": 15,
       "error": null
     },
     {
@@ -49,7 +49,7 @@
       "status": "ok",
       "feed_used": "https://news.google.com/rss/search?q=site%3Aalmayadeen.net+%28Hormuz+OR+Iran+OR+%22Red+Sea%22+OR+Houthi+OR+%22Persian+Gulf%22+OR+%22Bab+el-Mandeb%22+OR+OPEC+OR+Saudi+OR+Iraq%29+when%3A2d&hl=en-US&gl=US&ceid=US:en",
       "items_seen": 100,
-      "items_kept": 21,
+      "items_kept": 24,
       "error": null
     },
     {
@@ -100,6 +100,39 @@
   ],
   "items": [
     {
+      "t": "2026-12-28T05:32:54Z",
+      "source": "reuters",
+      "source_name": "Reuters",
+      "origin": "UK",
+      "title": "Brent futures edge lower as hopes of US-Iran talks offset tanker attacks",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmFwNFh2THdWeVR2em1ZZjhqbklYa3E0bmpEZDI1TWtVV05YVmdZbDdkai1NdU1aRENSQ19CLVN3cDh2Qy1WVFlJUGhvZDljSmlSWlpac0hjNmNqZEtwcjhhVWRieVRIVERVaGN5WlRka0Q0bHNuWEpYVExfcGh0dTJnVno5MHdHZWYxd3FfZnBLaXJ6Sjc5Y1RGdFhwNlZVaFJENERlV2gyYW1pMTJTRHVaTExDeVBzeUVVVEtR?oc=5",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2026-12-28T02:42:00Z",
+      "source": "reuters",
+      "source_name": "Reuters",
+      "origin": "UK",
+      "title": "US asked Iran for direct talks, says senior Iranian official",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWThzMHpGdDNFNk5uaENJbVgwem5GNGNqRlJXa3JmaGdpOUd1S0ZDM2daN2tLMmRaVEI2a0JMeHVzai16azBfLTRTQUo0Rmh6d0Q0YkxpU212dlJ4RmhMbnA5LWZzTXFjTU8xUEZ0TDFTTmZuU2FfcUZzYUxlTGJLaGItYTAyS3IyRzZkNW9WbVJuVkZHdVlsRWUxdW9GWlhEekNPMHpXUFp3TmNjakE?oc=5",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:00:00Z",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "origin": "Qatar",
+      "title": "Iran war live: Tehran to boost defence spending; blasts rock Beirut",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
       "t": "2026-12-27T22:13:28Z",
       "source": "reuters",
       "source_name": "Reuters",
@@ -108,6 +141,17 @@
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObGxjcDlMYnJsLTZya2ZhSjlfMTdiT3hpdUZudmdmR1JYclFDVmhual9sQklSN3lFQ2lLRW0ybm5QU3BTZ1ZMMUZoV2VCSWltWDBmNTBmcG9EUWtrNzRYQ0VLYTR1dDA5ZDJCekZWTVI4Tl9pQThHcTItZXlOUHVDRFlaRFl6Uld1WlJza24yNzA5Q0ZzLVoyalpBMnlpWUs1ckQ0QjhxdzlTanRB?oc=5",
       "tags": [
         "red_sea"
+      ]
+    },
+    {
+      "t": "2026-12-27T22:07:25Z",
+      "source": "almayadeen",
+      "source_name": "Al Mayadeen",
+      "origin": "Lebanon",
+      "title": "US leak of talks message aims to pressure Tehran: Source",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdjZvdHQtQzVfMkhid2lvMHZRUExjQ2s1T0ZlMllZMUZJaXMzZnlzakw2dGVqeTQ1Q2FmVjBScnZvNUZqZjktSTNsS2pxa2J5M1VZLV9EWklMbTRITmlMSktMQjB6c2VFbF9BZUI2OWNxaC1zRkFPWTdPeE0zYWl2Mzh6ZDBzUDZZQ3ZsTVpBN0dIM3pHMnl2clJXSGRLOHZ1cXc?oc=5",
+      "tags": [
+        "iran"
       ]
     },
     {
@@ -122,14 +166,14 @@
       ]
     },
     {
-      "t": "2026-12-27T20:57:43Z",
-      "source": "reuters",
-      "source_name": "Reuters",
-      "origin": "UK",
-      "title": "US asked Iran for direct talks, says senior Iranian official",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWThzMHpGdDNFNk5uaENJbVgwem5GNGNqRlJXa3JmaGdpOUd1S0ZDM2daN2tLMmRaVEI2a0JMeHVzai16azBfLTRTQUo0Rmh6d0Q0YkxpU212dlJ4RmhMbnA5LWZzTXFjTU8xUEZ0TDFTTmZuU2FfcUZzYUxlTGJLaGItYTAyS3IyRzZkNW9WbVJuVkZHdVlsRWUxdW9GWlhEekNPMHpXUFp3TmNjakE?oc=5",
+      "t": "2026-12-27T20:47:21Z",
+      "source": "almayadeen",
+      "source_name": "Al Mayadeen",
+      "origin": "Lebanon",
+      "title": "Riyadh, Jeddah under fire: YAF announce 4 ops in Saudi Arabia",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdXdzZkVlS3VwS2lnS1dSMGM1dzVLNC1oWUpkM0RJN2w3cjI5eVVXNlpib2lEcDVsc3lnWEhDM2hES3JjNnNiaVFPblRXeW5hdFlHYk1aUmJtZkFVRUdzUTNBcFg0M1AxLS1fT1BKNUotUjN5MmdMYzBjQ1QzNUU2a2tKa0RJVjczSUNiSS1ra0JlSjNyeHpjQXVnRFJUN0NSVThMT2l1TQ?oc=5",
       "tags": [
-        "iran"
+        "gulf"
       ]
     },
     {
@@ -141,17 +185,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
       "tags": [
         "red_sea"
-      ]
-    },
-    {
-      "t": "2026-12-27T19:59:25Z",
-      "source": "reuters",
-      "source_name": "Reuters",
-      "origin": "UK",
-      "title": "Reuters Iran Briefing",
-      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPOWFsOTlMeHFEQ3pkREZkOHJHWEJOQnk4TVRDMU13M2xBVWNmSjJwYzFnTzdDZktYaDVyY29JdjZLS0pndU5fVEoxdTRtaE0zX1BQMEJzRGRncUNENVNoYldEV3E4YTJIR0dENDRxMW9sZVBvcXNkc3FCTFZOZkV6SWFaWjVBVE1aS2RMWGpKOEd5czdXMHN4cmIzZHlSRXBRZUM2Yk5Kd1k1X3pUUXhlNlZvVHp4aUhMNFVkTFdQUzhNdVhOb2UzRlE0aUxSQWROWXlUb3IzVGRtd21PNjlVU0xxeG9IbWVsQjB3YW9id0FmUzRfdDlpdGN1dXpaclFCclFSMmFfRkcweXBUX3ZnQTY1TUZOQkhoR3gzWA?oc=5",
-      "tags": [
-        "iran"
       ]
     },
     {
@@ -177,6 +210,17 @@
       ]
     },
     {
+      "t": "2026-12-27T19:34:39Z",
+      "source": "almayadeen",
+      "source_name": "Al Mayadeen",
+      "origin": "Lebanon",
+      "title": "War on Iran classified RAND study reveals US air force failures: NYT",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTzlsdmRQZ2luMWVRbW1hN1VWempYRkt2LUc3RHNfU2FUYTJFdjBfWmJwNzZoY255YmJuRWFnMGF1aVU3ZEtnRnR3bmlWZ3FGNS1kd2FsNXZBSUFYTFc3WGlnSXNjU1JXV21ORENsa19YQ0lqQ2Q3eGRLZnRiOEtwVUNOeVlncURSeGpweVRPNVZ6WW0zM0IyczdGbU4ybDdQczNveDBxd1I?oc=5",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
       "t": "2026-12-27T19:25:02Z",
       "source": "reuters",
       "source_name": "Reuters",
@@ -189,14 +233,14 @@
       ]
     },
     {
-      "t": "2026-12-27T17:54:48Z",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "origin": "Qatar",
-      "title": "Wartime budget leaves Iranian workers facing runaway inflation",
-      "url": "https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation?traffic_source=rss",
+      "t": "2026-12-27T18:55:29Z",
+      "source": "almayadeen",
+      "source_name": "Al Mayadeen",
+      "origin": "Lebanon",
+      "title": "136 Saudi strikes rock civilian sites across Yemen in 24 hours",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWURkUERwS0J1V28tQllOV2FMc29vS3VOM0w0V3E1U0hoS096X1pVdFRNTUY2R0plaDJxcGE1c0swN0JNSnVlY2NrRFc2QVg4Yy1wdXZ0YjBnTk5nN25ZTXhVeVFIWmRXVWs3Z2J4eU16OE9FZ0VzUE81MC0zWllTT2NvTVM2c3N3NVpMbU1XVDk2a3ZXdkVyTS1sWUVYTjNGS3BWZUU5MjQ?oc=5",
       "tags": [
-        "iran"
+        "gulf"
       ]
     },
     {
@@ -243,18 +287,6 @@
       "tags": [
         "iran",
         "gulf"
-      ]
-    },
-    {
-      "t": "2026-12-27T15:06:02Z",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "origin": "Qatar",
-      "title": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss",
-      "tags": [
-        "hormuz",
-        "iran"
       ]
     },
     {
@@ -626,28 +658,6 @@
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSVowUUd3NUpVUG1wcG9VaUs2UlQyUXRac2V2YkpvdXRIMDZFcGpZSWx6bVF3aVNHazB4ZHd0bmY4TUpycGw4cDhHei13ZEVmbGVTRmJnVWN5bTNlVGZyZHJlOFd5S3VXRjlLMDdLQWl4azdLb0xKcHJDNjBJOWlfN18zd2FpYURxRG5yb3h2Sk9OS2lidGx2WEhyVEZRanBpZ0o2MWxyQ3ZlRTJGRE1GYnhzMGxmZ1VqeWVTTG1B0gHDAUFVX3lxTE9OR3JVQ3RZZTBiNXdBZ1dWblRhZDFQcmxONjRUYzlhLXhSNlY1eWx2SlgxNnd6LUE3OXZDcVFPTDN4TnYzc19TZjJfUWlQSnhxNTJkd3RZTnJheXptRUw4em5zaTJjdjRtRFNYRGhvYTVhbGVwQXZQbTNaWnBheTl5Z0QyX3d4U1IySWtfeUR4NjlwSnctSjNOWGhXOUhGV1MydWVZSGJwajZtREQyeDlYcHRfSUpHUEVyNFRBOHdYZDlTWQ?oc=5",
       "tags": [
         "hormuz"
-      ]
-    },
-    {
-      "t": "2026-12-26T02:05:25Z",
-      "source": "almayadeen",
-      "source_name": "Al Mayadeen",
-      "origin": "Lebanon",
-      "title": "Tags #Iranian frozen funds",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1SNkZaRXBuZUp0X1BNUUpIWHhuN3BUaW9hdXFWdVQ5dGt4a1RjUVpDdDJ6TlVublY5QUNYYTZfWXBra21QQUYyU1dVMjgyZi1vTUVUZnNaTl8xUlV3Z0JvRmhyVDQ5TWVwNXZBSg?oc=5",
-      "tags": [
-        "iran"
-      ]
-    },
-    {
-      "t": "2026-12-26T01:42:42Z",
-      "source": "reuters",
-      "source_name": "Reuters",
-      "origin": "UK",
-      "title": "Iranians hope for peace as Christmas season lights up Tehran",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NNDRyZnF3QXpHU05jb1o1cTFKXzZiN1JOcHBnMXZTTEZ2N2ZfV1Bwd08wZ0FKTU5pRHJNaTNzUThweGtIODJacVQ1UmJVRmxPRU16WFpoV0FkYk1jeHl5MkpfemRRSGs?oc=5",
-      "tags": [
-        "iran"
       ]
     },
     {
