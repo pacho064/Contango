@@ -1,17 +1,17 @@
 {
   "_note": "Written by free_prices_update.py. Each quote carries the source's own timestamp (as_of) and our fetch time (fetched_utc).",
-  "_updated": "2026-12-28T13:58:01Z",
+  "_updated": "2026-12-28T23:45:01Z",
   "quotes": [
     {
       "code": "BRENT_FUT",
       "label": "Brent futures, front month",
-      "price": 88.83,
+      "price": 88.02,
       "unit": "$ per barrel",
-      "as_of": "2026-12-28T13:47:54Z",
+      "as_of": "2026-12-28T23:23:17Z",
       "source": "ICE via Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BZ=F",
       "group": "futures",
-      "change_pct_computed": -2.17,
+      "change_pct_computed": -3.06,
       "prev_close": 90.8,
       "spark_daily": [
         95.66,
@@ -33,20 +33,20 @@
         93.9,
         90.65,
         90.8,
-        88.83
+        88.02
       ],
-      "fetched_utc": "2026-12-28T13:58:01Z"
+      "fetched_utc": "2026-12-28T23:45:01Z"
     },
     {
       "code": "WTI_FUT",
       "label": "WTI futures, front month",
-      "price": 81.27,
+      "price": 80.14,
       "unit": "$ per barrel",
-      "as_of": "2026-12-28T13:47:57Z",
+      "as_of": "2026-12-28T23:34:41Z",
       "source": "NYMEX via Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CL=F",
       "group": "futures",
-      "change_pct_computed": 0.42,
+      "change_pct_computed": -0.98,
       "prev_close": 80.93,
       "spark_daily": [
         82.4,
@@ -68,9 +68,9 @@
         84.34,
         81.29,
         80.93,
-        81.27
+        80.14
       ],
-      "fetched_utc": "2026-12-28T13:58:01Z"
+      "fetched_utc": "2026-12-28T23:45:01Z"
     },
     {
       "code": "TTF_FUT",
@@ -105,18 +105,18 @@
         63.84,
         65.95
       ],
-      "fetched_utc": "2026-12-28T13:58:01Z"
+      "fetched_utc": "2026-12-28T23:45:01Z"
     },
     {
       "code": "HH_FUT",
       "label": "Henry Hub gas futures",
-      "price": 2.9,
+      "price": 2.76,
       "unit": "$ per MMBtu",
-      "as_of": "2026-12-28T13:47:56Z",
+      "as_of": "2026-12-28T23:34:41Z",
       "source": "NYMEX via Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/NG=F",
       "group": "futures",
-      "change_pct_computed": -15.71,
+      "change_pct_computed": -19.83,
       "prev_close": 3.444,
       "spark_daily": [
         3.383,
@@ -138,20 +138,20 @@
         3.579,
         3.543,
         3.444,
-        2.903
+        2.761
       ],
-      "fetched_utc": "2026-12-28T13:58:01Z"
+      "fetched_utc": "2026-12-28T23:45:01Z"
     },
     {
       "code": "ULSD_FUT",
       "label": "NY Harbor ULSD futures",
-      "price": 3.2,
+      "price": 3.18,
       "unit": "$ per gallon",
-      "as_of": "2026-12-28T13:47:52Z",
+      "as_of": "2026-12-28T23:31:03Z",
       "source": "NYMEX via Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/HO=F",
       "group": "futures",
-      "change_pct_computed": 1.2,
+      "change_pct_computed": 0.48,
       "prev_close": 3.16,
       "spark_daily": [
         3.6458,
@@ -173,20 +173,20 @@
         3.4213,
         3.2865,
         3.16,
-        3.1978
+        3.1753
       ],
-      "fetched_utc": "2026-12-28T13:58:01Z"
+      "fetched_utc": "2026-12-28T23:45:01Z"
     },
     {
       "code": "RBOB_FUT",
       "label": "RBOB gasoline futures",
-      "price": 2.44,
+      "price": 2.43,
       "unit": "$ per gallon",
-      "as_of": "2026-12-28T13:47:54Z",
+      "as_of": "2026-12-28T23:33:36Z",
       "source": "NYMEX via Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/RB=F",
       "group": "futures",
-      "change_pct_computed": 0.81,
+      "change_pct_computed": 0.33,
       "prev_close": 2.418,
       "spark_daily": [
         2.4342,
@@ -208,20 +208,20 @@
         2.5033,
         2.4771,
         2.418,
-        2.4375
+        2.426
       ],
-      "fetched_utc": "2026-12-28T13:58:01Z"
+      "fetched_utc": "2026-12-28T23:45:01Z"
     },
     {
       "code": "COPPER_FUT",
       "label": "Copper futures",
-      "price": 5.46,
+      "price": 5.48,
       "unit": "$ per pound",
-      "as_of": "2026-12-28T13:47:52Z",
+      "as_of": "2026-12-28T23:34:45Z",
       "source": "COMEX via Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/HG=F",
       "group": "metals",
-      "change_pct_computed": 0.07,
+      "change_pct_computed": 0.44,
       "prev_close": 5.455,
       "spark_daily": [
         5.462,
@@ -243,20 +243,20 @@
         5.3885,
         5.411,
         5.455,
-        5.459
+        5.479
       ],
-      "fetched_utc": "2026-12-28T13:58:01Z"
+      "fetched_utc": "2026-12-28T23:45:01Z"
     },
     {
       "code": "ALUM_FUT",
       "label": "Aluminium futures",
-      "price": 2564.75,
+      "price": 2500.75,
       "unit": "$ per tonne",
-      "as_of": "2026-12-28T11:17:12Z",
+      "as_of": "2026-12-28T23:11:36Z",
       "source": "COMEX via Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ALI=F",
       "group": "metals",
-      "change_pct_computed": -6.24,
+      "change_pct_computed": -8.58,
       "prev_close": 2735.5,
       "spark_daily": [
         2826.75,
@@ -278,20 +278,20 @@
         2852.75,
         2756.25,
         2735.5,
-        2564.75
+        2500.75
       ],
-      "fetched_utc": "2026-12-28T13:58:01Z"
+      "fetched_utc": "2026-12-28T23:45:01Z"
     },
     {
       "code": "PLAT_FUT",
       "label": "Platinum futures",
-      "price": 1362.2,
+      "price": 1378.3,
       "unit": "$ per troy ounce",
-      "as_of": "2026-12-28T13:47:55Z",
+      "as_of": "2026-12-28T23:31:57Z",
       "source": "NYMEX via Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PL=F",
       "group": "metals",
-      "change_pct_computed": -1.21,
+      "change_pct_computed": -0.04,
       "prev_close": 1378.9,
       "spark_daily": [
         1300.1,
@@ -313,20 +313,20 @@
         1304.0,
         1343.9,
         1378.9,
-        1362.2
+        1378.3
       ],
-      "fetched_utc": "2026-12-28T13:58:01Z"
+      "fetched_utc": "2026-12-28T23:45:01Z"
     },
     {
       "code": "PALL_FUT",
       "label": "Palladium futures",
-      "price": 917.5,
+      "price": 925.0,
       "unit": "$ per troy ounce",
-      "as_of": "2026-12-28T13:47:53Z",
+      "as_of": "2026-12-28T23:26:47Z",
       "source": "NYMEX via Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PA=F",
       "group": "metals",
-      "change_pct_computed": -0.34,
+      "change_pct_computed": 0.48,
       "prev_close": 920.6,
       "spark_daily": [
         875.8,
@@ -348,20 +348,20 @@
         886.0,
         907.6,
         920.6,
-        917.5
+        925.0
       ],
-      "fetched_utc": "2026-12-28T13:58:01Z"
+      "fetched_utc": "2026-12-28T23:45:01Z"
     },
     {
       "code": "GOLD_FUT",
       "label": "Gold futures",
-      "price": 3598.4,
+      "price": 3614.9,
       "unit": "$ per troy ounce",
-      "as_of": "2026-12-28T13:47:58Z",
+      "as_of": "2026-12-28T23:34:55Z",
       "source": "COMEX via Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/GC=F",
       "group": "metals",
-      "change_pct_computed": -1.32,
+      "change_pct_computed": -0.87,
       "prev_close": 3646.7,
       "spark_daily": [
         3665.8,
@@ -383,9 +383,9 @@
         3607.3,
         3618.6001,
         3646.7,
-        3598.3999
+        3614.8999
       ],
-      "fetched_utc": "2026-12-28T13:58:01Z"
+      "fetched_utc": "2026-12-28T23:45:01Z"
     },
     {
       "code": "VLSFO_AEFUJ_USD",
@@ -397,7 +397,8 @@
       "url": "https://shipandbunker.com/prices/emea/me/ae-fjr-fujairah",
       "group": "gulf",
       "change_abs": 0.0,
-      "fetched_utc": "2026-12-28T13:58:01Z"
+      "fetched_utc": "2026-12-28T13:58:01Z",
+      "carried": true
     },
     {
       "code": "HSFO_AEFUJ_USD",
@@ -409,7 +410,8 @@
       "url": "https://shipandbunker.com/prices/emea/me/ae-fjr-fujairah",
       "group": "gulf",
       "change_abs": 0.0,
-      "fetched_utc": "2026-12-28T13:58:01Z"
+      "fetched_utc": "2026-12-28T13:58:01Z",
+      "carried": true
     },
     {
       "code": "MGO_AEFUJ_USD",
@@ -421,7 +423,8 @@
       "url": "https://shipandbunker.com/prices/emea/me/ae-fjr-fujairah",
       "group": "gulf",
       "change_abs": 0.0,
-      "fetched_utc": "2026-12-28T13:58:01Z"
+      "fetched_utc": "2026-12-28T13:58:01Z",
+      "carried": true
     },
     {
       "code": "DUBAI_IMF_M",
@@ -433,7 +436,8 @@
       "url": "https://fred.stlouisfed.org/series/POILDUBUSDM",
       "group": "gulf",
       "monthly": true,
-      "fetched_utc": "2026-12-28T13:58:01Z"
+      "fetched_utc": "2026-12-28T13:58:01Z",
+      "carried": true
     }
   ],
   "status": {
@@ -448,7 +452,7 @@
     "PLAT_FUT": "ok",
     "PALL_FUT": "ok",
     "GOLD_FUT": "ok",
-    "FUJAIRAH": "ok",
-    "DUBAI_IMF_M": "ok"
+    "FUJAIRAH": "ok (not due)",
+    "DUBAI_IMF_M": "ok (not due)"
   }
 }
