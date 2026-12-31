@@ -1,13 +1,13 @@
 {
  "_note": "Cracks are computed: futures price per gallon x 42 minus Brent futures, per barrel. Not a refiner margin. Source: ICE and NYMEX via Yahoo Finance.",
- "_updated": "2026-12-30T19:55Z",
+ "_updated": "2026-12-31T00:56Z",
  "cracks": {
-  "asof": "2026-12-30T19:04:55Z",
-  "brent": 84.61,
-  "ulsd_gal": 3.02,
-  "rbob_gal": 2.42,
-  "diesel": 42.23,
-  "gasoline": 17.03,
+  "asof": "2026-12-31T00:04:33Z",
+  "brent": 85.3,
+  "ulsd_gal": 3.03,
+  "rbob_gal": 2.44,
+  "diesel": 41.96,
+  "gasoline": 17.18,
   "series": {
    "diesel": [
     57.46,
@@ -31,7 +31,7 @@
     41.92,
     42.22,
     39.94,
-    42.3
+    41.9
    ],
    "gasoline": [
     6.58,
@@ -55,7 +55,7 @@
     10.76,
     11.36,
     12.24,
-    16.85
+    17.03
    ]
   },
   "source": "ICE (Brent), NYMEX (ULSD, RBOB) via Yahoo Finance",
@@ -94,10 +94,10 @@
   "url": "https://finance.yahoo.com/quote/TTF=F"
  },
  "hh": {
-  "price": 2.73,
+  "price": 2.77,
   "unit": "$ per MMBtu",
-  "asof": "2026-12-30T19:04:57Z",
-  "chg": -11.27,
+  "asof": "2026-12-31T00:04:48Z",
+  "chg": -10.23,
   "series": [
    3.383,
    3.485,
@@ -120,7 +120,7 @@
    3.444,
    2.987,
    3.08,
-   2.733
+   2.765
   ],
   "source": "NYMEX via Yahoo Finance",
   "url": "https://finance.yahoo.com/quote/NG=F"
