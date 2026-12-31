@@ -1,6 +1,6 @@
 {
   "_note": "Written by portwatch_update.py from IMF PortWatch. Dates are UTC days of the source data, not the date this file was written.",
-  "_updated": "2026-12-24T15:48:52Z",
+  "_updated": "2026-12-31T16:36:31Z",
   "source": {
     "name": "IMF PortWatch",
     "url": "https://portwatch.imf.org/",
@@ -12,7 +12,7 @@
       "portid": "chokepoint6",
       "portname": "Strait of Hormuz",
       "latest": {
-        "date": "2026-12-20",
+        "date": "2026-12-27",
         "n_total": 3,
         "n_tanker": 0,
         "n_cargo": 3,
@@ -20,97 +20,20 @@
         "n_dry_bulk": 3,
         "n_general_cargo": 0,
         "n_roro": 0,
-        "capacity_t": 352690
+        "capacity_t": 74276
       },
       "avg7_computed": {
-        "value": 3.71,
-        "from": "2026-12-14",
-        "to": "2026-12-20"
+        "value": 2.43,
+        "from": "2026-12-21",
+        "to": "2026-12-27"
       },
       "avg7_year_earlier_computed": {
-        "value": 47.86,
-        "from": "2025-12-14",
-        "to": "2025-12-20"
+        "value": 59.86,
+        "from": "2025-12-21",
+        "to": "2025-12-27"
       },
-      "change_vs_year_earlier_pct_computed": -92.2,
+      "change_vs_year_earlier_pct_computed": -95.9,
       "series": [
-        {
-          "date": "2026-10-22",
-          "n_total": 4,
-          "n_tanker": 1,
-          "n_cargo": 3,
-          "n_container": 1,
-          "n_dry_bulk": 2,
-          "n_general_cargo": 0,
-          "n_roro": 0,
-          "capacity_t": 3627
-        },
-        {
-          "date": "2026-10-23",
-          "n_total": 5,
-          "n_tanker": 1,
-          "n_cargo": 4,
-          "n_container": 0,
-          "n_dry_bulk": 3,
-          "n_general_cargo": 1,
-          "n_roro": 0,
-          "capacity_t": 207995
-        },
-        {
-          "date": "2026-10-24",
-          "n_total": 2,
-          "n_tanker": 1,
-          "n_cargo": 1,
-          "n_container": 0,
-          "n_dry_bulk": 0,
-          "n_general_cargo": 1,
-          "n_roro": 0,
-          "capacity_t": 37735
-        },
-        {
-          "date": "2026-10-25",
-          "n_total": 2,
-          "n_tanker": 1,
-          "n_cargo": 1,
-          "n_container": 0,
-          "n_dry_bulk": 0,
-          "n_general_cargo": 1,
-          "n_roro": 0,
-          "capacity_t": 0
-        },
-        {
-          "date": "2026-10-26",
-          "n_total": 5,
-          "n_tanker": 2,
-          "n_cargo": 3,
-          "n_container": 1,
-          "n_dry_bulk": 2,
-          "n_general_cargo": 0,
-          "n_roro": 0,
-          "capacity_t": 55078
-        },
-        {
-          "date": "2026-10-27",
-          "n_total": 4,
-          "n_tanker": 0,
-          "n_cargo": 4,
-          "n_container": 1,
-          "n_dry_bulk": 2,
-          "n_general_cargo": 1,
-          "n_roro": 0,
-          "capacity_t": 13505
-        },
-        {
-          "date": "2026-10-28",
-          "n_total": 3,
-          "n_tanker": 2,
-          "n_cargo": 1,
-          "n_container": 0,
-          "n_dry_bulk": 1,
-          "n_general_cargo": 0,
-          "n_roro": 0,
-          "capacity_t": 13569
-        },
         {
           "date": "2026-10-29",
           "n_total": 3,
@@ -693,6 +616,83 @@
           "n_general_cargo": 0,
           "n_roro": 0,
           "capacity_t": 352690
+        },
+        {
+          "date": "2026-12-21",
+          "n_total": 3,
+          "n_tanker": 2,
+          "n_cargo": 1,
+          "n_container": 0,
+          "n_dry_bulk": 1,
+          "n_general_cargo": 0,
+          "n_roro": 0,
+          "capacity_t": 72380
+        },
+        {
+          "date": "2026-12-22",
+          "n_total": 2,
+          "n_tanker": 0,
+          "n_cargo": 2,
+          "n_container": 0,
+          "n_dry_bulk": 1,
+          "n_general_cargo": 1,
+          "n_roro": 0,
+          "capacity_t": 35668
+        },
+        {
+          "date": "2026-12-23",
+          "n_total": 2,
+          "n_tanker": 1,
+          "n_cargo": 1,
+          "n_container": 0,
+          "n_dry_bulk": 1,
+          "n_general_cargo": 0,
+          "n_roro": 0,
+          "capacity_t": 72568
+        },
+        {
+          "date": "2026-12-24",
+          "n_total": 1,
+          "n_tanker": 0,
+          "n_cargo": 1,
+          "n_container": 0,
+          "n_dry_bulk": 1,
+          "n_general_cargo": 0,
+          "n_roro": 0,
+          "capacity_t": 75593
+        },
+        {
+          "date": "2026-12-25",
+          "n_total": 4,
+          "n_tanker": 1,
+          "n_cargo": 3,
+          "n_container": 1,
+          "n_dry_bulk": 2,
+          "n_general_cargo": 0,
+          "n_roro": 0,
+          "capacity_t": 130312
+        },
+        {
+          "date": "2026-12-26",
+          "n_total": 2,
+          "n_tanker": 0,
+          "n_cargo": 2,
+          "n_container": 0,
+          "n_dry_bulk": 2,
+          "n_general_cargo": 0,
+          "n_roro": 0,
+          "capacity_t": 70834
+        },
+        {
+          "date": "2026-12-27",
+          "n_total": 3,
+          "n_tanker": 0,
+          "n_cargo": 3,
+          "n_container": 0,
+          "n_dry_bulk": 3,
+          "n_general_cargo": 0,
+          "n_roro": 0,
+          "capacity_t": 74276
         }
       ]
     },
@@ -701,105 +701,28 @@
       "portid": "chokepoint4",
       "portname": "Bab el-Mandeb Strait",
       "latest": {
-        "date": "2026-12-20",
-        "n_total": 34,
+        "date": "2026-12-27",
+        "n_total": 26,
         "n_tanker": 10,
-        "n_cargo": 24,
+        "n_cargo": 16,
         "n_container": 5,
-        "n_dry_bulk": 9,
-        "n_general_cargo": 8,
-        "n_roro": 2,
-        "capacity_t": 846446
+        "n_dry_bulk": 8,
+        "n_general_cargo": 2,
+        "n_roro": 1,
+        "capacity_t": 1092268
       },
       "avg7_computed": {
-        "value": 28.57,
-        "from": "2026-12-14",
-        "to": "2026-12-20"
+        "value": 27.29,
+        "from": "2026-12-21",
+        "to": "2026-12-27"
       },
       "avg7_year_earlier_computed": {
-        "value": 32.14,
-        "from": "2025-12-14",
-        "to": "2025-12-20"
+        "value": 34.0,
+        "from": "2025-12-21",
+        "to": "2025-12-27"
       },
-      "change_vs_year_earlier_pct_computed": -11.1,
+      "change_vs_year_earlier_pct_computed": -19.7,
       "series": [
-        {
-          "date": "2026-10-22",
-          "n_total": 23,
-          "n_tanker": 7,
-          "n_cargo": 16,
-          "n_container": 3,
-          "n_dry_bulk": 10,
-          "n_general_cargo": 0,
-          "n_roro": 3,
-          "capacity_t": 848233
-        },
-        {
-          "date": "2026-10-23",
-          "n_total": 32,
-          "n_tanker": 11,
-          "n_cargo": 21,
-          "n_container": 9,
-          "n_dry_bulk": 7,
-          "n_general_cargo": 4,
-          "n_roro": 1,
-          "capacity_t": 954463
-        },
-        {
-          "date": "2026-10-24",
-          "n_total": 21,
-          "n_tanker": 11,
-          "n_cargo": 10,
-          "n_container": 3,
-          "n_dry_bulk": 5,
-          "n_general_cargo": 1,
-          "n_roro": 1,
-          "capacity_t": 844169
-        },
-        {
-          "date": "2026-10-25",
-          "n_total": 36,
-          "n_tanker": 13,
-          "n_cargo": 23,
-          "n_container": 9,
-          "n_dry_bulk": 7,
-          "n_general_cargo": 6,
-          "n_roro": 1,
-          "capacity_t": 1157839
-        },
-        {
-          "date": "2026-10-26",
-          "n_total": 29,
-          "n_tanker": 15,
-          "n_cargo": 14,
-          "n_container": 7,
-          "n_dry_bulk": 5,
-          "n_general_cargo": 0,
-          "n_roro": 2,
-          "capacity_t": 1261879
-        },
-        {
-          "date": "2026-10-27",
-          "n_total": 27,
-          "n_tanker": 2,
-          "n_cargo": 25,
-          "n_container": 10,
-          "n_dry_bulk": 14,
-          "n_general_cargo": 1,
-          "n_roro": 0,
-          "capacity_t": 828672
-        },
-        {
-          "date": "2026-10-28",
-          "n_total": 19,
-          "n_tanker": 5,
-          "n_cargo": 14,
-          "n_container": 3,
-          "n_dry_bulk": 9,
-          "n_general_cargo": 0,
-          "n_roro": 2,
-          "capacity_t": 770357
-        },
         {
           "date": "2026-10-29",
           "n_total": 22,
@@ -1382,6 +1305,83 @@
           "n_general_cargo": 8,
           "n_roro": 2,
           "capacity_t": 846446
+        },
+        {
+          "date": "2026-12-21",
+          "n_total": 29,
+          "n_tanker": 11,
+          "n_cargo": 18,
+          "n_container": 3,
+          "n_dry_bulk": 9,
+          "n_general_cargo": 5,
+          "n_roro": 1,
+          "capacity_t": 1205202
+        },
+        {
+          "date": "2026-12-22",
+          "n_total": 34,
+          "n_tanker": 11,
+          "n_cargo": 23,
+          "n_container": 6,
+          "n_dry_bulk": 11,
+          "n_general_cargo": 4,
+          "n_roro": 2,
+          "capacity_t": 1236917
+        },
+        {
+          "date": "2026-12-23",
+          "n_total": 36,
+          "n_tanker": 10,
+          "n_cargo": 26,
+          "n_container": 8,
+          "n_dry_bulk": 10,
+          "n_general_cargo": 6,
+          "n_roro": 2,
+          "capacity_t": 1214053
+        },
+        {
+          "date": "2026-12-24",
+          "n_total": 19,
+          "n_tanker": 6,
+          "n_cargo": 13,
+          "n_container": 4,
+          "n_dry_bulk": 8,
+          "n_general_cargo": 0,
+          "n_roro": 1,
+          "capacity_t": 928730
+        },
+        {
+          "date": "2026-12-25",
+          "n_total": 20,
+          "n_tanker": 10,
+          "n_cargo": 10,
+          "n_container": 1,
+          "n_dry_bulk": 4,
+          "n_general_cargo": 5,
+          "n_roro": 0,
+          "capacity_t": 593165
+        },
+        {
+          "date": "2026-12-26",
+          "n_total": 27,
+          "n_tanker": 6,
+          "n_cargo": 21,
+          "n_container": 6,
+          "n_dry_bulk": 10,
+          "n_general_cargo": 4,
+          "n_roro": 1,
+          "capacity_t": 906730
+        },
+        {
+          "date": "2026-12-27",
+          "n_total": 26,
+          "n_tanker": 10,
+          "n_cargo": 16,
+          "n_container": 5,
+          "n_dry_bulk": 8,
+          "n_general_cargo": 2,
+          "n_roro": 1,
+          "capacity_t": 1092268
         }
       ]
     },
@@ -1390,105 +1390,28 @@
       "portid": "chokepoint1",
       "portname": "Suez Canal",
       "latest": {
-        "date": "2026-12-20",
-        "n_total": 52,
-        "n_tanker": 17,
-        "n_cargo": 35,
-        "n_container": 18,
-        "n_dry_bulk": 9,
-        "n_general_cargo": 5,
-        "n_roro": 3,
-        "capacity_t": 1671833
+        "date": "2026-12-27",
+        "n_total": 32,
+        "n_tanker": 10,
+        "n_cargo": 22,
+        "n_container": 12,
+        "n_dry_bulk": 5,
+        "n_general_cargo": 4,
+        "n_roro": 1,
+        "capacity_t": 1386950
       },
       "avg7_computed": {
-        "value": 43.0,
-        "from": "2026-12-14",
-        "to": "2026-12-20"
+        "value": 44.71,
+        "from": "2026-12-21",
+        "to": "2026-12-27"
       },
       "avg7_year_earlier_computed": {
-        "value": 42.43,
-        "from": "2025-12-14",
-        "to": "2025-12-20"
+        "value": 39.71,
+        "from": "2025-12-21",
+        "to": "2025-12-27"
       },
-      "change_vs_year_earlier_pct_computed": 1.3,
+      "change_vs_year_earlier_pct_computed": 12.6,
       "series": [
-        {
-          "date": "2026-10-22",
-          "n_total": 43,
-          "n_tanker": 16,
-          "n_cargo": 27,
-          "n_container": 16,
-          "n_dry_bulk": 8,
-          "n_general_cargo": 2,
-          "n_roro": 1,
-          "capacity_t": 1769903
-        },
-        {
-          "date": "2026-10-23",
-          "n_total": 44,
-          "n_tanker": 21,
-          "n_cargo": 23,
-          "n_container": 13,
-          "n_dry_bulk": 4,
-          "n_general_cargo": 6,
-          "n_roro": 0,
-          "capacity_t": 1805704
-        },
-        {
-          "date": "2026-10-24",
-          "n_total": 41,
-          "n_tanker": 18,
-          "n_cargo": 23,
-          "n_container": 14,
-          "n_dry_bulk": 8,
-          "n_general_cargo": 1,
-          "n_roro": 0,
-          "capacity_t": 2077496
-        },
-        {
-          "date": "2026-10-25",
-          "n_total": 46,
-          "n_tanker": 14,
-          "n_cargo": 32,
-          "n_container": 19,
-          "n_dry_bulk": 8,
-          "n_general_cargo": 4,
-          "n_roro": 1,
-          "capacity_t": 1705711
-        },
-        {
-          "date": "2026-10-26",
-          "n_total": 40,
-          "n_tanker": 13,
-          "n_cargo": 27,
-          "n_container": 13,
-          "n_dry_bulk": 7,
-          "n_general_cargo": 5,
-          "n_roro": 2,
-          "capacity_t": 1833211
-        },
-        {
-          "date": "2026-10-27",
-          "n_total": 51,
-          "n_tanker": 19,
-          "n_cargo": 32,
-          "n_container": 10,
-          "n_dry_bulk": 13,
-          "n_general_cargo": 8,
-          "n_roro": 1,
-          "capacity_t": 1636386
-        },
-        {
-          "date": "2026-10-28",
-          "n_total": 45,
-          "n_tanker": 13,
-          "n_cargo": 32,
-          "n_container": 17,
-          "n_dry_bulk": 7,
-          "n_general_cargo": 7,
-          "n_roro": 1,
-          "capacity_t": 2138194
-        },
         {
           "date": "2026-10-29",
           "n_total": 28,
@@ -2071,6 +1994,83 @@
           "n_general_cargo": 5,
           "n_roro": 3,
           "capacity_t": 1671833
+        },
+        {
+          "date": "2026-12-21",
+          "n_total": 46,
+          "n_tanker": 15,
+          "n_cargo": 31,
+          "n_container": 19,
+          "n_dry_bulk": 8,
+          "n_general_cargo": 2,
+          "n_roro": 2,
+          "capacity_t": 2246321
+        },
+        {
+          "date": "2026-12-22",
+          "n_total": 44,
+          "n_tanker": 16,
+          "n_cargo": 28,
+          "n_container": 12,
+          "n_dry_bulk": 13,
+          "n_general_cargo": 3,
+          "n_roro": 0,
+          "capacity_t": 2307707
+        },
+        {
+          "date": "2026-12-23",
+          "n_total": 45,
+          "n_tanker": 14,
+          "n_cargo": 31,
+          "n_container": 17,
+          "n_dry_bulk": 10,
+          "n_general_cargo": 3,
+          "n_roro": 1,
+          "capacity_t": 2123270
+        },
+        {
+          "date": "2026-12-24",
+          "n_total": 39,
+          "n_tanker": 13,
+          "n_cargo": 26,
+          "n_container": 13,
+          "n_dry_bulk": 8,
+          "n_general_cargo": 4,
+          "n_roro": 1,
+          "capacity_t": 2179844
+        },
+        {
+          "date": "2026-12-25",
+          "n_total": 61,
+          "n_tanker": 19,
+          "n_cargo": 42,
+          "n_container": 15,
+          "n_dry_bulk": 18,
+          "n_general_cargo": 6,
+          "n_roro": 3,
+          "capacity_t": 2332212
+        },
+        {
+          "date": "2026-12-26",
+          "n_total": 46,
+          "n_tanker": 16,
+          "n_cargo": 30,
+          "n_container": 14,
+          "n_dry_bulk": 11,
+          "n_general_cargo": 4,
+          "n_roro": 1,
+          "capacity_t": 1701029
+        },
+        {
+          "date": "2026-12-27",
+          "n_total": 32,
+          "n_tanker": 10,
+          "n_cargo": 22,
+          "n_container": 12,
+          "n_dry_bulk": 5,
+          "n_general_cargo": 4,
+          "n_roro": 1,
+          "capacity_t": 1386950
         }
       ]
     },
@@ -2079,105 +2079,28 @@
       "portid": "chokepoint7",
       "portname": "Cape of Good Hope",
       "latest": {
-        "date": "2026-12-20",
-        "n_total": 61,
-        "n_tanker": 8,
-        "n_cargo": 53,
-        "n_container": 14,
-        "n_dry_bulk": 32,
+        "date": "2026-12-27",
+        "n_total": 86,
+        "n_tanker": 18,
+        "n_cargo": 68,
+        "n_container": 10,
+        "n_dry_bulk": 52,
         "n_general_cargo": 4,
-        "n_roro": 3,
-        "capacity_t": 4636414
+        "n_roro": 2,
+        "capacity_t": 4948650
       },
       "avg7_computed": {
-        "value": 72.29,
-        "from": "2026-12-14",
-        "to": "2026-12-20"
+        "value": 68.0,
+        "from": "2026-12-21",
+        "to": "2026-12-27"
       },
       "avg7_year_earlier_computed": {
-        "value": 82.71,
-        "from": "2025-12-14",
-        "to": "2025-12-20"
+        "value": 82.29,
+        "from": "2025-12-21",
+        "to": "2025-12-27"
       },
-      "change_vs_year_earlier_pct_computed": -12.6,
+      "change_vs_year_earlier_pct_computed": -17.4,
       "series": [
-        {
-          "date": "2026-10-22",
-          "n_total": 89,
-          "n_tanker": 33,
-          "n_cargo": 56,
-          "n_container": 14,
-          "n_dry_bulk": 35,
-          "n_general_cargo": 5,
-          "n_roro": 2,
-          "capacity_t": 5483658
-        },
-        {
-          "date": "2026-10-23",
-          "n_total": 80,
-          "n_tanker": 27,
-          "n_cargo": 53,
-          "n_container": 10,
-          "n_dry_bulk": 36,
-          "n_general_cargo": 3,
-          "n_roro": 4,
-          "capacity_t": 4642446
-        },
-        {
-          "date": "2026-10-24",
-          "n_total": 90,
-          "n_tanker": 20,
-          "n_cargo": 70,
-          "n_container": 19,
-          "n_dry_bulk": 42,
-          "n_general_cargo": 6,
-          "n_roro": 3,
-          "capacity_t": 5526252
-        },
-        {
-          "date": "2026-10-25",
-          "n_total": 100,
-          "n_tanker": 18,
-          "n_cargo": 82,
-          "n_container": 17,
-          "n_dry_bulk": 52,
-          "n_general_cargo": 10,
-          "n_roro": 3,
-          "capacity_t": 6404664
-        },
-        {
-          "date": "2026-10-26",
-          "n_total": 104,
-          "n_tanker": 19,
-          "n_cargo": 85,
-          "n_container": 17,
-          "n_dry_bulk": 60,
-          "n_general_cargo": 5,
-          "n_roro": 3,
-          "capacity_t": 6319932
-        },
-        {
-          "date": "2026-10-27",
-          "n_total": 95,
-          "n_tanker": 16,
-          "n_cargo": 79,
-          "n_container": 15,
-          "n_dry_bulk": 50,
-          "n_general_cargo": 8,
-          "n_roro": 6,
-          "capacity_t": 4948266
-        },
-        {
-          "date": "2026-10-28",
-          "n_total": 88,
-          "n_tanker": 23,
-          "n_cargo": 65,
-          "n_container": 14,
-          "n_dry_bulk": 41,
-          "n_general_cargo": 7,
-          "n_roro": 3,
-          "capacity_t": 5753609
-        },
         {
           "date": "2026-10-29",
           "n_total": 93,
@@ -2760,6 +2683,83 @@
           "n_general_cargo": 4,
           "n_roro": 3,
           "capacity_t": 4636414
+        },
+        {
+          "date": "2026-12-21",
+          "n_total": 69,
+          "n_tanker": 17,
+          "n_cargo": 52,
+          "n_container": 12,
+          "n_dry_bulk": 30,
+          "n_general_cargo": 3,
+          "n_roro": 7,
+          "capacity_t": 3786051
+        },
+        {
+          "date": "2026-12-22",
+          "n_total": 62,
+          "n_tanker": 18,
+          "n_cargo": 44,
+          "n_container": 10,
+          "n_dry_bulk": 29,
+          "n_general_cargo": 1,
+          "n_roro": 4,
+          "capacity_t": 3285616
+        },
+        {
+          "date": "2026-12-23",
+          "n_total": 60,
+          "n_tanker": 18,
+          "n_cargo": 42,
+          "n_container": 8,
+          "n_dry_bulk": 29,
+          "n_general_cargo": 3,
+          "n_roro": 2,
+          "capacity_t": 3506153
+        },
+        {
+          "date": "2026-12-24",
+          "n_total": 52,
+          "n_tanker": 10,
+          "n_cargo": 42,
+          "n_container": 9,
+          "n_dry_bulk": 28,
+          "n_general_cargo": 4,
+          "n_roro": 1,
+          "capacity_t": 3270170
+        },
+        {
+          "date": "2026-12-25",
+          "n_total": 70,
+          "n_tanker": 17,
+          "n_cargo": 53,
+          "n_container": 8,
+          "n_dry_bulk": 35,
+          "n_general_cargo": 7,
+          "n_roro": 3,
+          "capacity_t": 3743613
+        },
+        {
+          "date": "2026-12-26",
+          "n_total": 77,
+          "n_tanker": 16,
+          "n_cargo": 61,
+          "n_container": 16,
+          "n_dry_bulk": 27,
+          "n_general_cargo": 12,
+          "n_roro": 6,
+          "capacity_t": 4441429
+        },
+        {
+          "date": "2026-12-27",
+          "n_total": 86,
+          "n_tanker": 18,
+          "n_cargo": 68,
+          "n_container": 10,
+          "n_dry_bulk": 52,
+          "n_general_cargo": 4,
+          "n_roro": 2,
+          "capacity_t": 4948650
         }
       ]
     }
