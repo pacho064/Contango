@@ -1,5 +1,5 @@
 {
- "_updated": "2026-12-30T19:56:17Z",
+ "_updated": "2026-12-31T20:17:08Z",
  "files": [
   {
    "file": "data/iraq.json",
@@ -7,7 +7,7 @@
    "how": "Hand-updated monthly by the scheduled task",
    "max_age_hours": 1080,
    "stamp": "2026-12-23",
-   "age_hours": 187.9,
+   "age_hours": 212.3,
    "status": "fresh"
   },
   {
@@ -15,8 +15,8 @@
    "label": "Futures, bunker fuel and Dubai benchmark",
    "how": "Automatic, weekdays every 15 minutes",
    "max_age_hours": 72,
-   "stamp": "2026-12-30T19:55:24Z",
-   "age_hours": 0.0,
+   "stamp": "2026-12-31T12:55:04Z",
+   "age_hours": 7.4,
    "status": "fresh"
   },
   {
@@ -24,8 +24,8 @@
    "label": "EIA benchmarks, production, chokepoint list",
    "how": "Automatic, weekdays. Some fields inside are hand-typed",
    "max_age_hours": 96,
-   "stamp": "2026-12-29T23:14:39.285481Z",
-   "age_hours": 20.7,
+   "stamp": "2026-12-30T23:23:56.364874Z",
+   "age_hours": 20.9,
    "status": "fresh"
   },
   {
@@ -33,17 +33,17 @@
    "label": "Ship counts at chokepoints (IMF PortWatch)",
    "how": "Automatic, daily",
    "max_age_hours": 72,
-   "stamp": "2026-12-24T15:48:52Z",
-   "age_hours": 148.1,
-   "status": "stale"
+   "stamp": "2026-12-31T16:36:31Z",
+   "age_hours": 3.7,
+   "status": "fresh"
   },
   {
    "file": "data/gas-storage.json",
    "label": "EU gas storage",
    "how": "Automatic, daily",
    "max_age_hours": 72,
-   "stamp": "2026-12-30T15:33:27Z",
-   "age_hours": 4.4,
+   "stamp": "2026-12-31T15:43:21Z",
+   "age_hours": 4.6,
    "status": "fresh"
   },
   {
@@ -51,8 +51,8 @@
    "label": "Latest headlines",
    "how": "Automatic, every 2 hours",
    "max_age_hours": 12,
-   "stamp": "2026-12-30T14:06:20Z",
-   "age_hours": 5.8,
+   "stamp": "2026-12-31T19:46:53Z",
+   "age_hours": 0.5,
    "status": "fresh"
   },
   {
@@ -60,8 +60,8 @@
    "label": "Critical-minerals headlines",
    "how": "Automatic, every 3 hours",
    "max_age_hours": 12,
-   "stamp": "2026-12-30T17:13:01Z",
-   "age_hours": 2.7,
+   "stamp": "2026-12-31T17:25:16Z",
+   "age_hours": 2.9,
    "status": "fresh"
   },
   {
@@ -70,7 +70,7 @@
    "how": "Automatic, monthly",
    "max_age_hours": 1080,
    "stamp": "2026-12-20T02:07:01Z",
-   "age_hours": 257.8,
+   "age_hours": 282.2,
    "status": "fresh"
   },
   {
@@ -79,7 +79,7 @@
    "how": "Automatic, monthly",
    "max_age_hours": 1080,
    "stamp": "2026-12-20T02:24:02Z",
-   "age_hours": 257.5,
+   "age_hours": 281.9,
    "status": "fresh"
   },
   {
@@ -88,7 +88,7 @@
    "how": "By hand, monthly (Aramco publishes about the 5th)",
    "max_age_hours": 960,
    "stamp": "2026-12-19",
-   "age_hours": 283.9,
+   "age_hours": 308.3,
    "status": "fresh"
   },
   {
@@ -97,7 +97,7 @@
    "how": "By hand, after each IEA report",
    "max_age_hours": 840,
    "stamp": "2026-12-19",
-   "age_hours": 283.9,
+   "age_hours": 308.3,
    "status": "fresh"
   },
   {
@@ -106,7 +106,7 @@
    "how": "By hand, monthly",
    "max_age_hours": 840,
    "stamp": "2026-12-19",
-   "age_hours": 283.9,
+   "age_hours": 308.3,
    "status": "fresh"
   },
   {
@@ -115,7 +115,7 @@
    "how": "By hand",
    "max_age_hours": 1440,
    "stamp": "2026-12-07",
-   "age_hours": 571.9,
+   "age_hours": 596.3,
    "status": "fresh"
   },
   {
@@ -124,7 +124,7 @@
    "how": "Built by script",
    "max_age_hours": 1440,
    "stamp": "2026-12-07",
-   "age_hours": 571.9,
+   "age_hours": 596.3,
    "status": "fresh"
   },
   {
@@ -133,7 +133,7 @@
    "how": "By hand, when EI, GIIGNL or Argus publish",
    "max_age_hours": 2880,
    "stamp": "2026-12-19",
-   "age_hours": 283.9,
+   "age_hours": 308.3,
    "status": "fresh"
   },
   {
@@ -142,7 +142,7 @@
    "how": "By hand, yearly when new Comtrade data is complete",
    "max_age_hours": 9600,
    "stamp": "2026-12-14",
-   "age_hours": 403.9,
+   "age_hours": 428.3,
    "status": "fresh"
   }
  ]
