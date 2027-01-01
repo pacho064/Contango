@@ -1,6 +1,6 @@
 {
   "_note": "Written by free_prices_update.py. Each quote carries the source's own timestamp (as_of) and our fetch time (fetched_utc).",
-  "_updated": "2026-12-31T20:26:44Z",
+  "_updated": "2027-01-01T01:34:10Z",
   "quotes": [
     {
       "code": "BRENT_FUT",
@@ -38,7 +38,8 @@
         87.03,
         90.16
       ],
-      "fetched_utc": "2026-12-31T20:26:44Z"
+      "fetched_utc": "2026-12-31T20:26:44Z",
+      "carried": true
     },
     {
       "code": "WTI_FUT",
@@ -76,7 +77,8 @@
         76.36,
         80.7
       ],
-      "fetched_utc": "2026-12-31T20:26:44Z"
+      "fetched_utc": "2026-12-31T20:26:44Z",
+      "carried": true
     },
     {
       "code": "TTF_FUT",
@@ -114,7 +116,8 @@
         63.907,
         66.625
       ],
-      "fetched_utc": "2026-12-31T20:26:44Z"
+      "fetched_utc": "2026-12-31T20:26:44Z",
+      "carried": true
     },
     {
       "code": "HH_FUT",
@@ -152,7 +155,8 @@
         2.748,
         2.696
       ],
-      "fetched_utc": "2026-12-31T20:26:44Z"
+      "fetched_utc": "2026-12-31T20:26:44Z",
+      "carried": true
     },
     {
       "code": "ULSD_FUT",
@@ -190,7 +194,8 @@
         2.9876,
         3.1468
       ],
-      "fetched_utc": "2026-12-31T20:26:44Z"
+      "fetched_utc": "2026-12-31T20:26:44Z",
+      "carried": true
     },
     {
       "code": "RBOB_FUT",
@@ -228,7 +233,8 @@
         2.3985,
         2.5079
       ],
-      "fetched_utc": "2026-12-31T20:26:44Z"
+      "fetched_utc": "2026-12-31T20:26:44Z",
+      "carried": true
     },
     {
       "code": "COPPER_FUT",
@@ -266,7 +272,8 @@
         5.4325,
         6.035
       ],
-      "fetched_utc": "2026-12-31T20:26:44Z"
+      "fetched_utc": "2026-12-31T20:26:44Z",
+      "carried": true
     },
     {
       "code": "ALUM_FUT",
@@ -304,7 +311,8 @@
         2631.25,
         2547.75
       ],
-      "fetched_utc": "2026-12-31T20:26:44Z"
+      "fetched_utc": "2026-12-31T20:26:44Z",
+      "carried": true
     },
     {
       "code": "PLAT_FUT",
@@ -342,7 +350,8 @@
         1379.2,
         1454.0
       ],
-      "fetched_utc": "2026-12-31T20:26:44Z"
+      "fetched_utc": "2026-12-31T20:26:44Z",
+      "carried": true
     },
     {
       "code": "PALL_FUT",
@@ -380,7 +389,8 @@
         885.3,
         953.0
       ],
-      "fetched_utc": "2026-12-31T20:26:44Z"
+      "fetched_utc": "2026-12-31T20:26:44Z",
+      "carried": true
     },
     {
       "code": "GOLD_FUT",
@@ -418,46 +428,44 @@
         3533.6001,
         3587.8
       ],
-      "fetched_utc": "2026-12-31T20:26:44Z"
+      "fetched_utc": "2026-12-31T20:26:44Z",
+      "carried": true
     },
     {
       "code": "VLSFO_AEFUJ_USD",
       "label": "Fujairah VLSFO bunker",
-      "price": 776.0,
+      "price": 791.0,
       "unit": "$ per tonne",
-      "as_of": "2026-12-30T00:00:00Z",
+      "as_of": "2026-12-31T00:00:00Z",
       "source": "Ship & Bunker",
       "url": "https://shipandbunker.com/prices/emea/me/ae-fjr-fujairah",
       "group": "gulf",
-      "change_abs": -8.0,
-      "fetched_utc": "2026-12-31T12:55:04Z",
-      "carried": true
+      "change_abs": 15.0,
+      "fetched_utc": "2027-01-01T01:34:10Z"
     },
     {
       "code": "HSFO_AEFUJ_USD",
       "label": "Fujairah HSFO bunker",
       "price": 558.5,
       "unit": "$ per tonne",
-      "as_of": "2026-12-30T00:00:00Z",
+      "as_of": "2026-12-31T00:00:00Z",
       "source": "Ship & Bunker",
       "url": "https://shipandbunker.com/prices/emea/me/ae-fjr-fujairah",
       "group": "gulf",
-      "change_abs": -6.0,
-      "fetched_utc": "2026-12-31T12:55:04Z",
-      "carried": true
+      "change_abs": 0.0,
+      "fetched_utc": "2027-01-01T01:34:10Z"
     },
     {
       "code": "MGO_AEFUJ_USD",
       "label": "Fujairah MGO bunker",
-      "price": 1280.0,
+      "price": 1310.0,
       "unit": "$ per tonne",
-      "as_of": "2026-12-30T00:00:00Z",
+      "as_of": "2026-12-31T00:00:00Z",
       "source": "Ship & Bunker",
       "url": "https://shipandbunker.com/prices/emea/me/ae-fjr-fujairah",
       "group": "gulf",
-      "change_abs": -18.0,
-      "fetched_utc": "2026-12-31T12:55:04Z",
-      "carried": true
+      "change_abs": 30.0,
+      "fetched_utc": "2027-01-01T01:34:10Z"
     },
     {
       "code": "DUBAI_IMF_M",
@@ -474,18 +482,18 @@
     }
   ],
   "status": {
-    "BRENT_FUT": "ok",
-    "WTI_FUT": "ok",
-    "TTF_FUT": "ok",
-    "HH_FUT": "ok",
-    "ULSD_FUT": "ok",
-    "RBOB_FUT": "ok",
-    "COPPER_FUT": "ok",
-    "ALUM_FUT": "ok",
-    "PLAT_FUT": "ok",
-    "PALL_FUT": "ok",
-    "GOLD_FUT": "ok",
-    "FUJAIRAH": "ok (not due)",
+    "BRENT_FUT": "failed: HTTP Error 429: Too Many Requests",
+    "WTI_FUT": "failed: HTTP Error 429: Too Many Requests",
+    "TTF_FUT": "failed: HTTP Error 429: Too Many Requests",
+    "HH_FUT": "failed: HTTP Error 429: Too Many Requests",
+    "ULSD_FUT": "failed: HTTP Error 429: Too Many Requests",
+    "RBOB_FUT": "failed: HTTP Error 429: Too Many Requests",
+    "COPPER_FUT": "failed: HTTP Error 429: Too Many Requests",
+    "ALUM_FUT": "failed: HTTP Error 429: Too Many Requests",
+    "PLAT_FUT": "failed: HTTP Error 429: Too Many Requests",
+    "PALL_FUT": "failed: HTTP Error 429: Too Many Requests",
+    "GOLD_FUT": "failed: HTTP Error 429: Too Many Requests",
+    "FUJAIRAH": "ok",
     "DUBAI_IMF_M": "ok (not due)"
   }
 }
