@@ -1,36 +1,64 @@
 {
- "generated_utc": "2027-01-01T17:38:35Z",
+ "generated_utc": "2027-01-01T23:56:10Z",
  "source": "Google News RSS search, publisher as reported by Google",
  "window_days": 10,
  "status": {
   "Rare earths": {
    "ok": true,
-   "items": 72
+   "items": 68
   },
   "Battery metals": {
    "ok": true,
-   "items": 36
+   "items": 40
   },
   "Minor metals": {
    "ok": true,
-   "items": 69
+   "items": 71
   },
   "Policy": {
    "ok": true,
-   "items": 20
+   "items": 21
   },
   "Supply chain": {
    "ok": true,
-   "items": 30
+   "items": 31
   }
  },
  "items": [
+  {
+   "title": "New reactor process converts methane into lower-emission hydrogen and valuable graphite",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcVJfQ3F0Yi1MN3RIbWZ4bjBXOVhtYkQxMHR0aWd0bVI0LWlRS29reHlQYkdmVEdmQjFzQUlaZG9YMTFTaE1oS1dIVktPTFBqTlR3TGNTcWJrMHhyblpRc1NacllmTWVJemJWcDJqSlR0dTFFS052bmhuMVR5ZXZDSDdWMFZZVTdMY1pIUHZqYkZob2swa2xYVGx5dmhPRV8zOVhBUlR2d3N4cmZFMTR0TWNpQ2pjbVhtM08zSlBXdE4yVWVL?oc=5",
+   "outlet": "The Brighter Side of News",
+   "published": "2027-01-01T19:07:00Z",
+   "topic": "Minor metals"
+  },
+  {
+   "title": "Zimbabwe moves to ban raw lithium exports, bets on processing at home",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM2MwYUNkTE54cl9fSTZCSGRSUWZPQXR6SXdOV0ttYWRxcUFteFBzTnZpbGhyWXY0WUttOHQyRWIwc1ZZaFUyTk1VelVnbU91MUVUYTBYWWFWMlBnRkdoa3pmb0tuQ0RtWDlOOGJpdjVvc3BKeEFtS1BKeFM3WWRFaEoyYw?oc=5",
+   "outlet": "Il Politico Web",
+   "published": "2027-01-01T19:00:04Z",
+   "topic": "Battery metals"
+  },
+  {
+   "title": "3 Rare Earth Stocks as US Supply Chains Shift Away From China",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOU3B6bWk0eHlNQTF3VXRWcWZxNWZpV1pqWkt4SU5WNTRVVEhObnVzcE1FRVY5YnZHSEVLNmg5NW1SLTRyVHB0R29Oa0tCc2QzX1NBMEtaWkt6ZkZ0NUV5NEt5MDZPY1A5QW1TdlRUMXludWhkLVIxc0I1RHV0LV9ZellQY2gyWXlWTXg5SE54dFI?oc=5",
+   "outlet": "Yahoo Finance",
+   "published": "2027-01-01T17:08:58Z",
+   "topic": "Supply chain"
+  },
   {
    "title": "US-China Rare Earths Truce Extended to July 10, 2027",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSjJsR01qanhrRVotRXhFRnZTR0NwcGJRazFQLXpXRmhhN0RtMm81TVV2VUJvelpHTGFzNzc4RXJRYXBBZ0hpaGJfSUw5RWhJbGNqZ210UTNnSjBERnRBWURERzhqNnlvQ3J4WDNYX0tNYWpwalgwTjJuOUNoUGZDRnhGTW83ekJUYk8wc0RXb1M0a2xfdWc?oc=5",
    "outlet": "JournalArta",
    "published": "2027-01-01T14:18:21Z",
    "topic": "Policy"
+  },
+  {
+   "title": "INSIGHT: The Race to Develop North American Critical Minerals - Can Canada Capture Voracious Demand? - Maureen McCall",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaDRycTI2Y0YwTWlSZXNybXl0S2dNcVBBOWFUZUR6STBrbENWU2ZVb3htXzdmN05KSlo3Qmt0SDc5SGlERmxtdFppSTJHM21ld3pPLWcxREtNNElsaXE4SS1IU0MwVEtRUkRyeEppZHBaVUlfUDFyN2RLYXhQY0FfeW80bTMwRTE4Z1gwYmNwU1dtNkF4RUpwWEpPRjlPZDduQmU4bHdYRlhXT0lWaGlYbnNNOWRNZks1LThXMi1wRUwxR1hfU1Ffb0ozZ2Npd2s5blpWYnN6Ml8?oc=5",
+   "outlet": "EnergyNow",
+   "published": "2027-01-01T13:21:46Z",
+   "topic": "Supply chain"
   },
   {
    "title": "US Exim Bank reauthorised for five years with critical minerals in focus",
@@ -47,6 +75,13 @@
    "topic": "Battery metals"
   },
   {
+   "title": "Antimony Resources Corp. (ATMYF) Seasonal returns chart",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB4a0ZQcFBsZGtRWUhhVVZ3UkFwOGtQWEN2Skc2ZTkwSWxoYkJIcEg3aGtiaERmZ2Z0QVJYaHlWeGdYTENyazdzUnNYSnFfYTEyY3YyQ2tUVERFZXE1bWJsc2ZxUQ?oc=5",
+   "outlet": "Yahoo Finance UK",
+   "published": "2027-01-01T01:39:14Z",
+   "topic": "Minor metals"
+  },
+  {
    "title": "American Tungsten Corp. (TUNG.V) Seasonal returns chart",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1FVmhtckMteGxQbTZReEdUZVF5dHNBaDVYcWFrSnp1VzJGTDdvWWROUGQ1aXJUMzhzRGFNeWFwNk55Qy0zY0RfdVZDQWRNQnpvUnlQYTJpaXlqS1liN1hfb1B4NDA?oc=5",
    "outlet": "Yahoo Finance Australia",
@@ -59,6 +94,13 @@
    "outlet": "Mining.com",
    "published": "2027-01-01T00:52:33Z",
    "topic": "Battery metals"
+  },
+  {
+   "title": "US Refined Copper Tariff 2027 Explained",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9BRTVZeTRLMGdQVGdyZ1JnTXZQcWZucWt5cS1BcEhaSl9WWG9aTnhkWnpDTVI1ZGpuQThxMUNfMV9vOG42ay15Ml9HMF9wMjJXMENGWFdCbDh4eUlmS1VjU0pjTkk3SmdHSGdtV2xB?oc=5",
+   "outlet": "Rare Earth Exchanges",
+   "published": "2026-12-31T23:17:36Z",
+   "topic": "Policy"
   },
   {
    "title": "US Chip Curbs On China Raise Rare Earth Supply Concerns For Electronics",
@@ -128,13 +170,6 @@
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQ1h1TlVPcVNXVmI3UzlvNVBkaDRwZlFpVHVrcjM5b1h0Zi00MW1nbm9ITU1FelpCd3NVbDRxcm0xNTlQSl9pZ2RQQURtTFFPV3JtVFk5eVVyZW5ERjg0WVZWc05rUF9FSTRmc0tZZ0pJb25ySmM5dEVBOHNtVkpmS0ZyVVNoYWFSSEFCcVRuU0RhRFEzTFE?oc=5",
    "outlet": "The Daily Signal",
    "published": "2026-12-31T15:00:00Z",
-   "topic": "Supply chain"
-  },
-  {
-   "title": "INSIGHT: The Race to Develop North American Critical Minerals - Can Canada Capture Voracious Demand? - Maureen McCall",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaDRycTI2Y0YwTWlSZXNybXl0S2dNcVBBOWFUZUR6STBrbENWU2ZVb3htXzdmN05KSlo3Qmt0SDc5SGlERmxtdFppSTJHM21ld3pPLWcxREtNNElsaXE4SS1IU0MwVEtRUkRyeEppZHBaVUlfUDFyN2RLYXhQY0FfeW80bTMwRTE4Z1gwYmNwU1dtNkF4RUpwWEpPRjlPZDduQmU4bHdYRlhXT0lWaGlYbnNNOWRNZks1LThXMi1wRUwxR1hfU1Ffb0ozZ2Npd2s5blpWYnN6Ml8?oc=5",
-   "outlet": "EnergyNow",
-   "published": "2026-12-31T14:23:29Z",
    "topic": "Supply chain"
   },
   {
@@ -229,10 +264,24 @@
    "topic": "Battery metals"
   },
   {
+   "title": "Graphite Design’s new Tour AD F-Series fairway wood shafts",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRkVpci1yLUp1MEtYZnVtZDljTzRPb25jZ0cxc2ZtZHZadDl2aW1tQk1aaE8xa01zMGloS0xvbmRId3J5VUVESUk2bS1QcnJHWERsUEdWcDJEakJ0RTdDOWF6dFRHd2hyVHB4TllQdG55NnJLeWpPQ3c0ZGtWNm9sTFdrckx2LVY2dlBWcXVB?oc=5",
+   "outlet": "GolfWRX",
+   "published": "2026-12-31T02:54:41Z",
+   "topic": "Minor metals"
+  },
+  {
    "title": "Pasinex unveils germanium-bearing zinc offtake deal with Teck Metals",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQemoxSXE3WHpRYnhucmwyX0lpa2tKV3FoZ09KeDBDRVZqVDdTRVFJYW5UVEpveFhMVy1KZ2QtS0JGcHNRWVNWc3NRV05rbld6TWtFQWNPTUhRS2FMYWpfN2tqVUJIYW5vUTYzbzN3Sno3LThzOUFtS0ZoVnljY2ZVWDYxTnhhRWM0bmc3WlpmRzBwbW9iMXBnOERBcw?oc=5",
    "outlet": "Resource World Magazine",
    "published": "2026-12-31T01:13:47Z",
+   "topic": "Minor metals"
+  },
+  {
+   "title": "Graphite Design’s new Tour AD GT Shaft",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1KOHUzYUpoRlYwV2FocGVDc3U4OEx0Q1plSnI4QWdlN0NzV25uU1VCZi1ic0dsZ05Xd19YcDNyc1IxLWN5eGl1RGl3akV5eEl6a1hoWmhZQ3ZlYmZWa2hzejZfR1pkazBhN0MxaTdYeE5xUQ?oc=5",
+   "outlet": "GolfWRX",
+   "published": "2026-12-30T22:05:53Z",
    "topic": "Minor metals"
   },
   {
@@ -262,6 +311,13 @@
    "outlet": "24/7 Wall St.",
    "published": "2026-12-30T18:52:00Z",
    "topic": "Policy"
+  },
+  {
+   "title": "China Fines Two Japanese Firms USD74 Million for Unlicensed Gallium Exports",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOV25kRTdiSHlTbjJLUTg4dkhGSWpWZ0R1a05ZQnJJTTdwTVY4akpycFhQR2V6T3BXS0VVSzlpSWpQNHE1N0NrNmtiS3Q3UlFPdzFaeTBNUjBnY2pwQVQycTJ0RWxDdnFaMzU2cS1nRDZHZ0x4MEpkZTMzcXI0TVFKSjc5QmQtdWk0WlFlWENxUmtLSWZ4ZDFCVzk0RW52TUlHRE1BdW45UEtqUDdiYUFMalRfNXhkQQ?oc=5",
+   "outlet": "Yicai Global",
+   "published": "2026-12-30T18:45:27Z",
+   "topic": "Minor metals"
   },
   {
    "title": "Trump Questions Chip Export Bill as China Weighs Rare Earth Retaliation",
@@ -355,6 +411,13 @@
    "topic": "Battery metals"
   },
   {
+   "title": "PwC: Japan lags peers on critical minerals supply chain resilience",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaGlYcXcyd2toTjNLazRKa0NxdE9EV2pxVGlqTE9WRGYtX3g1Um1zLTZxaDBiUWxncF9feUtJekZ1TDZHQm5FU1hmd3BVRlpIa0RncmxUaF9UOFFSWmlicmtBSUM1UUVlcXI4N1ZoN2djV21LMGV2eVVESEVaeURfV2RSVHJxZmd5M1JFb0VQZDAwWXplMXFualFELXRLaGJRTjhsNkJ2eWdNNVp0Y2E3TTg3N0QtQ0VXUDc1Ti1NVUhEbE1vdXVjX1FRLTNza3puUC1aa0JnVQ?oc=5",
+   "outlet": "Shanghai Metals Market",
+   "published": "2026-12-30T09:48:00Z",
+   "topic": "Supply chain"
+  },
+  {
    "title": "Why the Pentagon's January Magnet Rules and China's Early January Deadline Matter for Rare Earths",
    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxONk53WDVaNU9zZ3JZZEk0NFdhQlVxRTVIbWlHRDJiTzFkUUhjLUNzMUFMWjBsMDZ6OGdzSXJ4VEpNU2ZockpELUJ3M0ZtbXJiMDN3eHN4MGZISnZkZExBTGVJYU84aTRsZXg1MkNoczJoNXdNaE1hejlacjJQWDNGYlk2VklROTMzeGs3TGY5MzNPaDZ1M2lNbnNncndwNmxiMDlHRFo4OXdWdEJZMHVHcTZSZG42QUxwbzd5UU8zWHlzbWEzRzdXNnFIV2E2dkVCanNzdXN3dFFUM3pfRkJGUA?oc=5",
    "outlet": "Kalkine Media",
@@ -369,25 +432,11 @@
    "topic": "Battery metals"
   },
   {
-   "title": "NSJ Antimony Corp (9PZ0.HA) Analyst insights, Price targets and Recommendations",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44bDNuTDMzVy1vQTlmMUY0UW9OeEFrOGRUU3FXWmlSLTdSQkZ3OEhwdlQtTTJublh0MmpPbGtncVVwS1lyNlpXXzdIbXp1bktuVkVyaGZ5LWF4NEtrTFAzQzVQNll4VVd2d21iWg?oc=5",
-   "outlet": "Yahoo Finance UK",
-   "published": "2026-12-30T07:18:12Z",
-   "topic": "Minor metals"
-  },
-  {
    "title": "uamy opens a second antimony counter",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaVliLVFPd2ZOcEg5UUxvU3VGM0VsNTdsbDBlTFFKVlBpSlp4eEt1YTFHbEVTc0k1Z2VDazdEZ0NSeFVQSFA1bE52U2h6dUdqa3FEY2JvR05lZDMzcHg5V25ZWU5RQWo4RFp5VFoxTFdPQjdNSC12QjdHa2Z4bVEwSFhsX1JyVzVGdElvRElCeEdzRWdlbnBJYlBwRGQ?oc=5",
    "outlet": "Quantisnow",
    "published": "2026-12-30T05:40:13Z",
    "topic": "Minor metals"
-  },
-  {
-   "title": "EU Pursues Rare Earth Sanctions Swap with China to Rescue ASML Supplier",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9rVjdwVTR4MzNEZUg3UGsxQmVaSUhNLVRWMlZLdDVMa3NpVENoREFIRFNtcmJHM3BMV0YxRzFHMDZ6YXg1YTJ2ZERqMEFvVXp2NEtuNE5XQVJ5ZlNoT1p3RllrSnpYTERqUkFGR2dFcWtwcEpVMHc?oc=5",
-   "outlet": "BigGo Finance",
-   "published": "2026-12-30T04:37:09Z",
-   "topic": "Supply chain"
   },
   {
    "title": "China Could Retaliate Against US Chip Restrictions With Rare Earth Export Curbs",
@@ -530,60 +579,11 @@
    "topic": "Minor metals"
   },
   {
-   "title": "2027 China Import and Export Tariff Rates for Tungsten and Molybdenum [SMM Analysis]",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNcVYxODF6SUJoZTdfd29SV2pkOVpDbVpMT2Uwd1EzVDhpV3lPVFREaFROQ28wc1ZEbWtVd18yMFhzcFhDRE9oQW45T01mMlNBV1RrM1JQUjFocWxsRnlYQ1pTUGV0VldXb1UxUnoxN01ZRjVxaGZpaW9LYmFVOXdtX1cwa0t6RW9TakZLYlc3eFpTLTgyOFlzYkdMRUNfNjRBM0ZFSEVJLXMyeHc2TmFyMWZMckx5TXg3SVdIRnBMbEtVMDduNFFFc1czTDdydEcybXUxNnlDdmdJWWtqd0Q4cTJwT2g0cmFBRE1lZW1n?oc=5",
-   "outlet": "Shanghai Metals Market",
-   "published": "2026-12-29T09:24:00Z",
-   "topic": "Minor metals"
-  },
-  {
    "title": "From dusty lists to $40 billion in deals: Most popular rare earth and critical minerals stories of 2026",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMTZnb0stVTdSN2k1YVNIU3NHX21DVnp3RnpIekNwNEZTOTJuUHhNMUhBMUlmMEhrYWQ5LXJfQ25GNjR6bVVWREJWOG9rRWNzQTg1TEpRdDcyMWFCa0tBOTFOcGV0MWZtMm43dm9xVldYZGE3dU9Xb3ZuWTFobjQ4VVNRWUY?oc=5",
    "outlet": "Mining.com",
    "published": "2026-12-29T08:00:00Z",
-   "topic": "Policy"
-  },
-  {
-   "title": "Graphite Miners News For The Month Of December 2026",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbW5IWS1jR0pqRi1XVFpaMnNDeG9rYVhwbk93Vy1uZ2ttQWJaX2JFYVFrQTZTTE9ENEloUF9HS0FBdFFSNFNRcGdUQmQxVU55QlBwTVFVUXNTSks1aU0wX3lhMDZUR29WR09JNnpNb0FhemlzUmhfT0FDTVFmN2ZINEl4M09jV2ZCN3k4aU1NUnpSSmhza3Jj?oc=5",
-   "outlet": "Seeking Alpha",
-   "published": "2026-12-29T06:26:35Z",
-   "topic": "Minor metals"
-  },
-  {
-   "title": "From Promise to Peril? The Hidden Risks in Malaysia’s Mine-to-Magnet Rare Earth Push",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMGxva2NyOHJKNm9QcHFldTdhY0pYSHdtdVlhR2FrdWhtSUh5YlhBT01rMjI3U1VHOXRtUC1hS3h3YjQxenZuYjhVbEFuMVVrelpQNEt4clU0LXpCeTk2bGJrMWJuRnloRG1PRDNyQkJQOWdZNnVVUHNqajdNZ2F5dXMxck9XR2l0T29xbHZ2SHMxOFFrV0Vqb2hqS3Zmd3dwZ21uSkxGYkRtSjJTRHdDaU5uanlyTmdpQ1FWT1hJZzAwY2NSeC0tenVRalFWVDRXdXdj?oc=5",
-   "outlet": "fulcrum.sg",
-   "published": "2026-12-29T06:00:00Z",
-   "topic": "Rare earths"
-  },
-  {
-   "title": "China's potential rare earth retaliation threatens Korea's chip industry",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVEpwTkVnU3RZQ1dXM2tSamd4aDlwb0JtU0lmQ0hHZHRnUW1xVTFRTkR6eW0wVzBKY0ZJUzc5cy1wQWRMcHNWemJFNUZfeW4tV1dNcjhYRVJIeVhNQVV5ZTFkaVE3ck5DRWlYS3ZSNks1VnJjbWE3b0RCa2ZodnpSVGZZVGN4WlpmWWc4ZUhpc1BQMGZYTWJVTTh6cU02TmdoRGQxTk1pRXdQV2x1dHJZTlJpbi12WWxuNnlla0tHZm9FTUFLQVHSAcsBQVVfeXFMTlNWeDdadC1STmhyWFpORWluVnlkckRWZXdRZEc2M2tDZG9FRXAweERzR1lPR2xDRUJuWGZ3bURydTJUdElobXNmcTVINUtKZU5mMTJ1aF80bGFFdGhzRmV3TGZKdENLNVJpUVlENS1RbHFfY1F5YTFHdUxTR08ybzlybnc4MUF4Y2xKMTA3MHJTMHZQT0lBQ0JwbHlBY0dRNFl6NzJ2UlhXN2lVcDhnWE4yeTRnVHFEckM4UmEydTlOczZDaW41MS1NTTQ?oc=5",
-   "outlet": "The Korea Times",
-   "published": "2026-12-29T05:41:02Z",
-   "topic": "Rare earths"
-  },
-  {
-   "title": "UK urged to stockpile critical minerals from old batteries",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWFpISzZpZXAwTXYwaS1CUHkxeGpEY1NaSWVXTFZ2UGJORFU2TzdhSTVCQlRVYmM0RDF4cEl5LUVsNUJXZm9LdFhBTHVTblZNT1lJRDlSMHBCOW5aTmdna0VOdGJiZE9ac3hoWV91Nlo1c2JiNWpuRFJGeVdGNzl5eElrSTI?oc=5",
-   "outlet": "Financial Times",
-   "published": "2026-12-29T05:01:55Z",
-   "topic": "Policy"
-  },
-  {
-   "title": "US strikes put Cuba’s nickel and cobalt reserves in focus",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBRbnhVY3RwalgxV2tpUk9pSXA0QVowYmZHMFdPQ0hZS3oxd0FJT1NZemtFcmhOc2RpRXlaR2JfZzV6ODdlRUlLRWVtVEY2ODI2VmhNOUhWRjFkSHdNUTNF?oc=5",
-   "outlet": "Nation Thailand",
-   "published": "2026-12-29T04:44:00Z",
-   "topic": "Supply chain"
-  },
-  {
-   "title": "US AI Chip Restrictions Spark Fears of Chinese Rare Earth Retaliation; Rare Earth Stocks Surge 19% on New York Markets",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvN3M0N3hzVFIyTy0zb2owUE1FOG9NamY4d0Y2OE5PLTRac3FHdER2eUIxOUJaYWZLQ1JVcUhONW9oMS1hU3M1V3R1RmJMcDZRYUhXcE9tWGhlMEhfQmpDcW1uQTJ4TU5VcHZlYkQ2Vl9KbmZ0M2c?oc=5",
-   "outlet": "BigGo Finance",
-   "published": "2026-12-29T02:05:00Z",
-   "topic": "Rare earths"
+   "topic": "Battery metals"
   }
  ]
 }
