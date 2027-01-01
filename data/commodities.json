@@ -1,16 +1,15 @@
 {
  "_note": "Cracks are computed: futures price per gallon x 42 minus Brent futures, per barrel. Not a refiner margin. Source: ICE and NYMEX via Yahoo Finance.",
- "_updated": "2027-01-01T01:34Z",
+ "_updated": "2027-01-01T13:27Z",
  "cracks": {
-  "asof": "2026-12-31T20:04:01Z",
-  "brent": 90.16,
-  "ulsd_gal": 3.15,
+  "asof": "2026-12-31T21:59:45Z",
+  "brent": 90.26,
+  "ulsd_gal": 3.14,
   "rbob_gal": 2.51,
-  "diesel": 42.14,
-  "gasoline": 15.26,
+  "diesel": 41.62,
+  "gasoline": 15.16,
   "series": {
    "diesel": [
-    57.46,
     62.95,
     62.73,
     57.84,
@@ -32,10 +31,9 @@
     42.22,
     39.94,
     38.45,
-    42.01
+    41.07
    ],
    "gasoline": [
-    6.58,
     11.63,
     12.82,
     12.6,
@@ -57,7 +55,7 @@
     11.36,
     12.24,
     13.71,
-    15.17
+    14.65
    ]
   },
   "source": "ICE (Brent), NYMEX (ULSD, RBOB) via Yahoo Finance",
@@ -69,7 +67,6 @@
   "asof": "2026-12-31T16:55:05Z",
   "chg": 4.25,
   "series": [
-   85.831,
    83.737,
    87.529,
    81.45,
@@ -91,7 +88,7 @@
    66.748,
    64.014,
    63.907,
-   66.625
+   66.649
   ],
   "source": "ICE Endex via Yahoo Finance",
   "url": "https://finance.yahoo.com/quote/TTF=F"
@@ -99,10 +96,9 @@
  "hh": {
   "price": 2.7,
   "unit": "$ per MMBtu",
-  "asof": "2026-12-31T20:04:58Z",
-  "chg": -1.89,
+  "asof": "2026-12-31T21:59:39Z",
+  "chg": -1.86,
   "series": [
-   3.383,
    3.485,
    3.552,
    3.659,
@@ -124,7 +120,7 @@
    2.987,
    3.08,
    2.748,
-   2.696
+   2.689
   ],
   "source": "NYMEX via Yahoo Finance",
   "url": "https://finance.yahoo.com/quote/NG=F"
