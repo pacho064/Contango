@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-31T23:48:26Z",
+ "generated_utc": "2027-01-01T07:25:37Z",
  "source": "Google News RSS search, publisher as reported by Google",
  "window_days": 10,
  "status": {
   "Rare earths": {
    "ok": true,
-   "items": 68
+   "items": 69
   },
   "Battery metals": {
    "ok": true,
@@ -13,11 +13,11 @@
   },
   "Minor metals": {
    "ok": true,
-   "items": 73
+   "items": 72
   },
   "Policy": {
    "ok": true,
-   "items": 23
+   "items": 20
   },
   "Supply chain": {
    "ok": true,
@@ -26,18 +26,32 @@
  },
  "items": [
   {
-   "title": "US Refined Copper Tariff 2027 Explained",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9BRTVZeTRLMGdQVGdyZ1JnTXZQcWZucWt5cS1BcEhaSl9WWG9aTnhkWnpDTVI1ZGpuQThxMUNfMV9vOG42ay15Ml9HMF9wMjJXMENGWFdCbDh4eUlmS1VjU0pjTkk3SmdHSGdtV2xB?oc=5",
-   "outlet": "Rare Earth Exchanges",
-   "published": "2026-12-31T23:17:36Z",
+   "title": "US Exim Bank reauthorised for 5 years with critical minerals in focus",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQakxlNHlsOGd3Zjc3WllwTXRBd3V0NFpaTTRraU1tRi13ZW1nRlFGN2xQaE1QWDE4bVVVOWVmUmFramtjbGhacVZfaGtCQmN6QTVMREFHRHR3MWFWQkJQN1YyZXpnb2xHZkw1QU1NX1ByaGdEVklBU1lkTzY0WnlKdTlGUllyMXdUMndjbU9aNjhKNGlRUWFjdTE3cGxCNEZ4cDM3dzRlbVZJSnpaZ1RfeF9ZT3BXOVMxbF83SWh3?oc=5",
+   "outlet": "The National",
+   "published": "2027-01-01T04:18:45Z",
    "topic": "Policy"
   },
   {
-   "title": "US Exim Bank reauthorised for 5 years with critical minerals in focus",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQakxlNHlsOGd3Zjc3WllwTXRBd3V0NFpaTTRraU1tRi13ZW1nRlFGN2xQaE1QWDE4bVVVOWVmUmFramtjbGhacVZfaGtCQmN6QTVMREFHRHR3MWFWQkJQN1YyZXpnb2xHZkw1QU1NX1ByaGdEVklBU1lkTzY0WnlKdTlGUllyMXdUMndjbU9aNjhKNGlRUWFjdTE3cGxCNEZ4cDM3dzRlbVZJSnpaZ1RfeF9ZT3BXOVMxbF83SWh3?oc=5",
-   "outlet": "www.thenationalnews.com",
-   "published": "2026-12-31T22:18:35Z",
-   "topic": "Policy"
+   "title": "China’s battery storage suppliers open to price cuts as lithium costs ease",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOck5jd3VjZ3lPSUFkcXo0WW9Bckk0bXBvR09lTVhCMnE0QjhxZEt6b2lGdGRDVUJ4U3hOdU90ajA4TTFGMk9BblJOSk93UXpZNWt0NTdqY01YS2RWakg5SjQ3OUJRQm9FTkpnWVV4ODVJenJGclRrV1ViVnFSUV9wNnlFTWUtUXZrNEYzaUoxYkNsU0M0ZlNQWjBFS2lmekh0QTlUVjEydnd4UnkzUDBaZ3VR?oc=5",
+   "outlet": "Green Building Africa",
+   "published": "2027-01-01T02:28:26Z",
+   "topic": "Battery metals"
+  },
+  {
+   "title": "American Tungsten Corp. (TUNG.V) Seasonal returns chart",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1FVmhtckMteGxQbTZReEdUZVF5dHNBaDVYcWFrSnp1VzJGTDdvWWROUGQ1aXJUMzhzRGFNeWFwNk55Qy0zY0RfdVZDQWRNQnpvUnlQYTJpaXlqS1liN1hfb1B4NDA?oc=5",
+   "outlet": "Yahoo Finance Australia",
+   "published": "2027-01-01T01:15:37Z",
+   "topic": "Minor metals"
+  },
+  {
+   "title": "Copper price soars in New York as Trump imposes tariff on refined metal",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSjA2Q1QwaGtRVS1Gb21OVnRKOEJvVkJvYldCX0tGdVVZbFMwd2RiSGZtV1VHRHI3VVAxaDdQa092SVNHd3FLVGJQQjlhRE40UEZZZWZyelFvUmdvMGZJSml0b3F4RW1vYS1HazNOUmgtUW5UQjZXczc0NGdUaHdYcGNUMkprY0VuaDAySmVQMWwzNTBvMXR4eWNHM0M2SXc?oc=5",
+   "outlet": "Mining.com",
+   "published": "2027-01-01T00:52:33Z",
+   "topic": "Battery metals"
   },
   {
    "title": "US Chip Curbs On China Raise Rare Earth Supply Concerns For Electronics",
@@ -101,13 +115,6 @@
    "outlet": "Mining.com",
    "published": "2026-12-31T15:52:30Z",
    "topic": "Policy"
-  },
-  {
-   "title": "Copper price soars in New York as Trump imposes tariff on refined metal",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSjA2Q1QwaGtRVS1Gb21OVnRKOEJvVkJvYldCX0tGdVVZbFMwd2RiSGZtV1VHRHI3VVAxaDdQa092SVNHd3FLVGJQQjlhRE40UEZZZWZyelFvUmdvMGZJSml0b3F4RW1vYS1HazNOUmgtUW5UQjZXczc0NGdUaHdYcGNUMkprY0VuaDAySmVQMWwzNTBvMXR4eWNHM0M2SXc?oc=5",
-   "outlet": "Mining.com",
-   "published": "2026-12-31T15:42:29Z",
-   "topic": "Battery metals"
   },
   {
    "title": "Copper miners rally as Trump tariff surprise sends prices soaring",
@@ -268,7 +275,7 @@
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMTZnb0stVTdSN2k1YVNIU3NHX21DVnp3RnpIekNwNEZTOTJuUHhNMUhBMUlmMEhrYWQ5LXJfQ25GNjR6bVVWREJWOG9rRWNzQTg1TEpRdDcyMWFCa0tBOTFOcGV0MWZtMm43dm9xVldYZGE3dU9Xb3ZuWTFobjQ4VVNRWUY?oc=5",
    "outlet": "Mining.com",
    "published": "2026-12-30T14:29:57Z",
-   "topic": "Supply chain"
+   "topic": "Battery metals"
   },
   {
    "title": "United States Antimony reports 2026 milestones, eyes 2027 growth",
@@ -334,13 +341,6 @@
    "topic": "Battery metals"
   },
   {
-   "title": "Why the Pentagon's January Magnet Rules and China's Early January Deadline Matter for Rare Earths",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxONk53WDVaNU9zZ3JZZEk0NFdhQlVxRTVIbWlHRDJiTzFkUUhjLUNzMUFMWjBsMDZ6OGdzSXJ4VEpNU2ZockpELUJ3M0ZtbXJiMDN3eHN4MGZISnZkZExBTGVJYU84aTRsZXg1MkNoczJoNXdNaE1hejlacjJQWDNGYlk2VklROTMzeGs3TGY5MzNPaDZ1M2lNbnNncndwNmxiMDlHRFo4OXdWdEJZMHVHcTZSZG42QUxwbzd5UU8zWHlzbWEzRzdXNnFIV2E2dkVCanNzdXN3dFFUM3pfRkJGUA?oc=5",
-   "outlet": "Kalkine Media",
-   "published": "2026-12-30T09:39:00Z",
-   "topic": "Rare earths"
-  },
-  {
    "title": "Government assesses lithium producers’ readiness ahead of export ban",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeW8wR2p6OElhNS1JWXYwa0pwZ2FhVVJzSXNzdzJ2TUYxcUZSTDFWXzMySkZlYjk1SS1Tbnc0bnFIaWo1S2J0MEZBYlB5MUlLVzJhbFh5Y3lqcHA2TldMUERPdjlRWHk5U0s3REd0MkIzeGNheHNzWUxVQ3czaU53eTR3N3pDYXB6QzFkQkMydVA2R1dIZHBWM1hR?oc=5",
    "outlet": "ZBC NEWS",
@@ -376,13 +376,6 @@
    "topic": "Rare earths"
   },
   {
-   "title": "China, the United States, and the Battle for Critical Minerals: Strategic Control, Supply Chains, and Geopolitical Power",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pd1VBREF5ZkRjUFRqZldmZTBuWTB6M015WlpoQ3AyZzNhNFA3dGdpb1h0X0dzOXI1aTlzUEJCaDVzY2RvWDhLanNpekxVbmJSbnd6S25qRjA4cEE0bjBwSTRQRjc?oc=5",
-   "outlet": "www.inss.org.il",
-   "published": "2026-12-30T02:39:43Z",
-   "topic": "Policy"
-  },
-  {
    "title": "Ranked: Cuba Has the World’s Fifth-Largest Cobalt Reserves",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaV9QZnNNVDVyZEZfelhjRHQ4VG9LdGhWT1M4bVNQY0oyYWNjY0VkZGg4SXBsSlF1YzExeXkyTklGZUZocVBwUXVRMG4wbWdjOXk5ckh2MTBYR2pFU29JMHZteUdRZk9rUzhNOEpndk04UU15VDA3NzNJNDBrbktIc2duMFJVWHI3SFZmdUVzMm9CS0F5bjVEZFpwcw?oc=5",
    "outlet": "Elements by Visual Capitalist",
@@ -416,13 +409,6 @@
    "outlet": "Tekedia",
    "published": "2026-12-29T20:02:27Z",
    "topic": "Rare earths"
-  },
-  {
-   "title": "Cuba’s key mineral exports include nickel, cobalt, and zinc",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMjFjTWZRWmUtR2podDY1b2VUOTNwajJkSmhrTXhkLTlLaFI3MkJUaFJ2eks0emFIQnlhWjE0SDJaRjB1VDlXempEYWlweldXSGFMWWJsYnpYcGJvbHNiTWVjOHZ4bFd6T1I5SXpidERWd1lJREFVOHVlVzZjMFpDS2JFU1R2Zw?oc=5",
-   "outlet": "Mining.com.au",
-   "published": "2026-12-29T17:45:42Z",
-   "topic": "Battery metals"
   },
   {
    "title": "Critical Metals Jumps 20% as New US Chip Export Law Revives China Rare-Earth Retaliation Fears",
@@ -584,6 +570,20 @@
    "outlet": "재경일보",
    "published": "2026-12-28T21:10:00Z",
    "topic": "Rare earths"
+  },
+  {
+   "title": "Graphite: Big exhibit of small works",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMGlmWFNWc3Nja0tEQnpPMDVyTFZ4MExUZGFwWU5ZM255ejltVWVCYzkweXM0NW05M2FPandVdURuTENFczR1TnFJX0FrZnFjeVFXRDFFMVZtR3lLaUNwUldpN0tHNE1WMEVoNDVXVEF6M1JoLW92VDhZTkItMzdmd2hVRFNRckU?oc=5",
+   "outlet": "Edmonds Beacon",
+   "published": "2026-12-28T20:23:00Z",
+   "topic": "Minor metals"
+  },
+  {
+   "title": "The lesser-known critical minerals that turned heads in 2026",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcmJ2eHgtQWFLOGtmdENuZFMxMEZZR2VZUkw1UFc1QnNxYlVRajgzOGwxOGs0UFhyTnVScDN1QWpveVB5dnQ4T0U0YmdBQmlxR2c1RUdGT3ZBUl80VHFCTzk1ZzVUS3hvM2F3ZkF5VUNmOXBfb1BzbWQ3c0JtNlg2UEh5YXhhWlFXVmN4QWdIOWkyNlR2ZVNuWG1ESkR5VERPTWt3?oc=5",
+   "outlet": "Stockhead",
+   "published": "2026-12-28T19:35:52Z",
+   "topic": "Supply chain"
   }
  ]
 }
