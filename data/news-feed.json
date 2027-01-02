@@ -1,6 +1,6 @@
 {
   "_note": "Written by news_feed.py. Headlines, links and times belong to the named outlets; Contango adds no analysis. Inclusion is not endorsement or verification.",
-  "_updated": "2027-01-02T05:54:04Z",
+  "_updated": "2027-01-02T13:29:30Z",
   "sources": [
     {
       "id": "aljazeera",
@@ -9,7 +9,7 @@
       "status": "ok",
       "feed_used": "https://www.aljazeera.com/xml/rss/all.xml",
       "items_seen": 25,
-      "items_kept": 9,
+      "items_kept": 18,
       "error": null
     },
     {
@@ -29,7 +29,7 @@
       "status": "ok",
       "feed_used": "https://news.google.com/rss/search?q=site%3Areuters.com+%28Hormuz+OR+Iran+OR+%22Red+Sea%22+OR+Houthi+OR+%22Persian+Gulf%22+OR+%22Bab+el-Mandeb%22+OR+OPEC+OR+Saudi+OR+Iraq%29+when%3A2d&hl=en-US&gl=US&ceid=US:en",
       "items_seen": 100,
-      "items_kept": 19,
+      "items_kept": 25,
       "error": null
     },
     {
@@ -38,8 +38,8 @@
       "origin": "Iran",
       "status": "ok",
       "feed_used": "https://news.google.com/rss/search?q=site%3Atasnimnews.ir+%28Hormuz+OR+Gulf+OR+oil+OR+sanctions+OR+navy%29+when%3A2d&hl=en-US&gl=US&ceid=US:en",
-      "items_seen": 12,
-      "items_kept": 6,
+      "items_seen": 10,
+      "items_kept": 7,
       "error": null
     },
     {
@@ -49,7 +49,7 @@
       "status": "ok",
       "feed_used": "https://news.google.com/rss/search?q=site%3Aalmayadeen.net+%28Hormuz+OR+Iran+OR+%22Red+Sea%22+OR+Houthi+OR+%22Persian+Gulf%22+OR+%22Bab+el-Mandeb%22+OR+OPEC+OR+Saudi+OR+Iraq%29+when%3A2d&hl=en-US&gl=US&ceid=US:en",
       "items_seen": 100,
-      "items_kept": 7,
+      "items_kept": 15,
       "error": null
     },
     {
@@ -100,7 +100,595 @@
   ],
   "items": [
     {
-      "t": "2027-01-02T05:22:45Z",
+      "t": "2027-01-02T13:28:38Z",
+      "source": "nyt",
+      "source_name": "The New York Times",
+      "origin": "US",
+      "title": "Gulf States Are Under Fire Again, Despite Efforts to Hold Trump Back",
+      "url": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-trump-persian-gulf-allies.html",
+      "tags": [
+        "gulf"
+      ]
+    },
+    {
+      "t": "2027-01-02T13:22:45Z",
+      "source": "reuters",
+      "source_name": "Reuters",
+      "origin": "UK",
+      "title": "EXCLUSIVE: Iran's security chiefs poised to steer war as Khamenei's fate unclear",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMnpzX1Y2UTV2Ym9mWFB0RVlIVEstbUFXNVZCdnh4ZjJCdE9yVWEtYXNjUmlxODFLazB4QjhKckUwQTdGVXA1TDNxMzNuWDdsTUNkbm5iSU9BanRpTTVSdUdxS29BTXJkMDVZSjk1YVZHZUVnNGMtRjU0VFZCOUU1cWU5bjN4eS1WU21XMVVPVnVseUI3LVNMMWU5TWtYQWQ3SE8xRVA1NVI5Ym54amZUdzg3c2U3RDN1WENqbTlB?oc=5",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2027-01-02T13:20:23Z",
+      "source": "nyt",
+      "source_name": "The New York Times",
+      "origin": "US",
+      "title": "In Iran, Airstrikes Bring a Familiar Sense of Fear and Dread",
+      "url": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-mood-iranians.html",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2027-01-02T13:18:48Z",
+      "source": "nyt",
+      "source_name": "The New York Times",
+      "origin": "US",
+      "title": "Attacked Again, Iran Is Likely to Escalate, Not Back Down, Experts Say",
+      "url": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/attacked-again-iran-is-likely-to-escalate-not-back-down-experts-say",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2027-01-02T13:10:36Z",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "origin": "Qatar",
+      "title": "How Trump calculated it was time to launch strikes against Iran again",
+      "url": "https://www.aljazeera.com/features/2027/1/2/how-trump-calculated-it-was-time-to-launch-strikes-against-iran-again?traffic_source=rss",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2027-01-02T13:01:24Z",
+      "source": "nyt",
+      "source_name": "The New York Times",
+      "origin": "US",
+      "title": "What sites have been targeted by the U.S., Israel and Iran?",
+      "url": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2027-01-02T12:40:27Z",
+      "source": "reuters",
+      "source_name": "Reuters",
+      "origin": "UK",
+      "title": "PODCAST: US and Israel reignite war on Iran",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5xNmxGNlVQRUd3UGxaaTlZSzI4bjZ4WWpLTzViYjhHYWJiM3BfNEwyMWhaQWNjY1JtWWtDam94OVV6M0o1SUY3VS04TnNzdzlRTFVlSFlEQ09reDREUFdPbkoxdmlQdUpzMS1lVi1qWlN5RnRoM3U5d000NDA?oc=5",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2027-01-02T12:36:43Z",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "origin": "Qatar",
+      "title": "Trump says ‘easier to defeat Iran than do a deal’ – but what would it take?",
+      "url": "https://www.aljazeera.com/news/2027/1/2/trump-says-easier-to-defeat-iran-than-do-a-deal-but-what-would-it-take?traffic_source=rss",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2027-01-02T12:35:10Z",
+      "source": "reuters",
+      "source_name": "Reuters",
+      "origin": "UK",
+      "title": "With strikes on Cuba and Iran Trump looks past risks to his legacy",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdzZIemdQR0c3TGhkcmlCV1EyVVhRX2QzeTJDakVyaThjVXZHSE11RjZLcFZ6bWZ1VkFMamNEV2U0WUYzZHhaNjFqYkljM2lHXzN1NXlBSmp5MDc4M2M3WEtVNW1vbWdVbFN5MHRZMWkyVVg1NWhQUGJhaHJMVzBBcTlRM1ItZDFHUXZxUElnNXFZS2QzWW9rNjJpRzRGZmVSNC04?oc=5",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2027-01-02T12:34:25Z",
+      "source": "reuters",
+      "source_name": "Reuters",
+      "origin": "UK",
+      "title": "Trump's new Iran strikes test Democrats' power to rein in his military ambitions",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObFhUTEhWVE04eXRKYjd6aUhfSkRyblNLUXZTYy05V0tfZ0k3U2lKMEhxYTBrZHplUm1iRmtILXViNFh1QUw2Zm5CaWs2UjhsQlczRHJlVnVibHY3aEdPMTlJaVptMWdtV3RDMzc1UExyUFJYMHFqcXBRLTdyY0M4cGhDZXZYa2hMS19YUE1mLTRvaWNDcmt4WVpUVW4ydmdGbkxzWTREaG5aOVprT0NHRDFPeDdLOVFDN3gwRkJaRGNrZ3c?oc=5",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2027-01-02T12:32:39Z",
+      "source": "reuters",
+      "source_name": "Reuters",
+      "origin": "UK",
+      "title": "Trump restarts Iran war with massive strikes, says leader may have been killed",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2027-01-02T12:19:43Z",
+      "source": "reuters",
+      "source_name": "Reuters",
+      "origin": "UK",
+      "title": "Middle East ports order vessels to leave after Iran threats",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcmNMM2RZSkg3dlVHRExkZUlFRkdIbWNCclhwMnc5V0s5TnIwR1ZCa2RsNDFEQkhXNnQtSl9FWmhwOWU1UDdQLWhHSTFZSi1zLWpjek5wcFdPa3N1TWdVOTJJRHdLdmZmSU5XdEsyU3hzQjJOZ3E0M1gyS3QwYmdMdmdlejY2TXFaREJGbmU5YjNrclZ6V2R6ZG9YSDlIc0w0MC1EUzFNa2RJcXIxM3hF?oc=5",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2027-01-02T12:15:47Z",
+      "source": "nyt",
+      "source_name": "The New York Times",
+      "origin": "US",
+      "title": "What to know about some of Iran’s nuclear sites.",
+      "url": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/iran-nuclear-sites-natanz-fordo-isfahan",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2027-01-02T12:13:03Z",
+      "source": "reuters",
+      "source_name": "Reuters",
+      "origin": "UK",
+      "title": "Reaction to renewed US and Israeli strikes on Iran",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUnkzZnhHeG82bXRIcFMzcUpzQ3o4Nk0ta0xpNGt0eExyQl9CZjBWZ0Z5N3dFbFFtRXZ2WXB0WllBTnBZYXp1ZkVndmR2OEV5c3ZpOGNSU2cwUUx2YllvZ2pDMG9IU0J0czNzbXQwX0RBUmxUQzI3OFA0YUJiX0Fyd09BWlVacWhkaXZ6STFpckdMVmY2QTdEOUdB?oc=5",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2027-01-02T12:08:01Z",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "origin": "Qatar",
+      "title": "Photos: Aftermath of US-Israeli strikes on Iran",
+      "url": "https://www.aljazeera.com/gallery/2027/1/2/photos-aftermath-of-us-israeli-strikes-on-iran?traffic_source=rss",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2027-01-02T11:54:55Z",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "origin": "Qatar",
+      "title": "National emergency alert interrupts Al Jazeera broadcast in Qatar",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/national-emergency-alert-interrupts-al-jazeera-broadcast-in-qatar?traffic_source=rss",
+      "tags": [
+        "gulf"
+      ]
+    },
+    {
+      "t": "2027-01-02T11:38:43Z",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "origin": "Qatar",
+      "title": "Iran’s top security official vows retaliation",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/irans-top-security-official-vows-retaliation?traffic_source=rss",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2027-01-02T11:27:37Z",
+      "source": "reuters",
+      "source_name": "Reuters",
+      "origin": "UK",
+      "title": "IAEA says Iran's Isfahan nuclear complex was hit in attacks",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcU9tTmxUT0VkOTBCR3dQODJGV3RVUno2Q284WkhZdkdTMnlFLWV4X3hnc3FjRzdQSm8wT3hxd0kxODcwYWNBU2RVdWJKTVZURFFhNy01MXhWSUdtMmc5MW5rLTFMQ3Y5RHptNWxnR0pzNlZYSXBwT0NfcVh5aFBXMVBVcHNSWUFwZkMxUWlQdmw4WlY1T2RHVmJBY3VZNy1zLUpOeWtSRDlfd21NN3c?oc=5",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2027-01-02T11:19:59Z",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "origin": "Qatar",
+      "title": "World reacts to renewed US-Israeli attacks on Iran",
+      "url": "https://www.aljazeera.com/news/2027/1/2/world-reacts-to-renewed-us-israeli-attacks-on-iran?traffic_source=rss",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2027-01-02T11:16:31Z",
+      "source": "reuters",
+      "source_name": "Reuters",
+      "origin": "UK",
+      "title": "Air travel chaos spreads in Middle East after renewed US-Iran hostilities",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNR1VEVXhYQ0pFa1E2aDVfa3FCVHVobUZzZl9LMjRYLXYzcXFvcHJtV2RpakZDYW9CR1ZtWUl5X0xaelAwY084UndGMktQQjZ0U3hONm84amI3bGI2Q1ZmXy1tQUxTSExYSDktUmJEdFRHWE1ZczRSaFhMdXBwMjI4OFVUSUZkN01BWlJaaDlhRUpBb2tJRUtNQlZLNlBHNjZRNzliYkdEV0FtdExTMHk0?oc=5",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2027-01-02T10:56:36Z",
+      "source": "almayadeen",
+      "source_name": "Al Mayadeen",
+      "origin": "Lebanon",
+      "title": "'We will hear again the sounds of your pleas to end war': IRGC chief",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaWZ0RGIxb3BuOUVnSGFUcVZhZHY1SUZkODhvOWdNanpNWE1LLUozVVZJMFhtZjMxWG1Dc2ZnU1V0OGJORmM4VHpXa2ZDaUdHTWFDRnJvYTVRX08xRF9vOG1PZXlkeVN5SWU4TFh3RUFSbDFNT09hQldGMFRQSnc4ekszR1Njb2NmYlplM2R2LVF6eTNVM25tRVRmQmlBcDJEWU5rMC1MYw?oc=5",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2027-01-02T10:43:57Z",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "origin": "Qatar",
+      "title": "New wave of US-Iran strikes disrupts air travel across Middle East",
+      "url": "https://www.aljazeera.com/news/2027/1/2/new-wave-of-us-iran-strikes-disrupts-air-travel-across-middle-east?traffic_source=rss",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2027-01-02T10:40:49Z",
+      "source": "reuters",
+      "source_name": "Reuters",
+      "origin": "UK",
+      "title": "Air France halts Middle East flights following new Iran strikes",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPM2k0cGhNQWNITVA4UlhoQTZOa3l0YmpmdnNrWmJqZzJkaHNHNXZVdUR4Ykhqd3JtMXlHb3pxa21MYXVSUUdtNTVibWJhaDJsRDJtdWdrMEFhUjFLRUJEVlpEbXpDTEJvSVl3alA2OXlLOHJTRGl6TTBzV3Q1ZEswTHpaOGZZMHo4dWE5djdoRUxXaUFNMUVZXzhLejhJSjRKOWpGR3ZMd0N4RDBiWWdfbWtzOTQ3TG5v?oc=5",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2027-01-02T10:01:09Z",
+      "source": "reuters",
+      "source_name": "Reuters",
+      "origin": "UK",
+      "title": "Belgium voices concern over renewed US-Israel-Iran hostilities, urges diplomacy",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTU1NZzVtS1o4UUpUejRjeUt4WWo3NkF1MlBLY0NVMTZwZW1FMU0tR2pHNkpfQUJZVXNKLVZfQWsteEF5azJ2eHppOWFLQlFCYjFSTWYxU3FJdjZQUW5uSmhWUklTSHo2M2FTY1JBVnZhN0JXMFZBYkZLcTZGV1htTV9PNS1oY1FQdms0a21uN3BNZGVlWUYzNUs0X2NIVGxKQnFLaWQwdExra0ktYXlkdjZocVRsYXh3QTZDb3REd3VLNGFiWWV6amRlUW1SZ2NTS0Rz?oc=5",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2027-01-02T10:00:45Z",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "origin": "Qatar",
+      "title": "As US, Israel resume strikes on Iran, what happens next?",
+      "url": "https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next?traffic_source=rss",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2027-01-02T09:19:47Z",
+      "source": "almayadeen",
+      "source_name": "Al Mayadeen",
+      "origin": "Lebanon",
+      "title": "Iran vows firm response to US, Israeli agents operating inside country",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPM3plZ25RdmZ3SzRKVldFaUV6OGU4bG16U3FfZEVOS0R0RzBTTHdXVm1CaC1OMTVMT1FXaU9ETDNDNFNuNDUwaERFMDBrZzhBb2JyRW45SXR0OENLTUhWVXVQWEdoVFFLTTVpTy1HT2pQRE9zR2tfYlN1Uy05VkxVZTlNWVd4Ui01YjlIWFlrZjhCcTlVTmNwZ3IxWW9pR3dSSHpSMk1vSC0?oc=5",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2027-01-02T09:10:00Z",
+      "source": "tasnim",
+      "source_name": "Tasnim News Agency",
+      "origin": "Iran",
+      "title": "No Tankers Docking at Region’s Oil Terminals, IRGC Warns",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeVJ6di0xdWFJUFNwSEx3b3hjS0JuQ29mQ0J1b2lhTGlGaWVmN0lHU3QtRGhnZ1BENEUxLVBZZXFDekpCbExDS1FtS2R5UzV5VVNSMTNacnJsekhBRWNiVHA4SEMwOXRRU1VhYm5acUJuSUZjN2w3V2M5aFAzektfejlLdUpRekRQOWJUVThVbjJUTVRVejlDQ21HMTF0MDk3S08tM1B5QUpueDZZ0gGyAUFVX3lxTE5NNUZDd1JIM0kwN2UzSEdWbmNVcVV1cUJLZWlGWHFlMW1jR0dKY0c2Y21ZR2JGM2pJT0Z5UWxQd0VxRldfWmExcmhsaHVmV1g5blY2Q1pJS25SZmIxSGN6bTNOYTBEWWxreVF4Q0QzbGctemtsc3lJUUlIMm1NTENXY1JMYmJVNEZIMlVXZ3NyUWtKZ1JBQ3JoUEU4YXBmTlQyaE5GNFc5MlNzMGdRa0RkOUE?oc=5",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2027-01-02T09:03:12Z",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "origin": "Qatar",
+      "title": "Iran pledges military response after new US-Israel attacks on key officials",
+      "url": "https://www.aljazeera.com/news/2027/1/2/iran-pledges-military-response-after-new-us-israel-attacks-on-key-officials?traffic_source=rss",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2027-01-02T09:00:57Z",
+      "source": "almayadeen",
+      "source_name": "Al Mayadeen",
+      "origin": "Lebanon",
+      "title": "IRGC outlines retaliation targets, vows to expand beyond region",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZlEzaWZTcm9XTk5TMUUwYmhIME1oZDJ1TmY2emI5bUNNbnNxbTc2Y0JiY1l2Q1JlSkdQU0VRcDB1YTNtRzJOWGgwRGozVkl1THVGY1E2djhDUjVIYlR3ajZCWVJzQk1vbEJVNElOR2s3dkRLY0tlTnd4d3BIUERvbDBJcnVHV0hwU2JaX1ZrT1hvMXJ5QTBEOVRfb25QQ20zTC0xTnc4TUE?oc=5",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2027-01-02T08:57:50Z",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "origin": "Qatar",
+      "title": "Photos: Iranians rally against new wave of US and Israeli strikes",
+      "url": "https://www.aljazeera.com/gallery/2027/1/2/photos-tehran-protests-erupt-against-us-and-israeli-strikes-on-iran?traffic_source=rss",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2027-01-02T08:48:47Z",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "origin": "Qatar",
+      "title": "Three reasons the US used the ‘Mother of All Bombs’ on Iran",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/three-reasons-the-us-used-the-mother-of-all-bombs-on-iran?traffic_source=rss",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2027-01-02T08:42:48Z",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "origin": "Qatar",
+      "title": "Alerts issued as Iran attacks Gulf nations in response to US-Israel strikes",
+      "url": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes?traffic_source=rss",
+      "tags": [
+        "iran",
+        "gulf"
+      ]
+    },
+    {
+      "t": "2027-01-02T08:40:46Z",
+      "source": "tasnim",
+      "source_name": "Tasnim News Agency",
+      "origin": "Iran",
+      "title": "IRGC Strikes US Military Installations in Region, Says Heavy Damage Inflicted on Enemy Facilities, Vessels",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQdnN0ODRPT1dwaWw4dVdLeDBjMFVKQmJ0VXB0YnQtSmg2VW9IbmtoaVczWEx1ZHRvUS13Sk1HN1VsSVNRWXd0bDdMY0ZfZ3l0eGVaLTFVUjdjVXROalluajR3QjV5Qy02NHJpYzlsZlZ4eEVUNjVPZjM0cmx1VElWaWtOQVlMaU5nM1dSdXM5XzFwOGlyRWs2MHU0SGNPRnZVMGFsa1QxOUJYTHNuMXRQWS1fb2F4Vm1TSndyQU5mODk0ZnI4VXo1VXg5MkVpNUwzMHQ4WkREZUtPalJQNjVITjZlU0FoWG1ZTnFKa3FB0gHzAUFVX3lxTE55bXdvRkFQYVBTSHJQV2tsR2FUc29zSmFqUGhmSVIzVVhhQ180T2VaTFlMVXVaT1lhSTlNRmJfdlhoWDlTa2p3RzhTN0tJaUViUHhKdExvd0JwZE5JV2JCNElxUU9JR2xHMVR0MUpXcFY3ekJnQ1oyYnA2Sms0cG5NU0VuWF93SDlJQ2JPdkx3WE5PNFEzUEpFNmFpakJNU2N3N1BJN2pYS3ZHbVZNWU1Vb3AxZjZjUk9idW4ybjBBc0YzcG5vWWlwdno3bU9TSFM0ektRbVlwZ0pkTDRSZjFxN25zQ3FFdHowckk4T2tVLXF6dw?oc=5",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2027-01-02T08:37:02Z",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "origin": "Qatar",
+      "title": "Iranians take to streets in show of defiance following US-Israel strikes",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iranians-take-to-streets-in-show-of-defiance-following-us-israel-strikes?traffic_source=rss",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2027-01-02T08:32:40Z",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "origin": "Qatar",
+      "title": "Abdul El-Sayed criticises Trump Iran strikes, calls to end war",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/abdul-el-sayed-criticises-trump-iran-strikes-calls-to-end-war?traffic_source=rss",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2027-01-02T08:31:56Z",
+      "source": "reuters",
+      "source_name": "Reuters",
+      "origin": "UK",
+      "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2027-01-02T08:22:12Z",
+      "source": "reuters",
+      "source_name": "Reuters",
+      "origin": "UK",
+      "title": "US military suspends Hormuz transit support for shipping companies, Bloomberg News reports",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU0lKbHh3clJYMEVROUx6alc4TTc2cW5jYTh5MUJNNnRkN0lSeG05SjFrS0x1WWQ5bTNCNzVGMFVhalRwRkxXT3NsaDViSUZTbUdXRlB6U2pOVUIwRExEanFNUmFFdVptUGc5LUpHY0RYTVZqMTVldnp2VnhObTAwMmNaZWpteklSWlljd3pnSk16Zmd6aDFyZHBsVkEyVEl1eHZoa1pMYkMySm9Tdm9nV2dEWGd0Um1EQlRQWm16ZDA4TkJsV2UxNUhNYw?oc=5",
+      "tags": [
+        "hormuz"
+      ]
+    },
+    {
+      "t": "2027-01-02T08:13:06Z",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "origin": "Qatar",
+      "title": "US-Israeli strikes hit cities across Iran as casualties mount",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-cities-across-iran-as-casualties-mount?traffic_source=rss",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2027-01-02T08:09:05Z",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "origin": "Qatar",
+      "title": "Iraq and Lebanon: Is Iran’s regional influence at a turning point?",
+      "url": "https://www.aljazeera.com/news/2027/1/2/iraq-and-lebanon-is-irans-regional-influence-at-a-turning-point?traffic_source=rss",
+      "tags": [
+        "iran",
+        "gulf"
+      ]
+    },
+    {
+      "t": "2027-01-02T08:01:11Z",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "origin": "Qatar",
+      "title": "Who was Saeed Jalili, top Iranian official confirmed dead in strikes?",
+      "url": "https://www.aljazeera.com/news/2027/1/2/who-was-saeed-jalili-top-iranian-official-confirmed-dead-in-strikes?traffic_source=rss",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2027-01-02T07:58:45Z",
+      "source": "reuters",
+      "source_name": "Reuters",
+      "origin": "UK",
+      "title": "UN watchdog IAEA says Iran confirms attacks on Fordow nuclear facility",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNTMtMThERjdSTVAtVVVUR1EyWVFHNHAzVFBrUjMyNXFCa2RrZlNyWVozWEpDOWVYOWdSamxRdGV2SmphWkEyd2lhcWZ2WHdCYkFTdjhLVmVpVGowbmIzMTBzenhSTnVFazY4N3dtOGtUaFY5QlVEUGlVWjJKdEUxckRfYW4yOW9mVXJ6UjVMZkRoVHBWb2gySnNDc3VIWTNqQUpGbjMtZ2JpLV9u?oc=5",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2027-01-02T07:57:35Z",
+      "source": "aljazeera",
+      "source_name": "Al Jazeera",
+      "origin": "Qatar",
+      "title": "Children among the dead as US-Israeli strikes hit Iranian homes",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/children-among-the-dead-as-us-israeli-strikes-hit-iranian-homes?traffic_source=rss",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2027-01-02T07:55:38Z",
+      "source": "reuters",
+      "source_name": "Reuters",
+      "origin": "UK",
+      "title": "US intelligence chiefs say Iran accelerating chemical weapons development",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeUFlQlpHRGpUTmNsQ0otSW0xT2Z4R2g2TmxXLTlFbmNaS293Xzk2c1dXY2ZoNWN6UGZfSllsbmkzOUh2SC1tdVJkNkVOVVdNc3ItYlZkeFYwT1V0QkRsSWVkanJDNHpHMm9JanZsLUFjZFQ4c0VvNlg2TG1zUG12MWhmZWQyUnVSc0N4SlZpd0xpVVlFVnRFLTVVZnRYWmhiT1puZ1BVVVdEMVNJbUlVNm1iR2I0RldzQWN0M01ZdWhpOEdDanc?oc=5",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2027-01-02T07:55:13Z",
+      "source": "nyt",
+      "source_name": "The New York Times",
+      "origin": "US",
+      "title": "After New Strikes on Iran, Flights in the Persian Gulf Face Disruptions",
+      "url": "https://www.nytimes.com/2027/01/02/business/iran-war-flights-grounded-qatar-uae.html",
+      "tags": [
+        "iran",
+        "gulf"
+      ]
+    },
+    {
+      "t": "2027-01-02T07:44:37Z",
+      "source": "almayadeen",
+      "source_name": "Al Mayadeen",
+      "origin": "Lebanon",
+      "title": "Iran's IRGC shoots down Israeli Hermes 450 drone",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNejRGQ3hGX1FfOHVDMXN0QWVnOVFwOHJYSmpUWVNBbnlvVGlKUkdWZE9CMTBsM01DMUw3VlAteExEZENrT1p2S1NxX1ZhYkFyVG9EWEdDOFJ4bXc1Z01hNG5QZ25ld0NKbUtXZnQ1SXluV2V0NFZETElQY2tBMlViYWFaaEs2RGxabllNc2dsdw?oc=5",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2027-01-02T07:26:00Z",
+      "source": "nyt",
+      "source_name": "The New York Times",
+      "origin": "US",
+      "title": "What to Know about MOAB, the Massive Bomb Trump Says the U.S. Dropped on Iran",
+      "url": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-moab-mother-of-all-bombs.html",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2027-01-02T07:20:29Z",
+      "source": "reuters",
+      "source_name": "Reuters",
+      "origin": "UK",
+      "title": "South Korea expects limited immediate energy supply impact from Iran war",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbDhfMjllR1hkRFZBcjY0cS1lM0JfVDhaXzMxYklNeTdiQXp1VXFSb0R0RkpVSjNrMUFPcUpjdXF4a2dnU21obExxWjBaVkhZSkJ2RDdoVFlvYV9UOEVJdzVfZGRWSW1DWlM4OG1kLXQ3OUlFSDMxcTBsLWtvTkxRa1c5TElvc25lcExPcnJzY1VkV3NQcXU0Ujc4LThGZVN6U01xUFpzUXpaRklZWWN1N2Rmb3RWQnE1QllMczlXS1Q?oc=5",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2027-01-02T07:13:07Z",
+      "source": "reuters",
+      "source_name": "Reuters",
+      "origin": "UK",
+      "title": "US military drops 'mother of all bombs' on IRGC-held Iranian island",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqTzRPM0hnN3hCb0doaHN2OVJhMXhES1M3bmZoUDAwM0ZsaEVyMWxtbC1MN1ZjUWVPYmhoVXBsSFRHTThuRHE2bnE2SUFhazFEbFNVeE9FN1RrUUNVNDMtcUI4OTdxTnc?oc=5",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2027-01-02T07:10:02Z",
+      "source": "nyt",
+      "source_name": "The New York Times",
+      "origin": "US",
+      "title": "Why Targeting Iran’s Leadership Hasn’t Brought Regime Change",
+      "url": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-khamenei-regime-change-leadership.html",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2027-01-02T06:43:14Z",
+      "source": "almayadeen",
+      "source_name": "Al Mayadeen",
+      "origin": "Lebanon",
+      "title": "Iran targets US military bases, THAAD systems across region",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRFhNVjlIUGRqNTh0cXFBemhhOHFUOTlWXzRjR1FSeXFXWEx4eVFZOGl0em9SX3FFU0xuVDJSQVZYUUtETjVCLVZIUVRkTXR2Qk85aUxuMFowUEdaZ1JTQmxwd1JURnVFLXRVMXFkZXQ3WTg5S0VvNVY2dHNTbzJDV00wTGVfTnFjdzRMbXk1cGFsZC1FWjRmQXJJblVkaFlVLVBwYTFn?oc=5",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2027-01-02T06:30:29Z",
+      "source": "almayadeen",
+      "source_name": "Al Mayadeen",
+      "origin": "Lebanon",
+      "title": "IRGC draws a red line: No tankers at Gulf, Sea of Oman oil terminals",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc1hVVWpQODJsa3FBWmlQQzdLdUpnbXhNb09HWC1FZFQtRzA3WkRCWHdRRlE5WXBHcEI1cHA0Y2VmVk44T2s0RjFKR3VRQVpQMUJZVXpoSHNyb2RiMklETUh0X3lscTNERGtOQ0NHRzM0VjBzekZURVFEYnNFS082eDU4amdyM180ZU9HbGlqNzVGRHEyOHpnTWRzcFRSNXI4enBTelJwd2s?oc=5",
+      "tags": [
+        "iran",
+        "gulf"
+      ]
+    },
+    {
+      "t": "2027-01-02T06:19:42Z",
+      "source": "almayadeen",
+      "source_name": "Al Mayadeen",
+      "origin": "Lebanon",
+      "title": "US drops Mother of All Bombs on Iranian island",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNS1VhU1FhNGNvY0tlT3pQN013bkp4T0JUdnV1dXN4OXozWXU4UFlMSHlSRnVfdEtXR3ExeEpwUlFkeElXTE4zbzNTaWxSVURNWUpTQTZCQWJmajFDbnpvRURrelNoQUZVM0M0ZUF5djIxMm5zWDVDb3I3VVJPWmFVaVl1dVJQVzlhYmlzV0hIQlZNc283U2xFRXJB?oc=5",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2027-01-02T06:16:43Z",
+      "source": "reuters",
+      "source_name": "Reuters",
+      "origin": "UK",
+      "title": "Saudi Arabia says it intercepts seven missiles launched from Iran, reserves right to respond",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRlNQSWt6clZrMFlFSl9yQUZsRmU3VGtrRV9TNDljcUlQT0pxZS1ZczV0UFJ1LVV6UVVXeUFWUGZ0OGxmQWJBdzEtWHgwZjhvQ29uaHdmV2RmVmZ5Q2dqMklOQk1qVHAxQ09SNnY4SzRWWkFqYlRWa09VRzlsLVg5THVKQ3NST19VRk44Qks2Y1E1Y1EwX3Z5WHI5WjRqTkd5QWg2N2wxcDc2d01jcnNnRVF1M2tlVldPRW9jQTRYaVpFTER1eEtv?oc=5",
+      "tags": [
+        "iran",
+        "gulf"
+      ]
+    },
+    {
+      "t": "2027-01-02T06:14:06Z",
       "source": "nyt",
       "source_name": "The New York Times",
       "origin": "US",
@@ -108,6 +696,17 @@
       "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-trump-interview.html",
       "tags": [
         "iran"
+      ]
+    },
+    {
+      "t": "2027-01-02T05:14:49Z",
+      "source": "reuters",
+      "source_name": "Reuters",
+      "origin": "UK",
+      "title": "At least 10 killed in strikes on Iraq's Popular Mobilisation Forces",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdmE3anJIeE44UDdrUklfcDZfM2dtczhSeE1abVc5SVpxMklNazl4aElnV2Z0ZXcwZ0JGYktLSDJXVEpWV1RBZlEtMGN1TGZBVkt6WFBOb1JrdUpnNEE3TEU3Y1NNQWVTSXJUV2otWFFCeFZRelkyWHdjeXY1aXJleFdQTzNsNC1sVkk1NzA1UHFsT0l5bTloU2NvOWw3akpHSzB1aDZBNEl3MzVCZXh6NHJZdkZtdVpLVTVwMmRrR0ZTcG1Z?oc=5",
+      "tags": [
+        "gulf"
       ]
     },
     {
@@ -134,34 +733,34 @@
       ]
     },
     {
+      "t": "2027-01-02T04:59:34Z",
+      "source": "reuters",
+      "source_name": "Reuters",
+      "origin": "UK",
+      "title": "Iran's effort to weaponize fentanyl started after February US-Israeli attacks, sources say",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTTVsZVlKbzlUVFkwRWJNOVlEU0xDOFVJblp3MG9yRldnRThvZTRlbnZCd3hZQVhCVFh4aUpBTWJuaVUyM3VLdXUycU1sM3lhdVVPR3gwQkp6RVhGbnd0MWtjalJKMFdZZ0F0N3BuRnBrWjZaSUpYY3lVY1RQYW1NUWU2UHlCTUg4Um4zeHFnQ1FhYXBDZ0J4VWQ1VVhpZkJoQ1JiaFBfbWJvNlBSS29QTzNXQlRpUFhYTk8zMFByNmNHd0hXYmc?oc=5",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
+      "t": "2027-01-02T04:56:03Z",
+      "source": "almayadeen",
+      "source_name": "Al Mayadeen",
+      "origin": "Lebanon",
+      "title": "Saeed Jalili martyred in US-Israeli aggression on Tehran",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbzRERVh5dGRGbk8zR285T1FobVVaSnd5VlZocVpoZDlhTjM1TlMzb2V0bXpmN1F4RU9SVXZwcFM3WFNNQXJsQUVGcnktUzRpVmtaYlpQeVZKcUt6eDZzcGg0ek9SSGZhb0pSdldKWU84V1kybE9mNlZrVTB3RUxpSGIwb3pVRW45QVlQTjBVeVhmRUpzbzFmN2F3bnhFTnUxdGVz?oc=5",
+      "tags": [
+        "iran"
+      ]
+    },
+    {
       "t": "2027-01-02T04:55:10Z",
       "source": "reuters",
       "source_name": "Reuters",
       "origin": "UK",
       "title": "Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZE5uOS1JR3pEdTFNUlpHUEZsWTY3ejBteW1YYzJCUkdwMTZySFlORU1iSEw4U2VXS2c3WHFWTmZETGVtQzI2WkpON2Y4NVdtRy1mNnoxT1lJbjNuSU41WXVKbUhhRGkwdEdLRTZnbGhHX0tidkc4dTBQSm92YWpabEhKUEVwbVMxSXdXUHpxLUx1eEJhZDdiZHFLaHNndTYzZk43QVZJWldfUGswRGZKbW9kNjdWXzZseXRFYzMwRGRoMkJZbWM3YQ?oc=5",
-      "tags": [
-        "iran"
-      ]
-    },
-    {
-      "t": "2027-01-02T04:35:53Z",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "origin": "Qatar",
-      "title": "US and Israel attack Iran again: What we know so far",
-      "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss",
-      "tags": [
-        "iran"
-      ]
-    },
-    {
-      "t": "2027-01-02T04:26:58Z",
-      "source": "reuters",
-      "source_name": "Reuters",
-      "origin": "UK",
-      "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5",
       "tags": [
         "iran"
       ]
@@ -178,17 +777,6 @@
       ]
     },
     {
-      "t": "2027-01-02T04:23:43Z",
-      "source": "reuters",
-      "source_name": "Reuters",
-      "origin": "UK",
-      "title": "US, Israel launch airstrikes against Iran in major escalation of conflict",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
-      "tags": [
-        "iran"
-      ]
-    },
-    {
       "t": "2027-01-02T04:11:11Z",
       "source": "reuters",
       "source_name": "Reuters",
@@ -200,25 +788,15 @@
       ]
     },
     {
-      "t": "2027-01-02T04:03:12Z",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "origin": "Qatar",
-      "title": "Eyewitness captures moment US-Israel strike hits Iran",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/eyewitness-captures-moment-us-israel-strike-hits-iran?traffic_source=rss",
+      "t": "2027-01-02T03:31:59Z",
+      "source": "almayadeen",
+      "source_name": "Al Mayadeen",
+      "origin": "Lebanon",
+      "title": "IRGC: Israeli War Ministry, US Gulf base facilities destroyed",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTzI5MGNOUnBsWnZ4bWNTQ09ZVUs0dEVXT3kxbXlGWHlGY1JaT19pV1IyWlpjSGNDYkZjWWF6OUNoRUxJSkZ4YUYxSzNiT0Zwb2ZhZlhVRk9SWXYyM1k4RE40OC1zY21iM3NWd3BacnNDVXRocEtJWVByMS1laWJpOENOenQyUTRWcmhULXp3U0lXZGNLMW9XQURPazMxWWduLW9Ucm9Fcw?oc=5",
       "tags": [
-        "iran"
-      ]
-    },
-    {
-      "t": "2027-01-02T03:52:07Z",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "origin": "Qatar",
-      "title": "US-Israel strikes target Iran’s supreme leader and other officials",
-      "url": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports?traffic_source=rss",
-      "tags": [
-        "iran"
+        "iran",
+        "gulf"
       ]
     },
     {
@@ -233,29 +811,6 @@
       ]
     },
     {
-      "t": "2027-01-02T03:19:15Z",
-      "source": "reuters",
-      "source_name": "Reuters",
-      "origin": "UK",
-      "title": "US-Israel attacks raise question over fate of Iran’s new supreme leader",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMnpzX1Y2UTV2Ym9mWFB0RVlIVEstbUFXNVZCdnh4ZjJCdE9yVWEtYXNjUmlxODFLazB4QjhKckUwQTdGVXA1TDNxMzNuWDdsTUNkbm5iSU9BanRpTTVSdUdxS29BTXJkMDVZSjk1YVZHZUVnNGMtRjU0VFZCOUU1cWU5bjN4eS1WU21XMVVPVnVseUI3LVNMMWU5TWtYQWQ3SE8xRVA1NVI5Ym54amZUdzg3c2U3RDN1WENqbTlB?oc=5",
-      "tags": [
-        "iran"
-      ]
-    },
-    {
-      "t": "2027-01-02T03:01:35Z",
-      "source": "reuters",
-      "source_name": "Reuters",
-      "origin": "UK",
-      "title": "Saudi Arabia says it intercepts five missiles launched from Iran, reserves right to respond",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRlNQSWt6clZrMFlFSl9yQUZsRmU3VGtrRV9TNDljcUlQT0pxZS1ZczV0UFJ1LVV6UVVXeUFWUGZ0OGxmQWJBdzEtWHgwZjhvQ29uaHdmV2RmVmZ5Q2dqMklOQk1qVHAxQ09SNnY4SzRWWkFqYlRWa09VRzlsLVg5THVKQ3NST19VRk44Qks2Y1E1Y1EwX3Z5WHI5WjRqTkd5QWg2N2wxcDc2d01jcnNnRVF1M2tlVldPRW9jQTRYaVpFTER1eEtv?oc=5",
-      "tags": [
-        "iran",
-        "gulf"
-      ]
-    },
-    {
       "t": "2027-01-02T02:44:00Z",
       "source": "nyt",
       "source_name": "The New York Times",
@@ -267,18 +822,18 @@
       ]
     },
     {
-      "t": "2027-01-02T02:31:31Z",
-      "source": "reuters",
-      "source_name": "Reuters",
-      "origin": "UK",
-      "title": "At least five killed in strikes on Iraq's Popular Mobilisation Forces",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdmE3anJIeE44UDdrUklfcDZfM2dtczhSeE1abVc5SVpxMklNazl4aElnV2Z0ZXcwZ0JGYktLSDJXVEpWV1RBZlEtMGN1TGZBVkt6WFBOb1JrdUpnNEE3TEU3Y1NNQWVTSXJUV2otWFFCeFZRelkyWHdjeXY1aXJleFdQTzNsNC1sVkk1NzA1UHFsT0l5bTloU2NvOWw3akpHSzB1aDZBNEl3MzVCZXh6NHJZdkZtdVpLVTVwMmRrR0ZTcG1Z?oc=5",
+      "t": "2027-01-02T02:40:56Z",
+      "source": "almayadeen",
+      "source_name": "Al Mayadeen",
+      "origin": "Lebanon",
+      "title": "Iran warns regional countries against aiding US, 'Israel'",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTWppSjJaVVBYcEhxNnJmVHhURlh6dHc0ckZPdjNYMW5zZlVxZkp1NnBobHRIQ18xSzlLc1hBaXRvVFJ3cjktbEo1dF9rc1IwQXB3Y1NDWVVwazBfRW9mMll0blBsVjlGaWZuR21lTXZyenZfUlVGQ3R4UWV0YXp0R29XbjFVVU9USi1QR09BMVdWQWNkb2NWcl9LQVRxVTJY?oc=5",
       "tags": [
-        "gulf"
+        "iran"
       ]
     },
     {
-      "t": "2027-01-02T02:08:44Z",
+      "t": "2027-01-02T02:08:45Z",
       "source": "nyt",
       "source_name": "The New York Times",
       "origin": "US",
@@ -300,7 +855,7 @@
       ]
     },
     {
-      "t": "2027-01-02T01:52:20Z",
+      "t": "2027-01-02T01:52:21Z",
       "source": "nyt",
       "source_name": "The New York Times",
       "origin": "US",
@@ -367,28 +922,6 @@
       ]
     },
     {
-      "t": "2027-01-02T01:30:16Z",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "origin": "Qatar",
-      "title": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
-      "tags": [
-        "iran"
-      ]
-    },
-    {
-      "t": "2027-01-02T01:29:08Z",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "origin": "Qatar",
-      "title": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
-      "tags": [
-        "iran"
-      ]
-    },
-    {
       "t": "2027-01-02T01:25:57Z",
       "source": "nyt",
       "source_name": "The New York Times",
@@ -433,56 +966,12 @@
       ]
     },
     {
-      "t": "2027-01-02T00:41:56Z",
-      "source": "nyt",
-      "source_name": "The New York Times",
-      "origin": "US",
-      "title": "Explosions are heard in Tehran.",
-      "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/explosions-heard-in-tehran",
-      "tags": [
-        "iran"
-      ]
-    },
-    {
-      "t": "2027-01-02T00:41:32Z",
-      "source": "nyt",
-      "source_name": "The New York Times",
-      "origin": "US",
-      "title": "Blasts are heard in cities around Iran.",
-      "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/blasts-heard-around-iran",
-      "tags": [
-        "iran"
-      ]
-    },
-    {
-      "t": "2027-01-02T00:41:15Z",
-      "source": "nyt",
-      "source_name": "The New York Times",
-      "origin": "US",
-      "title": "The Israeli military announce a joint U.S. operation against Iran.",
-      "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/the-israeli-military-announced-a-joint-us-operation-against-iran",
-      "tags": [
-        "iran"
-      ]
-    },
-    {
-      "t": "2027-01-02T00:36:35Z",
-      "source": "nyt",
-      "source_name": "The New York Times",
-      "origin": "US",
-      "title": "Iran’s military says it has launched a ‘crushing’ response.",
-      "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/irans-military-says-it-has-launched-a-crushing-response",
-      "tags": [
-        "iran"
-      ]
-    },
-    {
-      "t": "2027-01-02T00:34:37Z",
-      "source": "nyt",
-      "source_name": "The New York Times",
-      "origin": "US",
-      "title": "Tel Aviv, Jerusalem and other Israeli cities are under fire from Iranian missiles.",
-      "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/tel-aviv-jerusalem-and-other-israeli-cities-are-under-fire-from-iranian-missiles",
+      "t": "2027-01-02T00:37:10Z",
+      "source": "almayadeen",
+      "source_name": "Al Mayadeen",
+      "origin": "Lebanon",
+      "title": "Iran retaliates against US-Israeli aggression, missiles hit Tel Aviv",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYXRfSTMtMnV1RzRwZnZzeF9rWHRYYzBLN3hiYkFPY1E5WmpwTkViNTIzUzAzMTFFaVBGdERtelB1LWVfdDZvLWpyeXVnVHBqYTZwVDNEYUhINnZwaXVFXzkzam93YkNXUTFfRG54OTJrbmI0Qk5LTXRJN0JtU2JzaDYtdmJJUUpTMzNraUJza1g0LUZkT3pTdUY0d21KSU44NzR0UnpDWXI?oc=5",
       "tags": [
         "iran"
       ]
@@ -499,67 +988,12 @@
       ]
     },
     {
-      "t": "2027-01-02T00:04:17Z",
-      "source": "nyt",
-      "source_name": "The New York Times",
-      "origin": "US",
-      "title": "Early strikes appear to have targeted Iran’s supreme leader.",
-      "url": "https://www.nytimes.com/2027/01/01/world/middleeast/khameni-strikes-mashad.html",
-      "tags": [
-        "iran"
-      ]
-    },
-    {
-      "t": "2027-01-02T00:00:00Z",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "origin": "Qatar",
-      "title": "Iran war live: Trump’s US, Israel launch attacks on Iran; IRGC hits back",
-      "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
-      "tags": [
-        "iran"
-      ]
-    },
-    {
-      "t": "2027-01-01T23:59:17Z",
-      "source": "nyt",
-      "source_name": "The New York Times",
-      "origin": "US",
-      "title": "Trump Cites Iran’s Conduct and Diplomatic Failures in Announcing the New Strikes",
-      "url": "https://www.nytimes.com/2027/01/01/world/middleeast/trump-iran-strikes-diplomatic-failures.html",
-      "tags": [
-        "iran"
-      ]
-    },
-    {
-      "t": "2027-01-01T23:42:40Z",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "origin": "Qatar",
-      "title": "Trump says US and Israel have resumed strikes on Iran",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
-      "tags": [
-        "iran"
-      ]
-    },
-    {
       "t": "2027-01-01T23:31:43Z",
       "source": "reuters",
       "source_name": "Reuters",
       "origin": "UK",
       "title": "Trump says US struck Iran in missile, aerial and drone attack",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeGhzNktlaTl1TWk2MS1ITzhhQjBIcGJraTR0SF94aVhuNmwzOHU3VGk4cm4tME1UVW0ya1dnYUhNU0tDSUp1eWhNc0dsY2ZvVmpIYl9JREpmWi1NNHBXNXhhV1hGYjkwY29FX0pyY2xrMWZxdjZxLUZBMFNfZ3FwU0RvU2xoZlR4UjY3SVhPZ25CS0JvaHp1OFUxUnBGdVVoOUUwbGw0M1daU0E?oc=5",
-      "tags": [
-        "iran"
-      ]
-    },
-    {
-      "t": "2027-01-01T23:14:56Z",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "origin": "Qatar",
-      "title": "Iran fires missiles after new joint US-Israeli attack",
-      "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
       "tags": [
         "iran"
       ]
@@ -588,28 +1022,6 @@
       ]
     },
     {
-      "t": "2027-01-01T22:32:50Z",
-      "source": "aljazeera",
-      "source_name": "Al Jazeera",
-      "origin": "Qatar",
-      "title": "Did Iran supply Cuba with drones? What we know about US claims",
-      "url": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss",
-      "tags": [
-        "iran"
-      ]
-    },
-    {
-      "t": "2027-01-01T22:15:02Z",
-      "source": "reuters",
-      "source_name": "Reuters",
-      "origin": "UK",
-      "title": "Burnham holds Iran meeting as UK government evacuates diplomats, Bloomberg News reports",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORnJTeldGZkdqSXJsdzI3dWRERXJzZlIxclBuOTQ2eklNTnV3N2dDS2poblBFNTFsQ3lmckNxdEtGVENrZjZrWFludmJNQmVURWV2LUZ0aUdlSzFtSTMyaVhFUTltZ1FSUjJrWmRrcVEyME1HZHJ6d3paUXM3MjNZZFktZ1h4QXRreDRoUWRNUkhnUVdVTFVPWHMySUFoSklNVk8xSmpyZllvR2RKRk11aFE5LXFlcDVncmhuYWdVcmJMQQ?oc=5",
-      "tags": [
-        "iran"
-      ]
-    },
-    {
       "t": "2027-01-01T20:41:00Z",
       "source": "almayadeen",
       "source_name": "Al Mayadeen",
@@ -629,17 +1041,6 @@
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZmxqY2VPbERTbGIzTHN0TGdmaTZnU0ltRktKN3ppQ0wtNG9MbHp4UjB5cFJhbXNta2JEVG9YMWhzb1ZfNWVyd01jZFROaFlDS0ZZY1F3cTV1WDB6a01tM2R3ZWx4cTZtTVhJUmNFSXpxb29zV0dyREFUU1hwUzRKSHdiM2pJRU5oQjNKcDdqQnpHQXlJNHIza1o2SFhLd1NsTm1MTFhOa25Oc1ZwYjFuc05qWl83WUpGNUhzYXZn0gHDAUFVX3lxTFBIOUdWWGlBNzdWem1QaDNLX01ILVFONER3cWU1R3ZOQmdnLTVVSmZZcGo3SzJRUVpfdDI1WVN1Nm4ybWpISmVJNjdja2VrNEtDeXJYQ1cycGhnQmNrRHNKdE95WE9ySGVCXzhVbDU4RWM1a1hHMWpKTEFHSGpuUkUzaGh6TUtMU251UTktR1hjVEktSklVdDFYZ09EaEZqY0dCVEk5VEhxdksyZzhBVUdGdkpKX2NHSGgxSF93SUxJb1Rnbw?oc=5",
       "tags": [
         "iran"
-      ]
-    },
-    {
-      "t": "2027-01-01T16:08:07Z",
-      "source": "reuters",
-      "source_name": "Reuters",
-      "origin": "UK",
-      "title": "Saudi Arabia approves $67 billion borrowing plan for 2027 as economy comes under pressure",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcXBDME03ZHpTeHM0SmJ1OEFHWlQ2UlF3VDBTUG5xb2J4dU5fMHNsdkhRZlhrTTRETTZ1TGdydjFCckNtMnJtV2FwRV9nZ3NsUVB4TzF3NERVNXItMldlOXU1dFJLMWJJU3U0NWZ3Z1dvLUstejZxQmV2SC1HdWhyNUlkcjF3LUJmTWRkUXBGejNBbzg5WWh0S2t5dDhnbG5rTmx1MExhWFZVWmdtNEUySEg4aUJPMWxiVzZxWW1yTTlvQjVN?oc=5",
-      "tags": [
-        "gulf"
       ]
     },
     {
@@ -696,130 +1097,6 @@
       "title": "IRGC spokesperson warns US: ‘This time, we will end the game’",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdUpfUTY3LTk4VnJIQ1FqN2JSUWoyejhxdGNwZUxsQ3FqbGtZYTNwdTFGbW00U0VVRWM1aHJnUVhJNExhUE5JbkwxbERRVEd6d1p3MVR4UjdUOHp1V3JJenFOcDRLbG0zbk14V19iMDBZRTI5dnUwTkI4THN2U09MWDg4bnVETzBvbUJNSzRnSGNUbjVGQVIyeU1FUWlnTHFXZG1tcA?oc=5",
       "tags": [
-        "iran"
-      ]
-    },
-    {
-      "t": "2026-12-31T19:58:36Z",
-      "source": "reuters",
-      "source_name": "Reuters",
-      "origin": "UK",
-      "title": "Oil surges 7% as Trump weighs resuming Iran strikes",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
-      "tags": [
-        "iran"
-      ]
-    },
-    {
-      "t": "2026-12-31T14:32:40Z",
-      "source": "reuters",
-      "source_name": "Reuters",
-      "origin": "UK",
-      "title": "Saudi-led coalition says Yemen's Houthis have begun laying naval mines in southern Red Sea",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPc2laV3RrdUxkcExybGF0c2tKQ2dISUxyY1hrNVZqemhOcm1lUDdTUXVKeER3RFByY3ktVXNwcjh6azlZYUNLVlROQTl6N1E2MXFjdUtoZXh3WmFrN251UTZRQi1iWGhreFd5TnBTQm1HN0M5Q1dtdXUzbXFpOXczdXoxMVB2cjM0RVZYLWJqV3I0SExENjZyWGV5TEJsYmZpYndlaGJJSWNlR0VVeDh6cnIzZm5kYVlaemVrX0Q4aHI2eER5bkh3YU5oX1I?oc=5",
-      "tags": [
-        "red_sea",
-        "gulf"
-      ]
-    },
-    {
-      "t": "2026-12-31T13:54:55Z",
-      "source": "reuters",
-      "source_name": "Reuters",
-      "origin": "UK",
-      "title": "Most Gulf bourses shrug off jitters as Oman storms ahead in 2026",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdmtVME1Lbno3a0ROY0VoSzg3RFI2OHo2bGZCQ2E4clV3a2JlVWJmOEFRdmhob0swdl9rS0VabGVDNW1zMnVXTzZUaF9CblRITk5Hck9vSVdXd1AyS2tjejZEYXJkRm9EUWdEN3poN0N1YlViNmtpaDJlZGktZmdKRHloSHZEa3lGdUZwYlhkM1A1dG1BMFF5R2Z2d1J6V0xqeWlMWnNTRUdTN1EtMjJvUnY1VkczOTR0UTF2ampVWE1yZzJncEJjV1BOYw?oc=5",
-      "tags": [
-        "gulf"
-      ]
-    },
-    {
-      "t": "2026-12-31T11:17:29Z",
-      "source": "almayadeen",
-      "source_name": "Al Mayadeen",
-      "origin": "Lebanon",
-      "title": "Tags #Iranian Defense Industry",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZNnBRNE1jM29hRDMxdkdhMVAtSTRFVGNUbzA0VVMxN2oxM2RwMmRtYkJwLXVNMU9sYmdUSTVlQ1NVeUpKWDF5UHRBeTBKOTFVdkdIcFVhLW1zRW9FdEJvM1dtQmE3RjJ6REQyNG5ETzVab1lQQjhKd2JB?oc=5",
-      "tags": [
-        "iran"
-      ]
-    },
-    {
-      "t": "2026-12-31T11:01:48Z",
-      "source": "reuters",
-      "source_name": "Reuters",
-      "origin": "UK",
-      "title": "India's Petronet renews force majeure on LNG supplies as Qatar disruption persists",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcS1weFlmWTA2eEFDVC1XRUl3WE9vLVZQd0MtVnR1a2ZneWZ2elQ5ZlRmTEZZcmgyZFRSa0k2SFdmY2NnREFSREt2M0tGZUlybVhXTFdUVFpLMXktLTI5Z09XdlFpbFRPWmUzRW9pMFNyUkQ1V3owN2dvcUViVWFzODFBRlBnd2o5RTZGQmpHbHhyZFFGNG9uT1MyWUF3OXFoUGNLbVQ5WEV6NmdQYW1zZ3RsNDBGTUNJQWpJbFdKRTJsbmxIT3c?oc=5",
-      "tags": [
-        "gulf"
-      ]
-    },
-    {
-      "t": "2026-12-31T10:56:44Z",
-      "source": "reuters",
-      "source_name": "Reuters",
-      "origin": "UK",
-      "title": "Outflows, Iran war end Indian shares' 11-year winning streak; earnings brighten 2027 outlook",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNjkwVjR1WlJ1UHBoMVhwRldHbjRaY1hSbDNRMFZ3TlZUSk1xa29QVUd0ZUZ6UVhZNURsbFJIVmMzUDhCc2dxQlp2SnFyMFd1Tnh3VkYySWtRZjNSM2JaV3pabFRfSTVxTUR2bFR2US05WWZxcVVlektGcTJSdGFWLWhGYkRfdHA3SW1PSTQ3UFJZQVdCaVBzUG1TZ0gtWkZrN3czM0RFQlREUEVPMEZfUS1xWk84VlFOSEFQZDZnT3Vwdw?oc=5",
-      "tags": [
-        "iran"
-      ]
-    },
-    {
-      "t": "2026-12-31T08:52:00Z",
-      "source": "reuters",
-      "source_name": "Reuters",
-      "origin": "UK",
-      "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
-      "tags": [
-        "iran"
-      ]
-    },
-    {
-      "t": "2026-12-31T08:50:41Z",
-      "source": "almayadeen",
-      "source_name": "Al Mayadeen",
-      "origin": "Lebanon",
-      "title": "NYT: Trump weighs new major Iran strikes as advisers split over war",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMmIxS29MNjdMbUZxNUc4U3BHRmU4WXFXWHFTaGw3cjQ3b3QyS3FqamRVS0xGY1pjV2VJQURuNW9hUDFPZ1k0WXhEeFUzRGUtQUpab3E3aEJOQjRDU2t1eXpmX3A0aXh1Sl84TmdldENZMnJEdFUzbXBmbklOcGFVbm9ORmFOWmdDdTlWaWZBY3BIT0xZbWdWNmpyQVFtdF9uRmdCTGR5d1A?oc=5",
-      "tags": [
-        "iran"
-      ]
-    },
-    {
-      "t": "2026-12-31T07:13:00Z",
-      "source": "reuters",
-      "source_name": "Reuters",
-      "origin": "UK",
-      "title": "Iran says seven tankers caught fire after hitting naval mines in Hormuz",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUHg4eGctbkJjNGFsZFBPc045dlpLNzJBbjdrR3FNRkRPRnNFei1nalJxdE1CTlREazNULXFoX045Tm5zZ29WY0lIYnlmSVN6dGNhMTZiYlkwVVU4Yzdab29ZbG1yZC0xclp2WWg4ck9PUGV3WHdYX2hUaDRQMVpPYk5EdG96Qjg0Zl9zQ1d0eHBGZHp3TDZPbV9adHFyYzhjR29CYl9oU1RncWQySUxSdGJRVTRNRWNsa0R2REFXSQ?oc=5",
-      "tags": [
-        "hormuz",
-        "iran"
-      ]
-    },
-    {
-      "t": "2026-12-31T07:11:00Z",
-      "source": "almayadeen",
-      "source_name": "Al Mayadeen",
-      "origin": "Lebanon",
-      "title": "Iraq parliament approves new government: PM's office",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSkN6cDNwcVA2TXYwQ0RHUjJ5RXZubnZRV01fekoxWnY0UTNOa254Ul92UDB4REs1WFVQMldOOGxwaWJiZlk0Wi1uOEZnTXdnZnF4TTd3alE4a2ZyN1d6RlM1NGRmSExXVzdfcnBteVBUZWNNdEVrT3FwTldnM1d4YS16LU5wWGp3RnNOSWgwMVJFMTNHdzRXLVYwTTVnYmc?oc=5",
-      "tags": [
-        "gulf"
-      ]
-    },
-    {
-      "t": "2026-12-31T06:44:43Z",
-      "source": "tasnim",
-      "source_name": "Tasnim News Agency",
-      "origin": "Iran",
-      "title": "Fifth Tanker Catches Fire in Strait of Hormuz: Iran’s Navy",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNXVCU3EtZVZrSmcxYllHRlp5UFoxaU5JUzdJLU9uOTBPLVhHN1BfUFYyNXdJemoyLUtkUXl1dlNMVExfamRzdExJWDM1c25YM2pReUhRbTdubV81bFZYeTB2SHAwck5tRnFQcmJnREZZQmllVjVGa3lPbXRiazQzWTM3b0N0bHpaaWxpc2pCMlFPRjB4dVp4bmt3Rk1CV3Q4WnBQbmhKZ3NNTEd1Z2dj0gG0AUFVX3lxTE1jNUtqTWV0N1hhUnQwNVFWUEdQdXg1Z2NYUTNYMnRRMzNwa3pDQ1RJSVd0bjdrR1ZxTWFWczJVOVgyT0tldWMyMDRCVjBtOF9HOXdzdTdIQTBvdXJiZnBZOFlXbHdCZjJrRHpXNDkyVkhhM2FhYS15V1FNajlSajBBbF93TnQ3R2g4dy1EdlBRMWxiR1dXaTlScmtCbkJQYkRaZjVuYWd2akFSMGYyM2hqMllOSA?oc=5",
-      "tags": [
-        "hormuz",
         "iran"
       ]
     }
